@@ -1,0 +1,37 @@
+# Czech texts of the scope 'components'. Format and style: docs/translation-guide.md.
+
+# CG-RAMPART-P7
+Seven different unit cards are pictured; the header 7 is reached only because Centaurs has no count and Elves is printed as ×2. Most likely one copy of each (7 cards).
+~ Vyobrazeno je sedm různých karet jednotek. Součet 7 v nadpisu vychází jen proto, že u jednotky Centaurs chybí počet a u jednotky Elves je natištěno ×2. Nejspíš jde o jednu kartu od každé jednotky (7 karet).
+
+# CG-INFERNO-P20
+Ten miniatures are pictured and captioned ×1 each (2 heroes, 7 units, 1 town). The Big Box 1 content list needs 8 town models, which only works when the Inferno town model is counted. Header should read 10.
+~ Vyobrazeno je deset figurek, každá s popiskem ×1 (2 hrdinové, 7 jednotek, 1 město). Seznam obsahu velké krabice 1 počítá s 8 modely měst, a to vychází jen tehdy, když se započítá i model města Inferno. V nadpisu by mělo být 10.
+
+# CG-INFERNO-P17
+The tile faces in the same pictures are marked F16, F17 and F18. F13-F15 are the Fortress Far tiles. Use the ID printed on the tile.
+~ Lícové strany dílků na stejných obrázcích jsou označené F16, F17 a F18. F13-F15 jsou daleké dílky Fortress. Řiďte se ID natištěným na dílku.
+
+# CG-CONFLUX-P20
+The pictured tile is marked S8. S5 is the Fortress starting tile.
+~ Vyobrazený dílek je označený S8. S5 je startovní dílek Fortress.
+
+# CG-CONFLUX-P19
+Copy-paste slip: the page shows the Conflux town board and tiles.
+~ Chyba z kopírování: stránka ukazuje desku města a dílky frakce Conflux.
+
+# CG-COVE-P19
+The pictured tile N22 is an ordinary green Near tile (back IV-V); the 'Elemental Near Fire' wording comes from the Conflux guide.
+~ Vyobrazený dílek N22 je běžný zelený blízký dílek (rub IV-V). Označení „Elemental Near Fire“ pochází z průvodce obsahem Conflux.
+
+# CG-SGREG-P24
+These three tiles have the II-III back and F-numbers, i.e. they are Far tiles; 'Near' is a caption slip.
+~ Tyto tři dílky mají rub II-III a čísla s písmenem F, jsou to tedy daleké dílky. „Near“ (blízký) je chyba v popisku.
+
+# CG-SGREG-P27
+The Regular Stretch Goals set belongs to the 'Additional Content' Mission Book; picture and caption were reused from the Stronghold guide.
+~ Sada Regular Stretch Goals patří ke Knize misí „Additional Content“. Obrázek a popisek byly převzaty z průvodce obsahem Stronghold.
+
+# CG-SGREG-P31
+The captions add up to 69 (1+4+5+4+3+3+6+4+4+3+6+4+8+14). The itemised numbers agree with the Big Box 2 content list (31 map elements, 32 plastic tokens), so the header is the doubtful figure.
+~ Součet popisků je 69 (1+4+5+4+3+3+6+4+4+3+6+4+8+14). Jednotlivé počty souhlasí se seznamem obsahu velké krabice 2 (31 prvků mapy, 32 plastových žetonů), pochybný je tedy údaj v nadpisu.

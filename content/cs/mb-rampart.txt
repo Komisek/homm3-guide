@@ -162,7 +162,7 @@ Bonus - choose one: +2 Valuables; +4 Building Materials; the Ammo Cart War Machi
 
 # mb-rampart/search-for-a-killer enemies
 AI faction: Necropolis. Listed as Enemy Heroes: Galthran, Aislinn and the Town army. Aislinn's Army: a Pack of Skeletons, a Pack of Zombies, a Few Liches and the Bronze neutral unit Rogues. Galthran's Army: a Pack of Vampires, a Pack of Zombies, a Pack of Liches and the Silver neutral unit Mummies. Town Army: a Pack of Zombies, a Pack of Vampires, a Pack of Dread Knights, a Pack of Liches, a Few Black Dragons, plus Wall and Gate cards (no quantity printed). AI decks: Galthran 4 Might cards; Aislinn 1 Might and 3 Magic cards; Town Army 3 Might and 2 Skill cards. Aislinn's Spell deck: 2 × Haste, 1 × Magic arrow (capitalisation as printed). Town Army's skill: the Ballista War Machine card, kept beside the army; its effect fires when a Skill card calls for it, not at the start of the Combat. The two neutral unit cards are taken from the matching Neutral Unit decks before the game. Neither Enemy Hero starts on the map: the two Necropolis Faction Hero models stand in for them (assigned freely) and appear through events.
-~ Frakce AI: Nekropole. Jako nepřátelští hrdinové jsou uvedeni Galthran, Aislinn a armáda města (Town Army). Armáda hrdiny Aislinn: tlupa kostlivců, tlupa zombií, hrstka lichů a bronzová neutrální jednotka Rogues. Armáda hrdiny Galthran: tlupa upírů, tlupa zombií, tlupa lichů a stříbrná neutrální jednotka Mummies. Armáda města: tlupa zombií, tlupa upírů, tlupa děsivých rytířů, tlupa lichů, hrstka černých draků a k tomu karty hradby a brány (počet není uveden). Balíčky AI: Galthran 4 karty síly; Aislinn 1 karta síly a 3 karty magie; armáda města 3 karty síly a 2 karty dovedností. Balíček kouzel hrdiny Aislinn: 2 × Haste, 1 × Magický šíp (v knize „Magic arrow“). Dovednost armády města: karta Ballista (War Machine, válečný stroj), kterou nechte ležet vedle armády; její efekt se použije, když si ho vyžádá karta dovedností, ne na začátku souboje. Obě karty neutrálních jednotek vezměte před hrou z odpovídajících balíčků neutrálních jednotek. Ani jeden nepřátelský hrdina nezačíná na mapě: představují je dvě figurky hrdinů frakce Nekropole (přiřaďte je libovolně), které se objeví při událostech.
+~ Frakce AI: Nekropole. Jako nepřátelští hrdinové jsou uvedeni Galthran, Aislinn a armáda města (Town Army). Armáda hrdiny Aislinn: tlupa kostlivců, tlupa zombií, hrstka lichů a bronzová neutrální jednotka Rogues. Armáda hrdiny Galthran: tlupa upírů, tlupa zombií, tlupa lichů a stříbrná neutrální jednotka Mummies. Armáda města: tlupa zombií, tlupa upírů, tlupa děsivých rytířů, tlupa lichů, hrstka černých draků a k tomu karty hradeb a brány (počet není uveden). Balíčky AI: Galthran 4 karty síly; Aislinn 1 karta síly a 3 karty magie; armáda města 3 karty síly a 2 karty dovedností. Balíček kouzel hrdiny Aislinn: 2 × Haste, 1 × Magický šíp (v knize „Magic arrow“). Dovednost armády města: karta Ballista (War Machine, válečný stroj), kterou nechte ležet vedle armády; její efekt se použije, když si ho vyžádá karta dovedností, ne na začátku souboje. Obě karty neutrálních jednotek vezměte před hrou z odpovídajících balíčků neutrálních jednotek. Ani jeden nepřátelský hrdina nezačíná na mapě: představují je dvě figurky hrdinů frakce Nekropole (přiřaďte je libovolně), které se objeví při událostech.
 
 # mb-rampart/search-for-a-killer rule 1
 Start position of the player's Hero: Rampart Starting tile, center field. No Enemy Hero model is on the map at the start.
@@ -258,7 +258,7 @@ Necropolis unit cards: Skeletons, Zombies, Vampires, Liches, Dread Knights; Blac
 
 # mb-rampart/search-for-a-killer component 5
 Wall and Gate cards
-~ karty hradby a brány
+~ karty hradeb a brány
 
 # mb-rampart/search-for-a-killer component 6
 AI cards (Might, Magic, Skill); Spell cards Haste (2) and Magic arrow (1)
@@ -318,7 +318,7 @@ Opening story section (round 1): stepping onto an Obelisk of the Rampart Near ti
 
 # mb-rampart/final-peace rule 7
 Opening story section (round 1): entering the Town field of the Necropolis Starting tile starts a Combat against Lord Fayette's Guards Army, whose side gets three Wall cards and one Gate card; after winning it, the section 'Old Friends' is read.
-~ Úvodní část příběhu (1. kolo): vstup na políčko města na startovním dílku Nekropole spustí souboj s armádou Lord Fayette's Guards; její strana dostane tři karty hradby a jednu kartu brány. Po vítězství si přečtěte část „Old Friends“.
+~ Úvodní část příběhu (1. kolo): vstup na políčko města na startovním dílku Nekropole spustí souboj s armádou Lord Fayette's Guards; její strana dostane tři karty hradeb a jednu kartu brány. Po vítězství si přečtěte část „Old Friends“.
 
 # mb-rampart/final-peace rule 8
 'One Scheme After Another': one Necropolis Near tile is discovered, followed by the two Dungeon Near tiles.
@@ -334,7 +334,7 @@ Opening story section (round 1): entering the Town field of the Necropolis Start
 
 # mb-rampart/final-peace rule 11
 'Old Friends': entering the Town field of the Dungeon Starting tile starts the Combat against Lord Fayette's Army, whose side gets three Wall cards, one Gate card and one Arrow Tower; after winning it, the closing section 'Last Duty' is read.
-~ „Old Friends“: vstup na políčko města na startovním dílku Kobek spustí souboj s armádou Lorda Fayette; její strana dostane tři karty hradby, jednu kartu brány a jednu střílnu. Po vítězství si přečtěte závěrečnou část „Last Duty“.
+~ „Old Friends“: vstup na políčko města na startovním dílku Kobek spustí souboj s armádou Lorda Fayette; její strana dostane tři karty hradeb, jednu kartu brány a jednu střílnu. Po vítězství si přečtěte závěrečnou část „Last Duty“.
 
 # mb-rampart/final-peace loss 3
 Not all Enemy Armies are defeated before the end of round 13.
@@ -370,7 +370,7 @@ Necropolis unit cards: Skeletons, Zombies, Vampires, Liches, Dread Knights
 
 # mb-rampart/final-peace component 2
 Wall cards (3), Gate card (1), Arrow Tower card (1)
-~ karty hradby (3), karta brány (1), karta střílny (1)
+~ karty hradeb (3), karta brány (1), karta střílny (1)
 
 # mb-rampart/final-peace component 3
 AI cards (Might, Magic); Spell card Stone skin (2)

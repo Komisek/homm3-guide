@@ -42,7 +42,7 @@ Arrow Tower card
 
 # component 8
 Wall/Gate cards
-~ karty hradby a brány
+~ karty hradeb a brány
 
 # component 9
 Resource tokens: Gold, Building Materials, Valuables
@@ -174,11 +174,11 @@ Sort the Neutral Unit cards by the tier shown on their backs into four decks: Br
 
 # setup 4 title
 Wall and Gate Cards
-~ Karty hradby a brány
+~ Karty hradeb a brány
 
 # setup 4
 Put the Arrow Tower card and the Wall/Gate cards beside the Combat board.
-~ Kartu střílny a karty hradby a brány položte vedle desky bojiště.
+~ Kartu střílny a karty hradeb a brány položte vedle desky bojiště.
 
 # setup 5 title
 Tokens
@@ -290,7 +290,7 @@ Factions, step 13
 
 # setup 18
 Put a faction cube on the leftmost slot of the level tracker on each Hero card: both Heroes start at level I.
-~ Na každé kartě hrdiny dejte kostičku frakce do výřezu ukazatele úrovně úplně vlevo: oba hrdinové začínají na úrovni I.
+~ Na každé kartě hrdiny dejte kostičku frakce do výřezu počítadla úrovně úplně vlevo: oba hrdinové začínají na úrovni I.
 
 # setup 19 title
 Factions, step 14
@@ -406,11 +406,11 @@ Roll the Attack die and put that many Damage tokens on the Harpies. With damage 
 
 # first round 17
 With no enemy unit left the Combat is won at once. Surviving units go back to the player's unit deck and all cubes and tokens return to their piles. Tamika earns 1 Experience because the enemy was of her own level: her tracker cube moves one step to the right, diagonally. Two Experience make a level. A playtip warns that every additional Combat round costs a Movement Point.
-~ Nezbyla žádná nepřátelská jednotka, a tak je souboj hned vyhraný. Přeživší jednotky se vrátí do hráčova balíčku jednotek a všechny kostičky a žetony na své hromádky. Hrdinka Tamika získá 1 zkušenost, protože nepřítel měl stejnou úroveň: kostička na jejím ukazateli úrovně se posune o jeden krok doprava, šikmo. Dvě zkušenosti jsou jedna úroveň. Tip v knížce upozorňuje, že každé další klání stojí bod pohybu.
+~ Nezbyla žádná nepřátelská jednotka, a tak je souboj hned vyhraný. Přeživší jednotky se vrátí do hráčova balíčku jednotek a všechny kostičky a žetony na své hromádky. Hrdinka Tamika získá 1 zkušenost, protože nepřítel měl stejnou úroveň: kostička na jejím počítadle úrovně se posune o jeden krok doprava, šikmo. Dvě zkušenosti jsou jedna úroveň. Tip v knížce upozorňuje, že každé další klání stojí bod pohybu.
 
 # first round 18
 Loot the chest. Normally a Treasure die is rolled; for the tutorial the result is declared to be Experience. Put a Black cube on the field to show it is now empty, and move the tracker cube another step: Tamika is level II.
-~ Vezměte si obsah truhly. Běžně se hází kostkou pokladu. Pro výuku se prohlásí, že padla zkušenost. Dejte na políčko černou kostičku, aby bylo vidět, že je teď prázdné, a posuňte kostičku na ukazateli úrovně o další krok: hrdinka Tamika je na úrovni II.
+~ Vezměte si obsah truhly. Běžně se hází kostkou pokladu. Pro výuku se prohlásí, že padla zkušenost. Dejte na políčko černou kostičku, aby bylo vidět, že je teď prázdné, a posuňte kostičku na počítadle úrovně o další krok: hrdinka Tamika je na úrovni II.
 
 # first round 19
 Level II is a silver level (II, III, V, VII), which grants an Ability card through a Search (2) of the Ability deck: look at the top two cards, keep one and discard the other, or take the top card of that deck's discard pile instead. The card goes straight into the hand. If the discard pile was emptied, turn the next deck card face up to replace it.
@@ -426,7 +426,7 @@ Spend the second MP to enter the neighbouring field showing the Ongoing symbol a
 
 # first round 22
 Visit the field: the two symbols mark a Mine. Put a Necropolis cube on it (Flagging), move the cube on the Building Materials income track of the Town board one space to the right, and, as the first player ever to control this Mine, collect 2 Building Materials at once. The text adds that a field flagged by the enemy can be taken over (cube swapped, your income up, theirs down) and that only the first Flag pays out immediately.
-~ Navštivte políčko: tyto dva symboly označují důl. Položte na něj kostičku Nekropole (obsazení). Na desce města posuňte kostičku na ukazateli příjmu stavebních materiálů o jedno pole doprava. Protože jste vůbec první hráč, který tento důl ovládá, vezměte si hned 2 stavební materiály. Text dodává, že políčko obsazené nepřítelem lze převzít (kostička se vymění, váš příjem stoupne, jeho klesne) a že hned vyplácí jen první obsazení.
+~ Navštivte políčko: tyto dva symboly označují důl. Položte na něj kostičku Nekropole (obsazení). Na desce města posuňte kostičku na počítadle příjmu stavebních materiálů o jedno pole doprava. Protože jste vůbec první hráč, který tento důl ovládá, vezměte si hned 2 stavební materiály. Text dodává, že políčko obsazené nepřítelem lze převzít (kostička se vymění, váš příjem stoupne, jeho klesne) a že hned vyplácí jen první obsazení.
 
 # first round 23
 Spend the last MP to discover the neighbouring face-down II–III tile: flip it, turn it any way you like and put it back. Orientation and artwork need not match the neighbours, but impassable fields must not seal off the way to a tile; two pictures show a clear and a blocked path. Tip: read the field list at the end of the booklet, enter easier fields first and grab Mines early. The Necropolis turn ends.
@@ -478,7 +478,7 @@ Round 2 begins by moving the tracker cube to '2', a space in the lower row: an A
 
 # later rounds 2
 Round 3 is a Resource round (cube back in the upper row): each player collects the income shown on the income tracks of their Town board. From then on the two round types keep alternating.
-~ 3. kolo je Výrobní kolo (kostička je zpět v horní řadě): každý hráč si vezme příjem, který ukazují ukazatele příjmu na jeho desce města. Od té chvíle se tyto dva typy kol stále střídají.
+~ 3. kolo je Výrobní kolo (kostička je zpět v horní řadě): každý hráč si vezme příjem, který ukazují počítadla příjmu na jeho desce města. Od té chvíle se tyto dva typy kol stále střídají.
 
 # later rounds 3
 At the start of every round each player refreshes Movement Points, Town action tokens and Expert uses.

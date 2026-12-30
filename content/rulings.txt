@@ -204,7 +204,7 @@ c AA5 Walls and Gate go on the four marked spaces of the middle row. The defende
 c IS25 The Arrow Tower stays off the board. A Wall or Gate falls to any attack by an adjacent Ground or Flying unit.
 ~ Střílna zůstává mimo desku. Hradba nebo brána padne po každém útoku sousední pozemní nebo létající jednotky.
 c IS26 The Arrow Tower can be hurt only by spells and shots, and falls with the last Wall and Gate.
-~ Střílnu zraní jen kouzla a střelba a padne s poslední hradbou a bránou.
+~ Střílnu poškodí jen kouzla a střelba a padne s poslední hradbou a bránou.
 n Cover behind Walls: the Rulebook says -1 Attack, the booklet 1 damage less. The number is the same.
 ~ Kryt za hradbami: pravidla říkají -1 k útoku, knížka o 1 poškození méně. Číslo je stejné.
 

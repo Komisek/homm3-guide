@@ -1,0 +1,741 @@
+# Czech texts of the scope 'mb-cove'. Format and style: docs/translation-guide.md.
+
+# mb-cove/strait-of-storms tile note 1
+1 of the 4 must contain a Dungeon Town. Each is oriented so that its blocked field (yellow border) lies where the layout shows it.
+~ 1 ze 4 musí obsahovat město frakce Kobky. Každý dílek natočte tak, aby jeho blokované políčko (žlutý okraj) leželo tam, kde ho ukazuje nákres.
+
+# mb-cove/strait-of-storms tile note 2
+All six Near Sea tiles of the Cove box.
+~ Všech šest blízkých mořských dílků z krabice Cove.
+
+# mb-cove/strait-of-storms teams
+Two Alliances of two players each, fixed for the whole game. The layout marks two starting areas, each made of two Starting tiles: 'Starting Area Team A' on the north and east side of the map and 'Starting Area Team B' on the west and south side. The teams choose their areas first, then each player picks one of the two starting positions inside the team's area.
+~ Dvě aliance po dvou hráčích, neměnné po celou hru. Nákres vyznačuje dvě startovní oblasti, každou ze dvou startovních dílků: „Starting Area Team A“ na severní a východní straně mapy a „Starting Area Team B“ na západní a jižní straně. Týmy si nejprve vyberou své oblasti. Potom si každý hráč vybere jednu ze dvou startovních pozic v oblasti svého týmu.
+
+# mb-cove/strait-of-storms factions
+Each player chooses a faction at the start (Alliance rule, p. 6). One of the four Starting tiles must be a tile that contains a Dungeon Town; the book gives no reason for this and does not say that the tile must be used by a player of that faction. No Hero is prescribed.
+~ Každý hráč si na začátku vybere frakci (pravidlo módu Aliance, s. 6). Jeden ze čtyř startovních dílků musí obsahovat město frakce Kobky; kniha k tomu neuvádí důvod a neříká, že tento dílek musí použít hráč této frakce. Hrdina předepsaný není.
+
+# mb-cove/strait-of-storms map layout
+All 18 tiles are drawn face-down, so no tile IDs are visible. The six Sea tiles form a 2 x 3 block in the middle, running from north-west to south-east. A chain of four Far tiles lies along each long side of that block. Two Starting tiles are attached to the outside of each Far chain, each touching two Far tiles: Team A's two on the north-east side (top and right of the page), Team B's two on the south-west side (left and bottom). No Starting tile touches a Sea tile, so every route between the teams crosses the sea block. The map is symmetric under a half-turn. A yellow-bordered hexagon on each Starting tile marks where its blocked field must lie: on the inner side, wedged between the two neighbouring Far tiles. Two loose Whirlpool tokens with green arrows show where the tokens go: the outermost (west) field of the north-western Sea tile and the outermost (east) field of the south-eastern Sea tile, i.e. the two far ends of the sea block.
+~ Všech 18 dílků je zakreslených lícem dolů, takže ID dílků nejsou vidět. Šest mořských dílků tvoří uprostřed blok 2 x 3, který vede od severozápadu k jihovýchodu. Podél každé dlouhé strany tohoto bloku leží řada čtyř dalekých dílků. K vnější straně každé z těchto řad přiléhají dva startovní dílky a každý z nich se dotýká dvou dalekých dílků: oba dílky týmu A leží na severovýchodní straně (na stránce nahoře a vpravo), oba dílky týmu B na jihozápadní straně (vlevo a dole). Žádný startovní dílek se nedotýká mořského dílku, takže každá cesta mezi týmy vede přes mořský blok. Po otočení o půl otáčky vypadá mapa stejně. Šestiúhelník se žlutým okrajem na každém startovním dílku ukazuje, kde musí ležet jeho blokované políčko: na vnitřní straně, vklíněné mezi oběma sousedními dalekými dílky. Dva samostatně zakreslené žetony Whirlpool (vír) se zelenými šipkami ukazují, kam žetony patří: na krajní (západní) políčko severozápadního mořského dílku a na krajní (východní) políčko jihovýchodního mořského dílku, tedy na oba vzdálené konce mořského bloku.
+
+# mb-cove/strait-of-storms unit 1
+2 x a Pack of Bronze units with the lowest Recruitment cost
+~ 2 x tlupa bronzové jednotky s nejnižší cenou naverbování
+
+# mb-cove/strait-of-storms bonus
+Before the game each player may, in place of the regular starting bonus, recruit a Secondary Hero for 5 Gold. This option is ignored when the player's Difficulty Setting is Impossible. The scenario prints nothing else about difficulty.
+~ Před hrou smí každý hráč místo běžného počátečního bonusu naverbovat sekundárního hrdinu za 5 zlatých. Tato možnost neplatí pro hráče, který hraje na obtížnost Nemožná. Nic dalšího scénář o obtížnosti neuvádí.
+
+# mb-cove/strait-of-storms rule 1
+There are 4 starting locations grouped into 2 starting areas. The teams choose their areas, then each player chooses a starting position inside the team's area.
+~ Na mapě jsou 4 startovní místa rozdělená do 2 startovních oblastí. Týmy si vyberou své oblasti a potom si každý hráč vybere startovní pozici v oblasti svého týmu.
+
+# mb-cove/strait-of-storms rule 2
+Instead of taking the regular starting bonus a player may recruit a Secondary Hero for 5 Gold; not available on the Impossible difficulty setting.
+~ Místo běžného počátečního bonusu smí hráč naverbovat sekundárního hrdinu za 5 zlatých. Na obtížnost Nemožná to není možné.
+
+# mb-cove/strait-of-storms rule 3
+Place the four Starting tiles so that their blocked fields lie as drawn, and place 2 Whirlpool tokens as drawn (map setup notes).
+~ Čtyři startovní dílky položte tak, aby jejich blokovaná políčka ležela podle nákresu. Podle nákresu umístěte i 2 žetony Whirlpool (vír), viz poznámky k přípravě mapy.
+
+# mb-cove/strait-of-storms rule 4
+A player may send resources to an ally only during that player's own turn.
+~ Hráč smí poslat suroviny spojenci jen ve svém vlastním tahu.
+
+# mb-cove/strait-of-storms rule 5
+Each player may Recruit a Secondary Hero only once.
+~ Každý hráč smí naverbovat sekundárního hrdinu jen jednou.
+
+# mb-cove/strait-of-storms rule 6
+A Main Hero cannot surrender in Combat against another Hero; only Secondary Heroes can.
+~ Hlavní hrdina se v souboji s jiným hrdinou nesmí vzdát; smějí to jen sekundární hrdinové.
+
+# mb-cove/strait-of-storms rule 7
+The general Alliance rules of p. 6 apply as well: artifacts may be passed between allies whose Heroes are on adjacent fields, a player cannot Flag a location already Flagged by the ally, and the allies win or lose together.
+~ Platí i obecná pravidla módu Aliance ze s. 6: spojenci, jejichž hrdinové stojí na sousedních políčkách, si smějí předávat artefakty; hráč nesmí obsadit lokaci, kterou už obsadil jeho spojenec; spojenci vyhrávají nebo prohrávají společně.
+
+# mb-cove/strait-of-storms win 1
+An Alliance wins if it captures one of the enemy Towns and keeps Control of it for the next 2 rounds.
+~ Aliance vítězí, pokud dobude jedno z nepřátelských měst a udrží nad ním kontrolu po další 2 kola.
+
+# mb-cove/strait-of-storms win 2
+Alternatively an Alliance wins by defeating both Main Heroes of the enemy Alliance.
+~ Aliance může zvítězit také tím, že porazí oba hlavní hrdiny nepřátelské aliance.
+
+# mb-cove/strait-of-storms loss 1
+If no team has met a victory condition when the game ends, both Alliances lose.
+~ Pokud do konce hry žádný tým nesplnil podmínku vítězství, prohrávají obě aliance.
+
+# mb-cove/strait-of-storms loss 2
+No other loss condition is printed; allies share defeat (p. 6).
+~ Jiná podmínka prohry uvedena není; spojenci prohrávají společně (s. 6).
+
+# mb-cove/strait-of-storms round limit
+If nobody has won, the game ends with the 14th round. If a player Flags an enemy Town in round 13 or 14, the game is extended to the end of round 15 or 16 respectively. When both teams have fulfilled the victory conditions the result is a draw; when neither has, both Alliances lose.
+~ Pokud nikdo nezvítězil, hra končí 14. kolem. Pokud hráč obsadí nepřátelské město ve 13. kole, prodlouží se hra do konce 15. kola; pokud ho obsadí ve 14. kole, prodlouží se do konce 16. kola. Když podmínky vítězství splnily oba týmy, je to remíza; když je nesplnil žádný, prohrávají obě aliance.
+
+# mb-cove/strait-of-storms component 1
+6 x Near Sea Map tile, back IV-V (in the Cove box, p. 2)
+~ 6 x blízký mořský dílek mapy, rub IV-V (v krabici Cove, s. 2)
+
+# mb-cove/strait-of-storms component 2
+2 x Whirlpool token (in the Cove box)
+~ 2 x žeton Whirlpool (vír; v krabici Cove)
+
+# mb-cove/strait-of-storms component 3
+Starting tile containing a Dungeon Town (not in the Cove component list)
+~ startovní dílek s městem frakce Kobky (není v seznamu komponent Cove)
+
+# mb-cove/strait-of-storms component 4
+3 further Starting tiles and 8 Far tiles: the Cove box has only 1 Starting and 3 Far tiles (p. 2), so at least 3 Starting and 5 Far tiles come from other products
+~ 3 další startovní dílky a 8 dalekých dílků: v krabici Cove je jen 1 startovní dílek a 3 daleké (s. 2), takže nejméně 3 startovní a 5 dalekých dílků pochází z jiných produktů
+
+# mb-cove/strait-of-storms component 5
+Components for four factions (the Cove box supplies one faction)
+~ komponenty pro čtyři frakce (krabice Cove obsahuje jednu frakci)
+
+# mb-cove/strait-of-storms component 6
+Secondary Heroes
+~ sekundární hrdinové
+
+# mb-cove/with-sword-and-fire tile note 2
+The book does not say which four of the six Sea tiles to use.
+~ Kniha neříká, které čtyři ze šesti mořských dílků použít.
+
+# mb-cove/with-sword-and-fire tile note 3
+None of the four may contain a Settlement (printed as 'none of which must contain a Settlement').
+~ Žádný z těchto čtyř dílků nesmí obsahovat Osadu (v knize stojí „none of which must contain a Settlement“).
+
+# mb-cove/with-sword-and-fire map layout
+All 10 tiles are drawn face-down, so no IDs are visible. They form a band from the upper left to the lower right of the page that is symmetric under a half-turn. The four Sea tiles make a compact rhombus in the middle. Each player has a Starting tile and two Far tiles at one end of the band. A Starting tile touches exactly one Sea tile and both of its own Far tiles. The inner Far tile of each player touches two Sea tiles; the outer Far tile touches only its own Starting tile and the inner Far tile. The two Starting tiles do not touch each other, so the players are separated by the sea. No Whirlpool tokens are used.
+~ Všech 10 dílků je zakreslených lícem dolů, takže ID nejsou vidět. Tvoří pás, který vede po stránce zleva nahoře doprava dolů a po otočení o půl otáčky vypadá stejně. Čtyři mořské dílky tvoří uprostřed semknutý kosočtverec. Každý hráč má na jednom konci pásu startovní dílek a dva daleké dílky. Startovní dílek se dotýká právě jednoho mořského dílku a obou svých dalekých dílků. Vnitřní daleký dílek každého hráče se dotýká dvou mořských dílků; vnější daleký dílek se dotýká jen vlastního startovního dílku a vnitřního dalekého dílku. Oba startovní dílky se navzájem nedotýkají, takže hráče odděluje moře. Žetony Whirlpool (vír) se nepoužívají.
+
+# mb-cove/with-sword-and-fire unit 1
+1 x a Pack of Bronze units with the highest Recruitment cost
+~ 1 x tlupa bronzové jednotky s nejvyšší cenou naverbování
+
+# mb-cove/with-sword-and-fire win 1
+Capture the opponent's Town.
+~ Dobuďte soupeřovo město.
+
+# mb-cove/with-sword-and-fire win 2
+Or defeat the opponent's Hero.
+~ Nebo porazte soupeřova hrdinu.
+
+# mb-cove/with-sword-and-fire loss 1
+None printed separately; a player loses when the opponent fulfils the victory condition.
+~ Samostatně uvedena není; hráč prohrává, když soupeř splní podmínku vítězství.
+
+# mb-cove/with-sword-and-fire round limit
+The game is a draw if no player has fulfilled the victory condition when round 11 ends.
+~ Pokud do konce 11. kola žádný hráč nesplnil podmínku vítězství, hra končí remízou.
+
+# mb-cove/with-sword-and-fire event 1
+During these rounds players may exchange resources as if they had visited a Trading Post.
+~ V těchto kolech smějí hráči směňovat suroviny, jako by navštívili Tržiště.
+
+# mb-cove/with-sword-and-fire component 1
+4 x Near Sea Map tile, back IV-V (in the Cove box, p. 2)
+~ 4 x blízký mořský dílek mapy, rub IV-V (v krabici Cove, s. 2)
+
+# mb-cove/with-sword-and-fire component 2
+A second Starting tile and at least 1 Far tile from another product: the Cove box has 1 Starting and 3 Far tiles (p. 2); the scenario needs 2 and 4
+~ druhý startovní dílek a nejméně 1 daleký dílek z jiného produktu: v krabici Cove je 1 startovní dílek a 3 daleké (s. 2); scénář potřebuje 2 a 4
+
+# mb-cove/with-sword-and-fire component 3
+Components for two factions (the Cove box supplies one faction)
+~ komponenty pro dvě frakce (krabice Cove obsahuje jednu frakci)
+
+# mb-cove/blazing-archipelago tile note 3
+The Sea Center tile of the Cove box (called W7 in the campaign setups).
+~ Středový mořský dílek z krabice Cove (v přípravách scénářů kampaně označený W7).
+
+# mb-cove/blazing-archipelago tile note 4
+None of the six may contain a Settlement (printed as 'none of which must contain a Settlement').
+~ Žádný z těchto šesti dílků nesmí obsahovat Osadu (v knize stojí „none of which must contain a Settlement“).
+
+# mb-cove/blazing-archipelago map layout
+All 16 tiles are drawn face-down, so no IDs are visible. The Sea Center tile (VI-VII) lies in the middle and is completely ringed by the six Sea tiles (IV-V). Three arms project from every second ring tile, to the north, the west and the south-east. Each arm consists of two Far tiles that touch that one ring tile and each other, with a Starting tile behind them touching both Far tiles. No Starting tile touches a Sea tile. The layout repeats itself after a one-third turn. Three loose Whirlpool tokens with green arrows mark the three ring tiles that carry no arm (north-west, east and south), each on a field facing away from the centre: the east field of the eastern ring tile, the south-west field of the southern ring tile, and for the north-western ring tile the arrow tip lands on the notch between its west and north-west fields (the three-fold symmetry of the layout points to the north-west field).
+~ Všech 16 dílků je zakreslených lícem dolů, takže ID nejsou vidět. Uprostřed leží středový mořský dílek (VI-VII), který celý obklopuje prstenec šesti mořských dílků (IV-V). Z každého druhého dílku prstence vybíhá rameno, celkem tři: na sever, na západ a na jihovýchod. Každé rameno tvoří dva daleké dílky, které se dotýkají tohoto jednoho dílku prstence a sebe navzájem, a za nimi startovní dílek, který se dotýká obou dalekých dílků. Žádný startovní dílek se nedotýká mořského dílku. Po otočení o třetinu otáčky vypadá nákres stejně. Tři samostatně zakreslené žetony Whirlpool (vír) se zelenými šipkami označují tři dílky prstence, ze kterých rameno nevybíhá (severozápadní, východní a jižní). Každý ukazuje na políčko odvrácené od středu: na východní políčko východního dílku prstence a na jihozápadní políčko jižního dílku prstence; u severozápadního dílku prstence míří hrot šipky do zářezu mezi jeho západním a severozápadním políčkem (podle souměrnosti nákresu, který se opakuje po třetině otáčky, by to mělo být severozápadní políčko).
+
+# mb-cove/blazing-archipelago unit 1
+3 x a Few of Bronze (the noun 'units' is missing in the book)
+~ 3 x hrstka bronzové jednotky (slovo „units“ v knize chybí)
+
+# mb-cove/blazing-archipelago rule 1
+Three Whirlpool tokens go where the layout picture shows them (map setup note). With three tokens on the map the Attack die rule of p. 3 applies to every Whirlpool trip.
+~ Tři žetony Whirlpool (vír) umístěte tam, kde je ukazuje nákres (viz poznámka k přípravě mapy). Když jsou na mapě tři žetony, platí pro každou cestu vírem pravidlo o kostce útoku ze s. 3.
+
+# mb-cove/blazing-archipelago rule 4
+When the level VII Neutral Army has been defeated, no cubes are placed on its field; every time a Hero enters that location a Combat is triggered again.
+~ Po porážce neutrální armády úrovně VII se na její políčko nepokládají žádné kostičky. Pokaždé, když na tuto lokaci vstoupí hrdina, začne nový souboj.
+
+# mb-cove/blazing-archipelago rule 5
+Once the first player has defeated the level VII Neutral Army, each remaining player must, in order to win, also defeat it on their next turn. This rule is ignored if it is already the 13th round.
+~ Jakmile první hráč porazí neutrální armádu úrovně VII, musí ji každý ze zbývajících hráčů porazit ve svém příštím tahu také, jinak nezvítězí. Toto pravidlo neplatí, pokud už probíhá 13. kolo.
+
+# mb-cove/blazing-archipelago rule 6
+A player who wins the Combat against the level VII Neutral Army removes their Hero from the map.
+~ Hráč, který vyhraje souboj s neutrální armádou úrovně VII, odstraní svého hrdinu z mapy.
+
+# mb-cove/blazing-archipelago rule 7
+All players can achieve victory in this scenario.
+~ V tomto scénáři mohou zvítězit všichni hráči.
+
+# mb-cove/blazing-archipelago win 1
+Defeat the level VII Neutral Army. Every player who does so wins; several or all players can win.
+~ Porazte neutrální armádu úrovně VII. Zvítězí každý hráč, kterému se to podaří; může zvítězit několik hráčů i všichni.
+
+# mb-cove/blazing-archipelago loss 1
+Every player who has not met the victory condition when the scenario ends loses.
+~ Každý hráč, který do konce scénáře nesplnil podmínku vítězství, prohrává.
+
+# mb-cove/blazing-archipelago round limit
+The scenario ends with the 13th round, or earlier at the moment the last player meets the victory condition. Everyone who met it wins, everyone else loses.
+~ Scénář končí 13. kolem, nebo dříve ve chvíli, kdy podmínku vítězství splní poslední hráč. Kdo ji splnil, vítězí, všichni ostatní prohrávají.
+
+# mb-cove/blazing-archipelago event 1
+During these rounds each player picks one of two things: a single reroll of 1 die, or rolling 1 Resource die and resolving it.
+~ V těchto kolech si každý hráč vybere jednu ze dvou možností: jednou smí přehodit 1 kostku, nebo hodí 1 kostkou surovin a výsledek vyhodnotí.
+
+# mb-cove/blazing-archipelago component 2
+1 x Center Sea Map tile, back VI-VII (in the Cove box)
+~ 1 x středový mořský dílek mapy, rub VI-VII (v krabici Cove)
+
+# mb-cove/blazing-archipelago component 3
+3 x Whirlpool token (all three of the Cove box)
+~ 3 x žeton Whirlpool (vír; všechny tři z krabice Cove)
+
+# mb-cove/blazing-archipelago component 4
+Level VII Neutral Army, i.e. Neutral Unit decks (the Cove box adds only 7 Neutral Unit cards)
+~ neutrální armáda úrovně VII, tedy balíčky neutrálních jednotek (krabice Cove přidává jen 7 karet neutrálních jednotek)
+
+# mb-cove/blazing-archipelago component 5
+2 further Starting tiles and at least 3 further Far tiles from other products: the Cove box has 1 Starting and 3 Far tiles (p. 2); the scenario needs 3 and 6
+~ 2 další startovní dílky a nejméně 3 další daleké dílky z jiných produktů: v krabici Cove je 1 startovní dílek a 3 daleké (s. 2); scénář potřebuje 3 a 6
+
+# mb-cove/blazing-archipelago component 6
+Components for three factions (the Cove box supplies one faction)
+~ komponenty pro tři frakce (krabice Cove obsahuje jednu frakci)
+
+# mb-cove/evenmorn tile note 2
+Castle Starting tile.
+~ Startovní dílek Hradu.
+
+# mb-cove/evenmorn tile note 3
+Cove Starting tile; set up face-up, the Hero starts on its Town field.
+~ Startovní dílek Cove; pokládá se lícem nahoru, hrdina začíná na jeho políčku s městem.
+
+# mb-cove/evenmorn tile note 4
+2 tiles taken at random from this pool of six: Castle F3, F6, F9 and Cove F25-F27 (the book prints the Cove range as 'F25-F27').
+~ 2 náhodné dílky z těchto šesti: Hrad F3, F6, F9 a Cove F25-F27 (rozsah Cove je v knize natištěný jako „F25-F27“).
+
+# mb-cove/evenmorn tile note 5
+Necropolis Near tiles.
+~ Blízké dílky Nekropole.
+
+# mb-cove/evenmorn tile note 6
+Cove Near tile.
+~ Blízký dílek Cove.
+
+# mb-cove/evenmorn tile note 7
+3 Sea tiles taken at random from W1-W6. The setup lists them under their own heading '3 x Sea Map tile (IV-V)', separate from the 3 Near Map tiles.
+~ 3 náhodné mořské dílky z W1-W6. Příprava je uvádí pod vlastním nadpisem „3 x Sea Map tile (IV-V)“, odděleně od 3 blízkých dílků mapy.
+
+# mb-cove/evenmorn factions
+The player uses the Cove faction; the Hero is given as Jeremy (the recommended Hero and narrator of the story) or any Cove Hero. The enemy side is run by the AI: Drakon and Nimbus, who have no models and never stand on the map, plus two roaming forces, Drakon Vanguards and Nimbus Vanguards.
+~ Hráč hraje za frakci Cove; jako hrdina je uveden Jeremy (doporučený hrdina a vypravěč příběhu) nebo kterýkoli hrdina Cove. Nepřátelskou stranu řídí AI: Drakon a Nimbus (nemají figurky a nikdy nestojí na mapě) a k tomu dvě vojska, která se po mapě pohybují, Drakon Vanguards a Nimbus Vanguards.
+
+# mb-cove/evenmorn map layout
+Eleven tiles arranged as a closed loop around an empty middle. The Cove Starting tile is the only face-up tile; it lies on the east side with the Hero portrait on its central Town field. Two routes lead west from it. Northern route: a Sea tile touches the Cove tile, a second Sea tile follows, then a third. Southern route: a Far tile touches the Cove tile, then comes the plain (non-sea, unshaded) IV-V tile, which is the Cove Near tile N22, and then the Castle Starting tile in the south-west (blue outline, labelled 'Castle Map Tile'), which also touches the third Sea tile and so closes the loop. The second Far tile sits on the south-east, touching the Cove tile and the first Far tile only. The three Necropolis tiles (grey shading, labelled 'Necropolis Map Tiles') sit in the north-west as a triangle: the Starting tile touches both Necropolis Near tiles; one Near tile touches the first and second Sea tile, the other touches the third Sea tile. The N22 tile and the Castle Starting tile meet along a single field edge only. No Whirlpool tokens.
+~ Jedenáct dílků tvoří uzavřenou smyčku kolem prázdného středu. Startovní dílek Cove je jediný dílek lícem nahoru; leží na východní straně a na jeho prostředním políčku s městem je portrét hrdiny. Na západ od něj vedou dvě cesty. Severní cesta: dílku Cove se dotýká mořský dílek, za ním následuje druhý mořský dílek a potom třetí. Jižní cesta: dílku Cove se dotýká daleký dílek, za ním je obyčejný (nemořský, nestínovaný) dílek IV-V, což je blízký dílek Cove N22, a potom na jihozápadě startovní dílek Hradu (modrý obrys, popisek „Castle Map Tile“), který se dotýká i třetího mořského dílku, a smyčku tak uzavírá. Druhý daleký dílek leží na jihovýchodě a dotýká se jen dílku Cove a prvního dalekého dílku. Tři dílky Nekropole (šedé stínování, popisek „Necropolis Map Tiles“) tvoří na severozápadě trojúhelník: startovní dílek se dotýká obou blízkých dílků Nekropole; jeden blízký dílek se dotýká prvního a druhého mořského dílku, druhý se dotýká třetího mořského dílku. Dílek N22 a startovní dílek Hradu se stýkají jen jednou hranou políčka. Žádné žetony Whirlpool (vír).
+
+# mb-cove/evenmorn income note
+Not repeated on the scenario pages; this is the default campaign income from the Campaign Rules (p. 14), and the scenario prints no change to it.
+~ Na stránkách scénáře se neopakuje; jde o výchozí příjem kampaně z pravidel kampaně (s. 14) a scénář u něj žádnou změnu neuvádí.
+
+# mb-cove/evenmorn unit 1
+A Few Oceanids
+~ hrstka jednotky Oceanids
+
+# mb-cove/evenmorn unit 2
+A Few Sea Dogs
+~ hrstka jednotky Sea Dogs
+
+# mb-cove/evenmorn bonus
+Choose one bonus: Search (4) the Artifact deck, or Search (4) the Spell deck, or Reinforce Sea Dogs. Per p. 13 this replaces the default starting bonus. No difficulty levels or modifiers are printed.
+~ Vyberte si jeden bonus: Nahlédněte (4) do balíčku artefaktů, nebo Nahlédněte (4) do balíčku kouzel, nebo posilte jednotku Sea Dogs. Podle s. 13 to nahrazuje běžný počáteční bonus. Obtížnosti ani úpravy podle nich uvedeny nejsou.
+
+# mb-cove/evenmorn enemies
+Enemy Heroes: Drakon, Nimbus, Drakon Vanguards, Nimbus Vanguards. Drakon's Army: a Pack of Medusas, a Pack of Minotaurs, a Few Manticores, Gold-tier Nix, Gold-tier Trolls. Nimbus's Army: a Pack of Zombies, a Pack of Wraiths, a Pack of Vampires, a Pack of Dread Knights, a Few Ghost Dragons. Drakon Vanguards: a Neutral Army whose level equals the current round number divided by two, rounded up; if that army has fewer than 5 units, a Pack of Harpies is added. Nimbus Vanguards: built the same way, but the added unit is a Pack of Skeletons. AI decks: Nimbus 2 Might + 4 Magic cards; Drakon 2 Might + 3 Skill cards; the other AI Heroes 3 Might + 1 Magic card. Enemy Spell Deck: 3 Magic Arrow, 2 Slow. Skill: the Armorer Ability card; whenever it is activated a Defense token is put on the unit with the highest Defense and stays until that unit resolves a defense; if that unit already has a token the next one in decreasing Defense order gets it, ties going to the higher tier. Models: a Necropolis model stands for Nimbus Vanguards and a Dungeon model for Drakon Vanguards; both are kept ready and enter through timed events. No difficulty modifiers are printed.
+~ Nepřátelští hrdinové: Drakon, Nimbus, Drakon Vanguards, Nimbus Vanguards. Armáda hrdiny Drakon: tlupa medúz, tlupa minotaurů, hrstka mantikor, Nix zlatého stupně, Trolls zlatého stupně. Armáda hrdiny Nimbus: tlupa zombií, tlupa přízraků, tlupa upírů, tlupa děsivých rytířů, hrstka přízračných draků. Drakon Vanguards: neutrální armáda, jejíž úroveň je číslo aktuálního kola dělené dvěma, zaokrouhleno nahoru; pokud má tato armáda méně než 5 jednotek, přidá se k ní tlupa harpyjí. Nimbus Vanguards: sestavují se stejně, ale přidává se tlupa kostlivců. Balíčky AI: Nimbus 2 karty síly + 4 karty magie; Drakon 2 karty síly + 3 karty dovedností; ostatní hrdinové AI 3 karty síly + 1 karta magie. Nepřátelský balíček kouzel: 3 x Magický šíp, 2 x Slow. Dovednost: karta dovednosti Armorer; při každé její aktivaci se na jednotku s nejvyšší obranou položí žeton obrany a zůstane na ní, dokud tato jednotka nevyhodnotí obranu; pokud už jednotka žeton má, dostane ho další jednotka v pořadí podle klesající obrany, při shodě ta s vyšším stupněm. Figurky: Nimbus Vanguards představuje figurka Nekropole a Drakon Vanguards figurka Kobek; obě si připravte stranou, do hry vstoupí při časovaných událostech. Úpravy podle obtížnosti uvedeny nejsou.
+
+# mb-cove/evenmorn rule 1
+The Cove Hero starts on the Town field of the Cove Starting tile, which counts as already discovered.
+~ Hrdina Cove začíná na políčku s městem na startovním dílku Cove. Tento dílek se považuje za už objevený.
+
+# mb-cove/evenmorn rule 2
+When your Hero takes control of any Town you gain 10 Gold, and all Black cubes are then removed from all locations on the map, so those locations can be visited again.
+~ Když váš hrdina získá kontrolu nad kterýmkoli městem, získáte 10 zlatých. Potom odstraňte ze všech lokací na mapě všechny černé kostičky; tyto lokace pak lze navštívit znovu.
+
+# mb-cove/evenmorn rule 3
+Each time you defeat an AI Enemy you gain 8 Gold.
+~ Pokaždé, když porazíte nepřítele AI, získáte 8 zlatých.
+
+# mb-cove/evenmorn rule 4
+An Obelisk field sets off a story event when entered (the Seer's Hut choice listed with the timed events).
+~ Vstup na políčko s Obeliskem spustí událost příběhu (volbu „Seer's Hut“, viz časované události).
+
+# mb-cove/evenmorn rule 6
+General campaign rules apply (pp. 13-15), among them: no surrender to AI Heroes, AI Heroes move after the player, decks and Skill are shared between AI armies unless stated otherwise.
+~ Platí obecná pravidla kampaně (s. 13-15), mimo jiné: hrdinům AI se nelze vzdát, hrdinové AI se pohybují po hráči a armády AI mají balíčky a dovednost společné, pokud není uvedeno jinak.
+
+# mb-cove/evenmorn win 1
+Control both the Necropolis Town and the Castle Town.
+~ Mějte zároveň pod kontrolou město Nekropole i město Hradu.
+
+# mb-cove/evenmorn loss 2
+You lose control of your own Faction Town.
+~ Ztratíte kontrolu nad městem vlastní frakce.
+
+# mb-cove/evenmorn loss 3
+You have not secured victory by the end of the 13th round.
+~ Do konce 13. kola nezvítězíte.
+
+# mb-cove/evenmorn round limit
+If victory has not been secured by the end of round 13, the scenario is lost.
+~ Pokud do konce 13. kola nezvítězíte, scénář je prohraný.
+
+# mb-cove/evenmorn event 1
+Read the story section 'The Thin Ice Called Trust' (pp. 19-20). It has no game effect.
+~ Přečtěte si část příběhu „The Thin Ice Called Trust“ (s. 19-20). Nemá žádný herní účinek.
+
+# mb-cove/evenmorn event 2
+Read the story section 'It's Not My Business, But…' (p. 20; no game effect). Then place a Nimbus Vanguards model on the Necropolis Town field and a Drakon Vanguards model on the Castle Town field.
+~ Přečtěte si část příběhu „It's Not My Business, But…“ (s. 20; bez herního účinku). Potom umístěte figurku Nimbus Vanguards na políčko s městem Nekropole a figurku Drakon Vanguards na políčko s městem Hradu.
+
+# mb-cove/evenmorn event 3
+Read the story section 'Honor Among the Pirates' (pp. 20-21). Its closing instruction: your Main Hero loses 1 Movement Point, then you choose two of four options: gain 5 Gold, gain 4 Gold, gain 3 Building Materials, gain 2 Valuables. Then place a Nimbus Vanguards model on the Necropolis Town field unless you control that Town, and a Drakon Vanguards model on the Castle Town field unless you control that Town.
+~ Přečtěte si část příběhu „Honor Among the Pirates“ (s. 20-21). Její závěrečný pokyn: váš hlavní hrdina ztratí 1 bod pohybu, potom si vyberte dvě ze čtyř možností: získáte 5 zlatých, získáte 4 zlaté, získáte 3 stavební materiály, získáte 2 cennosti. Potom umístěte figurku Nimbus Vanguards na políčko s městem Nekropole a figurku Drakon Vanguards na políčko s městem Hradu, každou jen tehdy, když dané město nemáte pod kontrolou.
+
+# mb-cove/evenmorn event 4
+Read the story section 'Always Listen to Your Rum' (p. 21). Its closing instruction is the same as in round 7: your Main Hero loses 1 Movement Point, then you choose two of the options 5 Gold, 4 Gold, 3 Building Materials, 2 Valuables. Then place the Nimbus Vanguards and Drakon Vanguards models again on the Necropolis and Castle Town fields, each only if you do not control that Town.
+~ Přečtěte si část příběhu „Always Listen to Your Rum“ (s. 21). Její závěrečný pokyn je stejný jako v 7. kole: váš hlavní hrdina ztratí 1 bod pohybu, potom si vyberte dvě z těchto možností: 5 zlatých, 4 zlaté, 3 stavební materiály, 2 cennosti. Potom znovu umístěte figurky Nimbus Vanguards a Drakon Vanguards na políčka s městem Nekropole a s městem Hradu, každou jen tehdy, když dané město nemáte pod kontrolou.
+
+# mb-cove/evenmorn event 5
+If you have not secured victory by the end of this round, you are defeated.
+~ Pokud do konce tohoto kola nezvítězíte, prohráváte.
+
+# mb-cove/evenmorn event 6 trigger
+you enter a field with an Obelisk that does not carry your faction cube
+~ vstoupíte na políčko s Obeliskem, na kterém není kostička vaší frakce
+
+# mb-cove/evenmorn event 6
+Read 'Seer's Hut' (p. 19): choose one of two options, resolve it, then put your faction cube on the field. Option 'Dragon Hunt': draw from the Azure Neutral Unit deck until a 'Dragons' unit comes up, shuffle the other drawn cards back, and fight those Dragons; after winning gain 15 Gold and 2 Valuables and you may then Search (2) the Artifact deck. Option 'Sea Priestess': discard a Few Oceanids, or flip your Oceanids card from the Pack side to the Few side, to Search (3) the Spell deck; giving up a whole Pack of Oceanids instead allows two Search (3) actions.
+~ Přečtěte si „Seer's Hut“ (s. 19): vyberte si jednu ze dvou možností, vyhodnoťte ji a potom na políčko položte kostičku své frakce. Možnost „Dragon Hunt“: berte karty z balíčku azurových neutrálních jednotek, dokud se neobjeví jednotka „Dragons“ (draci), ostatní vzaté karty zamíchejte zpět a s těmito draky bojujte; po vítězství získáte 15 zlatých a 2 cennosti a potom smíte Nahlédnout (2) do balíčku artefaktů. Možnost „Sea Priestess“: odhoďte hrstku jednotky Oceanids, nebo otočte svou kartu Oceanids ze strany tlupy na stranu hrstky, a Nahlédněte (3) do balíčku kouzel; pokud se místo toho vzdáte celé tlupy jednotky Oceanids, smíte dvakrát Nahlédnout (3).
+
+# mb-cove/evenmorn event 7 trigger
+you complete the scenario
+~ dokončíte scénář
+
+# mb-cove/evenmorn event 7
+Read the story section 'Reunion and New Goals' (pp. 21-22). It has no game effect.
+~ Přečtěte si část příběhu „Reunion and New Goals“ (s. 21-22). Nemá žádný herní účinek.
+
+# mb-cove/evenmorn component 1
+3 Sea Map tiles drawn from W1-W6 (in the Cove box, p. 2)
+~ 3 mořské dílky mapy vylosované z W1-W6 (v krabici Cove, s. 2)
+
+# mb-cove/evenmorn component 2
+Cove tiles S9 and N22, and F25-F27 if drawn (in the Cove box)
+~ dílky Cove S9 a N22 a také F25-F27, pokud je vylosujete (v krabici Cove)
+
+# mb-cove/evenmorn component 3
+Necropolis tiles S1, N1, N4 (not in the Cove component list)
+~ dílky Nekropole S1, N1, N4 (nejsou v seznamu komponent Cove)
+
+# mb-cove/evenmorn component 4
+Castle Starting tile S3, and Castle Far tiles F3, F6, F9 if drawn (not in the Cove component list)
+~ startovní dílek Hradu S3 a také daleké dílky Hradu F3, F6, F9, pokud je vylosujete (nejsou v seznamu komponent Cove)
+
+# mb-cove/evenmorn component 5
+A Necropolis model and a Dungeon model to stand for the two Vanguards (not in the Cove component list)
+~ figurka Nekropole a figurka Kobek, které představují dvě vojska Vanguards (nejsou v seznamu komponent Cove)
+
+# mb-cove/evenmorn component 6
+AI deck cards of the types Might, Magic and Skill (not in the Cove component list)
+~ karty balíčku AI: karty síly, magie a dovedností (nejsou v seznamu komponent Cove)
+
+# mb-cove/evenmorn component 7
+Unit cards named for the AI: Medusas, Minotaurs, Manticores, Harpies; Zombies, Wraiths, Vampires, Dread Knights, Ghost Dragons, Skeletons; Gold-tier Nix and Trolls from the Neutral Unit decks (the p. 2 list does not name the unit cards in the box)
+~ karty jednotek jmenovaných pro AI: medúzy, minotauři, mantikory, harpyje; zombie, přízraky, upíři, děsiví rytíři, přízrační draci, kostlivci; Nix a Trolls zlatého stupně z balíčků neutrálních jednotek (seznam na s. 2 karty jednotek v krabici nejmenuje)
+
+# mb-cove/evenmorn component 8
+Neutral Unit decks for the Vanguards' Neutral Armies and the Azure deck for the 'Dragons' of the Seer's Hut
+~ balíčky neutrálních jednotek pro neutrální armády obou vojsk Vanguards a azurový balíček pro draky („Dragons“) z části „Seer's Hut“
+
+# mb-cove/evenmorn component 9
+Spell cards for the Enemy Spell Deck: 3 Magic Arrow, 2 Slow; the Armorer Ability card
+~ karty kouzel pro nepřátelský balíček kouzel: 3 x Magický šíp, 2 x Slow; karta dovednosti Armorer
+
+# mb-cove/evenmorn component 10
+Defense tokens, Black cubes, an Obelisk on the map
+~ žetony obrany, černé kostičky, Obelisk na mapě
+
+# mb-cove/evenmorn campaign
+Nothing scenario-specific is stated. The general procedure of pp. 13-14 applies: the next Starting deck consists of all Statistic cards, the level 1 Specialty card and 5 cards chosen from the rest of the deck (other Specialty cards are removed); the Hero starts the next scenario at level 1 again; Spell Scrolls are not kept. Resources, army and buildings are given anew by scenario 2.
+~ Pokyny přímo pro tento scénář uvedeny nejsou. Platí obecný postup ze s. 13-14: příští startovní balíček tvoří všechny základní karty, karta zaměření úrovně 1 a 5 karet vybraných ze zbytku balíčku (ostatní karty zaměření se vyřadí); hrdina začíná další scénář znovu na úrovni 1; Spell Scrolls (svitky kouzel) si neponecháváte. Suroviny, armádu a budovy určuje scénář 2 znovu.
+
+# mb-cove/in-search-of-the-horn tile note 2
+Cove Starting tile; face-up from the start, but the Hero does not begin on it.
+~ Startovní dílek Cove; od začátku leží lícem nahoru, ale hrdina na něm nezačíná.
+
+# mb-cove/in-search-of-the-horn tile note 3
+1 tile taken at random from this pool of six: Cove F25-F27 and Castle F3, F6, F9. In the layout it is the face-up Far tile next to the Hero's Sea tile.
+~ 1 náhodný dílek z těchto šesti: Cove F25-F27 a Hrad F3, F6, F9. Na nákresu je to daleký dílek lícem nahoru vedle mořského dílku s hrdinou.
+
+# mb-cove/in-search-of-the-horn tile note 4
+2 tiles taken at random from the three Dungeon Far tiles.
+~ 2 náhodné dílky ze tří dalekých dílků Kobek.
+
+# mb-cove/in-search-of-the-horn tile note 5
+Dungeon Near tiles.
+~ Blízké dílky Kobek.
+
+# mb-cove/in-search-of-the-horn tile note 6
+Castle Near tiles.
+~ Blízké dílky Hradu.
+
+# mb-cove/in-search-of-the-horn tile note 7
+All six Sea tiles; listed under the heading '6 x Sea Map tile (IV-V)'.
+~ Všech šest mořských dílků; uvedené pod nadpisem „6 x Sea Map tile (IV-V)“.
+
+# mb-cove/in-search-of-the-horn tile note 8
+Sea Center Map tile.
+~ Středový mořský dílek mapy.
+
+# mb-cove/in-search-of-the-horn factions
+The player uses the Cove faction; the Hero is given as Jeremy or any Cove Hero. A Secondary Hero cannot be recruited; one is handed out for free once the Mine on the Cove Starting tile is captured. AI opponents: Gerwulf, the Guardians of the Horn and the Prison Guards; none of them has a model or appears on the map.
+~ Hráč hraje za frakci Cove; jako hrdina je uveden Jeremy nebo kterýkoli hrdina Cove. Sekundárního hrdinu nelze naverbovat; jednoho dostanete zdarma, jakmile dobudete důl na startovním dílku Cove. Soupeři AI: Gerwulf, Guardians of the Horn a Prison Guards; žádný z nich nemá figurku ani se neobjeví na mapě.
+
+# mb-cove/in-search-of-the-horn map layout
+Sixteen tiles drawn as three separate groups that do not touch one another. Group 1 (lower left, 9 tiles): the Hero's Sea tile is face-up with the Hero portrait at its southern edge. Around it, also face-up, lie the Cove Starting tile to the east (it touches only this Sea tile), one Far tile to the north and two more Sea tiles to the north-west and west; the north-western Sea tile also touches the Far tile and the western Sea tile. A fourth Sea tile, face-down, lies further west and touches both face-up Sea tiles on that side. Beyond it are the Castle tiles (blue outline, labelled 'Castle Map Tiles' / 'Castle Map Tile'): one Castle Near tile north of the face-down Sea tile with the Castle Starting tile north-east of it (the Castle Starting tile touches nothing but that Near tile), and the other Castle Near tile south of the face-down Sea tile, also touching the western face-up Sea tile. Group 2 (upper right, 6 tiles, all face-down; purple outlines labelled 'Dungeon Map Tiles'): the two Dungeon Near tiles touch each other and one Sea tile; that Sea tile touches a second Sea tile south of it; the second Sea tile touches the two Dungeon Far tiles, which do not touch each other. Group 3 (upper left): the Sea Center tile (VI-VII) on its own, face-down. Whirlpool tokens, which enter play only through the 'Prison' event, are drawn on the west field of the Group 2 Sea tile that adjoins the Dungeon Near tiles and on the south-east field of the Sea Center tile; a loose token with a green arrow points at each of these two tiles.
+~ Šestnáct dílků zakreslených ve třech oddělených skupinách, které se navzájem nedotýkají. Skupina 1 (vlevo dole, 9 dílků): mořský dílek s hrdinou leží lícem nahoru a portrét hrdiny je u jeho jižního okraje. Kolem něj leží, také lícem nahoru, na východě startovní dílek Cove (dotýká se jen tohoto mořského dílku), na severu jeden daleký dílek a na severozápadě a na západě dva další mořské dílky; severozápadní mořský dílek se dotýká i dalekého dílku a západního mořského dílku. Čtvrtý mořský dílek, lícem dolů, leží dál na západ a dotýká se obou mořských dílků, které na této straně leží lícem nahoru. Za ním jsou dílky Hradu (modrý obrys, popisky „Castle Map Tiles“ / „Castle Map Tile“): jeden blízký dílek Hradu leží severně od mořského dílku lícem dolů a severovýchodně od něj je startovní dílek Hradu (ten se nedotýká ničeho jiného než tohoto blízkého dílku); druhý blízký dílek Hradu leží jižně od mořského dílku lícem dolů a dotýká se i západního mořského dílku lícem nahoru. Skupina 2 (vpravo nahoře, 6 dílků, všechny lícem dolů; fialové obrysy, popisek „Dungeon Map Tiles“): oba blízké dílky Kobek se dotýkají navzájem a také jednoho mořského dílku; tento mořský dílek se dotýká druhého mořského dílku, který leží jižně od něj; druhý mořský dílek se dotýká obou dalekých dílků Kobek, které se navzájem nedotýkají. Skupina 3 (vlevo nahoře): samotný středový mořský dílek (VI-VII), lícem dolů. Žetony Whirlpool (vír), které přicházejí do hry jen událostí „Prison“, jsou zakreslené na západním políčku toho mořského dílku skupiny 2, který sousedí s blízkými dílky Kobek, a na jihovýchodním políčku středového mořského dílku; na každý z těchto dvou dílků ukazuje samostatně zakreslený žeton se zelenou šipkou.
+
+# mb-cove/in-search-of-the-horn bonus
+Choose one bonus: Search (4) the Artifact deck, or Search (4) the Spell deck, or +4 Gold. Per p. 13 this replaces the default starting bonus. No difficulty levels or modifiers are printed.
+~ Vyberte si jeden bonus: Nahlédněte (4) do balíčku artefaktů, nebo Nahlédněte (4) do balíčku kouzel, nebo +4 zlaté. Podle s. 13 to nahrazuje běžný počáteční bonus. Obtížnosti ani úpravy podle nich uvedeny nejsou.
+
+# mb-cove/in-search-of-the-horn enemies
+Enemy Heroes: Gerwulf, Guardians of the Horn, Prison Guards; no models, never on the map. Gerwulf's Army: a Pack of Zealots, Silver-tier Sharpshooters, Silver-tier Sorceresses, Gold-tier Manticores, Azure-tier Crystal Dragons, plus 1 Gate card, 1 Arrow Tower card and 3 Wall cards. Prison Guards: a Pack of Halberdiers, a Pack of Zealots, a Pack of Crusaders, a Pack of Champions, plus 1 Gate card, 1 Arrow Tower card and 3 Wall cards. Guardians of the Horn: Gold-tier Haspids together with a level VII Neutral Army. AI decks: Gerwulf 3 Might + 2 Magic + 2 Skill cards; Prison Guards 1 Might + 4 Magic cards; Guardians of the Horn 4 Might + 1 Magic card. Enemy Spell Deck: 3 Magic Arrow, 1 Lightning Bolt, 1 Slow. Skill: the Cannon War Machine card; it is not activated according to its own text but only when a Skill card says so. Gerwulf's Army and the Prison Guards both list a Pack of Zealots and the same siege cards; the card-sharing rule of p. 14 covers this. No difficulty modifiers are printed.
+~ Nepřátelští hrdinové: Gerwulf, Guardians of the Horn, Prison Guards; nemají figurky a na mapě nikdy nejsou. Armáda hrdiny Gerwulf: tlupa fanatiků, Sharpshooters stříbrného stupně, Sorceresses stříbrného stupně, mantikory zlatého stupně, Crystal Dragons azurového stupně a k tomu 1 karta brány, 1 karta střílny a 3 karty hradeb. Prison Guards: tlupa halapartníků, tlupa fanatiků, tlupa křižáků, tlupa šampiónů a k tomu 1 karta brány, 1 karta střílny a 3 karty hradeb. Guardians of the Horn: Haspids zlatého stupně spolu s neutrální armádou úrovně VII. Balíčky AI: Gerwulf 3 karty síly + 2 karty magie + 2 karty dovedností; Prison Guards 1 karta síly + 4 karty magie; Guardians of the Horn 4 karty síly + 1 karta magie. Nepřátelský balíček kouzel: 3 x Magický šíp, 1 x Lightning Bolt, 1 x Slow. Dovednost: karta Cannon (War Machine, válečný stroj); neaktivuje se podle vlastního textu, ale jen tehdy, když to určí karta dovedností AI. Armáda hrdiny Gerwulf i Prison Guards mají v seznamu tlupu fanatiků a stejné karty obléhání; řeší to pravidlo o sdílení karet na s. 14. Úpravy podle obtížnosti uvedeny nejsou.
+
+# mb-cove/in-search-of-the-horn rule 1
+The Cove Hero starts on the empty field of the Sea tile next to the Cove Starting tile; that Sea tile is rotated so that this field does not border the Cove Starting tile. The Sea tile and every tile adjacent to it start discovered.
+~ Hrdina Cove začíná na prázdném políčku mořského dílku vedle startovního dílku Cove. Tento mořský dílek natočte tak, aby jeho prázdné políčko nesousedilo se startovním dílkem Cove. Mořský dílek i všechny dílky, které s ním sousedí, jsou od začátku objevené.
+
+# mb-cove/in-search-of-the-horn rule 2
+Keep two Whirlpool tokens ready for a story event.
+~ Pro událost příběhu si připravte dva žetony Whirlpool (vír).
+
+# mb-cove/in-search-of-the-horn rule 3
+You cannot Recruit a Secondary Hero; you receive one for free after capturing the Mine on the Cove Starting tile.
+~ Sekundárního hrdinu nemůžete naverbovat; jednoho dostanete zdarma po dobytí dolu na startovním dílku Cove.
+
+# mb-cove/in-search-of-the-horn rule 4
+An Obelisk field sets off a story event when entered (see the spoilers under the timed events).
+~ Vstup na políčko s Obeliskem spustí událost příběhu (viz spoilery u časovaných událostí).
+
+# mb-cove/in-search-of-the-horn rule 5
+Both of your Heroes may freely use the Might and Magic deck.
+~ Oba vaši hrdinové smějí volně používat balíček síly a magie.
+
+# mb-cove/in-search-of-the-horn rule 6
+Once per turn, when the final Movement Point of one of your Heroes is spent for the first time and your hand is below the hand limit, you draw cards: either up to the hand limit or as many as half the hand limit (rounded down), whichever is the lower amount.
+~ Jednou za tah, když některý z vašich hrdinů poprvé utratí svůj poslední bod pohybu a vy máte v ruce méně karet, než je limit, doberte karty: buď do limitu karet v ruce, nebo tolik, kolik je polovina limitu (zaokrouhleno dolů), podle toho, co je méně.
+
+# mb-cove/in-search-of-the-horn rule 7
+The pool of Expert uses per round is shared by both Heroes; if one Hero uses them all, the other has none left that turn.
+~ Počet využití pokročilých efektů za kolo mají oba hrdinové společný. Pokud je jeden hrdina všechna vyčerpá, druhému v tomto tahu žádné nezbude.
+
+# mb-cove/in-search-of-the-horn rule 9
+General campaign rules apply (pp. 13-15), including the siege rules for the AI's Arrow Tower, Gate and Walls on p. 14.
+~ Platí obecná pravidla kampaně (s. 13-15) včetně pravidel obléhání pro střílnu, bránu a hradby AI na s. 14.
+
+# mb-cove/in-search-of-the-horn win 1
+Defeat Gerwulf's Army and the Guardians of the Horn.
+~ Porazte armádu hrdiny Gerwulf i Guardians of the Horn.
+
+# mb-cove/in-search-of-the-horn loss 2
+The end of the 13th round is reached.
+~ Skončí 13. kolo.
+
+# mb-cove/in-search-of-the-horn round limit
+At the end of round 13 the scenario is lost.
+~ Na konci 13. kola je scénář prohraný.
+
+# mb-cove/in-search-of-the-horn event 1
+Gain a Negative Morale and lose 1 Movement Point. Read the story section 'The Risk of Being a Pirate' (p. 27; no further game effect).
+~ Získáte negativní morálku a ztratíte 1 bod pohybu. Přečtěte si část příběhu „The Risk of Being a Pirate“ (s. 27; bez dalšího herního účinku).
+
+# mb-cove/in-search-of-the-horn event 2
+Read the story section 'Suspicion' (pp. 28-29). It has no game effect.
+~ Přečtěte si část příběhu „Suspicion“ (s. 28-29). Nemá žádný herní účinek.
+
+# mb-cove/in-search-of-the-horn event 3
+At the end of the round you lose.
+~ Na konci tohoto kola prohráváte.
+
+# mb-cove/in-search-of-the-horn event 4 trigger
+capture of the Mine that lies on the Cove Starting tile
+~ dobytí dolu na startovním dílku Cove
+
+# mb-cove/in-search-of-the-horn event 4
+Discover both Dungeon Far tiles and rotate the one with a Mine so that this Mine does not border the Sea tile. You gain a Secondary Hero: place it on the Mine of that Dungeon Far tile and Flag the Mine without the Combat that would normally occur. Raise your income as usual but ignore the bonus for capturing the Mine. Read 'The Serpent's Labyrinth' (pp. 27-28).
+~ Objevte oba daleké dílky Kobek. Ten, na kterém je důl, natočte tak, aby tento důl nesousedil s mořským dílkem. Získáte sekundárního hrdinu: umístěte ho na důl na tomto dalekém dílku Kobek a důl obsaďte bez souboje, který by jinak proběhl. Příjem zvyšte jako obvykle, ale bonus za dobytí dolu ignorujte. Přečtěte si „The Serpent's Labyrinth“ (s. 27-28).
+
+# mb-cove/in-search-of-the-horn event 5 trigger
+your Secondary Hero discovers a Sea tile or a Near tile
+~ váš sekundární hrdina objeví mořský dílek nebo blízký dílek
+
+# mb-cove/in-search-of-the-horn event 5
+The first time read 'Note 1', the second time 'Note 2', the third time 'Note 3' (p. 26; narrative only), then resolve the field normally. After all three notes have been read the effect is ignored.
+~ Poprvé si přečtěte „Note 1“, podruhé „Note 2“, potřetí „Note 3“ (s. 26; jen vyprávění) a potom políčko vyhodnoťte jako obvykle. Až přečtete všechny tři texty, tento efekt už ignorujte.
+
+# mb-cove/in-search-of-the-horn event 6 trigger
+entering an Obelisk field on a Dungeon tile
+~ vstup na políčko s Obeliskem na dílku Kobek
+
+# mb-cove/in-search-of-the-horn event 6
+Start Combat with the Prison Guards. Gate and Walls are placed in the middle of the Combat board and the Arrow Tower beside the board; the Pack of Champions stands in front of the Gate; the other units stay where they are until the Wall facing them has been destroyed or a way out through the Gate is open. After winning read 'Prison' (p. 29), put your faction cube on the field and place the two Whirlpool tokens as shown in the layout. The closing instruction of 'Prison' puts one on the empty field of the closest Sea tile and one on the Center tile and states that they are connected: a Hero entering one is transported at once to the other.
+~ Zahajte souboj s Prison Guards. Brána a hradby se umístí doprostřed desky bojiště a střílna vedle desky; tlupa šampiónů stojí před branou; ostatní jednotky zůstávají na místě, dokud není zničena hradba před nimi nebo dokud není volná cesta ven branou. Po vítězství si přečtěte „Prison“ (s. 29), na políčko položte kostičku své frakce a podle nákresu umístěte dva žetony Whirlpool (vír). Podle závěrečného pokynu části „Prison“ patří jeden na prázdné políčko nejbližšího mořského dílku a jeden na středový dílek a oba jsou propojené: hrdina, který vstoupí na jeden, se ihned přesune na druhý.
+
+# mb-cove/in-search-of-the-horn event 7 trigger
+on a Castle tile, you enter a field with an Obelisk that does not carry your faction cube
+~ na dílku Hradu vstoupíte na políčko s Obeliskem, na kterém není kostička vaší frakce
+
+# mb-cove/in-search-of-the-horn event 7
+Read 'Seer's Hut' (p. 26): choose one of three options, resolve it, then put your faction cube on the field. 'Mermaid Knowledge': Remove one Artifact from your hand, then Search (3) the Spell deck two times. 'Nymph's Pets': Remove one Artifact from your hand; in return you Reinforce or Recruit Ayssids and take 5 Gold. 'A Suspicious Skull in the Wall': pay 1 Valuable, then take the Offense card from the Ability deck into your hand and shuffle that deck.
+~ Přečtěte si „Seer's Hut“ (s. 26): vyberte si jednu ze tří možností, vyhodnoťte ji a potom na políčko položte kostičku své frakce. „Mermaid Knowledge“: vyřaďte z ruky jeden artefakt a potom dvakrát Nahlédněte (3) do balíčku kouzel. „Nymph's Pets“: vyřaďte z ruky jeden artefakt; za to posílíte nebo naverbujete jednotku Ayssids a vezmete si 5 zlatých. „A Suspicious Skull in the Wall“: zaplaťte 1 cennost, potom si vezměte z balíčku dovedností do ruky kartu Offense a tento balíček zamíchejte.
+
+# mb-cove/in-search-of-the-horn event 8 trigger
+you enter the field with the Castle Town
+~ vstoupíte na políčko s městem Hradu
+
+# mb-cove/in-search-of-the-horn event 8
+Immediately start Combat with Gerwulf's Army.
+~ Ihned zahajte souboj s armádou hrdiny Gerwulf.
+
+# mb-cove/in-search-of-the-horn event 9 trigger
+you enter the centre field of the Center Map tile
+~ vstoupíte na prostřední políčko středového dílku mapy
+
+# mb-cove/in-search-of-the-horn event 9
+The Guardians of the Horn are fought here in place of the usual Neutral Army.
+~ Místo obvyklé neutrální armády tu bojujete s Guardians of the Horn.
+
+# mb-cove/in-search-of-the-horn event 10
+Read the story section 'Biting the Hand That Feeds You' (p. 29). It has no game effect.
+~ Přečtěte si část příběhu „Biting the Hand That Feeds You“ (s. 29). Nemá žádný herní účinek.
+
+# mb-cove/in-search-of-the-horn component 1
+All 6 Sea Map tiles W1-W6 and the Sea Center tile W7 (in the Cove box, p. 2)
+~ všech 6 mořských dílků mapy W1-W6 a středový mořský dílek W7 (v krabici Cove, s. 2)
+
+# mb-cove/in-search-of-the-horn component 2
+2 Whirlpool tokens (in the Cove box)
+~ 2 žetony Whirlpool (vír; v krabici Cove)
+
+# mb-cove/in-search-of-the-horn component 3
+Cove Starting tile S9, and one of F25-F27 if drawn (in the Cove box)
+~ startovní dílek Cove S9 a také jeden z F25-F27, pokud ho vylosujete (v krabici Cove)
+
+# mb-cove/in-search-of-the-horn component 4
+Cannon War Machine card as the AI's Skill (the Cove box lists 4 War machines cards)
+~ karta Cannon (War Machine, válečný stroj) jako dovednost AI (krabice Cove uvádí 4 karty War Machines)
+
+# mb-cove/in-search-of-the-horn component 5
+A Secondary Hero (the Cove box lists 2 Hero models)
+~ sekundární hrdina (krabice Cove uvádí 2 figurky hrdinů)
+
+# mb-cove/in-search-of-the-horn component 6
+Castle tiles S3, N3, N6, and one of F3, F6, F9 if drawn (not in the Cove component list)
+~ dílky Hradu S3, N3, N6 a také jeden z F3, F6, F9, pokud ho vylosujete (nejsou v seznamu komponent Cove)
+
+# mb-cove/in-search-of-the-horn component 7
+Dungeon tiles N2, N5 and two of F2, F5, F8 (not in the Cove component list)
+~ dílky Kobek N2, N5 a dva z F2, F5, F8 (nejsou v seznamu komponent Cove)
+
+# mb-cove/in-search-of-the-horn component 8
+1 Gate card, 1 Arrow Tower card, 3 Wall cards (not in the Cove component list)
+~ 1 karta brány, 1 karta střílny, 3 karty hradeb (nejsou v seznamu komponent Cove)
+
+# mb-cove/in-search-of-the-horn component 10
+Unit cards named for the AI: Zealots, Halberdiers, Crusaders, Champions; from the Neutral Unit decks Silver Sharpshooters, Silver Sorceresses, Gold Manticores, Azure Crystal Dragons, Gold Haspids; and a level VII Neutral Army (the p. 2 list does not name the unit cards in the box)
+~ karty jednotek jmenovaných pro AI: fanatici, halapartníci, křižáci, šampióni; z balíčků neutrálních jednotek Sharpshooters a Sorceresses stříbrného stupně, mantikory zlatého stupně, Crystal Dragons azurového stupně a Haspids zlatého stupně; a neutrální armáda úrovně VII (seznam na s. 2 karty jednotek v krabici nejmenuje)
+
+# mb-cove/in-search-of-the-horn component 11
+Spell cards for the Enemy Spell Deck: 3 Magic Arrow, 1 Lightning Bolt, 1 Slow; the Offense Ability card (Seer's Hut option)
+~ karty kouzel pro nepřátelský balíček kouzel: 3 x Magický šíp, 1 x Lightning Bolt, 1 x Slow; karta dovednosti Offense (možnost v části „Seer's Hut“)
+
+# mb-cove/in-search-of-the-horn component 12
+Negative Morale token; Obelisks on a Dungeon tile and on a Castle tile; Mines on the Cove Starting tile and on a Dungeon Far tile
+~ žeton negativní morálky; Obelisky na dílku Kobek a na dílku Hradu; doly na startovním dílku Cove a na dalekém dílku Kobek
+
+# mb-cove/in-search-of-the-horn campaign
+Nothing scenario-specific is stated. The general procedure of pp. 13-14 applies: the next Starting deck consists of all Statistic cards, the level 1 Specialty card and 5 cards chosen from the rest of the deck; the Hero starts the next scenario at level 1 again; Spell Scrolls are not kept. Resources, army and buildings are given anew by scenario 3.
+~ Pokyny přímo pro tento scénář uvedeny nejsou. Platí obecný postup ze s. 13-14: příští startovní balíček tvoří všechny základní karty, karta zaměření úrovně 1 a 5 karet vybraných ze zbytku balíčku; hrdina začíná další scénář znovu na úrovni 1; Spell Scrolls (svitky kouzel) si neponecháváte. Suroviny, armádu a budovy určuje scénář 3 znovu.
+
+# mb-cove/treachery tile note 2
+Cove Starting tile; face-up from the start, the Hero begins on its Town field.
+~ Startovní dílek Cove; od začátku leží lícem nahoru a hrdina začíná na jeho políčku s městem.
+
+# mb-cove/treachery tile note 3
+2 tiles taken at random from this pool of six: Castle F3, F6, F9 and Cove F25-F27. Footnote: after the random pick, make sure at least one of the two contains a Trading Post.
+~ 2 náhodné dílky z těchto šesti: Hrad F3, F6, F9 a Cove F25-F27. Poznámka pod čarou: po náhodném výběru se ujistěte, že alespoň jeden z těchto dvou obsahuje Tržiště.
+
+# mb-cove/treachery tile note 4
+2 tiles taken at random from this pool of three: Cove N22 and Castle N3, N6.
+~ 2 náhodné dílky z těchto tří: Cove N22 a Hrad N3, N6.
+
+# mb-cove/treachery tile note 5
+3 Sea tiles taken at random from W1-W6; listed under their own heading '3 x Sea Map tile (IV-V)'.
+~ 3 náhodné mořské dílky z W1-W6; uvedené pod vlastním nadpisem „3 x Sea Map tile (IV-V)“.
+
+# mb-cove/treachery tile note 6
+Described as the Center Map tile with Dragon Utopia.
+~ Popsaný jako středový dílek mapy s Dračí utopií.
+
+# mb-cove/treachery factions
+The player uses the Cove faction; the Hero is given as Jeremy or any Cove Hero. AI opponents: the Defenders of the Castle Outpost and the Defenders of the Regnan Fortress; no AI Hero is placed on the map.
+~ Hráč hraje za frakci Cove; jako hrdina je uveden Jeremy nebo kterýkoli hrdina Cove. Soupeři AI: Defenders of the Castle Outpost a Defenders of the Regnan Fortress; na mapu se žádný hrdina AI neumisťuje.
+
+# mb-cove/treachery map layout
+Ten tiles. The Cove Starting tile lies face-up in the middle with the Hero portrait on its central field; everything else is face-down. Seven tiles form a ring around it, clockwise from the top: the Center tile (VI-VII), a Sea tile to the north-east, a Sea tile to the east, a Sea tile to the south, a Far tile to the south-west, a Far tile to the west and a plain Near tile (IV-V) to the north-west. Every ring tile touches its two neighbours in the ring. The Cove tile itself touches only four of them, each along one single field edge: the three Sea tiles and the south-western Far tile. Small gaps separate it from the Center tile, the western Far tile and the north-western Near tile. Two tiles hang on the outside of the eastern Sea tile and touch nothing else: the Castle Starting tile to the north-east (blue outline, labelled 'Castle Map Tile') and the second Near tile to the south-east. No Whirlpool tokens.
+~ Deset dílků. Startovní dílek Cove leží uprostřed lícem nahoru a na jeho prostředním políčku je portrét hrdiny; vše ostatní leží lícem dolů. Sedm dílků kolem něj tvoří prstenec, odshora po směru hodinových ručiček: středový dílek (VI-VII), mořský dílek na severovýchodě, mořský dílek na východě, mořský dílek na jihu, daleký dílek na jihozápadě, daleký dílek na západě a obyčejný blízký dílek (IV-V) na severozápadě. Každý dílek prstence se dotýká obou svých sousedů v prstenci. Samotný dílek Cove se dotýká jen čtyř z nich, vždy jen jednou hranou políčka: tří mořských dílků a jihozápadního dalekého dílku. Od středového dílku, západního dalekého dílku a severozápadního blízkého dílku ho oddělují malé mezery. K vnější straně východního mořského dílku přiléhají dva dílky, které se ničeho jiného nedotýkají: startovní dílek Hradu na severovýchodě (modrý obrys, popisek „Castle Map Tile“) a druhý blízký dílek na jihovýchodě. Žádné žetony Whirlpool (vír).
+
+# mb-cove/treachery resources note
+Printed explicitly as 0 of each resource.
+~ V knize je výslovně uvedeno 0 od každé suroviny.
+
+# mb-cove/treachery income note
+Not repeated on the scenario pages; this is the default campaign income from the Campaign Rules (p. 14). The scenario does not change the starting values, but its special rule stops Settlements and Mines from raising production.
+~ Na stránkách scénáře se neopakuje; jde o výchozí příjem kampaně z pravidel kampaně (s. 14). Scénář startovní hodnoty nemění, ale podle jeho zvláštního pravidla Osady a doly nezvyšují produkci.
+
+# mb-cove/treachery bonus
+Choose one bonus: Search (4) the Artifact deck, or Search (4) the Spell deck, or +6 Gold. Per p. 13 this replaces the default starting bonus. No difficulty levels or modifiers are printed.
+~ Vyberte si jeden bonus: Nahlédněte (4) do balíčku artefaktů, nebo Nahlédněte (4) do balíčku kouzel, nebo +6 zlatých. Podle s. 13 to nahrazuje běžný počáteční bonus. Obtížnosti ani úpravy podle nich uvedeny nejsou.
+
+# mb-cove/treachery enemies
+Enemy Heroes: Defenders of the Castle Outpost, Defenders of the Regnan Fortress; none is placed on the map. Defenders of the Castle Outpost: a Pack of Halberdiers, a Pack of Marksmen, a Pack of Zealots, a Pack of Crusaders, a Pack of Champions. Defenders of the Regnan Fortress: a Pack of Crusaders, a Pack of Champions, Gold-tier Enchanters, Gold-tier Nix, Gold-tier Haspids. AI decks: Castle Outpost 4 Might + 1 Magic card; Regnan Fortress 2 Might + 4 Magic + 2 Skill cards. Enemy Spell Deck: 1 Magic Arrow, 1 Lightning Bolt, 1 Fireball, 1 Blind. Skill: the Cannon War Machine card. It is not activated according to its own text but only when a Skill card says so; its Expert cost is ignored; it targets the unit of the highest tier, among several the one closest to perishing (smallest HP minus current damage), and if that is still a tie the player chooses. Special: three Wall cards and one Arrow Tower are kept ready for a story event. Both armies list a Pack of Crusaders and a Pack of Champions; the card-sharing rule of p. 14 covers this. No difficulty modifiers are printed.
+~ Nepřátelští hrdinové: Defenders of the Castle Outpost, Defenders of the Regnan Fortress; na mapu se neumisťují. Defenders of the Castle Outpost: tlupa halapartníků, tlupa elitních střelců, tlupa fanatiků, tlupa křižáků, tlupa šampiónů. Defenders of the Regnan Fortress: tlupa křižáků, tlupa šampiónů, Enchanters zlatého stupně, Nix zlatého stupně, Haspids zlatého stupně. Balíčky AI: Castle Outpost 4 karty síly + 1 karta magie; Regnan Fortress 2 karty síly + 4 karty magie + 2 karty dovedností. Nepřátelský balíček kouzel: 1 x Magický šíp, 1 x Lightning Bolt, 1 x Fireball, 1 x Blind. Dovednost: karta Cannon (War Machine, válečný stroj). Neaktivuje se podle vlastního textu, ale jen tehdy, když to určí karta dovedností AI; cenu za pokročilý efekt ignorujte; cílí na jednotku nejvyššího stupně, z několika takových na tu, která je nejblíž zničení (nejmenší HP po odečtení aktuálního poškození), a pokud je i potom shoda, vybírá hráč. Zvláštní pokyn: tři karty hradeb a jednu kartu střílny si připravte pro událost příběhu. Obě armády mají v seznamu tlupu křižáků a tlupu šampiónů; řeší to pravidlo o sdílení karet na s. 14. Úpravy podle obtížnosti uvedeny nejsou.
+
+# mb-cove/treachery rule 2
+Keep three Wall cards and one Arrow Tower ready for a story event.
+~ Pro událost příběhu si připravte tři karty hradeb a jednu kartu střílny.
+
+# mb-cove/treachery rule 3
+After drawing the two Far tiles, check that a Trading Post is present on one of them at least.
+~ Po vylosování dvou dalekých dílků zkontrolujte, že alespoň na jednom z nich je Tržiště.
+
+# mb-cove/treachery rule 4
+From the Starting tile your Hero can move only onto Sea tiles.
+~ Ze startovního dílku se váš hrdina smí přesunout jen na mořské dílky.
+
+# mb-cove/treachery rule 5
+When your Hero captures a Town you gain 15 Gold, 2 Building Materials and 3 Valuables.
+~ Když váš hrdina dobude město, získáte 15 zlatých, 2 stavební materiály a 3 cennosti.
+
+# mb-cove/treachery rule 6
+Settlements and Mines receive no faction cube and do not raise your production. Their flagging bonus is resolved twice instead (on a Far or Starting tile) or three times (on a Near tile), after which a Black cube is put on the location.
+~ Na Osady a doly se nepokládá kostička frakce a tyto lokace nezvyšují vaši produkci. Místo toho se jejich bonus za obsazení vyhodnotí dvakrát (na dalekém nebo startovním dílku) nebo třikrát (na blízkém dílku) a potom se na lokaci položí černá kostička.
+
+# mb-cove/treachery rule 9
+General campaign rules apply (pp. 13-15), including the Arrow Tower targeting rules on p. 14 and the handling of multi-target spells such as Fireball on p. 15.
+~ Platí obecná pravidla kampaně (s. 13-15) včetně pravidel pro výběr cíle střílny na s. 14 a pro vyhodnocení kouzel s více cíli, jako je Fireball, na s. 15.
+
+# mb-cove/treachery win 1
+Flag the Dragon Utopia.
+~ Obsaďte Dračí utopii.
+
+# mb-cove/treachery loss 2
+The end of the 12th round is reached.
+~ Skončí 12. kolo.
+
+# mb-cove/treachery round limit
+At the end of round 12 the scenario is lost.
+~ Na konci 12. kola je scénář prohraný.
+
+# mb-cove/treachery event 1
+Read the story section 'If You Enter, Do It With a Blast' (pp. 32-33). It has no game effect.
+~ Přečtěte si část příběhu „If You Enter, Do It With a Blast“ (s. 32-33). Nemá žádný herní účinek.
+
+# mb-cove/treachery event 2
+Read the story section 'Smoked Eel for Dinner?' (p. 33). It has no game effect.
+~ Přečtěte si část příběhu „Smoked Eel for Dinner?“ (s. 33). Nemá žádný herní účinek.
+
+# mb-cove/treachery event 3
+Read the story section 'Rum and Writing at Night go Hand in Hand' (p. 33). Its closing instruction: you receive no Gold income this round.
+~ Přečtěte si část příběhu „Rum and Writing at Night go Hand in Hand“ (s. 33). Její závěrečný pokyn: v tomto kole nedostanete žádný příjem zlata.
+
+# mb-cove/treachery event 4
+Read the story section 'Answers and Even More Questions' (pp. 33-34). It has no game effect.
+~ Přečtěte si část příběhu „Answers and Even More Questions“ (s. 33-34). Nemá žádný herní účinek.
+
+# mb-cove/treachery event 6
+Read 'Seer's Hut' (p. 32): choose one of three options, resolve it, then put your faction cube on the field. 'Displeased Pirates': Reinforce two Bronze or Silver units of your army for free. 'Dragon Hunt': draw from the Azure Neutral Units deck until a 'Dragons' unit comes up, shuffle the other drawn cards back and fight those Dragons; if your Hero was below level 6 before that Combat, you gain 15 Gold, 2 Valuables and 1 Experience after defeating them. 'Mermaid Charms': you may Remove as many as 2 cards (Ability or Spell) from your deck; removing at least one earns 1 Valuable; afterwards deck and discard pile are shuffled into a new deck.
+~ Přečtěte si „Seer's Hut“ (s. 32): vyberte si jednu ze tří možností, vyhodnoťte ji a potom na políčko položte kostičku své frakce. „Displeased Pirates“: zdarma posilte dvě bronzové nebo stříbrné jednotky své armády. „Dragon Hunt“: berte karty z balíčku azurových neutrálních jednotek, dokud se neobjeví jednotka „Dragons“ (draci), ostatní vzaté karty zamíchejte zpět a s těmito draky bojujte; pokud byl váš hrdina před tímto soubojem pod úrovní 6, získáte po jejich porážce 15 zlatých, 2 cennosti a 1 zkušenost. „Mermaid Charms“: smíte ze svého balíčku vyřadit až 2 karty (dovednosti nebo kouzla); pokud vyřadíte alespoň jednu, získáte 1 cennost; potom balíček i odhazovací hromádku zamíchejte do nového balíčku.
+
+# mb-cove/treachery event 7
+Combat against the Defenders of the Castle Outpost begins.
+~ Začíná souboj s Defenders of the Castle Outpost.
+
+# mb-cove/treachery event 8
+Read 'Regnan Fortress' (p. 34); the Defenders of the Regnan Fortress take the place of the usual Neutral Army in this Combat. Setup from the story text: the Arrow Tower card goes into one corner of the AI side of the Combat board and the Gold-tier Enchanters into the other corner; the Arrow Tower is surrounded by the three Wall cards; the rest of the AI army stands in one line in the third row. At the start of the Combat, before any unit moves, you may play two cards and then draw two more.
+~ Přečtěte si „Regnan Fortress“ (s. 34); v tomto souboji nahrazují obvyklou neutrální armádu Defenders of the Regnan Fortress. Příprava podle textu příběhu: karta střílny patří do jednoho rohu desky bojiště na straně AI a Enchanters zlatého stupně do druhého rohu; střílnu obklopte třemi kartami hradeb; zbytek armády AI stojí v jedné linii ve třetí řadě. Na začátku souboje, než se kterákoli jednotka pohne, smíte zahrát dvě karty a potom dobrat další dvě.
+
+# mb-cove/treachery event 9
+Read the story section 'The Epilogue' (p. 34). It has no game effect.
+~ Přečtěte si část příběhu „The Epilogue“ (s. 34). Nemá žádný herní účinek.
+
+# mb-cove/treachery component 2
+Cove Starting tile S9, and N22 / F25-F27 if drawn (in the Cove box)
+~ startovní dílek Cove S9 a také N22 / F25-F27, pokud je vylosujete (v krabici Cove)
+
+# mb-cove/treachery component 4
+Black cubes for flagged Settlements and Mines (the Cove box lists 10)
+~ černé kostičky pro obsazené Osady a doly (krabice Cove jich uvádí 10)
+
+# mb-cove/treachery component 5
+Castle Starting tile S3, and Castle tiles N3, N6, F3, F6, F9 if drawn (not in the Cove component list)
+~ startovní dílek Hradu S3 a také dílky Hradu N3, N6, F3, F6, F9, pokud je vylosujete (nejsou v seznamu komponent Cove)
+
+# mb-cove/treachery component 6
+Center Map tile C1 with the Dragon Utopia (not in the Cove component list; the box's only Center tile is the Sea one)
+~ středový dílek mapy C1 s Dračí utopií (není v seznamu komponent Cove; jediný středový dílek v krabici je mořský)
+
+# mb-cove/treachery component 7
+3 Wall cards and 1 Arrow Tower card (not in the Cove component list)
+~ 3 karty hradeb a 1 karta střílny (nejsou v seznamu komponent Cove)
+
+# mb-cove/treachery component 9
+Unit cards named for the AI: Halberdiers, Marksmen, Zealots, Crusaders, Champions; from the Neutral Unit decks Gold Enchanters, Gold Nix, Gold Haspids (the p. 2 list does not name the unit cards in the box)
+~ karty jednotek jmenovaných pro AI: halapartníci, elitní střelci, fanatici, křižáci, šampióni; z balíčků neutrálních jednotek Enchanters, Nix a Haspids zlatého stupně (seznam na s. 2 karty jednotek v krabici nejmenuje)
+
+# mb-cove/treachery component 10
+Azure Neutral Units deck with at least one 'Dragons' unit (Seer's Hut option)
+~ balíček azurových neutrálních jednotek s alespoň jednou jednotkou „Dragons“ (možnost v části „Seer's Hut“)
+
+# mb-cove/treachery component 11
+Spell cards for the Enemy Spell Deck: Magic Arrow, Lightning Bolt, Fireball, Blind
+~ karty kouzel pro nepřátelský balíček kouzel: Magický šíp, Lightning Bolt, Fireball, Blind
+
+# mb-cove/treachery component 12
+A Trading Post on at least one of the Far tiles; Obelisks, Settlements and Mines on the map
+~ Tržiště alespoň na jednom z dalekých dílků; Obelisky, Osady a doly na mapě
+
+# mb-cove/treachery campaign
+None: this is the third and last scenario of the campaign. Completing it leads only to the closing story section 'The Epilogue' (p. 34).
+~ Nic: toto je třetí a poslední scénář kampaně. Po jeho dokončení následuje jen závěrečná část příběhu „The Epilogue“ (s. 34).

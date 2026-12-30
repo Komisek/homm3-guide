@@ -66,7 +66,7 @@ s Four kinds of spells need a decision that the AI cannot make alone.
 - **Defense** (Stone Skin): the AI unit with the highest Defense gets a Defense token. @@ MX18
 ~ **Obrana** (Stone Skin): jednotka AI s nejvyšší obranou dostane žeton obrany.
 - **Healing** (Cure): it heals the AI unit with the most damage, higher tiers first. Without a damaged unit the card is skipped. @@ MX18
-~ **Léčení** (Cure): vyléčí nejvíc zraněnou jednotku AI, přednost mají vyšší stupně. Není-li žádná zraněná, karta se přeskočí.
+~ **Léčení** (Cure): vyléčí nejvíc poškozenou jednotku AI, přednost mají vyšší stupně. Není-li žádná poškozená, karta se přeskočí.
 - **One round only** (Fire Shield): if more than half of the suitable units have already acted, the AI saves the spell for the next Combat round. @@ MX18
 ~ **Jen na jedno klání** (Fire Shield): pokud víc než polovina vhodných jednotek už jednala, AI si kouzlo nechá na další klání.
 - **Weakness**: cast on the unit that is about to retaliate. Without a Retaliation the card is skipped. @@ MX18

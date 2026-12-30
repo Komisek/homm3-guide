@@ -310,7 +310,7 @@ The Obelisk of the Fortress Near tile works as a teleport: a Hero who enters it 
 
 # mb-fortress/march-of-the-undead rule 6
 'Bad Decisions...': after this section two locations remain to be Flagged. At the second of them the Hero fights Nagash's Army instead of the usual army; the enemy side gets Wall and Gate cards and, on the Hard or Impossible Difficulty Setting, the Arrow Tower card as well. Winning leads to the closing section 'The Last of Them'.
-~ „Bad Decisions...“: po této části zbývá obsadit dvě lokace. Na druhé z nich hrdina nebojuje s obvyklou armádou, ale s armádou hrdiny Nagash; nepřátelská strana dostane karty hradby a brány a při obtížnosti Obtížná nebo Nemožná také kartu střílny. Po vítězství následuje závěrečná část „The Last of Them“.
+~ „Bad Decisions...“: po této části zbývá obsadit dvě lokace. Na druhé z nich hrdina nebojuje s obvyklou armádou, ale s armádou hrdiny Nagash; nepřátelská strana dostane karty hradeb a brány a při obtížnosti Obtížná nebo Nemožná také kartu střílny. Po vítězství následuje závěrečná část „The Last of Them“.
 
 # mb-fortress/march-of-the-undead win 1
 Flag every Settlement and every Mine on the map, i.e. mark each with a faction cube.

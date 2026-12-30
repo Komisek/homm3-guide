@@ -26,7 +26,7 @@ All 18 tiles are drawn face-down (starry backs with Roman numerals). They form f
 
 # mb-conflux/one-bad-day income note
 Per player, as printed on the income tracker line.
-~ Na hráče, jak to uvádí řádek s ukazatelem příjmu.
+~ Na hráče, jak to uvádí řádek s počítadlem příjmu.
 
 # mb-conflux/one-bad-day bonus
 No player takes a starting bonus. No difficulty setting is mentioned.
@@ -666,7 +666,7 @@ Printed 'Faction Army: None'. Bonus - choose one of three card pairs to add to t
 
 # mb-conflux/hard-place enemies
 Two AI enemies, represented by the two Dungeon faction Hero models, which are kept aside and enter the map through events. (1) First Overlord's Army: a Pack of Earth Elementals, a Few Troglodytes, a Few Evil Eyes, a Few Medusas; deck of 3 Might cards and 1 Magic card. (2) Second Overlord's Army: a Pack of Medusas, a Pack of Manticores, a Few Black Dragons, a Pack of Earth Elementals, the Silver-tier Mummies Neutral card, plus siege pieces - 1 Arrow Tower card, 1 Gate card, 3 Wall cards; deck of 2 Might, 2 Magic and 3 Skill cards. The Earth Elementals are taken from the Summoned Units deck (called 'the Summons' Deck' here). Enemy Spell Deck: 1 Weakness, 1 Fire Shield. Skill: the 'Armorer' Ability card - each time it is activated a Defense token goes on the unit with the highest Defense and stays until that unit resolves a defense; if that unit already has a Defense token the next unit in decreasing order of Defense is chosen, ties going to the highest tier and then to the unit with the most Damage. The siege rules of p17 govern the Arrow Tower, Gate and Walls.
-~ Dva nepřátelé AI, které představují dvě figurky hrdinů Kobek. Figurky zůstávají stranou a na mapu přicházejí při událostech. (1) Armáda First Overlord: tlupa jednotky Earth Elementals, hrstka troglodytů, hrstka zlohledů, hrstka medúz; balíček: 3 karty síly a 1 karta magie. (2) Armáda Second Overlord: tlupa medúz, tlupa mantikor, hrstka černých draků, tlupa jednotky Earth Elementals, neutrální karta Mummies (stříbrný stupeň) a k tomu karty pro obléhání – 1 karta střílny, 1 karta brány, 3 karty hradby; balíček: 2 karty síly, 2 karty magie a 3 karty dovedností. Jednotka Earth Elementals se bere z balíčku Summoned Units (přivolané jednotky; tady se mu říká „the Summons' Deck“). Nepřátelský balíček kouzel: 1 x Weakness, 1 x Fire Shield. Dovednost AI: karta dovednosti „Armorer“ – při každé její aktivaci položte žeton obrany na jednotku s nejvyšší obranou; zůstane na ní, dokud jednotka nevyhodnotí obranu. Pokud už tato jednotka žeton obrany má, vyberte další jednotku v sestupném pořadí podle obrany; při shodě má přednost nejvyšší stupeň a potom jednotka s největším poškozením. Pro střílnu, bránu a hradby platí pravidla obléhání ze s. 17.
+~ Dva nepřátelé AI, které představují dvě figurky hrdinů Kobek. Figurky zůstávají stranou a na mapu přicházejí při událostech. (1) Armáda First Overlord: tlupa jednotky Earth Elementals, hrstka troglodytů, hrstka zlohledů, hrstka medúz; balíček: 3 karty síly a 1 karta magie. (2) Armáda Second Overlord: tlupa medúz, tlupa mantikor, hrstka černých draků, tlupa jednotky Earth Elementals, neutrální karta Mummies (stříbrný stupeň) a k tomu karty pro obléhání – 1 karta střílny, 1 karta brány, 3 karty hradeb; balíček: 2 karty síly, 2 karty magie a 3 karty dovedností. Jednotka Earth Elementals se bere z balíčku Summoned Units (přivolané jednotky; tady se mu říká „the Summons' Deck“). Nepřátelský balíček kouzel: 1 x Weakness, 1 x Fire Shield. Dovednost AI: karta dovednosti „Armorer“ – při každé její aktivaci položte žeton obrany na jednotku s nejvyšší obranou; zůstane na ní, dokud jednotka nevyhodnotí obranu. Pokud už tato jednotka žeton obrany má, vyberte další jednotku v sestupném pořadí podle obrany; při shodě má přednost nejvyšší stupeň a potom jednotka s největším poškozením. Pro střílnu, bránu a hradby platí pravidla obléhání ze s. 17.
 
 # mb-conflux/hard-place rule 1
 Start position: the Town field of the Conflux Starting tile; that tile is discovered (face-up) from the beginning. The two Dungeon Hero models standing for the Overlords are kept ready off the map.
@@ -762,7 +762,7 @@ Two Dungeon faction Hero models (for the First and Second Overlord)
 
 # mb-conflux/hard-place component 3
 Siege cards: 1 Arrow Tower card, 1 Gate card, 3 Wall cards
-~ karty pro obléhání: 1 karta střílny, 1 karta brány, 3 karty hradby
+~ karty pro obléhání: 1 karta střílny, 1 karta brány, 3 karty hradeb
 
 # mb-conflux/hard-place component 5
 Elemental Earth tiles (N20, N21)

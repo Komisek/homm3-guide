@@ -121,7 +121,7 @@ round 13
 ~ 1 z těchto 2 musí obsahovat Grál.
 
 Set on each player's income tracker.
-~ Nastaví se na ukazateli příjmu každého hráče.
+~ Nastaví se na počítadle příjmu každého hráče.
 
 Near tiles are split into a pile with and a pile without Obelisk and placed alternately, so that tiles with an Obelisk are not adjacent to each other.
 ~ Blízké dílky se rozdělí na hromádku s Obeliskem a na hromádku bez něj a pokládají se střídavě, aby spolu dílky s Obeliskem nesousedily.
@@ -181,7 +181,7 @@ No starting income values are printed. The Player Setup only grants 'additional 
 ~ Hodnoty startovního příjmu nejsou vytištěné. Příprava hráče dává jen „dalších +5 k produkci zlata“; základní produkce, ke které se to přičítá, v této knize nikde není. Ověření mimo tuto knihu: pravidla kampaně v Knize misí základní hry (s. 18) nastavují příjem na začátku každého scénáře kampaně na 10 zlatých, 0 stavebních materiálů a 0 cenností.
 
 Wall, Gate and Arrow Tower cards
-~ karty hradby, brány a střílny
+~ karty hradeb, brány a střílny
 
 Nothing is printed. The scenario neither refers to results of scenario 1 nor says what is taken on to scenario 3; it starts from its own complete Player Setup. External check (not from this book): the Core Game Mission Book (p. 19, 'Finishing the Mission After Each Scenario') describes how a deck is carried into the next campaign scenario and resets the Hero to level 1; this book neither repeats nor cites that procedure, so whether it applies here is not stated.
 ~ Nic není vytištěno. Scénář se neodvolává na výsledky scénáře 1 ani neříká, co se přenáší do scénáře 3; začíná vlastní úplnou přípravou hráče. Ověření mimo tuto knihu: Kniha misí základní hry (s. 19, „Finishing the Mission After Each Scenario“) popisuje, jak se balíček přenáší do dalšího scénáře kampaně, a vrací hrdinu na úroveň 1; tato kniha ten postup neopakuje ani na něj neodkazuje, takže není uvedeno, zda tu platí.
@@ -199,7 +199,7 @@ If the player has not won by the end of this round, the scenario is lost.
 ~ Pokud hráč do konce tohoto kola nezvítězil, scénář je prohraný.
 
 Two Necropolis Faction Hero models
-~ dva modely hrdinů frakce Nekropole
+~ dvě figurky hrdinů frakce Nekropole
 
 Nothing is printed. This is the last scenario of the campaign; it starts from its own complete Player Setup and gives no instruction about anything kept from scenarios 1 and 2 or about what follows the campaign. External check (not from this book): the Core Game Mission Book (p. 19, 'Finishing the Mission After Each Scenario') describes how a deck is carried into the next campaign scenario and resets the Hero to level 1; this book neither repeats nor cites that procedure, so whether it applies here is not stated.
 ~ Nic není vytištěno. Toto je poslední scénář kampaně; začíná vlastní úplnou přípravou hráče a neříká nic o tom, co zůstává ze scénářů 1 a 2, ani o tom, co následuje po kampani. Ověření mimo tuto knihu: Kniha misí základní hry (s. 19, „Finishing the Mission After Each Scenario“) popisuje, jak se balíček přenáší do dalšího scénáře kampaně, a vrací hrdinu na úroveň 1; tato kniha ten postup neopakuje ani na něj neodkazuje, takže není uvedeno, zda tu platí.

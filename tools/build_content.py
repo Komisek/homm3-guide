@@ -38,6 +38,9 @@ WORDING = [(re.compile(pattern), text) for pattern, text in [
     (r"\s*(All t|The t|T)ile counts( in the picture| in both pictures)? match the (MAP SETUP )?lists?( \([^)]*\))?\.", ""),
 ]]
 
+# The data describes the small icons of the cards. Next to a word that already says it, the description is only noise.
+ICON_REMARK = re.compile(r" \((?:printed as a )?[A-Za-z-]+(?: [a-z-]+)? icon\)(?!\S*:)")
+
 
 def load(name: str):
     return json.loads((DATA / name).read_text(encoding="utf-8"))
@@ -94,6 +97,8 @@ class Phrasebook:
                 return None
         for pattern, wording in WORDING:
             english = pattern.sub(wording, english)
+        if scope == "abilities":
+            english = ICON_REMARK.sub("", english).replace(" damage markers", " damage").replace(" damage marker", " damage")
         self.total[scope] += 1
         self.seen.setdefault(scope, {}).setdefault(english, path)
         if english in self.pairs:
@@ -314,19 +319,32 @@ class Builder:
 
     def units(self) -> None:
         names = {t["en"]: t["cs"] for t in self.terms.values() if t["category"] == "unit-name"}
+        own = {}
+        for record in read_records(CONTENT / "unit-abilities.txt"):
+            own[record.id] = {"ability" if b.kind == "s" else "doubt": localized(b.en, b.cs) for b in record.blocks}
+        data = load("units.json")["units"]
+        if unknown := set(own) - {u["id"] for u in data}:
+            raise ContentError(f"content/unit-abilities.txt: unknown units {sorted(unknown)}")
         result = []
-        for u in load("units.json")["units"]:
+        for u in data:
             ability = u.get("ability") or {}
+            mine = own.get(u["id"], {})
+            doubts = [field for field in u.get("uncertain_fields") or [] if u["id"] not in own and "cost" not in field]
+            if doubts:
+                raise ContentError(f"units.json {u['id']}: doubtful {doubts}, explain it in content/unit-abilities.txt")
+            prices = u.get("other_values") or {}
             result.append(compact({
                 "id": u["id"], "name": u["name"], "nameCs": names.get(u["name"]), "kind": u["kind"],
                 "faction": u["faction"], "product": u["product"], "tier": u["tier"], "type": u["unit_type"],
                 "side": "few" if u["side_shown"].startswith("few") else "single", "attack": u["attack"], "defense": u["defense"], "hp": u["hp"],
                 "initiative": u["initiative"], "recruit": money(u.get("recruit_cost")),
                 "reinforce": money(u.get("reinforce_cost")),
-                "ability": self.tr("abilities", u["id"], ability.get("summary_en")),
-                "abilityState": None if ability.get("legible", True) else "illegible",
+                "ability": mine.get("ability") or self.tr("abilities", u["id"], ability.get("summary_en")),
+                "abilityState": None if ability.get("legible", True) else "illegible", "doubt": mine.get("doubt"),
+                # The legend of the war machine card: left = War Machine Factory, right = Trading Post (Additional Content p. 7).
+                "factoryPrice": prices.get("cost_gold_left_group_gate_icon") or (prices.get("cost_left_half") or {}).get("gold"),
+                "tradingPostPrice": prices.get("cost_gold_right_group_house_icon") or (prices.get("cost_right_half") or {}).get("gold"),
                 "copies": u["copies"], "cites": self.citations.from_source(u["source"], u["id"]),
-                "uncertain": u.get("uncertain_fields") or [],
             }))
         self.files["units"] = result
 

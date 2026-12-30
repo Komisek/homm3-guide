@@ -31,7 +31,7 @@ title.cs: Začátek a konec kola
 cites: RB9 RB10 IS11 IS19 AA3
 related: rules/rounds/round-types rules/rounds/timed-events rules/team/alliance
 s Move the round marker, refresh your tokens, then resolve what the round type asks for.
-~ Posuňte ukazatel kola, obnovte žetony a pak vyhodnoťte, co přináší typ kola.
+~ Posuňte kostičku na počítadle kol, obnovte žetony a pak vyhodnoťte, co přináší typ kola.
 1 Move the black cube one space on the Round tracker after every player has had a turn. @@ RB9
 ~ Když odehrají všichni hráči, posuňte černou kostičku na počítadle kol o jedno pole.
 2 Refresh: Movement Points back, the three Town action tokens face up, all Expert uses back. @@ IS19 RB10

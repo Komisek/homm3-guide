@@ -1,0 +1,17 @@
+# Czech texts of the scope 'tables'. Format and style: docs/translation-guide.md.
+
+# starting bonus Easy
+Roll 2 Resource dice and take both results, or Search (2) the Artifact deck twice.
+~ Hoďte 2 kostkami surovin a vezměte si oba výsledky, nebo dvakrát Nahlédněte (2) do balíčku artefaktů.
+
+# starting bonus Normal
+Roll 2 Resource dice and take one result, or Search (2) the Artifact deck once.
+~ Hoďte 2 kostkami surovin a vezměte si jeden výsledek, nebo jednou Nahlédněte (2) do balíčku artefaktů.
+
+# starting bonus Hard
+Roll 1 Resource die and take it, or reveal Artifact cards until a Minor Artifact appears and take it.
+~ Hoďte 1 kostkou surovin a vezměte si výsledek, nebo otáčejte karty artefaktů, dokud se neobjeví malý artefakt, a ten si vezměte.
+
+# starting bonus Impossible
+No bonus.
+~ Žádný bonus.

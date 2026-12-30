@@ -96,6 +96,7 @@ page of the PDF. Examples: `RB30` Core Rulebook p. 30, `AA3` Additional Attachme
 | `storage.txt` | the default storage profile: boxes, trays, packing order, gaps, confidence labels |
 | `locations.txt`, `symbols.txt` | map locations and symbols |
 | `products.txt`, `sources.txt`, `groups.txt`, `tables.txt` | names and labels |
+| `unit-abilities.txt` | abilities whose printed icons were identified with the Rulebook; what stays unreadable on the official pictures |
 | `modules.txt` | what an expansion adds to the table when its rules are used |
 | `scenario-extras.txt`, `tutorial-takes.txt` | facts from a scenario's text in a form the app can calculate with; what the Introduction Scenario takes from the boxes |
 | `aliases.txt`, `glossary-extra.txt` | other words for the search; expansion terms without a verified Czech form |

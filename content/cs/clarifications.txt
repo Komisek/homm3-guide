@@ -1,0 +1,377 @@
+# Czech texts of the scope 'clarifications'. Format and style: docs/translation-guide.md.
+
+# IS-p04-01
+The Dungeon's components are purple and the Necropolis's are gray; a faction's cards and boards can be recognised by the colour of their borders.
+~ Komponenty frakce Kobky jsou fialové, komponenty frakce Nekropole šedé. Karty a desky frakce poznáte podle barvy okrajů.
+
+# IS-p04-02
+Hero cards are double-sided and each side shows a different Hero of the same faction (here Mutare with Alamar on the reverse, Tamika with Sandro on the reverse). The booklet counts 'one or more' such cards among a faction's components, next to two Hero models.
+~ Karty hrdinů jsou oboustranné a na každé straně je jiný hrdina téže frakce (zde Mutare a na rubu Alamar, Tamika a na rubu Sandro). Knížka uvádí mezi komponentami frakce „jednu nebo více“ (one or more) takových karet a k nim dvě figurky hrdinů.
+
+# IS-p06-01
+Every Map tile carries a letter-and-number code on one field of its face side for identification. The codes used here begin with S on the Starting tiles (S1, S2), F on the Far tiles (F4, F5, F7, F8) and N on the Near tiles (N1, N2). Starting tiles belong to factions (p5 calls them faction-specific): S1 is the Necropolis Starting tile, S2 the Dungeon one.
+~ Každý dílek mapy má na lícové straně na jednom políčku kód z písmene a čísla, podle kterého ho poznáte. Zdejší kódy začínají u startovních dílků písmenem S (S1, S2), u dalekých F (F4, F5, F7, F8) a u blízkých N (N1, N2). Startovní dílky patří frakcím (s. 5 je označuje jako specifické pro frakci): S1 je startovní dílek Nekropole, S2 startovní dílek Kobek.
+
+# IS-p06-02
+The tier of a Neutral Unit card (Bronze, Silver, Gold or Azure) is shown on the back of the card; that is how the four decks are sorted.
+~ Stupeň karty neutrální jednotky (bronzový, stříbrný, zlatý nebo azurový) ukazuje rub karty. Podle něj se karty třídí do čtyř balíčků.
+
+# IS-p07-01
+A Hero's three Specialty cards can be recognised by three features: the Hero's portrait (lower left), a Roman numeral I, IV or VI (lower right) and a specialty name identical to the one on the Hero card. The numeral is the level the card belongs to: the I card goes into the starting deck (p8), the IV and VI cards come with those levels (p22).
+~ Tři karty zaměření hrdiny poznáte podle tří znaků: portrét hrdiny (vlevo dole), římská číslice I, IV nebo VI (vpravo dole) a název zaměření, který je stejný jako na kartě hrdiny. Číslice udává úroveň, ke které karta patří: karta I jde do startovního balíčku (s. 8), karty IV a VI přijdou s těmito úrovněmi (s. 22).
+
+# IS-p07-02
+The faction's name is printed on the back of its Town board, and the three faction-coloured action tokens sit in slots along the bottom of the board. The setup step calls them Population, Building and Spell Book tokens; on p20 the second one is the Build token.
+~ Název frakce je natištěný na rubu její desky města. Tři žetony akcí v barvě frakce leží na místech podél spodního okraje desky. Krok přípravy je nazývá žetony populace, výstavby (Building) a knihy kouzel; na s. 20 se druhý z nich jmenuje Build.
+
+# IS-p08-01
+The Hero model starts on the centre field of its faction's Starting tile.
+~ Figurka hrdiny začíná na středovém políčku startovního dílku své frakce.
+
+# IS-p08-02
+How to read a faction Unit card: the Pack side is the one with holographic foil (p5 speaks of a holographic border) and the text '#Pack'; the Few side has neither. The border has the faction's colour and the tier symbol is in the upper right corner.
+~ Jak číst kartu frakční jednotky: strana s tlupou je ta, která má holografickou fólii (s. 5 mluví o holografickém okraji) a text „#Pack“. Strana s hrstkou nemá ani jedno. Okraj má barvu frakce a symbol stupně je v pravém horním rohu.
+
+# IS-p08-03
+The cards of a Main Hero's starting deck are pictured on the top half of the Hero card; once they are collected, 'Magic Arrow' Spell cards are added until the deck holds 9 cards. For both tutorial Heroes this comes to exactly one Magic Arrow.
+~ Karty startovního balíčku hlavního hrdiny jsou vyobrazené v horní polovině karty hrdiny. Když je shromáždíte, přidávejte karty kouzla Magický šíp, dokud balíček nemá 9 karet. U obou hrdinů úvodního scénáře to vychází přesně na jeden Magický šíp.
+
+# IS-p08-04
+The Hero's starting Ability card (Tactics for Mutare, Offense for Tamika) is taken out of the common Ability deck and the Magic Arrow out of the Spell deck, before those decks are shuffled.
+~ Kartu startovní dovednosti hrdiny (Tactics pro hrdinu Mutare, Offense pro hrdinu Tamika) vyndejte ze společného balíčku dovedností a Magický šíp z balíčku kouzel dřív, než tyto balíčky zamícháte.
+
+# IS-p09-01
+Statistic cards that are not needed for a starting deck are put back in the box (given as a playtip).
+~ Základní karty, které nejsou potřeba do startovního balíčku, se vracejí do krabice (uvedeno jako tip ke hře).
+
+# IS-p09-02
+The face-up discard piles next to the Spell, Artifact and Ability decks serve to identify those decks and are never allowed to be empty.
+~ Odhazovací hromádky lícem nahoru vedle balíčků kouzel, artefaktů a dovedností slouží k rozlišení těchto balíčků a nesmějí být nikdy prázdné.
+
+# IS-p09-03
+Each resource type has tokens of several different values.
+~ Každý druh suroviny má žetony několika různých hodnot.
+
+# IS-p09-04
+To settle who plays which faction, each player rolls 2 Resource dice and the player who 'rolls higher' chooses. How two Resource dice are compared is not explained.
+~ O tom, kdo hraje za kterou frakci, se rozhodne takto: každý hráč hodí 2 kostkami surovin a vybírá ten, kdo „hodí víc“ (rolls higher). Jak se porovnávají dvě kostky surovin, knížka nevysvětluje.
+
+# IS-p09-05
+Dice colours according to the booklet: the picture of the 8 custom dice labels the two red dice 'Attack Dice', the three gray dice 'Resource Dice' and the three yellow dice 'Treasure Dice'. The text matches for two of them (a red Attack die on p13, a gray Resource die on p16); the Treasure die's colour is never given in the text.
+~ Barvy kostek podle knížky: na obrázku 8 speciálních kostek jsou dvě červené označené jako „Attack Dice“ (kostky útoku), tři šedé jako „Resource Dice“ (kostky surovin) a tři žluté jako „Treasure Dice“ (kostky pokladu). U dvou z nich to odpovídá textu (červená kostka útoku na s. 13, šedá kostka surovin na s. 16). Barvu kostky pokladu text nikde neuvádí.
+
+# IS-p11-01
+Turn order is fixed for the whole game: the starting player stays the same in every round (here the Necropolis player always plays before the Dungeon player).
+~ Pořadí tahů je pevné po celou hru: začínající hráč zůstává v každém kole stejný (zde hraje hráč za Nekropoli vždy před hráčem za Kobky).
+
+# IS-p11-02
+A Main Hero's three Movement Points are tracked with three arrow tokens lying green side up. Spending a point means flipping one token to its brown side, and a flipped token cannot be used again until it is refreshed at the start of the next round. A step to a neighbouring field always costs 1 MP.
+~ Tři body pohybu hlavního hrdiny se sledují třemi žetony se šipkou, které leží zelenou stranou nahoru. Když bod utratíte, otočte jeden žeton na hnědou stranu. Otočený žeton nelze znovu použít, dokud se na začátku dalšího kola neobnoví. Krok na sousední políčko stojí vždy 1 bod pohybu.
+
+# IS-p11-03
+Two kinds of yellow markings restrict movement on the map: yellow lines drawn on the Starting tiles may not be crossed, and fields outlined with a bold yellow border, which occur on every Map tile, may not be entered.
+~ Pohyb na mapě omezují dva druhy žlutého značení. Žluté čáry na startovních dílcích se nesmějí překročit. Na políčka s tučným žlutým okrajem, která jsou na každém dílku mapy, se nesmí vstoupit.
+
+# IS-p12-01
+In a Combat against Neutral Units the attacking player puts their units on the board before any of the defending Neutral Units is revealed and placed.
+~ V souboji s neutrálními jednotkami rozmístí útočící hráč své jednotky na desku dřív, než se odhalí a umístí kterákoli z bránících neutrálních jednotek.
+
+# IS-p12-02
+Each side of the 4×5 Combat board has a Backline (the outer row) and a Frontline; the single row between the two Frontlines is called the centerline. A player may spread their units over Frontline and Backline in any way but may never deploy on the centerline.
+~ Každá strana desky bojiště 4×5 má zadní linii (krajní řadu) a přední linii. Jediná řada mezi dvěma předními liniemi se nazývá centerline (prostřední řada). Hráč smí své jednotky libovolně rozdělit mezi přední a zadní linii, ale na prostřední řadu je nikdy rozmístit nesmí.
+
+# IS-p12-03
+There is no limit on how many Unit cards a player may own, but at most five of them can be used when a Combat begins.
+~ Hráč smí vlastnit libovolný počet karet jednotek, ale na začátku souboje jich může použít nejvýš pět.
+
+# IS-p12-04
+Initiative ties: if the tied units belong to one player, that player picks the order; if they belong to different sides, the unit of the attacker (whoever started the Combat) goes first; with several tied units on each side, an attacker's unit begins and the sides then take turns.
+~ Shoda iniciativy: patří-li jednotky se stejnou iniciativou jednomu hráči, určí jejich pořadí tento hráč. Patří-li různým stranám, jde první jednotka útočníka (toho, kdo souboj zahájil). Když má několik takových jednotek každá strana, začíná jednotka útočníka a pak se strany střídají.
+
+# IS-p12-05
+In a Clash scenario the Neutral Units are run by the opposing player, who marks their activations with cubes of their own faction.
+~ Ve scénáři Střetu ovládá neutrální jednotky soupeř, který jejich aktivace označuje kostičkami své vlastní frakce.
+
+# IS-p12-06
+The player who controls Neutral Units may not play cards from their own hand for them, because their Hero takes no part in that Combat.
+~ Hráč, který ovládá neutrální jednotky, za ně nesmí hrát karty ze své ruky, protože jeho hrdina se tohoto souboje neúčastní.
+
+# IS-p13-01
+Units move on the Combat board only in straight steps up, down, left or right, never diagonally.
+~ Jednotky se na desce bojiště pohybují jen rovně nahoru, dolů, doleva nebo doprava, nikdy šikmo.
+
+# IS-p13-02
+Cards meant to change an attack have to be played before the Attack die is rolled; after the roll no card may be played.
+~ Karty, které mají změnit útok, se musí zahrát před hodem kostkou útoku. Po hodu se už žádná karta hrát nesmí.
+
+# IS-p13-03
+A card played in Combat is laid next to the Combat board to show that it is in play; Instant cards played during a unit's activation go to their owner's discard pile when that activation is over.
+~ Karta zahraná v souboji se pokládá vedle desky bojiště, aby bylo vidět, že je ve hře. Karty s okamžitým efektem zahrané během aktivace jednotky jdou na odhazovací hromádku svého majitele, jakmile tato aktivace skončí.
+
+# IS-p14-01
+Every level-up needs 2 Experience. Each Experience gained moves the cube on the Hero card's level tracker one step to the right, diagonally, so after one step the Hero is halfway to the next level.
+~ Každý postup o úroveň vyžaduje 2 zkušenosti. Každá získaná zkušenost posune kostičku na počítadle úrovně na kartě hrdiny o jeden krok šikmo doprava. Po jednom kroku je tedy hrdina v polovině cesty na další úroveň.
+
+# IS-p14-02
+A Combat is won the moment every enemy unit is destroyed. The surviving units then return to their owner's unit deck, and all cubes and tokens lying on units go back to their supplies.
+~ Souboj je vyhraný v okamžiku, kdy jsou zničeny všechny nepřátelské jednotky. Přeživší jednotky se pak vrátí do balíčku jednotek svého majitele a všechny kostičky a žetony, které na jednotkách leží, do svých zásob.
+
+# IS-p14-03
+A defeated Neutral Unit card is placed beside the Neutral Unit deck of its tier, where it forms that deck's discard pile.
+~ Karta poražené neutrální jednotky se pokládá vedle balíčku neutrálních jednotek svého stupně. Tam tvoří odhazovací hromádku tohoto balíčku.
+
+# IS-p15-01
+If a Search takes the only card of a deck's discard pile, the top card of that deck is turned face up to start a new discard pile (explained for the Ability deck).
+~ Když si při Nahlédnutí někdo vezme jedinou kartu odhazovací hromádky, otočte vrchní kartu příslušného balíčku lícem nahoru a začněte jí novou odhazovací hromádku (vysvětleno u balíčku dovedností).
+
+# IS-p15-02
+When the Hero's level is higher than the difficulty of the field entered, the guards count as defeated at once and nothing is played on the Combat board (Quick Combat); such a win gives no Experience.
+~ Je-li úroveň hrdiny vyšší než obtížnost políčka, na které vstoupil, stráže se hned počítají jako poražené a na desce bojiště se nic nehraje (Rychlý souboj). Takové vítězství nedává zkušenosti.
+
+# IS-p15-03
+On the map a Mine is a field showing the Ongoing symbol together with the symbol of the resource it produces. Flagging a Mine means putting a faction cube on the field and moving the cube on the matching income track of the Town board up by one space. A Mine held by the enemy is taken over by swapping the cubes: the new owner's income rises and the former owner moves their income cube back one space. Only the very first player to Flag a Mine also receives its regular income immediately (2 Building Materials in the walkthrough).
+~ Důl je na mapě políčko se symbolem dlouhodobého efektu a symbolem suroviny, kterou produkuje. Obsadit důl znamená položit na políčko kostičku frakce a posunout kostičku na příslušném počítadle příjmu na desce města o jedno pole vpřed. Důl, který drží nepřítel, se přebírá výměnou kostiček: příjem nového majitele stoupne a bývalý majitel posune svou kostičku příjmu o jedno pole zpět. Jen úplně první hráč, který důl obsadí, dostane také hned jeho běžný příjem (v ukázkové hře 2 stavební materiály).
+
+# IS-p16-01
+Discovering costs 1 MP: the neighbouring face-down tile is flipped over, may be rotated freely and is put back in its place. Neighbouring tiles need not share an orientation or line up their symbols or artwork, but every tile must stay connected to all others by a path; a rotation that lets impassable fields completely block access to a tile is not allowed.
+~ Objevení stojí 1 bod pohybu: otočte sousední dílek, který leží lícem dolů, a vraťte ho na místo. Natočit ho přitom můžete libovolně. Sousední dílky nemusí být stejně natočené ani na sebe navazovat symboly nebo obrázky. Každý dílek ale musí zůstat spojený cestou se všemi ostatními. Natočit dílek tak, aby neprůchodná políčka úplně zablokovala přístup k některému dílku, není dovoleno.
+
+# IS-p17-01
+A Retaliation Attack is resolved like a normal attack and cards may be played for it, but it can never provoke another Retaliation and it does not trigger the Attack Action abilities of the unit that retaliates.
+~ Odvetný útok se vyhodnocuje jako běžný útok a smějí se při něm hrát karty. Nikdy ale nemůže vyvolat další odvetný útok a nespouští schopnosti typu útočná akce té jednotky, která ho provádí.
+
+# IS-p17-02
+Spell cards: only one spell may be played per Combat round. A spell lists three effects of rising strength just below the middle of the card; the first is usually free (a circled 0), the second and third require empowering the spell by the amount shown. Any number of cards that grant spell power may be added to one spell, and every Spell card has an alternative effect that lets it be spent to empower another spell instead of being cast.
+~ Karty kouzel: za klání se smí zahrát jen jedno kouzlo. Kouzlo uvádí těsně pod středem karty tři stále silnější efekty. První je obvykle zdarma (0 v kroužku), pro druhý a třetí musíte kouzlo zesílit o uvedenou moc. K jednomu kouzlu smíte přidat libovolný počet karet, které dávají moc. Každá karta kouzla má také alternativní efekt: místo seslání ji můžete použít k zesílení jiného kouzla.
+
+# IS-p19-01
+Round 2 is an Astrologers' round and round 3 a Resource round, and the two types keep alternating. The Round tracker shows the type: spaces in its lower row (sextant in the background) are Astrologers' rounds, spaces in its upper row (crystal cluster in the background) are Resource rounds.
+~ 2. kolo je Hvězdářské, 3. kolo Výrobní a oba typy se dál střídají. Typ kola ukazuje počítadlo kol: pole v dolní řadě (v pozadí sextant) jsou Hvězdářská kola, pole v horní řadě (v pozadí shluk krystalů) jsou Výrobní kola.
+
+# IS-p19-02
+An Astrologers Proclaim card affects all players equally; it is read aloud, carried out and discarded once it has been used.
+~ Hvězdářská vyhláška platí stejně pro všechny hráče. Přečtěte ji nahlas, proveďte ji a po použití ji odhoďte.
+
+# IS-p19-03
+At the start of each new round every player refreshes their Movement Points, turns their Town action tokens back to the active side and regains all Expert uses.
+~ Na začátku každého nového kola si každý hráč obnoví body pohybu, otočí své žetony městských akcí zpět na aktivní stranu a získá zpět všechna využití pokročilého efektu.
+
+# IS-p20-01
+A Combat between players starts when a Hero enters the field occupied by another player's Hero. It is set up almost like a fight against a Neutral Army, attacker first and then defender, and because both Heroes are present both players may use the cards in their hands.
+~ Souboj mezi hráči začíná, když hrdina vstoupí na políčko, na kterém stojí hrdina jiného hráče. Připravuje se téměř jako souboj s neutrální armádou, nejdřív útočník, potom obránce. Protože jsou přítomni oba hrdinové, smějí oba hráči používat karty z ruky.
+
+# IS-p20-02
+Outside Combat a Town action may be used whenever the player likes: during another player's turn too, and even at the moment a Combat is about to begin, which makes it a legal response to being attacked.
+~ Mimo souboj smíte městskou akci použít, kdykoli chcete: i v tahu jiného hráče, a dokonce i ve chvíli, kdy má začít souboj. Je to tedy dovolená reakce na napadení.
+
+# IS-p20-03
+A building's resource cost is printed both on the back of its tile and inside its empty slot on the Town board.
+~ Cena budovy v surovinách je natištěná na rubu jejího dílku i na jejím prázdném místě na desce města.
+
+# IS-p20-04
+Some Town board slots show two building names and costs: the upper building has to be built before the lower one. After the first has been built, its tile is put into the slot so that the name and cost of the building still to be built stay visible.
+~ Některá místa na desce města ukazují dva názvy budov a jejich ceny: horní budova se musí postavit dřív než dolní. Až první postavíte, položte její dílek na toto místo tak, aby zůstal vidět název a cena budovy, která se má teprve postavit.
+
+# IS-p20-05
+With one use of the Population token a player may buy any number of units, as long as the Recruitment costs can be paid and the Town has the Dwelling of the right level. Recruited units always join the unit deck on their Few side and can fight straight away.
+~ Za jedno použití žetonu populace smí hráč koupit libovolný počet jednotek, pokud zaplatí ceny naverbování a město má příbytek odpovídajícího stupně. Naverbované jednotky přicházejí do balíčku jednotek vždy jako hrstka a mohou hned bojovat.
+
+# IS-p20-06
+Reinforcing (turning a unit from its Few to its Pack side) requires the Citadel in addition to the Dwelling for that unit. Any number of units may be reinforced with one use of the Population token, including units recruited a moment earlier. The Reinforcement cost is printed next to the Recruitment cost on the Unit card.
+~ K posílení (otočení jednotky z hrstky na tlupu) je kromě příbytku pro tuto jednotku potřeba i Citadela. Za jedno použití žetonu populace lze posílit libovolný počet jednotek, i jednotky naverbované o chvíli dřív. Cena posílení je na kartě jednotky vedle ceny naverbování.
+
+# IS-p20-07
+When a game effect, for example the text box of a card, tells a player to Reinforce a unit, none of the buildings normally required have to be owned.
+~ Když posílení jednotky přikazuje herní efekt, například text na kartě, nemusí hráč vlastnit žádnou z budov, které jsou jinak potřeba.
+
+# IS-p21-01
+Hiring a Secondary Hero is described as a third possible use of the Population token, done instead of recruiting or reinforcing units.
+~ Najmutí sekundárního hrdiny je popsané jako třetí možné použití žetonu populace: provádí se místo verbování nebo posilování jednotek.
+
+# IS-p21-02
+A player who would gain a second Positive Morale token may first spend the one already held and then take the new one.
+~ Hráč, který má získat druhý žeton pozitivní morálky, smí nejdřív utratit ten, který už má, a pak si vzít nový.
+
+# IS-p21-03
+Spending (discarding) a Positive Morale token is allowed at any moment and buys one of three things: one card drawn from the player's deck of Might & Magic; any number of cards discarded and the same number drawn from that deck; or a reroll of a die the player has just thrown.
+~ Žeton pozitivní morálky lze utratit (odhodit) kdykoli. Hráč si za něj vybere jednu ze tří možností: dobere si jednu kartu ze svého balíčku síly a magie; nebo odhodí libovolný počet karet a stejný počet si z tohoto balíčku dobere; nebo přehodí kostku, kterou právě hodil.
+
+# IS-p21-04
+A player can hold only one Morale token; gaining one of the opposite kind discards both. A single Negative Morale token does nothing by itself except stand in the way of a Positive one; a second Negative Morale makes the player discard the whole hand at the end of their turn.
+~ Hráč může mít jen jeden žeton morálky. Získá-li žeton opačného druhu, odhodí oba. Jediný žeton negativní morálky sám nic nedělá, jen brání získání pozitivního. Při druhé negativní morálce musí hráč na konci svého tahu odhodit celou ruku.
+
+# IS-p21-05
+The Necropolis faction can neither gain nor lose Morale under any circumstances; in this scenario Morale effects therefore concern only the Dungeon player.
+~ Frakce Nekropole nemůže morálku za žádných okolností získat ani ztratit. V tomto scénáři se proto efekty morálky týkají jen hráče za Kobky.
+
+# IS-p22-01
+On reaching a gold level (IV or VI) the Hero's Specialty card of that level is added to the player's hand.
+~ Když hrdina dosáhne zlaté úrovně (IV nebo VI), přidá si hráč do ruky hrdinovu kartu zaměření pro tuto úroveň.
+
+# IS-p22-02
+At the start of a turn a player holding more cards than the hand size must first discard down to it; only then may further cards be discarded voluntarily, after which the player draws up to the hand size.
+~ Má-li hráč na začátku tahu víc karet, než je limit karet v ruce, musí nejdřív odhodit karty do limitu. Teprve potom smí dobrovolně odhodit další karty. Pak si dobere do limitu.
+
+# IS-p22-03
+Experience awards: 1 for defeating a Neutral Army whose Difficulty Level equals the Hero's level and 2 for a higher one; winning a Combat that involves Azure Neutral Units lifts the Hero straight to level VII, the highest level; defeating another player's Main Hero gives 1 if that Hero has the same level and 2 if it has a higher one.
+~ Odměny ve zkušenostech: 1 za porážku neutrální armády, jejíž obtížnost se rovná úrovni hrdiny, a 2 za vyšší. Vítězství v souboji, kterého se účastní azurové neutrální jednotky, zvedne hrdinu rovnou na úroveň VII, tedy na nejvyšší úroveň. Porážka hlavního hrdiny jiného hráče dává 1, pokud má tento hrdina stejnou úroveň, a 2, pokud má vyšší.
+
+# IS-p23-01
+Cards can be played only during the player's own turn or during a Combat that was started against that player's Hero; a Hero's cards cannot influence a Combat in which the Hero does not take part.
+~ Karty lze hrát jen ve vlastním tahu nebo během souboje, který někdo zahájil proti vašemu hrdinovi. Karty hrdiny nemohou ovlivnit souboj, kterého se tento hrdina neúčastní.
+
+# IS-p23-02
+Instant effects happen once and immediately. An Instant bonus to a unit's statistics lasts for one single attack; other Instant cards provide resources.
+~ Okamžité efekty proběhnou jednou a hned. Okamžitý bonus k hodnotám jednotky platí pro jediný útok. Jiné karty s okamžitým efektem dávají suroviny.
+
+# IS-p23-03
+A card with an Activation effect, such as the Magic Arrow spell, must be played at the very start of the activation of one of the player's own units.
+~ Karta s aktivačním efektem, například kouzlo Magický šíp, se musí zahrát úplně na začátku aktivace jedné z vlastních jednotek hráče.
+
+# IS-p23-04
+Ongoing effects remain until the card's own condition uses them up or until the next turn of whoever played the card begins, whichever is earlier. An Ongoing card that affects Combat, for instance by changing a unit's statistics, must also be played at the start of an own unit's activation.
+~ Dlouhodobé efekty trvají, dokud je nevyčerpá podmínka na samotné kartě, nebo dokud nezačne další tah toho, kdo kartu zahrál, podle toho, co nastane dřív. Také karta s dlouhodobým efektem, která ovlivňuje souboj, například mění hodnoty jednotky, se musí zahrát na začátku aktivace vlastní jednotky.
+
+# IS-p23-05
+The 'Necromancy' Ability card bears the Necropolis symbol and can be used only by the Necropolis player. A Dungeon player who turns it up while Searching for an Ability may throw it away and take a replacement card, or may keep it although it cannot be played.
+~ Karta dovednosti „Necromancy“ má symbol Nekropole a smí ji používat jen hráč za Nekropoli. Když ji při Nahlédnutí do balíčku dovedností najde hráč za Kobky, smí ji odhodit a vzít si náhradní kartu, nebo si ji smí nechat, i když ji nemůže zahrát.
+
+# IS-p23-06
+Playing the top effect of the 'Diplomacy' Ability card while owning a Gold Dwelling additionally reveals an Azure Neutral Unit that the player may Recruit.
+~ Když hráč vlastní zlatý příbytek a zahraje horní efekt karty dovednosti „Diplomacy“, odhalí navíc azurovou neutrální jednotku, kterou smí naverbovat.
+
+# IS-p23-07
+In Combat against another player Instant cards may be played in any order, and a player may always answer a card the opponent has just played, so the two sides can go back and forth several times during one unit's attack (given as a playtip).
+~ V souboji s jiným hráčem se karty s okamžitým efektem smějí hrát v libovolném pořadí a na kartu, kterou soupeř právě zahrál, smí hráč vždy odpovědět. Dvě strany si tak mohou během útoku jedné jednotky odpovídat i několikrát (uvedeno jako tip ke hře).
+
+# IS-p23-08
+After the Neutral Units are drawn, the controlling opponent decides where they stand, except that Ranged ones must go in the backline. When activated, a Neutral Unit must attack an enemy unit; if it cannot, it moves as close to an enemy unit as it can.
+~ Po dobrání neutrálních jednotek rozhodne soupeř, který je ovládá, kde budou stát. Jen střílející jednotky musí do zadní linie. Aktivovaná neutrální jednotka musí zaútočit na nepřátelskou jednotku. Když nemůže, pohne se k nepřátelské jednotce co nejblíž.
+
+# IS-p23-09
+Neutral Units that join a player's unit deck (for example through the Diplomacy card) can never be Reinforced, because their cards have only one side.
+~ Neutrální jednotky, které se přidají do hráčova balíčku jednotek (například díky kartě Diplomacy), nelze nikdy posílit, protože jejich karty mají jen jednu stranu.
+
+# IS-p24-01
+A Combat against Bronze, Silver or Gold Neutral Units is limited to a single Combat round. If they are not beaten by then, the player either pays 1 MP to start another round or retreats: the Hero returns to the field it entered from, the enemy cards are discarded, the surviving units leave the board, and entering the field again starts a new Combat against a new Neutral Army. Combat against Azure Neutral Units or against other Heroes has no such limit.
+~ Souboj s bronzovými, stříbrnými nebo zlatými neutrálními jednotkami je omezený na jediné klání. Když do té doby nejsou poraženy, hráč buď zaplatí 1 bod pohybu a začne další klání, nebo ustoupí. Při ústupu se hrdina vrátí na políčko, ze kterého přišel, nepřátelské karty se odhodí a přeživší jednotky opustí desku. Další vstup na políčko začíná nový souboj s novou neutrální armádou. Souboj s azurovými neutrálními jednotkami nebo s jinými hrdiny takové omezení nemá.
+
+# IS-p24-02
+A player who runs out of units while fighting Neutral Units must retreat. Whenever a player's unit deck is completely empty, it is reset to the scenario's starting set of units.
+~ Hráč, kterému v souboji s neutrálními jednotkami dojdou jednotky, musí ustoupit. Kdykoli je hráčův balíček jednotek úplně prázdný, obnoví se na startovní sadu jednotek podle scénáře.
+
+# IS-p24-03
+Ground units: up to 3 spaces of movement, followed by an attack on a neighbouring enemy; no passing through any other card, friendly units included.
+~ Pozemní jednotky: pohyb až o 3 pole a potom útok na sousedícího nepřítele. Nesmějí projít přes žádnou jinou kartu, ani přes spřátelené jednotky.
+
+# IS-p24-04
+Flying units: up to 3 spaces of movement, followed by an attack on a neighbouring enemy; they may pass over other cards but may not finish their move on one.
+~ Létající jednotky: pohyb až o 3 pole a potom útok na sousedícího nepřítele. Přes jiné karty smějí přeletět, ale nesmějí na žádné z nich svůj pohyb ukončit.
+
+# IS-p24-05
+Ranged units may attack any enemy wherever it stands and afterwards move up to 1 space; they may not move before attacking. A Ranged unit that begins its activation next to an enemy and wants to attack must target an adjacent enemy, which will usually expose it to a Retaliation.
+~ Střílející jednotky smějí zaútočit na kteréhokoli nepřítele, ať stojí kdekoli, a potom se pohnout až o 1 pole. Před útokem se pohnout nesmějí. Střílející jednotka, která začíná svou aktivaci vedle nepřítele a chce zaútočit, musí mířit na sousedícího nepřítele. Tím se obvykle vystaví odvetnému útoku.
+
+# IS-p24-06
+Combat penalty for Ranged units: roll 2 Attack dice and use the worse result. It applies when the Ranged unit attacks an adjacent enemy and when attacker and target both stand in backline spaces on opposite sides of the board. Card texts refer to this as the combat penalty.
+~ Bojový postih pro střílející jednotky: hoďte 2 kostkami útoku a použijte horší výsledek. Platí, když střílející jednotka útočí na sousedícího nepřítele, a také když útočník i cíl stojí na polích zadních linií na opačných stranách desky. Na kartách se tomu říká „combat penalty“ (bojový postih).
+
+# IS-p24-07
+The two-dice combat penalty also applies when a Ranged unit makes a Retaliation Attack.
+~ Bojový postih se dvěma kostkami platí i tehdy, když střílející jednotka provádí odvetný útok.
+
+# IS-p24-08
+The icon for a unit's type sits in the upper left corner of the Unit card, and the Combat board itself carries a printed reminder of the three types.
+~ Ikona typu jednotky je v levém horním rohu karty jednotky. Přehled všech tří typů je natištěný i přímo na desce bojiště.
+
+# IS-p25-01
+When unit abilities apply, by icon: Activation, as soon as the unit's activation begins; Attack Action, when the unit attacks as part of its own activation, not when it retaliates, and only on the first attack if it gets several; Other Action, optional and used instead of moving and attacking, replacing the whole activation; Passive, whenever its condition is met; Retaliate, when the unit makes a Retaliation Attack.
+~ Kdy platí schopnosti jednotek, podle ikon. Aktivační akce (Activation): jakmile začne aktivace jednotky. Útočná akce (Attack Action): když jednotka útočí ve své vlastní aktivaci, ne při odvetném útoku, a má-li víc útoků, jen při prvním. Zvláštní akce (Other Action): dobrovolná, používá se místo pohybu a útoku a nahrazuje celou aktivaci. Pasivní dovednost (Passive): kdykoli je splněna její podmínka. Odveta (Retaliate): když jednotka provádí odvetný útok.
+
+# IS-p25-02
+Only units owned by a player may defend instead of attacking. A defending unit receives a Defense token; each time it is attacked, a second Attack die is rolled after the attacker's roll and a +1 result gives it +1 defense for that attack. The token comes off at the start of that unit's next activation, and a unit may not defend in two consecutive activations (the booklet says 'two turns in a row'). Neutral Units may never defend, whoever controls them.
+~ Bránit se místo útoku smějí jen jednotky, které patří hráči. Bránící se jednotka dostane žeton obrany. Při každém útoku na ni se po hodu útočníka hodí ještě druhou kostkou útoku a výsledek +1 jí dá pro tento útok +1 k obraně. Žeton se odstraní na začátku příští aktivace této jednotky. Jednotka se nesmí bránit ve dvou aktivacích po sobě (knížka říká „two turns in a row“). Neutrální jednotky se nesmějí bránit nikdy, ať je ovládá kdokoli.
+
+# IS-p25-03
+A paralysed unit that would begin its activation loses the Paralysis token instead of acting, and a faction cube is put on it as usual, so it is marked like a unit that has had its activation in this Combat round.
+~ Když má ochromená jednotka začít svou aktivaci, nejedná, jen přijde o žeton ochromení. Jako obvykle se na ni položí kostička frakce, takže je označená jako jednotka, která už v tomto klání svou aktivaci měla.
+
+# IS-p25-04
+The Paralysis token also comes off as soon as any source deals the unit 1 or more damage. If that damage came from an attack, the unit may retaliate as usual, provided it is next to the attacker.
+~ Žeton ochromení se odstraní také tehdy, když jednotka z jakéhokoli zdroje utrpí aspoň 1 poškození. Pokud toto poškození způsobil útok, smí jednotka jako obvykle provést odvetný útok, když stojí vedle útočníka.
+
+# IS-p25-05
+Paralysis tokens are double-sided; their other face is the Defense token.
+~ Žetony ochromení jsou oboustranné, na druhé straně mají žeton obrany.
+
+# IS-p25-06
+A unit usually has different abilities on its Few and its Pack side, and the special ability of a Neutral Unit is not the same as that of the faction unit of the same name (given as a playtip). The walkthrough shows such a pair: the Neutral Harpies have Initiative 8 (p12), the Dungeon's Harpies Initiative 6 (p17).
+~ Jednotka má na straně s hrstkou a na straně s tlupou obvykle různé schopnosti. Zvláštní schopnost neutrální jednotky není stejná jako u frakční jednotky stejného jména (uvedeno jako tip ke hře). Takovou dvojici ukazuje i ukázková hra: neutrální harpyje mají iniciativu 8 (s. 12), harpyje frakce Kobky iniciativu 6 (s. 17).
+
+# IS-p25-07
+A siege Combat follows the entry into an enemy Town only when that Town's owner has their Hero inside it, or pays 8 Gold to defend it with the Hero's units. In the second case only the units arrive, not the Hero, so the defender cannot play cards. In this scenario, beating such a defence does not end the game unless the Hero is defeated together with the units.
+~ Po vstupu do nepřátelského města dojde k obléhání jen tehdy, když má majitel města uvnitř svého hrdinu, nebo když zaplatí 8 zlatých, aby město bránil hrdinovými jednotkami. Ve druhém případě přijdou jen jednotky, ne hrdina, takže obránce nemůže hrát karty. V tomto scénáři porážka takové obrany hru nekončí, ledaže je spolu s jednotkami poražen i hrdina.
+
+# IS-p25-08
+If the defending Town has a Citadel, the defender receives the Wall, Gate and Arrow Tower cards for the siege. The defender arranges the Wall and Gate cards along the board's centerline in an order of their own choosing, while the Arrow Tower card stays off the board.
+~ Má-li bráněné město Citadelu, dostane obránce pro obléhání karty hradeb, brány a střílny. Karty hradeb a brány rozloží na prostřední řadu desky v pořadí, které si sám zvolí. Karta střílny zůstává mimo desku.
+
+# IS-p25-09
+Walls and the Gate block movement in the same way unit cards do: neither Ground nor Ranged units can pass. Only the defender's units may use the Gate, passing through it or stopping on it.
+~ Hradby a brána blokují pohyb stejně jako karty jednotek: pozemní ani střílející jednotky přes ně neprojdou. Bránu smějí používat jen jednotky obránce: mohou jí projít nebo na ní zastavit.
+
+# IS-p25-10
+Any Ground or Flying unit can destroy a Wall or the Gate by attacking it from a neighbouring space. Such an attack succeeds automatically: no Attack die is rolled, no cards may be played to affect it, and the attacking unit's Attack Action abilities do not trigger.
+~ Kterákoli pozemní nebo létající jednotka může zničit hradbu nebo bránu tím, že na ni zaútočí ze sousedního pole. Takový útok uspěje automaticky: nehází se kostkou útoku, nesmějí se hrát karty, které by ho ovlivnily, a nespustí se schopnosti typu útočná akce, které útočící jednotka má.
+
+# IS-p25-11
+The Arrow Tower fights as an additional Ranged unit on the defender's side. Because it is not actually on the board, nothing that depends on position applies to it; for example it cannot make Retaliation Attacks.
+~ Střílna bojuje jako další střílející jednotka na straně obránce. Protože ve skutečnosti na desce není, neplatí pro ni nic, co závisí na poloze. Nemůže například provádět odvetné útoky.
+
+# IS-p26-01
+Only spells and Ranged attacks can damage the Arrow Tower. It is destroyed automatically when the last Wall or Gate card is flipped to its destroyed side, and the attacker does not have to defeat it to win the Combat.
+~ Střílnu mohou poškodit jen kouzla a útoky střílejících jednotek. Automaticky se zničí, když se poslední karta hradeb nebo brány otočí na zničenou stranu. K vítězství v souboji ji útočník porazit nemusí.
+
+# IS-p26-02
+A defending unit that stands in the same column as, and behind, a Wall or Gate card which is still intact takes 1 less damage from attacks by the attacking side's Ranged units. The bonus is lost once the shooter or the protected unit has moved onto the centerline or beyond it.
+~ Bránící jednotka, která stojí ve stejném sloupci za neporušenou kartou hradeb nebo brány, dostává z útoků střílejících jednotek útočící strany o 1 poškození méně. Bonus zaniká, jakmile se střelec nebo chráněná jednotka přesune na prostřední řadu nebo za ni.
+
+# IS-p26-03
+A Hero who visits an enemy Town Flags it with a faction cube. Holding an enemy Town changes nothing about its owner's Town actions or available units and gives the captor no access to the assets of that Town or faction. A player who goes three full game rounds without their Town loses; the Town entry on p29 words it as a three-round deadline for capturing a Town.
+~ Hrdina, který navštíví nepřátelské město, ho obsadí kostičkou frakce. Držení nepřátelského města nic nemění na městských akcích ani na dostupných jednotkách jeho majitele. Tomu, kdo město obsadil, nedává přístup k ničemu, co patří tomuto městu nebo frakci. Hráč, který je tři celá herní kola bez svého města, prohrává. Popis města na s. 29 to uvádí jako lhůtu tří kol na obsazení města.
+
+# IS-p26-04
+A player may attack their own Walls to open gaps for their units (given as a playtip).
+~ Hráč smí zaútočit na vlastní hradby a otevřít tak průchod svým jednotkám (uvedeno jako tip ke hře).
+
+# IS-p27-01
+A Visitable field receives its Black cube when a Hero visits it even if the player declines the effect or the effect can do nothing in the current game state; from then on the field counts as empty.
+~ Políčko k objevení dostane při návštěvě hrdiny černou kostičku, i když hráč efekt odmítne nebo když efekt za daného stavu hry nic neudělá. Od té chvíle se políčko počítá jako prázdné.
+
+# IS-p27-02
+A Revisitable field can be used again either by moving back onto it or, while the Hero is still standing on it, by paying 1 MP.
+~ Políčko k navštěvování lze použít znovu: buď se na něj hrdina vrátí, nebo na něm pořád stojí a hráč zaplatí 1 bod pohybu.
+
+# IS-p28-01
+On Resource Symbol fields (p28) and Treasure Symbol fields (p29) the number printed next to the icon says whether 1 or 2 dice are rolled; the player then chooses one die to resolve.
+~ Na políčkách se symbolem surovin (s. 28) a se symbolem pokladu (s. 29) říká číslo vedle ikony, zda se hází 1, nebo 2 kostkami. Hráč si pak vybere jednu kostku, kterou vyhodnotí.
+
+# IS-p28-02
+Redwood Observatory discovers a face-down Map tile adjacent to the tile the Observatory is on, and does nothing if there is no such tile.
+~ Sekvojová rozhledna objeví dílek mapy ležící lícem dolů, který sousedí s dílkem, na kterém rozhledna stojí. Když takový dílek není, nestane se nic.
+
+# IS-p29-01
+One visit to a Trading Post allows either trading resources at the Trade Table rates or Removing a single card from the hand for 1 Gold, not both. Specialty, Statistics, Starting Ability and 'Magic Arrow' Spell cards cannot be removed this way.
+~ Jedna návštěva Tržiště dovoluje buď směnit suroviny podle kurzů z tabulky tržiště, nebo vyřadit jednu kartu z ruky a získat za ni 1 zlatý, ne obojí. Karty zaměření, základní karty, karty startovní dovednosti a karty kouzla Magický šíp takto vyřadit nelze.
+
+# IS-p29-02
+Warrior's Tomb: Searching (2) the Artifact deck twice is optional, and the two Negative Morale are taken only if the player does Search.
+~ Hrobka: dvakrát Nahlédnout (2) do balíčku artefaktů je dobrovolné. Dvě negativní morálky dostane hráč jen tehdy, když do balíčku nahlédne.
+
+# IS-p30-01
+Sanctuary: no Hero can attack a Hero who stands on this field. While an enemy Hero is there, your Hero may cross the field but may not stop on it.
+~ Kostel: žádný hrdina nesmí zaútočit na hrdinu, který stojí na tomto políčku. Dokud je tam nepřátelský hrdina, váš hrdina smí políčkem projít, ale nesmí se na něm zastavit.
+
+# IS-p30-02
+Stables: the additional MP gained is available only during the current turn.
+~ Stáj: získaný bod pohybu navíc lze využít jen v tomto tahu.

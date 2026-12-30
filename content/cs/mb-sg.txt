@@ -46,7 +46,7 @@ Choose one of three bonuses: add A Few Medusas to the army; or Reinforce the Tro
 
 # mb-sg/savaging-the-scavengers enemies
 AI faction: Dungeon. Enemy Heroes: Caomham and Preuet. Caomham's army: a Neutral Army one level higher than the player's Hero level, plus 1 Arrow Tower card, 3 Wall cards and 1 Gate card. Preuet's army: A Few Black Dragons and 2 random Silver-tier Neutral Units (footnote: look the card up in the relevant Neutral Unit deck before the scenario). AI decks: Caomham 2 Might + 2 Magic cards; Preuet 2 Might + 2 Magic cards. Enemy Spell deck: 2 Fire Shield + 2 Blind Spell cards - one deck shared by all AI enemies and reset after each Combat. No difficulty modifiers are printed.
-~ Frakce AI: Kobky. Nepřátelští hrdinové: Caomham a Preuet. Armáda hrdiny Caomham: neutrální armáda o jednu úroveň vyšší, než je úroveň vašeho hrdiny, a k ní 1 karta střílny, 3 karty hradby a 1 karta brány. Armáda hrdiny Preuet: hrstka černých draků a 2 náhodné neutrální jednotky stříbrného stupně (poznámka pod čarou: kartu si před scénářem vyhledejte v příslušném balíčku neutrálních jednotek). Balíčky AI: Caomham 2 karty síly + 2 karty magie; Preuet 2 karty síly + 2 karty magie. Nepřátelský balíček kouzel: 2 karty kouzla Fire Shield + 2 karty kouzla Blind - jeden balíček společný pro všechny nepřátele AI, po každém souboji se obnoví. Úpravy podle obtížnosti kniha neuvádí.
+~ Frakce AI: Kobky. Nepřátelští hrdinové: Caomham a Preuet. Armáda hrdiny Caomham: neutrální armáda o jednu úroveň vyšší, než je úroveň vašeho hrdiny, a k ní 1 karta střílny, 3 karty hradeb a 1 karta brány. Armáda hrdiny Preuet: hrstka černých draků a 2 náhodné neutrální jednotky stříbrného stupně (poznámka pod čarou: kartu si před scénářem vyhledejte v příslušném balíčku neutrálních jednotek). Balíčky AI: Caomham 2 karty síly + 2 karty magie; Preuet 2 karty síly + 2 karty magie. Nepřátelský balíček kouzel: 2 karty kouzla Fire Shield + 2 karty kouzla Blind - jeden balíček společný pro všechny nepřátele AI, po každém souboji se obnoví. Úpravy podle obtížnosti kniha neuvádí.
 
 # mb-sg/savaging-the-scavengers rule 1
 The two Castle Faction Hero models stand in for Caomham and Preuet; they wait beside the map until the timed events bring them in.
@@ -146,7 +146,7 @@ Read the story section "Just Getting Started".
 
 # mb-sg/savaging-the-scavengers component 2
 Arrow Tower card (1), Wall cards (3), Gate card (1) for Caomham's army
-~ karta střílny (1), karty hradby (3), karta brány (1) pro armádu hrdiny Caomham
+~ karta střílny (1), karty hradeb (3), karta brány (1) pro armádu hrdiny Caomham
 
 # mb-sg/savaging-the-scavengers component 3
 Black Dragons unit card (A Few side) for Preuet's army
@@ -710,7 +710,7 @@ inside story section "You Are in Love"
 
 # mb-sg/master event 8
 If Ethric's model is still on the map, it stops advancing on the player's Hero and returns to its Town. A Combat against it in its Town adds Walls, Gate and Arrow Tower cards to its side of the Combat board. The player may pay 10 Gold to impose a movement penalty on Ethric, whose model can then move only 2 spaces each round.
-~ Pokud je figurka hrdiny Ethric ještě na mapě, přestane postupovat k vašemu hrdinovi a vrací se do svého města. Při souboji s ní v jejím městě přidejte na její stranu desky bojiště karty hradby, brány a střílny. Smíte zaplatit 10 zlatých a uvalit na hrdinu Ethric postih k pohybu: jeho figurka se pak smí pohnout jen o 2 políčka za kolo.
+~ Pokud je figurka hrdiny Ethric ještě na mapě, přestane postupovat k vašemu hrdinovi a vrací se do svého města. Při souboji s ní v jejím městě přidejte na její stranu desky bojiště karty hradeb, brány a střílny. Smíte zaplatit 10 zlatých a uvalit na hrdinu Ethric postih k pohybu: jeho figurka se pak smí pohnout jen o 2 políčka za kolo.
 
 # mb-sg/master event 9
 Read the story section "Path to Deyja".
@@ -734,7 +734,7 @@ Archery Ability card (Ivor's skill)
 
 # mb-sg/master component 5
 Walls, Gate and Arrow Tower cards (quantities not printed)
-~ karty hradby, brány a střílny (počty kniha neuvádí)
+~ karty hradeb, brány a střílny (počty kniha neuvádí)
 
 # mb-sg/master component 6
 Dungeon unit cards used by Ethric: Minotaurs, Medusas, Evil Eyes, Manticores

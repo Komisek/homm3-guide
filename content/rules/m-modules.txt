@@ -15,7 +15,7 @@ s Every Spell card belongs to one of four Schools: Air, Fire, Earth or Water. So
 - Magic Arrow belongs to all four Schools, but only one School's bonus can help it at a time. Say which one when you cast it. @@ M28 MX6
 ~ Magický šíp patří do všech čtyř škol, ale najednou mu pomůže bonus jen jedné. Při seslání řekněte které.
 - Efreet: the Pack side of the Inferno unit and the Neutral unit ignore damage from Fire spells. Other effects of such a spell still work. @@ MI4
-~ Efreet: strana tlupy u jednotky Inferna i neutrální jednotka ignorují zranění z ohnivých kouzel. Ostatní účinky takového kouzla platí.
+~ Efreet: strana tlupy u jednotky Inferna i neutrální jednotka ignorují poškození z ohnivých kouzel. Ostatní účinky takového kouzla platí.
 ! No book lists which spell belongs to which School. Look at the card.
 ~ Žádná kniha neuvádí, které kouzlo patří do které školy. Podívejte se na kartu.
 
@@ -117,7 +117,7 @@ s A Summon effect puts one more unit on the board while the Combat is going on.
 - **After the Combat**: it joins your unit deck unless the effect says otherwise. @@ MI3 MX5
 ~ **Po souboji**: přidá se do vašeho balíčku jednotek, pokud efekt neříká jinak.
 - **Summon spells**: the Spell Power decides between the Few and the Pack side. The unit is gone when it dies or when the Combat ends. @@ MX5
-~ **Kouzla Summon**: síla kouzla rozhodne mezi stranou hrstky a tlupy. Jednotka zmizí, když padne, nebo když souboj skončí.
+~ **Kouzla Summon**: moc kouzla rozhodne mezi stranou hrstky a tlupy. Jednotka zmizí, když padne, nebo když souboj skončí.
 - **Summoned Units deck**: 8 cards, next to the Neutral Unit decks. You take the named card, not a random one. @@ MX5
 ~ **Balíček Summoned Units**: 8 karet vedle balíčků neutrálních jednotek. Berete jmenovanou kartu, ne náhodnou.
 - **Pit Lords**: their summoning action works once per Combat and cannot take the Demons from the Silver Neutral deck. @@ MI3
@@ -252,7 +252,7 @@ s Spells can put tokens on the Combat board.
 - **Quicksand** and **Land Mine**: depending on the Spell Power take 2, 4 or 6 tokens of one set, half of them empty. Shuffle them and put them face down on empty spaces, one per space. @@ MH5 M28
 ~ **Quicksand** a **Land Mine**: podle síly kouzla vezměte 2, 4 nebo 6 žetonů jedné sady, polovinu prázdných. Zamíchejte je a položte lícem dolů na volná pole, po jednom.
 - A unit that enters reveals the token. Empty: it goes on. Quicksand: its movement and its activation end. Land Mine: 2 damage, then it goes on if it is still alive. @@ MH5 M28
-~ Jednotka, která na pole vstoupí, žeton odhalí. Prázdný: pokračuje. Quicksand: její pohyb i aktivace končí. Land Mine: 2 zranění a pokračuje, pokud žije.
+~ Jednotka, která na pole vstoupí, žeton odhalí. Prázdný: pokračuje. Quicksand: její pohyb i aktivace končí. Land Mine: 2 poškození a pokračuje, pokud žije.
 - You may always look at your own tokens. Two tokens share a space only if they belong to different players. @@ MH5 M28
 ~ Na vlastní žetony se smíte kdykoli podívat. Dva žetony na jednom poli smí ležet, jen když patří různým hráčům.
 - **Force Field**: an obstacle on an empty space. Only Flying units may cross it. On the Battlefield board place two tokens next to each other. @@ M27
@@ -276,25 +276,25 @@ s Small tokens change the values of a unit.
 - **Clone**: one token marks your unit, the other stands on an empty space next to it. The clone has the same values and abilities, but 1 HP and 0 Defense. @@ MV4
 ~ **Clone**: jeden žeton označí vaši jednotku, druhý stojí na volném poli vedle ní. Klon má stejné hodnoty a schopnosti, ale 1 HP a obranu 0.
 - The clone is gone when it is attacked, when a spell damages it or when its original leaves the board. Effects on the original do not help it. @@ MV4
-~ Klon zmizí, když je napaden, když ho zraní kouzlo nebo když jeho předloha opustí desku. Efekty na předloze mu nepomáhají.
+~ Klon zmizí, když je napaden, když ho poškodí kouzlo nebo když jeho předloha opustí desku. Efekty na předloze mu nepomáhají.
 ! The books do not say which cards give the Attack, Weakness and Corrosion tokens. The card tells you. @@ MH5 MV3
 ~ Knihy neříkají, které karty dávají žetony Attack, Weakness a Corrosion. Řekne vám to karta.
 
 === rules/modules/elemental
 group: M
 title: Elemental tiles and elemental damage
-title.cs: Elemental dílky a elementální zranění (Elemental damage)
+title.cs: Elemental dílky a elementální poškození (Elemental damage)
 status: undefined
 cites: MX4 MX6 M26
 findings: R-32
 aliases: elemental damage, elemental tile, immune, elementální zranění, imunita
 related: rules/modules/schools rules/combat/attack rules/modules/summon
 s Elemental damage ignores Defense. Elemental tiles strengthen spells of their School.
-~ Elementální zranění ignoruje obranu. Dílky Elemental posilují kouzla své školy.
+~ Elementální poškození ignoruje obranu. Dílky Elemental posilují kouzla své školy.
 - **Elemental damage**: attack as usual, but the damage counts like damage from a spell and ignores Defense. @@ MX6 M26
-~ **Elementální zranění**: útok proběhne jako obvykle, ale zranění se bere jako z kouzla a ignoruje obranu.
+~ **Elementální poškození**: útok proběhne jako obvykle, ale poškození se bere jako z kouzla a ignoruje obranu.
 - Effects that reduce damage from spells do not reduce it. @@ MX6 M26
-~ Efekty, které snižují zranění z kouzel, ho nesnižují.
+~ Efekty, které snižují poškození z kouzel, ho nesnižují.
 - **Immune**: the unit ignores effects of the named source, for example of one School. @@ MX6 M26
 ~ **Immune (imunita)**: jednotka ignoruje účinky uvedeného zdroje, například jedné školy.
 - **Elemental tiles** (Near tiles, 2 per School): a Hero on the tile casts spells of its School with +1 Power. @@ MX4
@@ -418,7 +418,7 @@ s A blocked field can become a guarded place with a reward.
 4 If you win, take the reward, and the extra reward for every Stacked unit you defeated. Mark the field with a black cube. @@ MN5 MN6
 ~ Když vyhrajete, vezměte odměnu a navíc další odměnu za každou poraženou jednotku se žetonem Stack. Políčko označte černou kostičkou.
 - **Stack token**: +1 Attack, +1 Defense, +1 HP or +2 Initiative. When the damage reaches the unit's HP, it loses the token instead of dying. Damage left over still counts. @@ MN5
-~ **Žeton Stack**: +1 útok, +1 obrana, +1 HP nebo +2 iniciativa. Když zranění dosáhne HP jednotky, přijde místo smrti o žeton. Přebytečné zranění platí dál.
+~ **Žeton Stack**: +1 útok, +1 obrana, +1 HP nebo +2 iniciativa. Když poškození dosáhne HP jednotky, přijde místo smrti o žeton. Přebytečné poškození platí dál.
 - There is no round limit, no Quick Combat and no Experience. @@ MN6
 ~ Neplatí limit klání, Rychlý souboj ani zkušenost.
 ! The book does not say whether you may retreat or what happens to the bank after a lost Combat. @@ MN6
@@ -464,7 +464,7 @@ s Rules of an expansion matter only when its cards, tiles or tokens are in play.
 - Stronghold: Subterranean tiles, Spell Scrolls, Quicksand, Attack and Corrosion tokens.
 ~ Stronghold: podzemní dílky, svitky kouzel, Quicksand, žetony Attack a Corrosion.
 - Conflux: Elemental tiles, Monoliths, Summon spells, elemental damage.
-~ Conflux: dílky Elemental, monolity, kouzla Summon, elementální zranění.
+~ Conflux: dílky Elemental, monolity, kouzla Summon, elementální poškození.
 - Cove: Sea tiles, Whirlpools, Weakness and Clone tokens, Cannon.
 ~ Cove: mořské dílky, víry, žetony Weakness a Clone, Cannon.
 - Additional Content: Advanced Settings, Pandora's Box cards, Town cards, Land Mine, Monolith and Ship models.

@@ -1,0 +1,29 @@
+# Czech texts of the scope 'tiles'. Format and style: docs/translation-guide.md.
+
+# F16
+caption prints F13; the tile picture shows F16
+~ v popisku je F13, na obrázku dílku je F16
+
+# F17
+caption prints F14; the tile picture shows F17
+~ v popisku je F14, na obrázku dílku je F17
+
+# F18
+caption prints F15; the tile picture shows F18
+~ v popisku je F15, na obrázku dílku je F18
+
+# S8
+caption prints S5; the tile picture shows S8
+~ v popisku je S5, na obrázku dílku je S8
+
+# N22
+captioned 'Elemental Near Fire'; the picture shows an ordinary Cove Near tile
+~ v popisku je „Elemental Near Fire“, na obrázku je běžný blízký dílek Cove
+
+# #F11
+captioned 'Near'; back picture and ID say Far
+~ v popisku je „Near“ (blízký), podle obrázku rubu a ID je to ale daleký dílek
+
+# #N4
+captioned 'Subterrain'
+~ v popisku je „Subterrain“

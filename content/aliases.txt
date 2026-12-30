@@ -35,3 +35,9 @@ Magic Arrow | Magický šíp
 Castle | Hrad
 Dungeon | Kobky
 Necropolis | Nekropole
+Damage | poškození | zranění
+Power | moc | síla kouzel
+Knowledge | vědomosti | znalosti
+Round tracker | počítadlo kol | ukazatel kola
+Hero model | figurka hrdiny | model hrdiny | miniature
+Discover | objevit | prozkoumat | explore

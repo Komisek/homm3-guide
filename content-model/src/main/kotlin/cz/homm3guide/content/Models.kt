@@ -234,9 +234,13 @@ data class GameUnit(
     val reinforce: Cost? = null,
     val ability: LText? = null,
     val abilityState: String? = null,
+    /** What the official picture leaves unclear. */
+    val doubt: LText? = null,
+    /** War Machines only: Gold at a War Machine Factory and at a Trading Post. */
+    val factoryPrice: Int? = null,
+    val tradingPostPrice: Int? = null,
     val copies: Int? = null,
     val cites: List<Cite> = emptyList(),
-    val uncertain: List<String> = emptyList(),
 ) {
     operator fun get(lang: Lang): String = if (lang == Lang.CS) nameCs ?: name else name
 

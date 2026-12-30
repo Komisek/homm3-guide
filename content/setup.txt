@@ -57,7 +57,7 @@ perPlayer: yes
 take: cubes | 1 | faction cube | frakční kostička
 slot: level
 s Put a faction cube on space 1 of the level track on the Hero card.
-~ Položte frakční kostičku na pole 1 ukazatele úrovně na kartě hrdiny.
+~ Položte frakční kostičku na pole 1 počítadla úrovně na kartě hrdiny.
 
 === map
 n: 6

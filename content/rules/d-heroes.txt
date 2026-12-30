@@ -26,7 +26,7 @@ cites: RB11 RB12 AA4 IS4 IS7 IS14
 terms: hero-card
 related: rules/setup/starting-deck rules/heroes/levels
 s The card is mostly a recipe for your starting deck, plus the level track.
-~ Karta je hlavně návod na startovní balíček a k tomu ukazatel úrovně.
+~ Karta je hlavně návod na startovní balíček a k tomu počítadlo úrovně.
 - **Name, class, type (Might or Magic) and faction** @@ RB11
 ~ **Jméno, povolání, typ (síla, nebo magie) a frakce**
 - **Attack, Defense, Power, Knowledge**: how many Statistic cards of each kind go into your starting deck. They are not added to anything in Combat. @@ RB12 AA4
@@ -65,7 +65,7 @@ findings: R-07 R-16
 terms: experience
 related: rules/heroes/levels rules/combat/quick-combat rules/solo/ai-hero
 s Experience moves the cube on the level track. One symbol is half a level.
-~ Zkušenosti posouvají kostičku na ukazateli úrovně. Jeden symbol je půl úrovně.
+~ Zkušenosti posouvají kostičku na počítadle úrovně. Jeden symbol je půl úrovně.
 - Beating Neutral Units or another player's Main Hero: compare the field difficulty or the enemy level with your own level. @@ RB32
 ~ Porážka neutrálních jednotek nebo hlavního hrdiny jiného hráče: porovnejte obtížnost políčka nebo úroveň soupeře se svou úrovní.
 - **Lower than yours**: nothing. **Equal**: 1 step. **Higher**: 2 steps, a whole level. @@ RB32 IS22

@@ -10,7 +10,7 @@ An English line exactly as in the data, then its Czech version after `~ `. Lines
 ```
 # mb-core/monks-retreat win 1
 Capture the enemy Town.
-~ Dobijte soupeřovo město.
+~ Dobuďte soupeřovo město.
 ```
 
 Nobody has to type the English lines. `tools/cs_todo.py` numbers the texts of a scope and writes the file:
@@ -97,7 +97,7 @@ Take them from `analysis/data/glossary.json` (checked against the Czech Rulebook
 | Mission Book, Rulebook, Player's Aid | Kniha misí, pravidla, přehledová karta |
 | timed event, additional rule | časovaná událost, další pravidlo |
 | Magic Arrow | Magický šíp |
-| Wall card, Gate card, Arrow Tower card | karta hradby, karta brány, karta střílny |
+| Wall card, Gate card, Arrow Tower card | karta hradeb, karta brány, karta střílny |
 | AI card, AI deck, AI Spell deck | karta AI, balíček AI, balíček kouzel AI |
 | Might / Magic / Skill (AI cards) | karty síly / magie / dovedností |
 | enemy army, guards | nepřátelská armáda, stráže |

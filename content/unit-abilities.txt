@@ -1,0 +1,104 @@
+# Ability texts whose small icons were identified with the symbol page of the Rulebook (RB40) and its Paralysis text (RB30).
+# s = the ability, it replaces the text from analysis/data. ! = what stays doubtful; the app shows it with the unit.
+
+=== core/castle/champions
+! The number is hard to read in the official picture; 6 is the best reading. Check your card.
+~ Číslo se na oficiálním obrázku špatně čte; nejlépe odpovídá 6. Ověřte na své kartě.
+
+=== core/dungeon/medusas
+s After the Retaliation Attack, roll an Attack die. On a "0" the target is paralyzed.
+~ Po odvetném útoku hoďte kostkou útoku. Při „0“ je cíl ochromený.
+
+=== core/dungeon/black-dragons
+s Spells deal 2 less damage to this unit, to a minimum of 0.
+~ Kouzla způsobují této jednotce o 2 poškození méně, nejméně 0.
+
+=== core/necropolis/ghost-dragons
+s When this unit activates, the enemy loses their Positive Morale token.
+~ Když se tato jednotka aktivuje, nepřítel přijde o žeton pozitivní morálky.
+
+=== core/neutral/skeletons
+s If you control a Necropolis Hero and defeat Skeletons, Reinforce 1 of your Bronze units at once.
+~ Pokud ovládáte hrdinu Nekropole a porazíte kostlivce, hned posilte 1 svou bronzovou jednotku.
+
+=== core/neutral/troglodytes
+s Paralysis has no effect on this unit.
+~ Ochromení na tuto jednotku nepůsobí.
+
+=== core/neutral/medusas
+s Passive: no combat penalty against adjacent units. Retaliation: the target is paralyzed.
+~ Pasivní: žádný bojový postih proti sousedícím jednotkám. Odveta: cíl je ochromený.
+
+=== core/neutral/mummies
+s Attack: the result of the Attack die is ignored. Passive: when this unit is attacked, the opponent's Attack die is set to "-1".
+~ Útok: výsledek kostky útoku se ignoruje. Pasivní: když je tato jednotka napadena, soupeřova kostka útoku se nastaví na „-1“.
+
+=== core/neutral/champions
+s Attack: roll 2 Attack dice and apply both results. Passive: reroll every "-1" this unit rolls.
+~ Útok: hoďte 2 kostkami útoku a použijte oba výsledky. Pasivní: přehoďte každou „-1“, která této jednotce padne.
+
+=== core/neutral/azure-dragons
+s Attack: if the Attack die shows "-1", the target is paralyzed. Passive: spell effects and damage from Specialty cards do not affect this unit.
+~ Útok: pokud na kostce útoku padne „-1“, je cíl ochromený. Pasivní: účinky kouzel a poškození z karet zaměření na tuto jednotku nepůsobí.
+
+=== tower-sg/tower/gargoyles
+s Passive: Ongoing spell effects do not affect this unit.
+~ Pasivní: dlouhodobé účinky kouzel na tuto jednotku nepůsobí.
+
+=== tower-sg/tower/genies
+! The number of cards is hard to read in the official picture; 3 is the best reading. Check your card.
+~ Počet karet se na oficiálním obrázku špatně čte; nejlépe odpovídá 3. Ověřte na své kartě.
+
+=== tower-sg/tower/titans
+s Passive: Ongoing effects do not affect this unit.
+~ Pasivní: dlouhodobé účinky na tuto jednotku nepůsobí.
+
+=== tower-sg/neutral/gargoyles
+s Passive: Paralysis has no effect on this unit.
+~ Pasivní: ochromení na tuto jednotku nepůsobí.
+
+=== tower-sg/neutral/magi
+s Ignores combat penalties. After its attack, the enemy must discard a random card or a card of one certain kind.
+~ Ignoruje bojové postihy. Po jejím útoku musí nepřítel odhodit náhodnou kartu, nebo kartu jednoho určitého druhu.
+! The kind of card is printed only as a small winged emblem that the official pictures do not show clearly. Look at your card.
+~ Druh karty je vytištěný jen jako malý okřídlený znak, který na oficiálních obrázcích není čitelný. Podívejte se na svou kartu.
+
+=== tower-sg/neutral/basilisks
+s After its attack, roll 1 Attack die. On a "0" the target is paralyzed.
+~ Po útoku hoďte 1 kostkou útoku. Při „0“ je cíl ochromený.
+
+=== tower-sg/neutral/pegasi
+s Passive: whenever an enemy casts a spell, they also discard one more card of a certain kind.
+~ Pasivní: kdykoli nepřítel sešle kouzlo, odhodí navíc ještě jednu kartu určitého druhu.
+! The kind of card is printed only as a small winged emblem that the official pictures do not show clearly. Look at your card.
+~ Druh karty je vytištěný jen jako malý okřídlený znak, který na oficiálních obrázcích není čitelný. Podívejte se na svou kartu.
+
+=== tower-sg/neutral/unicorns
+s Retaliation: the target is paralyzed.
+~ Odveta: cíl je ochromený.
+
+=== tower-sg/neutral/gold-dragons
+! The Attack value of the second attack is hard to read in the official picture; 3 is the best reading. Check your card.
+~ Hodnota druhého útoku se na oficiálním obrázku špatně čte; nejlépe odpovídá 3. Ověřte na své kartě.
+
+=== fortress/fortress/dragon-flies
+s Attack: removes every Ongoing effect that the enemy player has put on the target.
+~ Útok: odstraní z cíle všechny dlouhodobé účinky, které na něj zahrál nepřátelský hráč.
+
+=== fortress/fortress/basilisks
+s Attack: if the Attack die shows "-1", the target gets a Paralysis token.
+~ Útok: pokud na kostce útoku padne „-1“, dostane cíl žeton ochromení.
+! The sign of the number is hard to read in the official picture; "-1" is the best reading. Check your card.
+~ Znaménko čísla se na oficiálním obrázku špatně čte; nejlépe odpovídá „-1“. Ověřte na své kartě.
+
+=== cove/neutral/ayssids
+s Attack: if the target drops to 0 HP, this unit may attack another adjacent unit. The target's Retaliation, if there is one, is resolved first.
+~ Útok: klesne-li HP cíle na 0, smí tato jednotka zaútočit na další sousedící jednotku. Nejdřív se vyhodnotí odveta cíle, pokud nastane.
+
+=== cove/war-machine/cannon
+s Each Combat round start: you can spend 1 Expert use to deal 2 damage to 1 enemy unit.
+~ Na začátku každého klání smíte utratit 1 využití pokročilého efektu a způsobit 2 poškození 1 nepřátelské jednotce.
+
+=== sg-regular/dungeon/manticores
+! The faction is not printed in words. The purple frame and the kind of the cost bar point to Dungeon: an alternative to the Manticores of the Core Game.
+~ Frakce není na kartě slovy. Fialový rámeček a podoba lišty s cenou ukazují na Kobky: alternativa k mantikorám ze základní hry.

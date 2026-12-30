@@ -79,7 +79,7 @@ icon: sword
 cites: RB11
 related: rules/setup/starting-deck
 s Number of Attack cards in the Hero's starting deck.
-~ Počet karet Útoku ve startovním balíčku hrdiny.
+~ Počet karet útoku ve startovním balíčku hrdiny.
 
 === hero-defense
 group: hero
@@ -89,27 +89,27 @@ icon: shield
 cites: RB11
 related: rules/setup/starting-deck
 s Number of Defense cards in the Hero's starting deck.
-~ Počet karet Obrany ve startovním balíčku hrdiny.
+~ Počet karet obrany ve startovním balíčku hrdiny.
 
 === hero-power
 group: hero
 title: Power
-title.cs: Síla
+title.cs: Moc
 icon: wand
 cites: RB11
 related: rules/cards/spells
 s Number of Power cards in the Hero's starting deck.
-~ Počet karet Síly ve startovním balíčku hrdiny.
+~ Počet karet moci ve startovním balíčku hrdiny.
 
 === hero-knowledge
 group: hero
 title: Knowledge
-title.cs: Znalosti
+title.cs: Vědomosti
 icon: book
 cites: RB11
 related: rules/setup/starting-deck
 s Number of Knowledge cards in the Hero's starting deck.
-~ Počet karet Znalostí ve startovním balíčku hrdiny.
+~ Počet karet vědomostí ve startovním balíčku hrdiny.
 
 === unit-activation
 group: unit
@@ -144,7 +144,7 @@ s The unit does it instead of its normal actions.
 === unit-passive
 group: unit
 title: Passive ability
-title.cs: Pasivní schopnost
+title.cs: Pasivní dovednost
 icon: eye
 cites: RB40
 related: rules/units/abilities
@@ -199,7 +199,7 @@ icon: sword
 cites: RB26
 related: rules/units/card rules/combat/attack
 s How much damage the unit deals before Defense and die.
-~ Kolik zranění jednotka dává před odečtením obrany a hodem.
+~ Kolik poškození jednotka dává před odečtením obrany a hodem.
 
 === unit-defense
 group: unit
@@ -209,7 +209,7 @@ icon: shield
 cites: RB26
 related: rules/units/card rules/combat/attack
 s Reduces the damage of an attack.
-~ Snižuje zranění z útoku.
+~ Snižuje poškození z útoku.
 
 === unit-hp
 group: unit
@@ -219,7 +219,7 @@ icon: heart
 cites: RB26
 related: rules/units/card
 s When the damage reaches this number, the unit flips to Few or dies.
-~ Když zranění dosáhne tohoto čísla, tlupa se otočí na hrstku a hrstka padne.
+~ Když poškození dosáhne tohoto čísla, tlupa se otočí na hrstku a hrstka padne.
 
 === unit-initiative
 group: unit
@@ -452,12 +452,12 @@ s Do the action twice.
 === damage
 group: combat
 title: Damage
-title.cs: Zranění
+title.cs: Poškození
 icon: drop
 cites: RB26 RB30
 related: rules/combat/attack
 s Shows how much damage a unit has.
-~ Ukazuje, kolik zranění jednotka má.
+~ Ukazuje, kolik poškození jednotka má.
 
 === defense-token
 group: combat

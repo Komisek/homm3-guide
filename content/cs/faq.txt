@@ -1,0 +1,833 @@
+# Czech texts of the scope 'faq'. Format and style: docs/translation-guide.md.
+
+# AA-p03-01 question
+Which text wins when different game components or books disagree?
+~ Který text má přednost, když si různé herní komponenty nebo knihy odporují?
+
+# AA-p03-01 answer
+The booklet ranks the sources from strongest to weakest: cards in play, unit cards, town boards, Mission books, Rulebook. As a habit, before you play a card look at everything already in effect - units' special abilities included - to see whether it gets in the way of the effect you are about to play.
+~ Knížka řadí zdroje od nejsilnějšího po nejslabší: karty ve hře, karty jednotek, desky měst, Knihy misí, pravidla. Zvykněte si před zahráním karty zkontrolovat vše, co už působí, včetně zvláštních schopností jednotek. Uvidíte tak, zda něco z toho nebrání efektu, který chcete zahrát.
+
+# AA-p03-02 question
+Do Towns produce resources in the very first round?
+~ Produkují města suroviny hned v prvním kole?
+
+# AA-p03-02 answer
+No. In round 1 there is no production income; players have only the starting resources listed by the scenario.
+~ Ne. V 1. kole není žádný příjem z produkce. Hráči mají jen startovní suroviny, které uvádí scénář.
+
+# AA-p03-03 question
+How is the turn order arranged in an Alliance (team) game?
+~ Jak se hráči střídají v týmové hře (Aliance)?
+
+# AA-p03-03 answer
+Teams take turns alternately until every player has had a turn in the round. When your team's slot comes up and neither teammate has acted yet in that round, the team decides which of the two goes first, so the order inside a team is not fixed.
+~ Týmy se střídají, dokud v daném kole neodehraje svůj tah každý hráč. Když přijde řada na váš tým a nikdo z něj v tomto kole ještě nehrál, rozhodne tým, kdo z vás dvou půjde první. Pořadí uvnitř týmu tedy není pevné.
+
+# AA-p03-04 question
+Where do Hero models start - mine and the enemy's - when the scenario does not say?
+~ Kde začínají figurky hrdinů, moje i nepřátelské, když to scénář neříká?
+
+# AA-p03-04 answer
+Unless the scenario says something else, each model starts in the Town on its Starting Tile.
+~ Pokud scénář neříká jinak, začíná každá figurka ve městě na svém startovním dílku.
+
+# AA-p03-05 question
+Is resolving a location optional once my Hero has entered it?
+~ Můj hrdina vstoupil na lokaci. Je její vyhodnocení dobrovolné?
+
+# AA-p03-05 answer
+No. Entering a field means resolving it, and if the field involves Combat, the Combat is dealt with first.
+~ Ne. Políčko, na které vstoupíte, musíte vyhodnotit. Je-li s ním spojený souboj, řeší se souboj jako první.
+
+# AA-p03-06 question
+My Hero is still standing on a field whose resources were renewed by an event, or has stayed on a Trading Post. Does using the field again cost a Movement Point?
+~ Můj hrdina pořád stojí na políčku, jehož suroviny obnovila událost, nebo zůstal na Tržišti. Stojí další použití políčka bod pohybu?
+
+# AA-p03-06 answer
+Yes. Using the field your Hero already occupies a second time costs 1 Movement Point, even though the Hero does not actually move.
+~ Ano. Když váš hrdina na políčku už stojí a chcete ho použít podruhé, zaplatíte 1 bod pohybu, i když se hrdina vůbec nepohne.
+
+# AA-p03-07 question
+How do I obtain a spell of one specific type, such as one belonging to the School of Air Magic?
+~ Jak získám kouzlo určitého druhu, například ze školy vzduchu (School of Air Magic)?
+
+# AA-p03-07 answer
+The answer offers no way of choosing a school. It points to the Mage Guild as the main source of spells and recalls how Search (X) works: take a card from the discard pile or draw X cards off the top of the Spell deck. Spells you do not want still have a use - they can be spent to raise another spell's power. Some abilities, Wisdom being the example, give extra card draws or make Spell cards cheaper to buy.
+~ Odpověď neuvádí žádný způsob, jak si školu vybrat. Jako hlavní zdroj kouzel jmenuje Cech mágů a připomíná, jak funguje Nahlédni (X): vezměte si kartu z odhazovací hromádky, nebo doberte X vrchních karet balíčku kouzel. I kouzla, která nechcete, se hodí: můžete je použít ke zvýšení moci jiného kouzla. Některé dovednosti, například Wisdom, umožňují dobrat další karty nebo zlevňují nákup karet kouzel.
+
+# AA-p03-08 question
+May I play cards while it is another player's turn?
+~ Smím hrát karty v tahu jiného hráče?
+
+# AA-p03-08 answer
+Only during a Combat in which your Main Hero takes part. If a scenario lets you use cards while your Secondary Hero fights, you may then also play them in an opponent's turn - again only during that Combat.
+~ Jen během souboje, kterého se účastní váš hlavní hrdina. Pokud vám scénář dovoluje používat karty, když bojuje váš sekundární hrdina, smíte je pak hrát i v tahu soupeře, ale zase jen během tohoto souboje.
+
+# AA-p03-09 question
+Does a card I have just gained go to my discard pile?
+~ Patří nově získaná karta na mou odhazovací hromádku?
+
+# AA-p03-09 answer
+No. Any card you gain goes straight into your hand.
+~ Ne. Každou získanou kartu si vezmete rovnou do ruky.
+
+# AA-p03-10 question
+What do I get for Flagging a Settlement that somebody has already Flagged?
+~ Co dostanu za obsazení Osady, kterou už předtím někdo obsadil?
+
+# AA-p03-10 answer
+You pick one of the listed Settlement bonuses, but the reward for a first-ever Flagging is not given. A Settlement that you or your ally already control cannot be Flagged.
+~ Vyberete si jeden z uvedených bonusů Osady, ale odměnu za úplně první obsazení nedostanete. Osadu, kterou už ovládáte vy nebo váš spojenec, obsadit nelze.
+
+# AA-p04-01 question
+What do the thin and the thick lines on a Map tile mean?
+~ Co znamenají tenké a silné čáry na dílku mapy?
+
+# AA-p04-01 answer
+Thin lines only mark where one field ends and the next begins, and a Hero may step across them. A thick line is a barrier: it blocks the path and stops movement. It can be crossed only if a card you play allows it or a scenario rule says so.
+~ Tenké čáry jen ukazují, kde končí jedno políčko a začíná další. Hrdina je smí překročit. Silná čára je překážka: blokuje cestu a brání pohybu. Překročit ji lze jen tehdy, když to dovoluje zahraná karta nebo pravidlo scénáře.
+
+# AA-p04-02 question
+Is a Grail field renewable - what if the map has two of them?
+~ Obnovuje se políčko s Grálem? A co když jsou na mapě dvě?
+
+# AA-p04-02 answer
+A scenario with the Grail has a single Grail token. If there are 2 Grail fields, the token can be collected at either one, as the scenario rules direct. Once it has been taken, the other Grail field counts as an empty field - except that entering it still means resolving its Combat.
+~ Scénář s Grálem má jediný žeton Grálu. Když jsou na mapě 2 políčka s Grálem, můžete žeton získat na kterémkoli z nich podle pravidel scénáře. Jakmile si ho někdo vezme, počítá se druhé políčko s Grálem jako prázdné. Při vstupu na něj ale musíte i tak vyhodnotit jeho souboj.
+
+# AA-p04-03 question
+How do I get rid of Negative Morale?
+~ Jak se zbavím negativní morálky?
+
+# AA-p04-03 answer
+Most easily by gaining Positive Morale - from an Artifact, an Ability or a map location. If you gain Positive Morale while under Negative Morale, you take no Positive token and simply discard the Negative one. You can never hold more than one Positive Morale token. The Necropolis faction is not affected by morale effects at all.
+~ Nejsnáz tak, že získáte pozitivní morálku: z artefaktu, dovednosti nebo lokace na mapě. Když získáte pozitivní morálku a máte negativní, pozitivní žeton si neberete a jen odhodíte ten negativní. Nikdy nemůžete mít víc než jeden žeton pozitivní morálky. Na frakci Nekropole efekty morálky vůbec nepůsobí.
+
+# AA-p04-04 question
+Are Magic Heroes stronger than Might Heroes at the start of the game?
+~ Jsou hrdinové magie na začátku hry silnější než hrdinové síly?
+
+# AA-p04-04 answer
+According to the designers the difference is small. A Magic Hero starts with more Spell cards, but in exchange has fewer of the cards that, unlike spells, can be played without a limit (Attack and Defense are the examples). Spells also tend to need extra cards to raise their Spell Power, which drains a Magic Hero's hand so less is left over for the fight on the Combat board.
+~ Podle autorů je rozdíl malý. Hrdina magie začíná s více kartami kouzel, ale zato má méně karet, které se na rozdíl od kouzel smějí hrát bez omezení (jako příklad jsou uvedeny karty útoku a obrany). Kouzla navíc většinou potřebují další karty, aby se zvýšila jejich moc. To hrdinovi magie vyprazdňuje ruku a na boj na desce bojiště mu zbývá méně karet.
+
+# AA-p04-05 question
+A Morale card offers a +1 bonus in the next Combat - to Attack, to Defense or to Combat power. How is it used?
+~ Karta morálky nabízí pro příští souboj bonus +1 k útoku, k obraně, nebo k bojové síle (Combat power). Jak se používá?
+
+# AA-p04-05 answer
+Play it before the Combat begins. Its +1 is applied once, to whichever comes first - your first Attack or your first Defense - and then the card is discarded: if your units attack first they get +1 attack, if the enemy attacks your units first you get +1 defense. The third option, Combat power, concerns the adventure mode.
+~ Zahrajte ji před začátkem souboje. Její +1 platí jednou, a to pro to, co přijde dřív: váš první útok, nebo vaše první obrana. Pak se karta odhodí. Když první zaútočí vaše jednotky, dostanou +1 k útoku. Když první zaútočí nepřítel na vaše jednotky, dostanete +1 k obraně. Třetí možnost, bojová síla (Combat power), se týká módu Adventure.
+
+# AA-p04-06 question
+When do the statistics printed on my Hero card apply?
+~ Kdy platí hodnoty uvedené na mé kartě hrdiny?
+
+# AA-p04-06 answer
+Only when you build your starting deck: the Statistics and the Starting Ability tell you which cards go into it and are not used in any other situation. The Specialty works in steps - find the Hero's 3 Specialty cards, put the one marked "I" into the deck, and add the other two when the Hero gains level "IV" and level "VI".
+~ Jen při sestavování startovního balíčku: hodnoty a startovní dovednost říkají, které karty do něj patří, a v žádné jiné situaci se nepoužívají. Zaměření funguje postupně. Najděte 3 karty zaměření hrdiny, kartu označenou „I“ dejte do balíčku a zbylé dvě přidejte, až hrdina dosáhne úrovně „IV“ a úrovně „VI“.
+
+# AA-p04-07 question
+Can two Heroes be on the same Map tile?
+~ Mohou být dva hrdinové na stejném dílku mapy?
+
+# AA-p04-07 answer
+Yes, on the same tile but not on the same field: a tile has 7 fields and each field holds only 1 Hero. Your Hero may pass through a field occupied by another of your Heroes or by an allied Hero, but may not end its movement there. Entering a field with an enemy Hero starts Combat.
+~ Ano, na stejném dílku, ale ne na stejném políčku: dílek má 7 políček a na každém může stát jen 1 hrdina. Váš hrdina smí projít políčkem, na kterém stojí jiný váš hrdina nebo spojenecký hrdina, ale nesmí tam svůj pohyb ukončit. Vstupem na políčko s nepřátelským hrdinou začíná souboj.
+
+# AA-p04-08 question
+My Secondary Hero earns a Treasure die roll and it shows experience. What happens?
+~ Můj sekundární hrdina získá hod kostkou pokladu a padne zkušenost. Co se stane?
+
+# AA-p04-08 answer
+Nothing: a Secondary Hero cannot gain experience, so that result is ignored. Only the experience result is ignored - cards or resources won by the Secondary Hero are taken as if the Main Hero had gained them.
+~ Nic. Sekundární hrdina nemůže získávat zkušenosti, proto se tento výsledek ignoruje. Ignoruje se ale jen zkušenost: karty nebo suroviny, které sekundární hrdina získá, si vezměte, jako by je získal hlavní hrdina.
+
+# AA-p04-09 question
+How exactly is Experience tracked?
+~ Jak přesně se zaznamenává zkušenost?
+
+# AA-p04-09 answer
+Each time your Main Hero gains an Experience symbol, the cube on the Hero card's level tracker advances one slot along the marked path. Two Experience symbols make one level.
+~ Pokaždé, když váš hlavní hrdina získá symbol zkušenosti, posuňte kostičku na počítadle úrovně na kartě hrdiny o jedno místo po vyznačené cestě. Dva symboly zkušenosti znamenají jednu úroveň.
+
+# AA-p04-10 question
+Do Specialty cards that are not tied to one specific unit - Josephine's or Mutare's, for example - also work on neutral units?
+~ Působí karty zaměření, které nejsou vázané na jednu konkrétní jednotku (například karty hrdinů Josephine nebo Mutare), i na neutrální jednotky?
+
+# AA-p04-10 answer
+The answer explains that some Specialty cards name a group instead of a single unit: Mutare's cards say "Dragons", so the doubled effect goes to any unit whose name contains "Dragons". Neutral units and Josephine's cards are not mentioned explicitly in the answer.
+~ Odpověď vysvětluje, že některé karty zaměření uvádějí místo jedné jednotky celou skupinu. Karty hrdiny Mutare uvádějí „Dragons“ (draci), takže dvojnásobný efekt platí pro každou jednotku, která má v názvu „Dragons“. Neutrální jednotky ani karty hrdiny Josephine odpověď výslovně nezmiňuje.
+
+# AA-p04-11 question
+Must my Main Hero use up all its movement before I move my Secondary Hero?
+~ Musí můj hlavní hrdina vyčerpat všechen svůj pohyb, než se pohne můj sekundární hrdina?
+
+# AA-p04-11 answer
+No. The actions of the two Heroes can be split and ordered freely. Just count their Movement Points separately: the Main Hero has 3 MP, the Secondary Hero only 2.
+~ Ne. Akce obou hrdinů můžete libovolně rozdělit a řadit. Jen počítejte jejich body pohybu zvlášť: hlavní hrdina má 3 body pohybu, sekundární hrdina jen 2.
+
+# AA-p05-01 question
+Can I have more than 3 Expert uses (crown symbols)?
+~ Mohu mít víc než 3 využití pokročilého efektu (symboly koruny)?
+
+# AA-p05-01 answer
+Yes. Effects of some cards - Artifacts are the example given - can give you additional Expert uses.
+~ Ano. Další využití pokročilého efektu vám mohou dát efekty některých karet. Jako příklad jsou uvedeny artefakty.
+
+# AA-p05-02 question
+An enemy is about to attack me during their turn. May I build a Mage Guild and also spend my Spell Book token to get more spells?
+~ Soupeř se na mě ve svém tahu chystá zaútočit. Smím postavit Cech mágů a navíc použít žeton knihy kouzel, a získat tak víc kouzel?
+
+# AA-p05-02 answer
+You may build the Mage Guild at that moment, and you receive the spell(s) the building gives when it is built. You may not also buy spells with the Spell Book token right afterwards: both things count as using the Mage Guild, and only one of them is possible per round.
+~ Cech mágů v té chvíli postavit smíte a dostanete kouzlo nebo kouzla, která budova dává při postavení. Hned potom ale nesmíte kupovat další kouzla za žeton knihy kouzel. Obojí se počítá jako použití Cechu mágů a za kolo je možné jen jedno z toho.
+
+# AA-p05-03 question
+Do the buildings of an enemy Faction Town become usable for me once I hold that Town?
+~ Mohu používat budovy města nepřátelské frakce, když toto město držím?
+
+# AA-p05-03 answer
+No. The buildings of a captured Faction Town cannot be used by the captor, unless the scenario says otherwise.
+~ Ne. Kdo obsadí město jiné frakce, nemůže používat jeho budovy, pokud scénář neříká jinak.
+
+# AA-p05-04 question
+How many units may I Recruit or Reinforce?
+~ Kolik jednotek smím naverbovat nebo posílit?
+
+# AA-p05-04 answer
+The Population token is used once per round, either to Recruit a Secondary Hero or to Recruit and Reinforce units. If you choose units, there is no fixed number: you may perform both actions (the booklet's words are 'any time you want') as long as you can pay the cost of each unit.
+~ Žeton populace použijete jednou za kolo: buď naverbujete sekundárního hrdinu, nebo verbujete a posilujete jednotky. Zvolíte-li jednotky, jejich počet není pevně určený: obě akce smíte provádět (slovy knížky „any time you want“, kdykoli chcete), dokud dokážete zaplatit cenu každé jednotky.
+
+# AA-p05-05 question
+City Hall can give additional movement. Which Hero may use it?
+~ Radnice může dát pohyb navíc. Který hrdina ho smí využít?
+
+# AA-p05-05 answer
+Any of them: if you choose the extra Movement Point, you name the Hero - any that you have available - who receives the additional 1 MP.
+~ Kterýkoli. Zvolíte-li bod pohybu navíc, určíte hrdinu, který tento 1 bod pohybu dostane. Může to být kterýkoli z hrdinů, které máte k dispozici.
+
+# AA-p05-06 question
+When a card needs several targets, which player decides what it hits?
+~ Když karta vyžaduje několik cílů, který hráč rozhoduje, co zasáhne?
+
+# AA-p05-06 answer
+The player who uses the card. That player may shape the effect so that the outcome suits them best, as long as the card's description is not violated.
+~ Hráč, který kartu používá. Smí efekt uplatnit tak, aby pro něj byl výsledek co nejvýhodnější, pokud tím neporuší popis karty.
+
+# AA-p05-07 question
+Does the phrase "up to" in a card description change anything?
+~ Mění něco slova „up to“ (až) v popisu karty?
+
+# AA-p05-07 answer
+Yes. "Up to" makes the larger number an option, not a duty: the user may select more targets but does not have to. The example is the Pack of Hydras - without that phrase in their ability they would be obliged to attack 2 targets.
+~ Ano. Slova „up to“ (až) znamenají, že vyšší počet je možnost, ne povinnost: kdo kartu používá, smí zvolit víc cílů, ale nemusí. Příkladem je tlupa jednotky Hydras: bez těchto slov ve schopnosti by musela zaútočit na 2 cíle.
+
+# AA-p05-08 question
+Is there such a thing as friendly fire - for instance when a spell (Frost Ring, Inferno, Fireball) or a unit ability (Liches, Gold Dragons) hits more than one target and only my own units stand next to the target?
+~ Existuje zásah vlastních jednotek (friendly fire)? Například když kouzlo (Frost Ring, Inferno, Fireball) nebo schopnost jednotky (lichové, Gold Dragons) zasáhne víc než jeden cíl a vedle cíle stojí jen moje vlastní jednotky?
+
+# AA-p05-08 answer
+Yes, friendly fire exists. Such spells and abilities can hurt your own units, so use them with great care - or knowingly, as a gamble, when you accept losses among your own troops as the cost.
+~ Ano, existuje. Taková kouzla a schopnosti mohou poškodit i vaše vlastní jednotky. Používejte je proto velmi opatrně, nebo vědomě jako risk, když jste ochotni za to zaplatit ztrátami ve vlastních řadách.
+
+# AA-p05-09 question
+Is there a moment to play cards between a unit's attack and the Retaliation Attack that answers it?
+~ Smím hrát karty mezi útokem jednotky a odvetným útokem, který na něj odpovídá?
+
+# AA-p05-09 answer
+Yes, provided the cards carry the Instant icon.
+~ Ano, pokud karty mají symbol okamžitého efektu.
+
+# AA-p05-10 question
+May I Recruit units right before a Combat against another player?
+~ Smím verbovat jednotky těsně před soubojem s jiným hráčem?
+
+# AA-p05-10 answer
+Yes, provided the Population token is still unused this round; the only limit on Recruiting and Reinforcing is what you can afford.
+~ Ano, pokud jste v tomto kole ještě nepoužili žeton populace. Verbování a posilování má jediné omezení: kolik dokážete zaplatit.
+
+# AA-p05-11 question
+Where do the Wall and Gate cards go during a siege?
+~ Kam se při obléhání pokládají karty hradeb a brány?
+
+# AA-p05-11 answer
+On the centerline of the Combat Board, where a printed shadow shows the places for these cards. The defending (besieged) player is free to decide which of these 4 spaces gets the Gate card.
+~ Na prostřední řadu (centerline) desky bojiště. Místa pro tyto karty tam ukazuje natištěný stín. Bránící se (obléhaný) hráč si volně zvolí, na které z těchto 4 polí dá kartu brány.
+
+# AA-p05-12 question
+Does Quick Combat work for a Secondary Hero the way it does for the Main Hero?
+~ Funguje Rychlý souboj pro sekundárního hrdinu stejně jako pro hlavního?
+
+# AA-p05-12 answer
+Yes. Quick Combat depends on Hero level, and because a Secondary Hero gains neither experience nor levels, the Main Hero's level is used for it.
+~ Ano. Rychlý souboj závisí na úrovni hrdiny. Sekundární hrdina nezískává zkušenosti ani úrovně, proto se u něj použije úroveň hlavního hrdiny.
+
+# AA-p05-13 question
+Does a unit perform its Retaliation Attack after the Resurrection spell has been used on it?
+~ Provede jednotka odvetný útok, když na ni bylo použito kouzlo Resurrection?
+
+# AA-p05-13 answer
+No. Resurrection has to be cast at the very moment the unit's HP fall to zero. If that is when a unit would flip from Pack to Few, the spell takes effect before the unit retaliates; it negates the original attack, and with the attack negated the unit makes no Retaliation Attack.
+~ Ne. Resurrection musíte seslat přesně ve chvíli, kdy HP jednotky klesnou na nulu. Pokud by se v tu chvíli jednotka měla otočit z tlupy na hrstku, začne kouzlo působit dřív, než jednotka provede odvetný útok. Kouzlo původní útok zruší, a když je útok zrušený, jednotka odvetný útok neprovede.
+
+# AA-p06-01 question
+Is spell damage reduced by Defense, and is an Attack die rolled for a spell?
+~ Snižuje obrana poškození z kouzla a hází se u kouzla kostkou útoku?
+
+# AA-p06-01 answer
+No to both. A spell's effect is a fixed count of Damage tokens for its target(s), not an attack strength, so Defense is ignored. Attack dice do not modify it either: they come into play only for attacks made by units.
+~ Ani jedno. Efekt kouzla je pevný počet žetonů poškození pro cíl nebo cíle, ne síla útoku, takže se obrana ignoruje. Kostky útoku ho také nemění: používají se jen při útocích jednotek.
+
+# AA-p06-02 question
+Some units have an ability to ignore the Retaliation Attack. Does it apply to all of their attacks or only to the first attack in a round?
+~ Některé jednotky mají schopnost ignorovat odvetný útok. Platí pro všechny jejich útoky, nebo jen pro první útok v klání?
+
+# AA-p06-02 answer
+To all attacks the unit makes.
+~ Pro všechny útoky, které jednotka provede.
+
+# AA-p06-03 question
+Is the moment before an enemy unit's retaliation a legal time for the First Aid Tent?
+~ Smím First Aid Tent (stan první pomoci) použít těsně před odvetným útokem nepřátelské jednotky?
+
+# AA-p06-03 answer
+Yes. It may be used one time in each Combat round. Watch the timing: use the effect before an attack of any kind takes place - otherwise your unit first has to live through that attack before it can be healed.
+~ Ano. Použít ho smíte jednou v každém klání. Pozor na načasování: použijte efekt dřív, než dojde k jakémukoli útoku. Jinak musí vaše jednotka útok nejdřív přežít, než ji lze vyléčit.
+
+# AA-p06-04 question
+Is a Paralysis token taken off when the unit is damaged by a Spell card?
+~ Odstraní se žeton ochromení, když jednotku poškodí karta kouzla?
+
+# AA-p06-04 answer
+Yes. A paralyzed unit loses its token as soon as it takes any damage, meaning 1 or more damage actually dealt. The same goes for your own units, so a spell aimed at your own paralyzed unit frees it.
+~ Ano. Ochromená jednotka přijde o žeton, jakmile utrpí jakékoli poškození, tedy když skutečně dostane aspoň 1 poškození. Totéž platí pro vaše vlastní jednotky: takto můžete kouzlem osvobodit i vlastní ochromenou jednotku.
+
+# AA-p06-05 question
+Does the Liches' special ability work against adjacent units?
+~ Funguje zvláštní schopnost lichů proti sousedícím jednotkám?
+
+# AA-p06-05 answer
+Yes. The ability takes effect every time the Liches attack.
+~ Ano. Schopnost se projeví při každém útoku lichů.
+
+# AA-p06-06 question
+May I use cards with the Instant symbol during an enemy unit's activation?
+~ Smím během aktivace nepřátelské jednotky použít karty se symbolem okamžitého efektu?
+
+# AA-p06-06 answer
+Yes. Instant cards can be played at any time, but they have to be played before the attack roll, and their effect lasts only for that attack.
+~ Ano. Karty s okamžitým efektem smíte hrát kdykoli. Musíte je ale zahrát před hodem na útok a jejich efekt platí jen pro tento útok.
+
+# AA-p06-07 question
+When I control the Neutral Units, may I have them defend or move as I please?
+~ Když ovládám neutrální jednotky, smím se s nimi bránit nebo pohybovat, jak chci?
+
+# AA-p06-07 answer
+No. A Neutral Unit must attack if a unit is within its range; with several valid targets, both the target and the route are your choice. If it cannot attack any unit, it must move toward the closest unit and get as close as possible.
+~ Ne. Neutrální jednotka musí zaútočit, když má některou jednotku v dosahu. Je-li platných cílů víc, cíl i cestu vybíráte vy. Když nemůže zaútočit na žádnou jednotku, musí se pohnout k nejbližší jednotce a dostat se k ní co nejblíž.
+
+# AA-p06-08 question
+Can the Remove Obstacle spell remove any type of obstacle?
+~ Může kouzlo Remove Obstacle odstranit jakýkoli druh překážky?
+
+# AA-p06-08 answer
+Every type except units: Gates, Walls and Fire Walls can be removed with it, units cannot.
+~ Každý druh kromě jednotek: brány, hradby a překážky Fire Wall (ohnivá stěna) jím odstranit lze, jednotky ne.
+
+# AA-p06-09 question
+May a unit enter a space with an Effect Obstacle, such as the one a Fire Wall spell creates?
+~ Smí jednotka vstoupit na pole s překážkou s efektem (Effect Obstacle), jakou vytváří například kouzlo Fire Wall (ohnivá stěna)?
+
+# AA-p06-09 answer
+Yes. Effect Obstacles - the kind created by the Fire Wall spell - differ from all other Obstacles in that they do not stop a unit from entering their space. The reason given is that card rules take precedence over the Rulebook.
+~ Ano. Překážky s efektem (Effect Obstacles), tedy takové, jaké vytváří kouzlo Fire Wall, se od všech ostatních překážek liší tím, že jednotce nebrání vstoupit na jejich pole. Uvedený důvod: co říkají karty, má přednost před pravidly.
+
+# AA-p06-10 question
+Does Earthquake work on all Obstacles?
+~ Působí Earthquake na všechny překážky?
+
+# AA-p06-10 answer
+No. It works on Gate and Wall Obstacles only; other Obstacles are not affected.
+~ Ne. Působí jen na překážky typu brána a hradba. Na ostatní překážky vliv nemá.
+
+# AA-p06-11 question
+Does "adjacent" include units positioned diagonally?
+~ Počítají se mezi „sousedící“ (adjacent) i jednotky stojící šikmo?
+
+# AA-p06-11 answer
+Not on the Combat board: there only units in a "+" arrangement (the four orthogonal neighbours) are adjacent. On the Battlefield board, any two spaces that share a border - and the units on them - are adjacent.
+~ Na desce bojiště ne: tam sousedí jen jednotky v uspořádání „+“ (čtyři sousedé nahoře, dole, vlevo a vpravo). Na desce Battlefield sousedí každá dvě pole, která mají společnou hranu, a také jednotky na nich.
+
+# AA-p06-12 question
+An enemy plays Berserk on my unit. Who chooses the target of its attack?
+~ Soupeř zahraje na mou jednotku Berserk. Kdo vybírá cíl jejího útoku?
+
+# AA-p06-12 answer
+You do, but within what the card demands. If the Berserk effect tells the unit to attack the nearest unit and more than one target qualifies, you pick among them. Remember that the unit is forced to attack the closest unit even if that is one of your own.
+~ Vy, ale v mezích toho, co karta přikazuje. Když efekt Berserk přikáže jednotce zaútočit na nejbližší jednotku a podmínku splňuje víc cílů, vyberete si z nich. Pamatujte, že jednotka musí zaútočit na nejbližší jednotku i tehdy, když je to jedna z vašich vlastních.
+
+# AA-p06-13 question
+What are the consequences of being beaten by Neutral Units?
+~ Co následuje, když mě porazí neutrální jednotky?
+
+# AA-p06-13 answer
+When the defeat costs you every unit, the beaten Hero is relocated to a Town or Settlement field that you control, and you receive the current scenario's starting units.
+~ Když vás porážka připraví o všechny jednotky, přesuňte poraženého hrdinu na políčko s městem nebo Osadou, které ovládáte, a vezměte si startovní jednotky aktuálního scénáře.
+
+# AA-p06-14 question
+My Combat with Neutral Units ends undecided - neither side has lost all its units. Does my Hero stay on that field?
+~ Můj souboj s neutrálními jednotkami skončí nerozhodně: žádná strana neztratila všechny jednotky. Zůstane můj hrdina na tomto políčku?
+
+# AA-p06-14 answer
+No. If every unit has activated, neither army is wiped out and you decline to pay a Movement Point for another round, your Hero retreats: the model goes back to the field it visited last and your units leave the Combat board. A new attempt means paying MP to enter the field once more, and a fresh set of Neutral Units is drawn for it.
+~ Ne. Když se aktivovaly všechny jednotky, žádná armáda není zničená a vy nechcete zaplatit bod pohybu za další klání, váš hrdina ustoupí. Figurka se vrátí na políčko, které navštívila naposledy, a vaše jednotky opustí desku bojiště. Chcete-li to zkusit znovu, musíte zaplatit body pohybu a na políčko znovu vstoupit. Pro nový souboj se doberou nové neutrální jednotky.
+
+# AA-p07-01 question
+When a unit's own effect mentions a "friendly unit", does the unit itself count?
+~ Když efekt jednotky mluví o „spřátelené jednotce“ (friendly unit), počítá se i ona sama?
+
+# AA-p07-01 answer
+No. "Friendly unit" means any other unit you control in the Combat, not the unit whose effect is being resolved.
+~ Ne. „Spřátelená jednotka“ (friendly unit) znamená kteroukoli jinou jednotku, kterou v souboji ovládáte, ne tu, jejíž efekt se právě vyhodnocuje.
+
+# AA-p07-02 question
+Does a paralyzed unit strike back when it is attacked?
+~ Provede ochromená jednotka odvetný útok, když na ni někdo zaútočí?
+
+# AA-p07-02 answer
+Yes, but only when three conditions are met: the attack deals it 1 or more damage, it still has its retaliation for the round, and the attacking unit stands next to it. Damage from a Ranged unit's attack, a spell effect or something similar brings no retaliation - the Paralysis token is merely removed, and even that requires 1 or more damage to be taken.
+~ Ano, ale jen když jsou splněny tři podmínky: útok jí způsobí aspoň 1 poškození, v tomto klání ještě neprovedla odvetný útok a útočící jednotka stojí vedle ní. Poškození z útoku střílející jednotky, z efektu kouzla a podobně odvetný útok nevyvolá. Jen se odstraní žeton ochromení, a i k tomu musí jednotka utrpět aspoň 1 poškození.
+
+# AA-p07-03 question
+My Secondary Hero is attacked. Do I have to use all of my units in that Combat?
+~ Někdo zaútočil na mého sekundárního hrdinu. Musím v tom souboji použít všechny své jednotky?
+
+# AA-p07-03 answer
+No. Each side may have at most 5 units on the Combat board, and you may deploy as many of your available units as you like up to that number. Alternatively you can always decline the fight: the Secondary Hero is taken off the map (a new one can be recruited in the normal way) and the enemy scores a Combat victory.
+~ Ne. Každá strana smí mít na desce bojiště nejvýš 5 jednotek. Do tohoto počtu nasaďte tolik svých dostupných jednotek, kolik chcete. Souboj můžete také vždy odmítnout: sekundární hrdina se odstraní z mapy (nového můžete naverbovat obvyklým způsobem) a soupeři se počítá vítězství v souboji.
+
+# AA-p07-04 question
+When is a Defense token discarded?
+~ Kdy se odhazuje žeton obrany?
+
+# AA-p07-04 answer
+A unit keeps its Defense token until its own next activation. A unit that discards the token as its activation starts may not pick up a new one in the same activation. If a unit holding the token is attacked, an Attack die is rolled once the enemy's attack roll has been made, and a "+1" adds 1 to the unit's defense.
+~ Jednotka má žeton obrany až do své příští aktivace. Když ho na začátku aktivace odhodí, nesmí si v téže aktivaci vzít nový. Je-li jednotka s tímto žetonem napadena, hoďte po nepřítelově hodu na útok ještě kostkou útoku. Padne-li „+1“, přičtěte 1 k obraně jednotky.
+
+# AA-p07-05 question
+On an initiative tie, do all of the attacker's units with that initiative act before the defender's?
+~ Když mají jednotky stejnou iniciativu, jednají všechny takové útočníkovy jednotky dřív než obráncovy?
+
+# AA-p07-05 answer
+No. Units act in decreasing order of initiative. Among units with the same initiative, a unit of the attacker goes first and the tied units then activate alternately; this applies to every tie, not only the first one. The attacker is also the one who deploys their whole army on the Combat board before the defender does. These rules are for games without the Battlefield expansion, which builds on them.
+~ Ne. Jednotky jednají v klesajícím pořadí iniciativy. Mezi jednotkami se stejnou iniciativou začíná jednotka útočníka a pak se tyto jednotky aktivují střídavě. To platí při každé shodě, nejen při první. Útočník také rozmísťuje celou svou armádu na desku bojiště dřív než obránce. Tato pravidla platí pro hry bez rozšíření Battlefield, které na ně navazuje.
+
+# AA-p07-06 question
+My Ranged unit has an enemy unit adjacent to it. May it still attack any target?
+~ Vedle mé střílející jednotky stojí nepřátelská jednotka. Smí moje jednotka i tak zaútočit na libovolný cíl?
+
+# AA-p07-06 answer
+No. In that situation a Ranged unit has only two options: attack an adjacent unit or move. Cards such as Teleport or Tactics can help when your units are pinned like this.
+~ Ne. V této situaci má střílející jednotka jen dvě možnosti: zaútočit na sousedící jednotku, nebo se pohnout. Když jsou vaše jednotky takto zablokované, mohou pomoci karty jako Teleport nebo Tactics.
+
+# AA-p07-07 question
+My unit lost its Paralysis token shortly before its turn to activate. Is its activation a normal one?
+~ Moje jednotka přišla o žeton ochromení krátce před svou aktivací. Aktivuje se normálně?
+
+# AA-p07-07 answer
+Yes. If the token is removed before the unit's activation, the unit acts as normal.
+~ Ano. Když se žeton odstraní před aktivací jednotky, jednotka jedná normálně.
+
+# AA-p07-08 question
+For a unit that has two attacks, is the Attack die rolled for each of them?
+~ Hází se u jednotky se dvěma útoky kostkou útoku za každý útok zvlášť?
+
+# AA-p07-08 answer
+Yes. Each attack stands on its own and gets its own Attack die roll. When a unit attacks several times in one activation, cards may be used to strengthen any of those attacks, but an Instant effect lasts for a single attack: the next one after the card is played. Retaliation Attacks follow the same pattern, and cards may be played for them too.
+~ Ano. Každý útok je samostatný a má vlastní hod kostkou útoku. Když jednotka v jedné aktivaci zaútočí několikrát, můžete kartami zesílit kterýkoli z těchto útoků. Okamžitý efekt ale platí jen pro jediný útok: ten, který po zahrání karty přijde jako první. U odvetných útoků je to stejné a také při nich smíte hrát karty.
+
+# AA-p07-09 question
+My unit is flipped from its Pack side to its Few side. Do I discard the cards that affect it?
+~ Moje jednotka se otočí z tlupy na hrstku. Odhazují se karty, které na ni působí?
+
+# AA-p07-09 answer
+No. Such cards stay with the unit card while it is still on the board, or until their effects end.
+~ Ne. Takové karty zůstávají u karty jednotky, dokud je na desce nebo dokud jejich efekty neskončí.
+
+# AA-p07-10 question
+An ability tells me to reroll a certain die result (the Crusaders' ability, for example). Do I keep rerolling until I get a different result, or does it cover only the first roll?
+~ Schopnost mi říká, že mám přehodit určitý výsledek kostky (například schopnost křižáků). Přehazuji, dokud nepadne jiný výsledek, nebo to platí jen pro první hod?
+
+# AA-p07-10 answer
+The Crusaders' ability is a 'may', so you are free to accept a "0" and resolve it. If you would rather not, each "0" that comes up may be rerolled.
+~ Schopnost křižáků říká „smíte“ (may), takže „0“ můžete klidně přijmout a vyhodnotit. Když nechcete, smíte přehodit každou „0“, která padne.
+
+# AA-p07-11 question
+Do units' Passive effects work on the Map - could the Pegasi, for example, weaken an enemy's spells when no Combat is going on?
+~ Fungují pasivní efekty jednotek na mapě? Mohla by třeba jednotka Pegasi oslabit soupeřova kouzla, když neprobíhá souboj?
+
+# AA-p07-11 answer
+No. Passive effects on unit cards work only during Combat and never on the Map. In addition, a Passive ability reaches other units only where its text explicitly says so; by default its own unit is the sole beneficiary.
+~ Ne. Pasivní efekty na kartách jednotek fungují jen během souboje, nikdy na mapě. Pasivní dovednost navíc působí na jiné jednotky jen tehdy, když to její text výslovně říká. Jinak pomáhá jen své vlastní jednotce.
+
+# AA-p08-01 question
+A Dragon attacks 2 units. Does it suffer a Retaliation Attack from both?
+~ Drak zaútočí na 2 jednotky. Čeká ho odvetný útok od obou?
+
+# AA-p08-01 answer
+No, only from the unit adjacent to it. Certain Dragons hit 2 units standing in a line: the two targets have to stand next to one another and form one straight line with the Dragon (all 3 units in a row). After the attack, only the adjacent unit retaliates against the Dragon.
+~ Ne, jen od jednotky, která s ním sousedí. Někteří draci zasáhnou 2 jednotky stojící v řadě: oba cíle musí stát vedle sebe a být s drakem v jedné přímce (všechny 3 jednotky v řadě). Po útoku provede proti drakovi odvetný útok jen sousedící jednotka.
+
+# AA-p08-02 question
+I cast Bless with 1 additional Spell Power and my unit attacks Zombies. Do the Zombies gain 1 extra Defense from their special ability?
+~ Sešlu Bless s 1 mocí navíc a moje jednotka zaútočí na zombie. Získají zombie ze své zvláštní schopnosti 1 obranu navíc?
+
+# AA-p08-02 answer
+No. Under Bless the roll is disregarded and never resolved, whatever it shows - and the Zombies' ability needs a resolved Attack die to take effect.
+~ Ne. S kouzlem Bless se hod nebere v úvahu a nikdy se nevyhodnocuje, ať padne cokoli. Schopnost zombií se ale projeví jen tehdy, když se kostka útoku vyhodnotí.
+
+# AA-p08-03 question
+Does the special ability of a Pack of Dragon Flies apply only to the Retaliation Attack that follows, or for the rest of the Combat?
+~ Platí zvláštní schopnost tlupy jednotky Dragon Flies jen pro následující odvetný útok, nebo po celý zbytek souboje?
+
+# AA-p08-03 answer
+Only to that one Retaliation Attack: the Attack penalty applies to the single retaliation made by the attacked unit.
+~ Jen pro tento jeden odvetný útok: postih k útoku platí pro jediný odvetný útok, který provede napadená jednotka.
+
+# AA-p08-04 question
+How does the Mummies' special ability work?
+~ Jak funguje zvláštní schopnost jednotky Mummies?
+
+# AA-p08-04 answer
+It has 2 effects. On the Mummies' own attack the Attack die is still rolled, but its result is left out of the attack value (the roll matters because other die-dependent effects may be triggered by it). The Passive part works in defence: the die of a unit attacking the Mummies is set to the "-1" face.
+~ Má 2 efekty. Když jednotka Mummies sama útočí, kostkou útoku se hází, ale výsledek se do hodnoty útoku nezapočítá. (Hod je důležitý, protože může spustit jiné efekty závislé na kostce.) Pasivní část působí při obraně: kostka jednotky, která na jednotku Mummies útočí, se otočí na stranu „-1“.
+
+# AA-p08-05 question
+What exactly does a special ability do that says to "ignore an Ongoing effect"?
+~ Co přesně dělá zvláštní schopnost, která říká „ignore an Ongoing effect“ (ignorujte dlouhodobý efekt)?
+
+# AA-p08-05 answer
+Units with such an ability (Titans and Gargoyles are named) cannot be affected by Ongoing effects at all: every effect with the Ongoing symbol is ignored. It makes no difference whether the Ongoing card targets the whole Combat board or that unit alone - the unit stays unaffected.
+~ Na jednotky s takovou schopností (uvedeny jsou Titans a Gargoyles) dlouhodobé efekty vůbec nepůsobí: každý efekt se symbolem dlouhodobého efektu se ignoruje. Nezáleží na tom, zda karta s dlouhodobým efektem míří na celou desku bojiště, nebo jen na tuto jednotku. Jednotku neovlivní.
+
+# AA-p08-06 question
+Does the Efreet's special ability also cancel the effects of Specialty cards?
+~ Ruší zvláštní schopnost jednotky Efreet i efekty karet zaměření?
+
+# AA-p08-06 answer
+No. It is Spell cards that the ability protects against; a Specialty card affects Efreet in the normal way.
+~ Ne. Schopnost chrání před kartami kouzel. Karta zaměření působí na jednotku Efreet normálně.
+
+# AA-p08-07 question
+What is the sequence when a unit attacks a target protected by the Fire Shield spell or by one of Rashka's specialty cards?
+~ Jaké je pořadí, když jednotka zaútočí na cíl, který chrání kouzlo Fire Shield nebo některá z karet zaměření hrdiny Rashka?
+
+# AA-p08-07 answer
+The attacker's attack and its special ability come first. Straight after that, as part of the same step, the attacker suffers the damage from Fire Shield or from Rashka's specialty - also when its target was destroyed by the attack. Only then does the target retaliate, if it can. When Fire Shield and Rashka's specialty are both active on the target, the two are resolved together in that step.
+~ Nejdřív se vyhodnotí útok útočníka a jeho zvláštní schopnost. Hned potom, ještě ve stejném kroku, utrpí útočník poškození z kouzla Fire Shield nebo ze zaměření hrdiny Rashka, a to i tehdy, když útok cíl zničil. Teprve pak provede cíl odvetný útok, pokud může. Když na cíl působí kouzlo Fire Shield i zaměření hrdiny Rashka, vyhodnotí se tyto dva efekty v tomto kroku společně.
+
+# AA-p08-08 question
+Does every attack by Wyverns put a cube on the target?
+~ Dává každý útok jednotky Wyverns na cíl kostičku?
+
+# AA-p08-08 answer
+Yes: a cube goes on the target with every attack the Wyverns make. Whenever a unit carrying such cubes activates, it loses 1 cube and suffers 1 damage. An activation skipped through a spell or paralysis removes no cube. The cubes are an effect, so something like a Cure spell can lift it - and lifting the effect clears every cube from the unit at once.
+~ Ano, kostička přijde na cíl při každém útoku jednotky Wyverns. Kdykoli se jednotka s těmito kostičkami aktivuje, odebere se z ní 1 kostička a jednotka utrpí 1 poškození. Když jednotka kvůli kouzlu nebo ochromení aktivaci vynechá, kostička se neodebírá. Kostičky jsou efekt, takže je může zrušit například kouzlo Cure. Zrušením efektu zmizí z jednotky všechny kostičky najednou.
+
+# AA-p08-09 question
+After an attack by neutral Ghost Dragons the target has to be moved away. Which player does the moving?
+~ Po útoku neutrálních přízračných draků se musí cíl přesunout pryč. Který hráč ho přesune?
+
+# AA-p08-09 answer
+The owner of the unit that was attacked. If it can be done, the owner shifts it 1 space, to an empty space that does not border the Ghost Dragons. Without such a space the unit simply remains in place.
+~ Majitel napadené jednotky. Pokud je to možné, posune ji o 1 pole, a to na prázdné pole, které s přízračnými draky nesousedí. Když takové pole není, jednotka prostě zůstane na místě.
+
+# AA-p08-10 question
+Should a card with an Ongoing effect be kept near the Hero card as a reminder that it is in effect?
+~ Mám si kartu s dlouhodobým efektem nechat u karty hrdiny, aby mi připomínala, že její efekt platí?
+
+# AA-p08-10 answer
+Yes. Discard only cards that have expired or been used; an active card stays on the table, and one that affects a unit belongs next to that unit. An Ongoing effect works only while its card is in play and is gone once the card is discarded. According to the booklet, a discarded card can be returned to your hand with a Knowledge card.
+~ Ano. Odhazujte jen karty, jejichž efekt vypršel nebo které byly použity. Aktivní karta zůstává na stole, a pokud působí na jednotku, patří vedle ní. Dlouhodobý efekt funguje jen tehdy, když je jeho karta ve hře, a odhozením karty mizí. Podle knížky si odhozenou kartu můžete vrátit do ruky kartou vědomostí (Knowledge).
+
+# AA-p08-11 question
+Certain Specialty cards resemble spells. Do they count as additional copies of that spell, does spell power apply to them, do they use up the spell limit, and do bonuses for spells (Schools of Magic, for instance) work on them?
+~ Některé karty zaměření připomínají kouzla. Počítají se jako další kopie daného kouzla, platí pro ně moc kouzel, čerpají limit kouzel a působí na ně bonusy pro kouzla (například školy magie)?
+
+# AA-p08-11 answer
+They are not spells, even where they imitate one and can take Power cards for a stronger effect. The spell limit is tied to Spell cards alone, so Specialty cards do not count toward it. Effects - beneficial or negative - that affect only spells do not affect Specialty cards.
+~ Nejsou to kouzla, ani když nějaké napodobují a pro silnější efekt mohou využít karty moci. Limit kouzel se týká jen karet kouzel, karty zaměření se do něj tedy nepočítají. Efekty, které působí jen na kouzla, ať prospěšné, nebo škodlivé, na karty zaměření nepůsobí.
+
+# AA-p09-01 question
+At what point may Sandro's Specialty card, or the level IV Specialty card of Vidomina, be played?
+~ Kdy smím zahrát kartu zaměření hrdiny Sandro nebo kartu zaměření úrovně IV hrdiny Vidomina?
+
+# AA-p09-01 answer
+Both on the Map and during Combat. Playing it leaves effects and wounds already on the unit untouched. In Sandro's case the Skeletons can carry 2 such cards.
+~ Na mapě i během souboje. Efekty a poškození, které už na jednotce jsou, se zahráním karty nemění. U hrdiny Sandro mohou mít kostlivci 2 takové karty.
+
+# AA-p09-02 question
+Must a "Dread Knights" specialty card be played on a Dread Knights unit, or can it go on any unit?
+~ Musím kartu zaměření „Dread Knights“ zahrát na děsivé rytíře (Dread Knights), nebo ji smím dát na kteroukoli jednotku?
+
+# AA-p09-02 answer
+On any unit you like. The name of a specialty card ("Dread Knights" is only an example) just helps you gather the cards that belong to the chosen Hero; it does not oblige you to play the card on that unit. In most cases, though, the effect is stronger on the unit the card is named after.
+~ Na kteroukoli jednotku chcete. Název karty zaměření („Dread Knights“ je jen příklad) vám pouze pomáhá najít karty, které patří zvolenému hrdinovi. Nenutí vás zahrát kartu právě na tuto jednotku. Ve většině případů je ale efekt silnější na jednotce, po které se karta jmenuje.
+
+# AA-p09-03 question
+Does Necromancy also work for units that are not undead?
+~ Funguje Necromancy i na jednotky, které nejsou nemrtvé?
+
+# AA-p09-03 answer
+No. By default the Necropolis faction controls only its own units; using units of other factions is possible only in some scenarios or through house rules. Some events and Diplomacy may let you recruit Neutral Units, but their cards have no "Pack" side, so those units cannot be Reinforced.
+~ Ne. Frakce Nekropole běžně ovládá jen vlastní jednotky. Používat jednotky jiných frakcí lze jen v některých scénářích nebo podle domácích pravidel. Některé události a Diplomacy vám mohou umožnit naverbovat neutrální jednotky, ale jejich karty nemají stranu „Pack“ (tlupa), takže tyto jednotky nelze posílit.
+
+# AA-p09-04 question
+Which resources does the discount of the Necromancy card cover - gold alone, or the others too?
+~ Na které suroviny platí sleva karty Necromancy: jen na zlato, nebo i na ostatní?
+
+# AA-p09-04 answer
+Gold alone: the gold part of the cost is cut in half, rounding down.
+~ Jen na zlato: část ceny placená zlatem se sníží na polovinu a zaokrouhlí dolů.
+
+# AA-p09-05 question
+If Sorrow is cast right before an enemy unit retaliates, how long does its effect last?
+~ Když sešlu Sorrow těsně před odvetným útokem nepřátelské jednotky, jak dlouho efekt trvá?
+
+# AA-p09-05 answer
+It does not work then. Sorrow's effect is Instant and applies at the moment the card is played; the booklet's reason is that a unit about to retaliate has already begun its activation. The right target is a unit whose activation in the current round is still to come.
+~ V takové chvíli kouzlo nefunguje. Efekt Sorrow je okamžitý a platí ve chvíli, kdy kartu zahrajete. Knížka uvádí důvod: jednotka, která se chystá k odvetnému útoku, už svou aktivaci začala. Správným cílem je jednotka, kterou v tomto klání aktivace teprve čeká.
+
+# AA-p09-06 question
+Can I use Disrupting Ray to disable the Black Dragons' special ability?
+~ Mohu kouzlem Disrupting Ray zrušit zvláštní schopnost černých draků?
+
+# AA-p09-06 answer
+On the Neutral Unit, yes. For the faction unit it depends on the side: a Pack of Black Dragons ignores all spell effects, so the spell cannot be used on it; a Few of Black Dragons only reduces the damage taken from spells, so the spell can be used on them. An ability that ignores spell effects works for both players - your own spells have no effect on your own Pack of Black Dragons either.
+~ U neutrální jednotky ano. U frakční jednotky záleží na straně karty. Tlupa černých draků ignoruje všechny efekty kouzel, takže na ni toto kouzlo použít nelze. Hrstka černých draků jen snižuje poškození z kouzel, takže na ni kouzlo použít můžete. Schopnost ignorovat efekty kouzel platí pro oba hráče: ani vaše vlastní kouzla na vaši tlupu černých draků nepůsobí.
+
+# AA-p09-07 question
+Cards like Chain Lightning can affect several units. Who chooses the targets when more than one unit could be hit?
+~ Karty jako Chain Lightning mohou působit na několik jednotek. Kdo vybírá cíle, když je možné zasáhnout víc než jednu jednotku?
+
+# AA-p09-07 answer
+Whoever plays the card - here and in every comparable case. The booklet extends this to units whose attack can hit several units.
+~ Ten, kdo kartu hraje, tady i ve všech podobných případech. Knížka to rozšiřuje i na jednotky, jejichž útok může zasáhnout několik jednotek.
+
+# AA-p09-08 question
+How many Schools of Magic can a Magic Arrow spell benefit from?
+~ Kolik škol magie může kouzlu Magický šíp přinést výhodu?
+
+# AA-p09-08 answer
+Magic Arrow is a member of every School of Magic, yet only 1 school's benefit can be applied to it at any one time. It is also treated as a basic Spell card.
+~ Magický šíp patří do všech škol magie, ale najednou pro něj může platit výhoda jen 1 školy. Počítá se také jako karta běžného kouzla.
+
+# AA-p09-09 question
+What is the limit for Permanent cards - does each Hero get one?
+~ Jaký je limit karet Permanent (trvalé karty)? Má každý hrdina jednu?
+
+# AA-p09-09 answer
+No: the limit is a single Permanent card in play. A second one can be played only by discarding the one currently in use.
+~ Ne, limit je jediná karta Permanent ve hře. Druhou můžete zahrát jen tak, že odhodíte tu, kterou právě používáte.
+
+# AA-p09-10 question
+The effect of a card I play makes me discard several cards. May the played card itself be counted as one of them?
+~ Efekt karty, kterou hraji, mi přikazuje odhodit několik karet. Smím mezi ně počítat i tuto kartu?
+
+# AA-p09-10 answer
+No. A played card is discarded only after its effect has been resolved, so the discards it asks for have to be made first, with other cards. Read the card's sequence of steps before you play it - in some cases drawing comes first.
+~ Ne. Zahraná karta se odhazuje až po vyhodnocení svého efektu. Karty, které si efekt žádá, proto musíte odhodit dřív a musí to být jiné karty. Než kartu zahrajete, přečtěte si pořadí jejích kroků: v některých případech se nejdřív dobírá.
+
+# AA-p09-11 question
+In what order are Astrologers Proclaim cards and Event cards resolved?
+~ V jakém pořadí se vyhodnocují hvězdářské vyhlášky a karty Event (karty událostí)?
+
+# AA-p09-11 answer
+Both types are meant to be resolved simultaneously. Where that cannot be done, an Astrologers card follows the players' turn order, the first player going first, while an Event card goes clockwise from the player who drew it.
+~ Oba druhy se mají vyhodnocovat současně. Když to nejde, hvězdářská vyhláška se vyhodnocuje v pořadí tahů hráčů od prvního hráče. Karta Event se vyhodnocuje po směru hodinových ručiček od hráče, který ji vzal.
+
+# AA-p09-12 question
+Are Instant cards restricted to Combat, or do they also work on the Map?
+~ Smějí se karty s okamžitým efektem hrát jen v souboji, nebo fungují i na mapě?
+
+# AA-p09-12 answer
+They work on the Map too: any card bearing the Instant symbol may be played there, though not every one gives a benefit - a card that only concerns Combat would be wasted. Worth playing on the Map are cards that bring resources, make Recruiting cheaper or grant your Hero extra movement.
+~ Fungují i na mapě: smíte tam zahrát kteroukoli kartu se symbolem okamžitého efektu. Ne každá ale přinese užitek. Karta, která se týká jen souboje, by přišla nazmar. Na mapě se vyplatí karty, které dávají suroviny, zlevňují verbování nebo dávají vašemu hrdinovi pohyb navíc.
+
+# AA-p10-01 question
+After an Instant card has been played, can Knowledge bring it back so that it is played a second time?
+~ Mohu zahranou kartu s okamžitým efektem vrátit kartou vědomostí (Knowledge) a zahrát ji podruhé?
+
+# AA-p10-01 answer
+Yes - returning an Instant spell card and playing it a second time is fine. Ongoing spells are different: such a card leaves play only when its effect runs out or is used, so one card cannot deliver its effect twice. Two separate copies of an Ongoing card may both be played.
+~ Ano, vrátit kartu kouzla s okamžitým efektem a zahrát ji podruhé je v pořádku. U dlouhodobých kouzel je to jinak: taková karta zůstává ve hře, dokud její efekt nevyprší nebo se nevyužije, takže jedna karta nemůže dát svůj efekt dvakrát. Dvě samostatné kopie karty s dlouhodobým efektem ale zahrát smíte.
+
+# AA-p10-02 question
+When can a Learning Ability card be used?
+~ Kdy smím použít kartu dovednosti Learning?
+
+# AA-p10-02 answer
+Right when your Hero levels up.
+~ Přesně ve chvíli, kdy váš hrdina postoupí na další úroveň.
+
+# AA-p10-03 question
+Which units can I Recruit with a Diplomacy card?
+~ Které jednotky mohu naverbovat kartou Diplomacy?
+
+# AA-p10-03 answer
+Only units of a tier for which you have the matching Dwelling, and you still pay the unit's cost. If you have Dwellings for Bronze units only, for example, you cannot Recruit units of any other tier.
+~ Jen jednotky stupně, pro který máte odpovídající příbytek, a cenu jednotky i tak zaplatíte. Máte-li například příbytky jen pro bronzové jednotky, nemůžete naverbovat jednotky žádného jiného stupně.
+
+# AA-p10-04 question
+What can a faction other than Necropolis do when it draws a Necromancy card?
+~ Co může udělat jiná frakce než Nekropole, když si dobere kartu Necromancy?
+
+# AA-p10-04 answer
+It has two options. Either reveal the card to the other players, discard it to the Ability discard pile and take a replacement Ability card; or keep it in its own deck of Might & Magic. A kept card is dead weight, though: only a Hero of the Necropolis faction may use cards that carry the Necropolis icon.
+~ Má dvě možnosti. Buď kartu ukáže ostatním hráčům, odhodí ji na odhazovací hromádku dovedností a vezme si místo ní jinou kartu dovednosti. Nebo si ji nechá ve svém balíčku síly a magie. Taková karta je ale jen přítěž: karty se symbolem Nekropole smí používat jen hrdina frakce Nekropole.
+
+# AA-p10-05 question
+Does a Knowledge card work on a Specialty card, bringing it back to hand?
+~ Mohu kartou vědomostí (Knowledge) vrátit do ruky kartu zaměření?
+
+# AA-p10-05 answer
+No. Knowledge cards work only for Spell cards, so a Specialty card cannot be returned with them.
+~ Ne. Karty vědomostí fungují jen pro karty kouzel, takže kartu zaměření jimi vrátit nelze.
+
+# AA-p10-06 question
+What is the real number of attacks a Hydras unit gets?
+~ Kolik útoků má jednotka Hydras doopravdy?
+
+# AA-p10-06 answer
+When they attack, their special ability is resolved: it allows attacks on as many as 2 units adjacent to them. These are separate attacks, each with an attack roll of its own.
+~ Když jednotka Hydras útočí, vyhodnotí se její zvláštní schopnost: ta dovoluje zaútočit až na 2 jednotky, které s ní sousedí. Jsou to samostatné útoky, každý s vlastním hodem na útok.
+
+# AA-p10-07 question
+How can I tell the rarity of a card?
+~ Jak poznám vzácnost karty?
+
+# AA-p10-07 answer
+Artifacts: by the border of the card. Spells: count the School of Magic symbols in the card's corners - a Basic spell has 1, an Expert spell 4. Magic Arrow is the exception: its 4 symbols are all different, since the spell is part of four schools.
+~ Artefakty: podle okraje karty. Kouzla: spočítejte symboly školy magie v rozích karty. Běžné kouzlo má 1, pokročilé 4. Výjimkou je Magický šíp: každý z jeho 4 symbolů je jiný, protože kouzlo patří do čtyř škol.
+
+# AA-p10-08 question
+What exactly may be rerolled under the Mirth spell?
+~ Co přesně smím s kouzlem Mirth přehodit?
+
+# AA-p10-08 answer
+That depends on the spell's power. In every case each Attack die may be rerolled once; what changes is for how long: with 0 Spell Power only during the activation in which the spell is cast, with 2 Spell Power during the Combat round in which it is cast, with 4 Spell Power until the end of the Combat.
+~ Záleží na moci kouzla. Vždy smíte každou kostku útoku přehodit jednou, mění se jen to, jak dlouho. S mocí 0 jen během aktivace, ve které kouzlo sešlete. S mocí 2 během klání, ve kterém ho sešlete. S mocí 4 až do konce souboje.
+
+# AA-p10-09 question
+How much experience do I get for defeating an AI hero?
+~ Kolik zkušeností dostanu za porážku hrdiny AI?
+
+# AA-p10-09 answer
+Only what the scenario says. Everything gained from fighting an AI hero, experience included, is stated in the scenario; if the scenario says nothing about it, you gain nothing.
+~ Jen to, co říká scénář. Vše, co za boj s hrdinou AI získáte, včetně zkušeností, je uvedeno ve scénáři. Když o tom scénář nic neříká, nezískáte nic.
+
+# AA-p10-10 question
+What does "special status" on the AI cards mean?
+~ Co znamená „special status“ (zvláštní stav) na kartách AI?
+
+# AA-p10-10 answer
+Harmful effects that can be on your unit - paralysis is the example given.
+~ Škodlivé efekty, které mohou být na vaší jednotce. Jako příklad je uvedeno ochromení.
+
+# AA-p10-11 question
+Where are the Attack and Defense AI cards placed, and how long do their effects last?
+~ Kam se pokládají karty AI Attack (útok) a Defense (obrana) a jak dlouho trvají jejich efekty?
+
+# AA-p10-11 answer
+Always on one of the Unit cards of the AI army, never on a Unit card of the player's army. The card stays on that unit until its effect is used: treat it as an Ongoing card and discard it once the effect has been resolved.
+~ Vždy na jednu z karet jednotek armády AI, nikdy na kartu jednotky hráčovy armády. Karta zůstává na této jednotce, dokud se její efekt nevyužije. Zacházejte s ní jako s kartou s dlouhodobým efektem a po vyhodnocení efektu ji odhoďte.
+
+# AA-p10-12 question
+A solo scenario forbids losing "a fight with an Enemy Army". Is that only the destruction of my army, or do a retreat and a surrender count as well?
+~ Sólový scénář zakazuje prohrát „souboj s nepřátelskou armádou“ (a fight with an Enemy Army). Znamená to jen zničení mé armády, nebo se počítá i ústup a vzdání se?
+
+# AA-p10-12 answer
+Surrender does not exist in the solo campaign, because an AI hero is not "an enemy player". A retreat from Neutral Units (other than Azure) remains possible, but for scenario conditions in the solo campaign it is a lost fight with an Enemy Army. Where a scenario does not allow any such loss, retreating is therefore ruled out too.
+~ V sólové kampani se vzdát nelze, protože hrdina AI není „nepřátelský hráč“ (an enemy player). Před neutrálními jednotkami (kromě azurových) stále ustoupit můžete, ale pro podmínky scénáře se to v sólové kampani počítá jako prohraný souboj s nepřátelskou armádou. Pokud scénář žádnou takovou prohru nepřipouští, nesmíte tedy ani ustoupit.
+
+# AA-p11-01 question
+Must my Hero be back in the Town before I can recruit more units?
+~ Musí se můj hrdina vrátit do města, než smím verbovat další jednotky?
+
+# AA-p11-01 answer
+No. Recruiting works wherever your Hero is on the Map and even outside your own turn, but only once per round. Populations are not limited: unlike the PC game, there is no waiting a week for dwellings to restock.
+~ Ne. Verbovat můžete, ať je váš hrdina na mapě kdekoli, i mimo svůj tah, ale jen jednou za kolo. Populace není omezená: na rozdíl od počítačové hry nemusíte čekat týden, než se příbytky znovu naplní.
+
+# AA-p11-02 question
+Can a Witch Hut be visited several times, as in the video game?
+~ Dá se Chýše čarodějnice navštívit několikrát jako v počítačové hře?
+
+# AA-p11-02 answer
+No. On the board a Witch Hut gives a single visit per game.
+~ Ne. V deskové hře umožňuje Chýše čarodějnice jen jednu návštěvu za hru.
+
+# AA-p11-03 question
+Is a third Hero possible, i.e. more than 1 additional Hero?
+~ Je možný třetí hrdina, tedy víc než 1 další hrdina?
+
+# AA-p11-03 answer
+No, only one. On the other hand, nobody has to travel back to the Town to collect troops: a unit can be used by your Heroes from the moment it is Recruited.
+~ Ne, jen jeden. Zato se nikdo nemusí vracet do města pro vojsko: vaši hrdinové mohou jednotku používat od chvíle, kdy ji naverbujete.
+
+# AA-p11-04 question
+Can I use a Positive Morale token to give one of my units an additional activation?
+~ Mohu za žeton pozitivní morálky dát své jednotce další aktivaci?
+
+# AA-p11-04 answer
+No. Morale works differently in this game: the token pays for one of the Morale actions that the Rulebook lists.
+~ Ne. V této hře funguje morálka jinak: žetonem zaplatíte jednu z akcí morálky, které uvádějí pravidla.
+
+# AA-p11-05 question
+Can the Resistance ability stop a spell that the enemy casts on one of their own units?
+~ Může dovednost Resistance zastavit kouzlo, které soupeř sešle na vlastní jednotku?
+
+# AA-p11-05 answer
+Yes. In this game Resistance can be used against any spell.
+~ Ano. V této hře lze Resistance použít proti jakémukoli kouzlu.
+
+# AA-p11-06 question
+When I cast a spell on Dwarves in my own army, is the die roll of their special ability still required?
+~ Když sešlu kouzlo na jednotku Dwarves ve vlastní armádě, musí se i tak hodit kostkou pro její zvláštní schopnost?
+
+# AA-p11-06 answer
+Yes. Their special ability reacts to every spell or specialty that targets them, your own ones too.
+~ Ano. Její zvláštní schopnost reaguje na každé kouzlo nebo zaměření, které na ni míří, i na vaše vlastní.
+
+# AA-p11-07 question
+Are any spells, such as Bless, unavailable to some factions, or can every faction use them on any unit?
+~ Jsou některá kouzla, například Bless, pro některé frakce nedostupná, nebo je může každá frakce použít na kteroukoli jednotku?
+
+# AA-p11-07 answer
+There are no such spells. The single faction restriction is on the Necromancy ability; every other effect may target units of any type as long as the card's own rules permit it.
+~ Taková kouzla nejsou. Omezení na jedinou frakci má jen dovednost Necromancy. Každý jiný efekt smí mířit na jednotky jakéhokoli typu, pokud to dovolují pravidla dané karty.
+
+# AA-p11-08 question
+Does having an enemy unit next to it strip a Ranged unit of its Ranged type?
+~ Ztrácí střílející jednotka svůj typ, když vedle ní stojí nepřátelská jednotka?
+
+# AA-p11-08 answer
+No. Everything that modifies Ranged units still applies to it. Its choices are restricted, however: attacking the neighbouring unit or moving are the only ones, and the penalties apply.
+~ Ne. Stále pro ni platí všechno, co upravuje střílející jednotky. Její možnosti jsou ale omezené: smí jen zaútočit na sousedící jednotku, nebo se pohnout, a platí pro ni postihy.
+
+# AA-p11-09 question
+What is the limit on playing Spell cards?
+~ Kolik karet kouzel smím zahrát?
+
+# AA-p11-09 answer
+As a rule one spell per Combat round. Unlike in the PC game, the effects of some cards can increase your spell limit - a Knowledge card played at Expert level is the example.
+~ Zpravidla jedno kouzlo za klání. Na rozdíl od počítačové hry mohou efekty některých karet limit kouzel zvýšit. Příkladem je karta vědomostí (Knowledge) zahraná s pokročilým efektem.
+
+# AA-p11-10 question
+Is there a limit on how many times one artifact - or any card - can be used?
+~ Je omezené, kolikrát smím použít jeden artefakt nebo kteroukoli jinou kartu?
+
+# AA-p11-10 answer
+Once per pass through your deck: a used card is placed on top of your discard pile. After the whole current deck of Might & Magic has been used or discarded, the discard pile is shuffled to form the next deck, and the card is usable again once drawn. Plenty of effects shorten the wait, e.g. ones that fetch a card straight out of the discard pile.
+~ Jednou za každý průchod balíčkem: použitá karta jde navrch vaší odhazovací hromádky. Až použijete nebo odhodíte celý aktuální balíček síly a magie, odhazovací hromádka se zamíchá a vytvoří další balíček. Kartu pak smíte znovu použít, až si ji doberete. Čekání zkracuje mnoho efektů, například ty, které vezmou kartu přímo z odhazovací hromádky.
