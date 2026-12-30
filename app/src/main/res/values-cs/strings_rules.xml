@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Names of the lists -->
+    <string name="faq">Oficiální odpovědi (FAQ)</string>
+    <string name="rulings">Sporná místa pravidel</string>
+    <string name="symbols">Symboly</string>
+    <string name="glossary">Slovníček</string>
+    <string name="units">Jednotky</string>
+    <string name="heroes">Hrdinové</string>
+    <string name="towns">Města a budovy</string>
+    <string name="locations">Lokace na mapě</string>
+    <string name="map_tiles">Dílky mapy</string>
+    <string name="campaigns">Kampaně</string>
+    <string name="tutorial">Úvodní scénář</string>
+    <string name="rules_by_subject">Pravidla podle témat</string>
+    <plurals name="articles">
+        <item quantity="one">%d článek</item>
+        <item quantity="few">%d články</item>
+        <item quantity="many">%d článků</item>
+        <item quantity="other">%d článků</item>
+    </plurals>
+    <string name="open_points_here">Sporná místa k tématu</string>
+    <string name="terms_here">Pojmy v druhém jazyce</string>
+    <string name="missing_title">Nenalezeno</string>
+    <string name="missing_text">Tato položka v této verzi průvodce není.</string>
+    <string name="notes">Poznámky</string>
+    <!-- How sure a rule is -->
+    <string name="status_official">Vytištěné pravidlo</string>
+    <string name="status_later">Později upřesněno</string>
+    <string name="status_later_text">Pozdější oficiální text tu pravidla doplňuje nebo opravuje.</string>
+    <string name="status_conflict">Oficiální texty se liší</string>
+    <string name="status_conflict_text">Oficiální knihy si tu odporují.</string>
+    <string name="status_undefined">Vydavatel neurčil</string>
+    <string name="status_undefined_text">Žádný oficiální text to neřeší. Musí se dohodnout hráči.</string>
+    <string name="status_slip">Chyba v knize</string>
+    <string name="status_slip_text">V tištěném textu je zjevná chyba.</string>
+    <string name="status_our_reading">Náš výklad</string>
+    <string name="status_our_reading_text">Knihy to neříkají jasně. Takhle to chápeme my.</string>
+    <!-- Rulings -->
+    <string name="ruling_title">Sporné místo %s</string>
+    <string name="rulings_about">Místa, kde se oficiální texty liší nebo mlčí. Průvodce navrhuje výklad, u stolu si můžete zvolit jiný. Volba stolu nikdy není oficiální.</string>
+    <string name="rulings_choosable">Rozhodujete vy</string>
+    <string name="rulings_answered">Odpověděl oficiální text</string>
+    <string name="ruling_from_table">Domácí pravidlo - neoficiální</string>
+    <string name="ruling_proposed">Návrh průvodce</string>
+    <string name="ruling_open">Otevřené: domluvte se předem</string>
+    <string name="ruling_claims">Co říkají texty</string>
+    <string name="ruling_options">Jak to budete hrát?</string>
+    <string name="ruling_our_proposal">Náš návrh</string>
+    <string name="ruling_reset">Zpět k návrhu</string>
+    <string name="ruling_own">Hrajeme to jinak</string>
+    <string name="ruling_own_hint">Zapište si vlastní pravidlo.</string>
+    <string name="ruling_own_label">Pravidlo našeho stolu</string>
+    <string name="ruling_share">Sdílet všechna domácí pravidla</string>
+    <!-- Official answers -->
+    <string name="faq_filter">Hledat v otázkách a odpovědích</string>
+    <string name="nothing_matches">Filtru nic neodpovídá.</string>
+    <string name="faq_mechanics">Herní mechaniky</string>
+    <string name="faq_cards">Karty</string>
+    <string name="faq_combat">Souboj</string>
+    <string name="faq_town">Město</string>
+    <string name="faq_solo">Sólo mód</string>
+    <string name="faq_pc">Rozdíly proti počítačové hře</string>
+    <string name="faq_introduction">Upřesnění z Úvodního scénáře</string>
+    <string name="faq_changes">Tato odpověď mění, co stojí v pravidlech.</string>
+    <string name="faq_conflicts">Tato odpověď odporuje jinému oficiálnímu textu. Podívejte se na sporná místa.</string>
+    <string name="faq_new">Pravidla tohle neřeší.</string>
+    <string name="faq_core">Odpovídající místo v pravidlech</string>
+    <!-- Glossary -->
+    <string name="glossary_filter">Najít pojem v obou jazycích</string>
+    <string name="glossary_about">České pojmy pocházejí z oficiálních českých pravidel. Názvy bez ověřené české podoby zůstávají anglicky.</string>
+    <string name="term_unverified">český pojem neověřen</string>
+    <string name="term_page">anglická pravidla s. %d</string>
+    <string name="term_page_cs">česká pravidla s. %d</string>
+    <string name="term_component">Komponenty</string>
+    <string name="term_mode">Herní módy</string>
+    <string name="term_flow">Průběh hry</string>
+    <string name="term_resource">Suroviny</string>
+    <string name="term_faction">Frakce</string>
+    <string name="term_location_category">Druhy lokací</string>
+    <string name="term_unit_name">Názvy jednotek</string>
+    <string name="term_module">Rozšíření</string>
+    <string name="battlefield">Battlefield</string>
+    <string name="tournament">Turnaj</string>
+    <!-- Symbols -->
+    <string name="symbols_about">Obrázky jsou nakreslené pro tohoto průvodce. Znamenají totéž co oficiální symboly, ale vypadají jinak.</string>
+    <string name="symbols_cards">Na kartách z balíčku</string>
+    <string name="symbols_hero">Na kartách hrdinů</string>
+    <string name="symbols_unit">Na kartách jednotek</string>
+    <string name="symbols_map">Na dílcích mapy a kostkách</string>
+    <string name="symbols_school">Školy magie</string>
+    <!-- Units -->
+    <string name="unit_filter">Najít jednotku</string>
+    <string name="unit_neutral">Neutrální jednotky</string>
+    <string name="unit_summoned">Vyvolané jednotky</string>
+    <string name="unit_bank">Jednotky bank tvorů</string>
+    <string name="unit_machine">Válečné stroje</string>
+    <string name="unit_few_side">Strana hrstka</string>
+    <string name="unit_pack_side">Stranu tlupa oficiální knihy neuvádějí. Přečtěte ji z karty.</string>
+    <string name="unit_no_ability">Karta nemá zvláštní schopnost.</string>
+    <string name="unit_card">Cena a karta</string>
+    <string name="unit_price_factory">War Machine Factory</string>
+    <string name="unit_price_post">Tržiště</string>
+    <string name="unit_copies">Kusů v produktu</string>
+    <string name="free">zdarma</string>
+    <!-- Heroes -->
+    <string name="hero_filter">Najít hrdinu, povolání nebo zaměření</string>
+    <string name="hero_might">Síla</string>
+    <string name="hero_magic">Magie</string>
+    <string name="hero_deck">Výchozí balíček</string>
+    <string name="hero_arrows">%d × Magický šíp</string>
+    <string name="hero_ability">Dovednost: %s</string>
+    <string name="hero_specialty">Zaměření: %s, karta I</string>
+    <plurals name="hero_deck_sum">
+        <item quantity="one">celkem %d karta</item>
+        <item quantity="few">celkem %d karty</item>
+        <item quantity="many">celkem %d karet</item>
+        <item quantity="other">celkem %d karet</item>
+    </plurals>
+    <string name="hero_other_side">Druhá strana karty</string>
+    <string name="hero_pair_unverified">Dvojice vychází z obrázků v knihách a na skutečné kartě nebyla ověřená.</string>
+    <string name="uncertain_values">Některé hodnoty se na oficiálním obrázku špatně čtou. Ověřte je na své kartě.</string>
+    <!-- Towns -->
+    <plurals name="buildings">
+        <item quantity="one">%d budova</item>
+        <item quantity="few">%d budovy</item>
+        <item quantity="many">%d budov</item>
+        <item quantity="other">%d budov</item>
+    </plurals>
+    <string name="town_buildings">Budovy</string>
+    <string name="town_effects">Efekty budov jsou vytištěné na desce města a na dílcích. Průvodce uvádí jen názvy a ceny.</string>
+    <string name="town_income">Příjem města</string>
+    <string name="town_income_unknown">Čísla na stupnici příjmu desky města v oficiálních knihách nejsou. Přečtěte je z desky.</string>
+    <!-- Locations -->
+    <string name="location_filter">Najít lokaci</string>
+    <string name="location_flaggable">K vlastnění</string>
+    <string name="location_flaggable_text">Položte na ni kostičku své frakce. Je vaše, dokud ji nezabere někdo jiný.</string>
+    <string name="location_visitable">K objevení</string>
+    <string name="location_visitable_text">Jedno použití za celou hru. Použitou označí černá kostička.</string>
+    <string name="location_revisitable">K navštěvování</string>
+    <string name="location_revisitable_text">Každý hrdina ji může využívat opakovaně.</string>
+    <string name="location_other">Ostatní místa</string>
+    <string name="location_other_text">Toto místo má vlastní pravidlo.</string>
+    <!-- Tiles -->
+    <string name="tile_title">Dílek %s</string>
+    <string name="tile_no_group">Bez frakce</string>
+    <string name="tile_back">Rub</string>
+    <string name="tile_set">Sada</string>
+    <string name="tile_element">Živel</string>
+    <string name="back_starting">I - startovní dílky</string>
+    <string name="back_far">II-III - daleké dílky</string>
+    <string name="back_near">IV-V - blízké dílky</string>
+    <string name="back_center">VI-VII - středové dílky</string>
+    <string name="back_subterranean">Podzemní dílky</string>
+    <string name="back_sea">Mořské dílky</string>
+    <string name="element_fire">Oheň</string>
+    <string name="element_water">Voda</string>
+    <string name="element_air">Vzduch</string>
+    <string name="element_earth">Země</string>
+    <!-- Search -->
+    <string name="search_hint">Slovo, karta, symbol, kód dílku…</string>
+    <string name="search_about">Hledá se v obou jazycích a najdou se i místa ve vašich krabicích. Zkuste:</string>
+    <string name="search_only_owned">Jen co vlastním</string>
+    <string name="search_empty">V průvodci nenalezeno. To neznamená, že o tom pravidla mlčí.</string>
+    <string name="search_partial">Všechna slova najednou nejsou v žádné položce. Tyto obsahují aspoň jedno.</string>
+    <string name="search_faq">Oficiální odpovědi</string>
+    <string name="search_buildings">Budovy</string>
+    <string name="catalogue">Komponenty</string>
+    <string-array name="search_examples">
+        <item>odvetný útok</item>
+        <item>Cech mágů</item>
+        <item>F16</item>
+        <item>drak</item>
+        <item>morálka</item>
+    </string-array>
+</resources>

@@ -1,0 +1,205 @@
+// MIT License - see LICENSE in the repository root.
+// Copyright (c) 2026 Pavel Rypien
+
+package cz.homm3guide.ui
+
+import android.graphics.Color
+import androidx.activity.SystemBarStyle
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.isImeVisible
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationRail
+import androidx.compose.material3.NavigationRailItem
+import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.navigation.NavDestination.Companion.hasRoute
+import androidx.navigation.NavHostController
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.currentBackStackEntryAsState
+import androidx.navigation.compose.rememberNavController
+import cz.homm3guide.Guide
+import cz.homm3guide.R
+import cz.homm3guide.content.Cite
+import cz.homm3guide.content.Lang
+import cz.homm3guide.data.TextSize
+import cz.homm3guide.data.ThemeMode
+import cz.homm3guide.data.UserData
+import cz.homm3guide.ui.components.CiteSheet
+import cz.homm3guide.ui.components.GuideIcon
+import cz.homm3guide.ui.components.LocalSnackbar
+import cz.homm3guide.ui.components.currentActivity
+import cz.homm3guide.ui.nav.LocalNavigator
+import cz.homm3guide.ui.nav.Navigator
+import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.nav.Tab
+import cz.homm3guide.ui.theme.GuideTheme
+import cz.homm3guide.ui.theme.isDark
+
+/** From this width on the tabs stand at the side instead of the bottom. */
+private val WIDE = 640.dp
+
+/** The whole user interface: waits for the content, then shows the tabs. */
+@Composable
+fun GuideApp(guide: Guide) {
+    LaunchedEffect(guide) { guide.start() }
+    val isReady by guide.isReady.collectAsStateWithLifecycle()
+    val data by guide.data.collectAsStateWithLifecycle()
+    val dark = isDark(data?.settings?.theme ?: ThemeMode.SYSTEM)
+    SystemBars(dark)
+    GuideTheme(dark) {
+        Surface(Modifier.fillMaxSize()) {
+            val known = data
+            if (isReady && known != null) Main(guide, known) else Loading()
+        }
+    }
+}
+
+@Composable
+private fun Main(guide: Guide, data: UserData) {
+    val lang = data.settings.contentLanguage ?: Lang.of(stringResource(R.string.language_code))
+    val state = remember(data, lang) { GuideState(guide.content, data, lang) }
+    var cite by remember { mutableStateOf<Cite?>(null) }
+    val controller = rememberNavController()
+    val navigator = remember(controller) { Navigator(controller) { cite = it } }
+    CompositionLocalProvider(
+        LocalApp provides guide,
+        LocalGuide provides state,
+        LocalNavigator provides navigator,
+        LocalSnackbar provides remember { SnackbarHostState() },
+    ) {
+        WithTextSize(data.settings.textSize) { Frame(controller, navigator) }
+        cite?.let { CiteSheet(it) { cite = null } }
+    }
+}
+
+/** Applies the text size of the app on top of the one of the system. Sheets and dialogs start from the system's one again. */
+@Composable
+fun WithTextSize(size: TextSize = LocalGuide.current.settings.textSize, content: @Composable () -> Unit) {
+    val density = LocalDensity.current
+    CompositionLocalProvider(LocalDensity provides Density(density.density, density.fontScale * size.factor), content)
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun Frame(controller: NavHostController, navigator: Navigator) {
+    val entry by controller.currentBackStackEntryAsState()
+    var tab by rememberSaveable { mutableStateOf(Tab.PLAY) }
+    // "Back" can lead to the first screen of another tab.
+    val shown = Tab.entries.firstOrNull { entry?.destination?.hasRoute(it.route::class) == true }
+    LaunchedEffect(shown) { if (shown != null) tab = shown }
+    val select = { chosen: Tab ->
+        if (chosen == tab) navigator.backToStart(chosen) else navigator.open(chosen)
+        tab = chosen
+    }
+    BoxWithConstraints(Modifier.fillMaxSize()) {
+        if (maxWidth >= WIDE) {
+            Row {
+                NavigationRail {
+                    Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp, Alignment.CenterVertically)) {
+                        for (item in Tab.entries) {
+                            NavigationRailItem(
+                                selected = item == tab,
+                                onClick = { select(item) },
+                                icon = { GuideIcon(item.icon) },
+                                label = { Text(stringResource(item.label)) },
+                                modifier = Modifier.testTag("tab-${item.name}"),
+                            )
+                        }
+                    }
+                }
+                Screens(controller, Modifier.weight(1f).imePadding())
+            }
+        } else {
+            Column {
+                Screens(controller, Modifier.weight(1f).then(if (WindowInsets.isImeVisible) Modifier.imePadding() else Modifier))
+                // The keyboard needs the room more than the tabs do.
+                if (!WindowInsets.isImeVisible) {
+                    NavigationBar {
+                        for (item in Tab.entries) {
+                            NavigationBarItem(
+                                selected = item == tab,
+                                onClick = { select(item) },
+                                icon = { GuideIcon(item.icon) },
+                                label = { Text(stringResource(item.label), maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                                modifier = Modifier.testTag("tab-${item.name}"),
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun Screens(controller: NavHostController, modifier: Modifier) {
+    NavHost(
+        navController = controller,
+        startDestination = Route.Play,
+        modifier = modifier,
+        enterTransition = { fadeIn(tween(160)) },
+        exitTransition = { fadeOut(tween(90)) },
+    ) {
+        playScreens()
+        rulesScreens()
+        scenarioScreens()
+        boxScreens()
+        moreScreens()
+    }
+}
+
+/** Shown for a moment after the start, while the content files are read. */
+@Composable
+private fun Loading() {
+    Column(
+        Modifier.fillMaxSize().padding(32.dp),
+        verticalArrangement = Arrangement.spacedBy(20.dp, Alignment.CenterVertically),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        CircularProgressIndicator()
+        Text(stringResource(R.string.loading), style = MaterialTheme.typography.bodyLarge)
+    }
+}
+
+/** Draws behind the bars of the system, with icons that fit the theme of the app. */
+@Composable
+private fun SystemBars(dark: Boolean) {
+    val activity = currentActivity() ?: return
+    LaunchedEffect(dark) {
+        val style = if (dark) SystemBarStyle.dark(Color.TRANSPARENT) else SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
+        activity.enableEdgeToEdge(style, style)
+    }
+}

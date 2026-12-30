@@ -107,7 +107,9 @@ android {
         unitTests {
             isIncludeAndroidResources = true
             all {
-                it.maxHeapSize = "3g"
+                // The screen tests run the whole app. Several classes at a time keep the suite short without filling the memory.
+                it.maxHeapSize = "2g"
+                it.maxParallelForks = (Runtime.getRuntime().availableProcessors() / 3).coerceIn(1, 4)
                 it.systemProperty("content.dir", file("src/main/assets/content").absolutePath)
                 it.systemProperty("screens.dir", layout.buildDirectory.dir("screens").get().asFile.absolutePath)
                 it.systemProperty("robolectric.logging.enabled", "false")

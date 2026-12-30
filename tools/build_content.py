@@ -43,6 +43,18 @@ WORDING = [(re.compile(pattern), text) for pattern, text in [
 ICON_REMARK = re.compile(r" \((?:printed as a )?[A-Za-z-]+(?: [a-z-]+)? icon\)(?!\S*:)")
 
 
+# Names of the statistic cards in the Czech Rulebook. Ability and Specialty cards are printed in English in every edition.
+CARD_NAMES = {"Attack": "Útok", "Defense": "Obrana", "Power": "Moc", "Knowledge": "Vědomosti", "Magic Arrow": "Magický šíp"}
+
+
+def card_name(name: str):
+    """A card of a starting deck, with its Czech name where the Rulebook has one."""
+    specialty = re.fullmatch(r"(.+) \(Specialty card with the numeral (\w+)\)", name)
+    if specialty:
+        return localized(f"{specialty[1]} (Specialty card {specialty[2]})", f"{specialty[1]} (karta zaměření {specialty[2]})")
+    return localized(name, CARD_NAMES.get(name))
+
+
 def load(name: str):
     return json.loads((DATA / name).read_text(encoding="utf-8"))
 
@@ -663,7 +675,7 @@ class Builder:
         slips = {r.id: r for r in read_records(CONTENT / "slips.txt")}
         self.extras: dict[str, dict] = {}
         for id_, key, value in read_rows(CONTENT / "scenario-extras.txt", 3):
-            if key not in ("startLevel", "maxLevel", "roundTypes"):
+            if key not in ("startLevel", "maxLevel", "roundTypes", "rounds"):
                 raise ContentError(f"content/scenario-extras.txt: unknown key '{key}'")
             self.extras.setdefault(id_, {})[key] = int(value) if value.isdigit() else value
         books: dict[str, list] = {}
@@ -688,7 +700,7 @@ class Builder:
                 "id": entry["id"], "kind": entry["kind"], "book": entry["book"], "bookProduct": entry["book_product"],
                 "number": entry["number_in_book"], "title": entry["title"], "mode": entry["mode"], "campaign": campaign,
                 "players": {"min": entry["players"]["min"], "max": entry["players"]["max"]},
-                "length": length(entry["length_rounds"]), "pages": pages(entry["pages"]),
+                "length": length(self._rounds(entry["id"]) or entry["length_rounds"]), "pages": pages(entry["pages"]),
                 "products": sorted(products, key=list(self.products).index), "optional": entry["products_optional"],
                 "rulings": sorted({r["finding"] for r in entry["review_refs"]} & self.ruling_ids),
                 "tiles": sum(n for n in [t.get("count") for t in entry["generic_tile_requirements"]] if isinstance(n, int)) or None,
@@ -702,6 +714,15 @@ class Builder:
             self.files[f"scenarios/{book}"] = [self._scenario(book, s, slips.get(s["id"])) for s in scenarios]
         if self.extras:
             raise ContentError(f"content/scenario-extras.txt: unknown scenarios {sorted(self.extras)}")
+
+    def _rounds(self, scenario: str) -> int | None:
+        """The number of rounds of a mode whose length the data only describes in words."""
+        if "rounds" not in self.extras.get(scenario, {}):
+            return None
+        rounds = self.extras[scenario].pop("rounds")
+        if not self.extras[scenario]:
+            del self.extras[scenario]
+        return rounds
 
     def _scenario(self, book: str, s: dict, slip: Record | None) -> dict:
         def tr(path: str, value):
@@ -787,7 +808,7 @@ class Builder:
             "components": [compact({"name": tr(f"component {i + 1}", c["name"]), "count": c.get("count")})
                            for i, c in enumerate(data["components_needed"])],
             "tiles": [{"id": t["id"], "t": tr(f"tile {t['id']}", t["placement"])} for t in data["map"]["tiles"]],
-            "decks": [{"player": d["player"], "cards": [{"name": c["name"], "count": c["count"]} for c in d["cards"]]}
+            "decks": [{"player": d["player"], "cards": [{"name": card_name(c["name"]), "count": c["count"]} for c in d["cards"]]}
                       for d in data["starting_decks"]],
             "resources": data["starting_resources"]["per_player"], "income": data["starting_income"]["per_player"],
             "setup": [compact({"n": s["n"], "take": takes.get(s["n"]), "title": tr(f"setup {s['n']} title", re.sub(r"^[IVX]+\.\s*", "", s["label"])),

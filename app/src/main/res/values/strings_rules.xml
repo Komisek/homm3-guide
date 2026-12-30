@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Names of the lists -->
+    <string name="faq">Official answers (FAQ)</string>
+    <string name="rulings">Open rulings</string>
+    <string name="symbols">Symbols</string>
+    <string name="glossary">Glossary</string>
+    <string name="units">Units</string>
+    <string name="heroes">Heroes</string>
+    <string name="towns">Towns and buildings</string>
+    <string name="locations">Map locations</string>
+    <string name="map_tiles">Map tiles</string>
+    <string name="campaigns">Campaigns</string>
+    <string name="tutorial">Introduction Scenario</string>
+    <string name="rules_by_subject">Rules by subject</string>
+    <plurals name="articles">
+        <item quantity="one">%d article</item>
+        <item quantity="other">%d articles</item>
+    </plurals>
+    <string name="open_points_here">Open points about this</string>
+    <string name="terms_here">Terms in the other language</string>
+    <string name="missing_title">Not found</string>
+    <string name="missing_text">This entry does not exist in this version of the guide.</string>
+    <string name="notes">Notes</string>
+    <!-- How sure a rule is -->
+    <string name="status_official">Printed rule</string>
+    <string name="status_later">Clarified later</string>
+    <string name="status_later_text">A later official text adds to the Rulebook or corrects it here.</string>
+    <string name="status_conflict">Official texts differ</string>
+    <string name="status_conflict_text">The official books do not agree with each other here.</string>
+    <string name="status_undefined">Not defined by the publisher</string>
+    <string name="status_undefined_text">No official text answers this. The table has to agree.</string>
+    <string name="status_slip">Slip in the book</string>
+    <string name="status_slip_text">The printed text contains an obvious mistake.</string>
+    <string name="status_our_reading">Our reading</string>
+    <string name="status_our_reading_text">The books leave this unclear. This is how we understand it.</string>
+    <!-- Rulings -->
+    <string name="ruling_title">Open ruling %s</string>
+    <string name="rulings_about">Places where the official texts differ or are silent. The guide proposes a reading; your table can choose another one. A choice of the table is never official.</string>
+    <string name="rulings_choosable">Your table decides</string>
+    <string name="rulings_answered">Answered by an official text</string>
+    <string name="ruling_from_table">Table ruling - not official</string>
+    <string name="ruling_proposed">Proposal of this guide</string>
+    <string name="ruling_open">Open: agree before you play</string>
+    <string name="ruling_claims">What the texts say</string>
+    <string name="ruling_options">How will you play it?</string>
+    <string name="ruling_our_proposal">Our proposal</string>
+    <string name="ruling_reset">Back to the proposal</string>
+    <string name="ruling_own">Our table plays it differently</string>
+    <string name="ruling_own_hint">Write down your own rule.</string>
+    <string name="ruling_own_label">Rule of our table</string>
+    <string name="ruling_share">Share all table rulings</string>
+    <!-- Official answers -->
+    <string name="faq_filter">Search the questions and answers</string>
+    <string name="nothing_matches">Nothing matches this filter.</string>
+    <string name="faq_mechanics">Game mechanics</string>
+    <string name="faq_cards">Cards</string>
+    <string name="faq_combat">Combat</string>
+    <string name="faq_town">Town</string>
+    <string name="faq_solo">Solo mode</string>
+    <string name="faq_pc">Different from the video game</string>
+    <string name="faq_introduction">Clarifications from the Introduction Scenario</string>
+    <string name="faq_changes">This answer changes what the Rulebook prints.</string>
+    <string name="faq_conflicts">This answer disagrees with another official text. See the open rulings.</string>
+    <string name="faq_new">The Rulebook does not cover this.</string>
+    <string name="faq_core">The matching place in the Rulebook</string>
+    <!-- Glossary -->
+    <string name="glossary_filter">Find a term in either language</string>
+    <string name="glossary_about">Czech terms come from the official Czech Rulebook. Names without a verified Czech form stay in English.</string>
+    <string name="term_unverified">Czech term not verified</string>
+    <string name="term_page">Rulebook p. %d</string>
+    <string name="term_page_cs">Czech edition p. %d</string>
+    <string name="term_component">Components</string>
+    <string name="term_mode">Game modes</string>
+    <string name="term_flow">Course of the game</string>
+    <string name="term_resource">Resources</string>
+    <string name="term_faction">Factions</string>
+    <string name="term_location_category">Kinds of locations</string>
+    <string name="term_unit_name">Names of units</string>
+    <string name="term_module">Expansions</string>
+    <string name="battlefield">Battlefield</string>
+    <string name="tournament">Tournament</string>
+    <!-- Symbols -->
+    <string name="symbols_about">The pictures are drawn for this guide. They stand for the same idea as the official symbols but look different.</string>
+    <string name="symbols_cards">On cards of the deck</string>
+    <string name="symbols_hero">On Hero cards</string>
+    <string name="symbols_unit">On unit cards</string>
+    <string name="symbols_map">On map tiles and dice</string>
+    <string name="symbols_school">Schools of Magic</string>
+    <!-- Units -->
+    <string name="unit_filter">Find a unit</string>
+    <string name="unit_neutral">Neutral units</string>
+    <string name="unit_summoned">Summoned units</string>
+    <string name="unit_bank">Creature Bank units</string>
+    <string name="unit_machine">War Machines</string>
+    <string name="unit_few_side">Few side</string>
+    <string name="unit_pack_side">The official books do not print the Pack side of this card. Read it from the card.</string>
+    <string name="unit_no_ability">No special ability is printed.</string>
+    <string name="unit_card">Price and card</string>
+    <string name="unit_price_factory">War Machine Factory</string>
+    <string name="unit_price_post">Trading Post</string>
+    <string name="unit_copies">Copies in the product</string>
+    <string name="free">free</string>
+    <!-- Heroes -->
+    <string name="hero_filter">Find a Hero, class or Specialty</string>
+    <string name="hero_might">Might</string>
+    <string name="hero_magic">Magic</string>
+    <string name="hero_deck">Starting deck</string>
+    <string name="hero_arrows">%d × Magic Arrow</string>
+    <string name="hero_ability">Ability: %s</string>
+    <string name="hero_specialty">Specialty: %s, card I</string>
+    <plurals name="hero_deck_sum">
+        <item quantity="one">%d card in total</item>
+        <item quantity="other">%d cards in total</item>
+    </plurals>
+    <string name="hero_other_side">Other side of the card</string>
+    <string name="hero_pair_unverified">The pair comes from the pictures in the books and was not checked on a real card.</string>
+    <string name="uncertain_values">Some values are hard to read in the official picture. Check your card.</string>
+    <!-- Towns -->
+    <plurals name="buildings">
+        <item quantity="one">%d building</item>
+        <item quantity="other">%d buildings</item>
+    </plurals>
+    <string name="town_buildings">Buildings</string>
+    <string name="town_effects">The effects of the buildings are printed on the Town board and its tiles. The guide lists names and prices only.</string>
+    <string name="town_income">Income of the Town</string>
+    <string name="town_income_unknown">The numbers on the income track of the Town board are not in the official books. Read them from the board.</string>
+    <!-- Locations -->
+    <string name="location_filter">Find a location</string>
+    <string name="location_flaggable">Flaggable</string>
+    <string name="location_flaggable_text">Put your faction cube on it. It is yours until somebody else takes it.</string>
+    <string name="location_visitable">Visitable</string>
+    <string name="location_visitable_text">One use for the whole game. A black cube marks it as used.</string>
+    <string name="location_revisitable">Revisitable</string>
+    <string name="location_revisitable_text">Every Hero can use it again and again.</string>
+    <string name="location_other">Other places</string>
+    <string name="location_other_text">This place has its own rule.</string>
+    <!-- Tiles -->
+    <string name="tile_title">Tile %s</string>
+    <string name="tile_no_group">Without a faction</string>
+    <string name="tile_back">Back</string>
+    <string name="tile_set">Set</string>
+    <string name="tile_element">Element</string>
+    <string name="back_starting">I - Starting tiles</string>
+    <string name="back_far">II-III - Far tiles</string>
+    <string name="back_near">IV-V - Near tiles</string>
+    <string name="back_center">VI-VII - Center tiles</string>
+    <string name="back_subterranean">Subterranean tiles</string>
+    <string name="back_sea">Sea tiles</string>
+    <string name="element_fire">Fire</string>
+    <string name="element_water">Water</string>
+    <string name="element_air">Air</string>
+    <string name="element_earth">Earth</string>
+    <!-- Search -->
+    <string name="search_hint">Word, card, symbol, tile code…</string>
+    <string name="search_about">The search looks into both languages and also finds places in your boxes. Try:</string>
+    <string name="search_only_owned">Only what I own</string>
+    <string name="search_empty">Not found in this guide. That does not mean that the rules say nothing about it.</string>
+    <string name="search_partial">No entry has all the words. These have at least one of them.</string>
+    <string name="search_faq">Official answers</string>
+    <string name="search_buildings">Buildings</string>
+    <string name="catalogue">Components</string>
+    <string-array name="search_examples">
+        <item>retaliation</item>
+        <item>Mage Guild</item>
+        <item>F16</item>
+        <item>dragon</item>
+        <item>morale</item>
+    </string-array>
+</resources>

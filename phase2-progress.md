@@ -39,3 +39,16 @@ Newest milestone at the bottom. Times are not logged; the git history has them.
     search documents (campaign spoilers are never indexed). Every link, citation and ID of the shipped content is resolved in a test.
   - `rules-engine`: rounds, income, Experience, Morale, trade, Neutral Unit draws, combat with initiative and damage preview, setup plan for all
     72 scenarios with box and tray, put-away list, rulings with the table's choice, tournament score, campaign progress.
+- [done] Czech for everything the player reads: 61 Mission Book scenarios, 3 Tournament scenarios, 198 official answers, the Introduction
+  Scenario, component names, 152 unit abilities. Every text was translated from the English data with the official Czech terms and then read once
+  against the English. A proofreading by a Czech player who owns the game is still open.
+  - Found on the way: 24 English texts from the phase 1 data that were wrong, unclear or a remark for ourselves. They ship corrected; the
+    corrections are listed in `content/en-fixes.txt` and `analysis/` itself is unchanged.
+- [done] App frame, reference and search, scenarios.
+  - One activity, five tabs with their own back stacks, light and dark theme, Czech and English (per-app language on Android 13+, own
+    setting below), larger text, page references that open the official PDF at the page in the browser.
+  - Rules by subject, open rulings with the table's choice, official answers, glossary, symbols, units, Heroes, Towns, locations, map tiles, diagrams.
+  - Full-text search over more than 1400 entries with SQLite FTS4, in both languages at once, with or without diacritics.
+  - Scenario list with filters, details, campaigns with results, Battlefield, Tournament, Introduction Scenario.
+  - Tests run the real app on the JVM and save pictures of the screens. They found two faults before anybody used the app: the backup file lacked
+    its format marker, and the check of imported profiles refused our own bundled one.

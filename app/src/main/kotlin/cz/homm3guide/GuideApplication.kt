@@ -5,4 +5,6 @@ package cz.homm3guide
 
 import android.app.Application
 
-class GuideApplication : Application()
+class GuideApplication : Application() {
+    val guide: Guide by lazy { Guide(this) }
+}

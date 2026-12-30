@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Lists and filters -->
+    <plurals name="players">
+        <item quantity="one">%d player</item>
+        <item quantity="other">%d players</item>
+    </plurals>
+    <string name="players_range">%1$d-%2$d players</string>
+    <string name="players_any">any number of players</string>
+    <plurals name="rounds">
+        <item quantity="one">%d round</item>
+        <item quantity="other">%d rounds</item>
+    </plurals>
+    <string name="rounds_range">%1$d-%2$d rounds</string>
+    <string name="rounds_by_difficulty">%1$d-%2$d rounds by difficulty</string>
+    <string name="mode_clash">Clash</string>
+    <string name="mode_campaign">Campaign</string>
+    <string name="mode_alliance">Alliance</string>
+    <string name="mode_coop">Cooperative</string>
+    <string name="mode_solo">Solo</string>
+    <plurals name="scenarios">
+        <item quantity="one">%d scenario</item>
+        <item quantity="other">%d scenarios</item>
+    </plurals>
+    <string name="scenario_filter">Find a scenario or campaign</string>
+    <string name="scenario_more_filters">More filters and order</string>
+    <string name="scenario_only_playable">Only what I can play</string>
+    <string name="scenario_length">Length</string>
+    <string name="scenario_order">Order</string>
+    <string name="length_short">up to %d rounds</string>
+    <string name="length_long">%d rounds and more</string>
+    <string name="order_book">By book</string>
+    <string name="order_title">By title</string>
+    <string name="scenario_missing">missing: %s</string>
+    <!-- A scenario -->
+    <string name="scenario_missing_title">Not in your collection</string>
+    <string name="scenario_set_up">Set up this scenario</string>
+    <string name="scenario_open_page">Official pages: %s</string>
+    <string name="campaign_part">Part %1$d of %2$d</string>
+    <string name="scenario_needs">What you need</string>
+    <string name="scenario_optional">Optional: %s</string>
+    <string name="scenario_needs_note">The Mission Books print no complete list of products. This list follows from the tiles, units and rules the scenario uses.</string>
+    <string name="scenario_battlefield_hint">This mode has no Mission Book page. Its whole setup is in the rules.</string>
+    <string name="scenario_goal">Goal</string>
+    <string name="scenario_win">You win</string>
+    <string name="scenario_loss">You lose</string>
+    <string name="scenario_limit">End of the last round</string>
+    <string name="scenario_players">Players and opponents</string>
+    <string name="scenario_teams">Teams</string>
+    <string name="scenario_restriction">Who plays what</string>
+    <string name="scenario_ai">AI opponent (contains the armies)</string>
+    <string name="scenario_map">Map</string>
+    <string name="scenario_pool">Pool per player</string>
+    <string name="scenario_layout">How the map is laid out</string>
+    <string name="tile_need">%1$s, back %2$s</string>
+    <string name="scenario_start">Start of the game</string>
+    <string name="level">Level</string>
+    <string name="starting_resources">Resources</string>
+    <string name="starting_income">Income</string>
+    <string name="starting_buildings">Buildings</string>
+    <string name="starting_units">Units</string>
+    <string name="starting_bonus">Bonus</string>
+    <string name="not_printed">not printed in the book</string>
+    <string name="scenario_special">Special components</string>
+    <string name="scenario_max_level">up to level %d</string>
+    <string name="phase_before">Before the start</string>
+    <string name="phase_during">Special rules</string>
+    <string name="phase_end">At the end</string>
+    <string name="phase_other">Other rules</string>
+    <string name="scenario_events">Events</string>
+    <string name="scenario_carry">What you keep for the next scenario</string>
+    <string name="scenario_slips">Mistakes in the book</string>
+    <string name="scenario_open">What the book leaves open</string>
+    <plurals name="points">
+        <item quantity="one">%d point</item>
+        <item quantity="other">%d points</item>
+    </plurals>
+    <string name="spoiler">Part of the story. Tap to show.</string>
+    <string name="spoiler_rule">Hidden rule of the story</string>
+    <!-- Campaigns -->
+    <string name="campaign_won">%1$d of %2$d won</string>
+    <string name="campaign_next">next</string>
+    <string name="campaign_spoilers">Parts of the story stay hidden until you ask for them.</string>
+    <string name="campaign_add_result">Add the result</string>
+    <string name="campaign_edit_result">Change the result</string>
+    <string name="campaign_notes">What you keep: cards, resources, notes</string>
+    <string name="outcome_won">Won</string>
+    <string name="outcome_lost">Lost</string>
+    <string name="difficulty">Difficulty</string>
+    <string name="hero">Hero</string>
+    <!-- Battlefield and Tournament -->
+    <string name="battlefield_about">Large battles on a board with hexagons: on their own (Skirmish), after a card adventure (Adventure), or for fights between Heroes in a normal game.</string>
+    <string name="modes">Modes</string>
+    <string name="score">Victory Points</string>
+    <!-- The Introduction Scenario -->
+    <string name="tutorial_about">The best way to learn: the first round is scripted step by step for two players.</string>
+    <string name="tutorial_start">Start this game</string>
+    <string name="tutorial_resume">Back to the running game</string>
+    <string name="tutorial_setup">Setup</string>
+    <string name="tutorial_round">The first round</string>
+    <string name="tutorial_done">%1$d of %2$d steps done</string>
+    <string name="tutorial_later">Later rounds</string>
+    <string name="tutorial_deviations">Different from the normal rules</string>
+    <string name="tutorial_deviations_about">The booklet simplifies some things. In a normal game these rules apply differently.</string>
+    <string name="tutorial_exception">only in this lesson</string>
+    <string name="hero_ability_label">Ability</string>
+    <string name="hero_specialty_label">Specialty</string>
+    <plurals name="steps">
+        <item quantity="one">%d step</item>
+        <item quantity="other">%d steps</item>
+    </plurals>
+    <string name="step">Step %d</string>
+</resources>

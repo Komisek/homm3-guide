@@ -2,6 +2,7 @@
 # The text itself (with its page) stays in the rules of the same scenario.
 # startLevel: level of the Main Hero at the start. maxLevel: Experience stops there.
 # roundTypes: "resource" when every round is a Resource round.
+# rounds: the length of a Battlefield mode (Battlefield Rulebook p. 6).
 mb-core/all-for-one | startLevel | 3
 mb-core/homecoming | maxLevel | 4
 mb-core/homecoming | roundTypes | resource
@@ -12,3 +13,6 @@ mb-sg/target | maxLevel | 4
 mb-sg/master | maxLevel | 5
 mb-conflux/troubled-walking-on-clouds | maxLevel | 4
 mb-conflux/dancing-in-water-and-fire | maxLevel | 5
+battlefield/bf-adventure-small | rounds | 9
+battlefield/bf-adventure-medium | rounds | 13
+battlefield/bf-adventure-large | rounds | 16

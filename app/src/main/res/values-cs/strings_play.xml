@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Difficulty -->
+    <string name="difficulty_easy">Snadná</string>
+    <string name="difficulty_normal">Normální</string>
+    <string name="difficulty_hard">Obtížná</string>
+    <string name="difficulty_impossible">Nemožná</string>
+</resources>

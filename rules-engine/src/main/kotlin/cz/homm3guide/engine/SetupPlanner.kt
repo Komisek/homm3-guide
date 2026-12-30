@@ -352,7 +352,7 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
 
         private fun tileLine(need: TileNeed): PlannedLine {
             val count = need.countFor(config.seats.size)
-            val type = tileType(need)
+            val type = tileType(content, need)
             val back = need.back ?: "-"
             return when {
                 need.type == "other" -> if (count == null) PlannedLine(LineKind.MISSING, type) else value("setup.map-token", "count" to count, "type" to type)
@@ -361,13 +361,6 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
                 need.ids.size > count -> value("setup.tiles-pool", "count" to count, "type" to type, "back" to back, "ids" to need.ids.joinToString(", "))
                 else -> value("setup.tiles-ids", "count" to count, "type" to type, "back" to back, "ids" to need.ids.joinToString(", "))
             }
-        }
-
-        private fun tileType(need: TileNeed): LText {
-            val variant = need.variant?.let { content.phrase("tile.$it") }
-            if (need.type == "other") return variant ?: LText.same(need.type)
-            val type = content.phrase("tile.${need.type}")
-            return if (variant == null) type else LText("${type.en} ${variant.en}", "${type.cs} ${variant.cs}")
         }
 
         /** For a pool of named tiles: which of them are in the collection. */
@@ -386,4 +379,12 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
         const val CORE = "core"
         val PHASES = listOf("before-start", "during", "end", "other")
     }
+}
+
+/** The kind of a tile or token in words, for example "Near Elemental". */
+fun tileType(content: ContentRepository, need: TileNeed): LText {
+    val variant = need.variant?.let { content.phrase("tile.$it") }
+    if (need.type == "other") return variant ?: LText.same(need.type)
+    val type = content.phrase("tile.${need.type}")
+    return if (variant == null) type else LText("${type.en} ${variant.en}", "${type.cs} ${variant.cs}")
 }

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Lists and filters -->
+    <plurals name="players">
+        <item quantity="one">%d hráč</item>
+        <item quantity="few">%d hráči</item>
+        <item quantity="many">%d hráčů</item>
+        <item quantity="other">%d hráčů</item>
+    </plurals>
+    <string name="players_range">%1$d-%2$d hráči</string>
+    <string name="players_any">libovolný počet hráčů</string>
+    <plurals name="rounds">
+        <item quantity="one">%d kolo</item>
+        <item quantity="few">%d kola</item>
+        <item quantity="many">%d kol</item>
+        <item quantity="other">%d kol</item>
+    </plurals>
+    <string name="rounds_range">%1$d-%2$d kol</string>
+    <string name="rounds_by_difficulty">%1$d-%2$d kol podle obtížnosti</string>
+    <string name="mode_clash">Střet</string>
+    <string name="mode_campaign">Kampaň</string>
+    <string name="mode_alliance">Aliance</string>
+    <string name="mode_coop">Kooperace</string>
+    <string name="mode_solo">Sólo</string>
+    <plurals name="scenarios">
+        <item quantity="one">%d scénář</item>
+        <item quantity="few">%d scénáře</item>
+        <item quantity="many">%d scénářů</item>
+        <item quantity="other">%d scénářů</item>
+    </plurals>
+    <string name="scenario_filter">Najít scénář nebo kampaň</string>
+    <string name="scenario_more_filters">Další filtry a řazení</string>
+    <string name="scenario_only_playable">Jen co si můžu zahrát</string>
+    <string name="scenario_length">Délka</string>
+    <string name="scenario_order">Řazení</string>
+    <string name="length_short">do %d kol</string>
+    <string name="length_long">%d kol a víc</string>
+    <string name="order_book">Podle knihy</string>
+    <string name="order_title">Podle názvu</string>
+    <string name="scenario_missing">chybí: %s</string>
+    <!-- A scenario -->
+    <string name="scenario_missing_title">Ve sbírce nemáte</string>
+    <string name="scenario_set_up">Připravit tento scénář</string>
+    <string name="scenario_open_page">Oficiální strany: %s</string>
+    <string name="campaign_part">%1$d. díl z %2$d</string>
+    <string name="scenario_needs">Co potřebujete</string>
+    <string name="scenario_optional">Nepovinně: %s</string>
+    <string name="scenario_needs_note">Knihy misí úplný seznam produktů neuvádějí. Tento seznam vychází z dílků, jednotek a pravidel, které scénář používá.</string>
+    <string name="scenario_battlefield_hint">Tento mód nemá stránku v Knize misí. Celou přípravu najdete v pravidlech.</string>
+    <string name="scenario_goal">Cíl</string>
+    <string name="scenario_win">Vyhráváte</string>
+    <string name="scenario_loss">Prohráváte</string>
+    <string name="scenario_limit">Konec posledního kola</string>
+    <string name="scenario_players">Hráči a soupeři</string>
+    <string name="scenario_teams">Týmy</string>
+    <string name="scenario_restriction">Kdo za koho hraje</string>
+    <string name="scenario_ai">Soupeř AI (obsahuje armády)</string>
+    <string name="scenario_map">Mapa</string>
+    <string name="scenario_pool">Zásoba na hráče</string>
+    <string name="scenario_layout">Jak se mapa vykládá</string>
+    <string name="tile_need">%1$s, rub %2$s</string>
+    <string name="scenario_start">Začátek hry</string>
+    <string name="level">Úroveň</string>
+    <string name="starting_resources">Suroviny</string>
+    <string name="starting_income">Příjem</string>
+    <string name="starting_buildings">Budovy</string>
+    <string name="starting_units">Jednotky</string>
+    <string name="starting_bonus">Bonus</string>
+    <string name="not_printed">v knize neuvedeno</string>
+    <string name="scenario_special">Zvláštní komponenty</string>
+    <string name="scenario_max_level">do úrovně %d</string>
+    <string name="phase_before">Před začátkem</string>
+    <string name="phase_during">Zvláštní pravidla</string>
+    <string name="phase_end">Na konci</string>
+    <string name="phase_other">Další pravidla</string>
+    <string name="scenario_events">Události</string>
+    <string name="scenario_carry">Co si necháte do dalšího scénáře</string>
+    <string name="scenario_slips">Chyby v knize</string>
+    <string name="scenario_open">Co kniha neříká</string>
+    <plurals name="points">
+        <item quantity="one">%d bod</item>
+        <item quantity="few">%d body</item>
+        <item quantity="many">%d bodů</item>
+        <item quantity="other">%d bodů</item>
+    </plurals>
+    <string name="spoiler">Část příběhu. Klepnutím zobrazíte.</string>
+    <string name="spoiler_rule">Skryté pravidlo příběhu</string>
+    <!-- Campaigns -->
+    <string name="campaign_won">vyhráno %1$d z %2$d</string>
+    <string name="campaign_next">další</string>
+    <string name="campaign_spoilers">Části příběhu zůstávají skryté, dokud si o ně neřeknete.</string>
+    <string name="campaign_add_result">Zapsat výsledek</string>
+    <string name="campaign_edit_result">Upravit výsledek</string>
+    <string name="campaign_notes">Co si necháváte: karty, suroviny, poznámky</string>
+    <string name="outcome_won">Vyhráno</string>
+    <string name="outcome_lost">Prohráno</string>
+    <string name="difficulty">Obtížnost</string>
+    <string name="hero">Hrdina</string>
+    <!-- Battlefield and Tournament -->
+    <string name="battlefield_about">Velké bitvy na šestiúhelníkové desce: samostatně (Skirmish), po karetním dobrodružství (Adventure), nebo pro souboje hrdinů v běžné hře.</string>
+    <string name="modes">Módy</string>
+    <string name="score">Vítězné body</string>
+    <!-- The Introduction Scenario -->
+    <string name="tutorial_about">Nejlepší způsob, jak se hru naučit: první kolo je krok za krokem předepsané pro dva hráče.</string>
+    <string name="tutorial_start">Začít tuto hru</string>
+    <string name="tutorial_resume">Zpět do rozehrané hry</string>
+    <string name="tutorial_setup">Příprava</string>
+    <string name="tutorial_round">První kolo</string>
+    <string name="tutorial_done">hotovo %1$d z %2$d kroků</string>
+    <string name="tutorial_later">Další kola</string>
+    <string name="tutorial_deviations">Rozdíly proti běžným pravidlům</string>
+    <string name="tutorial_deviations_about">Knížka některé věci zjednodušuje. V běžné hře tato pravidla platí jinak.</string>
+    <string name="tutorial_exception">jen pro výuku</string>
+    <string name="hero_ability_label">Dovednost</string>
+    <string name="hero_specialty_label">Zaměření</string>
+    <plurals name="steps">
+        <item quantity="one">%d krok</item>
+        <item quantity="few">%d kroky</item>
+        <item quantity="many">%d kroků</item>
+        <item quantity="other">%d kroků</item>
+    </plurals>
+    <string name="step">Krok %d</string>
+</resources>
