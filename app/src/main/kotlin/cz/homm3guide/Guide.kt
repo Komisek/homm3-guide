@@ -8,6 +8,7 @@ import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.datastore.preferences.preferencesDataStoreFile
 import androidx.room.Room
 import cz.homm3guide.content.ContentRepository
+import cz.homm3guide.content.PartFinder
 import cz.homm3guide.data.AssetContentSource
 import cz.homm3guide.data.BackupService
 import cz.homm3guide.data.SearchDatabase
@@ -50,6 +51,8 @@ class Guide(context: Context) {
     val user = UserStore(userDatabase.dao())
     val sessions = SessionController(user, scope, System::currentTimeMillis)
     val search = SearchIndex(content, searchDatabase.dao())
+    val parts = PartFinder(content)
+
     /** The choices of the user; null until they are read for the first time. */
     val data: StateFlow<UserData?> = UserData.of(settings, user).stateIn(scope, SharingStarted.Eagerly, null)
     val backup = BackupService(settings, user, sessions, System::currentTimeMillis)

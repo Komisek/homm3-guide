@@ -22,6 +22,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
 import cz.homm3guide.content.Link
+import cz.homm3guide.data.ProfileChoice
 import cz.homm3guide.engine.GameSession
 import cz.homm3guide.engine.Stage
 import cz.homm3guide.ui.LocalApp
@@ -35,6 +36,7 @@ import cz.homm3guide.ui.components.Screen
 import cz.homm3guide.ui.components.SectionTitle
 import cz.homm3guide.ui.components.TileGrid
 import cz.homm3guide.ui.more.PresetChips
+import cz.homm3guide.ui.more.ProductPreset
 import cz.homm3guide.ui.more.with
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
@@ -91,7 +93,14 @@ private fun WelcomeCard() {
         Text(stringResource(R.string.welcome_title), style = MaterialTheme.typography.titleMedium)
         Text(stringResource(R.string.welcome_text), style = MaterialTheme.typography.bodyMedium)
         val products = guide.content.products
-        PresetChips(guide.settings, products) { preset -> app.launch { settings.update { it.with(preset, products) } } }
+        PresetChips(guide.settings, products) { preset ->
+            app.launch {
+                settings.update {
+                    // The example describes the big storage boxes, which nobody has with the Core Game alone.
+                    it.with(preset, products).copy(profile = if (preset == ProductPreset.CORE) ProfileChoice.NONE else it.profile)
+                }
+            }
+        }
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             TextButton(onClick = { navigator.open(Route.Products) }) { Text(stringResource(R.string.preset_choose)) }
             TextButton(onClick = { app.launch { settings.update { it.copy(welcomeDone = true) } } }) { Text(stringResource(R.string.later)) }

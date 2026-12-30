@@ -9,7 +9,7 @@ Newest milestone at the bottom. Times are not logged; the git history has them.
   setup-step generator, combat, trackers) are plain Kotlin and run in fast JVM tests; `app` holds Compose UI, Room, DataStore.
 - **Content pipeline:** `tools/build_content.py` reads `analysis/data/` (never writes there) and our own texts in `content/`,
   and writes `app/src/main/assets/content/`. The generated assets are committed, so a clean checkout builds without Python.
-- **Languages:** every text is `{en, cs}`. A missing Czech text falls back to English and is marked in the app. Official Czech
+- **Languages:** every text is `{en, cs}`. A missing Czech text falls back to English. Official Czech
   terms come only from `glossary.json`; expansion terms without a verified Czech form stay English.
 - **Rulings:** defaults from REVIEW.md, all documented readings offered, the table's choice is stored and labelled
   "table ruling - not official".
@@ -64,3 +64,11 @@ Newest milestone at the bottom. Times are not logged; the git history has them.
     numbers of their own cards once; they are kept, backed up and used in every later Combat.
   - Tests play whole games on the JVM: guards into the trackers, a siege that ends with a surrender, a Skirmish, setup to put away. They and the
     pictures found four faults of the engine and the screens, all corrected (for example a side got a second turn after a tie when its first unit was beaten by a Retaliation).
+- [done] Boxes tab.
+  - The boxes of the storage profile from the top to the bottom with the contents and the confidence of each record, the packing order, the five model
+    trays with the official codes (the two slips of the Trays Guides are marked), and a page for each group of components.
+  - "Find a component" searches 132 models by code or name and all 1397 lines of the official Content Guides, in both languages, and says
+    where the part lies. Catalogue by product with counts, pages and the nine slips of the guides.
+  - Places can be recorded everywhere ("recorded by you"); what nobody knows is a list with the reason and the smallest fix.
+  - Profile: none, the example, or a file from another owner; export and import through the file picker of the system, without any permission.
+  - 864 of the 1397 parts keep their printed English name, because there is no official Czech one.

@@ -31,10 +31,12 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
 import cz.homm3guide.content.Confidence
+import cz.homm3guide.content.Part
 import cz.homm3guide.content.StorageFamily
 import cz.homm3guide.content.UserPlace
 import cz.homm3guide.engine.PlannedPlace
 import cz.homm3guide.engine.PlannedTake
+import cz.homm3guide.ui.GuideState
 import cz.homm3guide.ui.LocalApp
 import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.components.Banner
@@ -76,17 +78,40 @@ fun placeName(family: StorageFamily): String? {
 /** Something to take from a box: what, how many, and from where. */
 @Composable
 fun TakeRow(take: PlannedTake) {
-    var recording by rememberSaveable { mutableStateOf<String?>(null) }
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         GuideIcon("box", tint = MaterialTheme.colorScheme.primary, size = 20.dp, modifier = Modifier.padding(top = 2.dp))
         Column(Modifier.weight(1f)) {
             val label = text(take.label)
             Text(if (take.count == null) label else "${take.count} × $label", style = MaterialTheme.typography.bodyLarge)
-            for (place in take.places) PlaceLine(place, onRecord = { recording = place.family.family })
-            if (take.places.isEmpty()) Text(stringResource(R.string.place_unknown), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            PlaceLines(take.places)
+        }
+    }
+}
+
+/**
+ * The places of a component, each a link. Where nothing is recorded, the place can be written down; for that [family] names
+ * the component when there is no place at all.
+ */
+@Composable
+fun PlaceLines(places: List<PlannedPlace>, family: String? = null) {
+    var recording by rememberSaveable { mutableStateOf<String?>(null) }
+    for (place in places) PlaceLine(place, onRecord = { recording = place.family.family })
+    if (places.isEmpty()) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(stringResource(R.string.place_unknown), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            if (family != null) TextButton(onClick = { recording = family }, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.place_record)) }
         }
     }
     recording?.let { RecordPlaceSheet(it) { recording = null } }
+}
+
+/** Where a part lies: its compartment when the profile has that tray, otherwise the places of its family. */
+fun GuideState.placesOf(part: Part): List<PlannedPlace> {
+    val spot = part.spot
+    val unit = spot?.let { profile.unitOfTray(it.tray.id) }
+    val models = if (unit == null) null else profile.family(part.family).firstOrNull { unit.id in it.units }
+    if (spot != null && unit != null && models != null) return listOf(PlannedPlace(models, listOf(unit), spot.cavity.code))
+    return profile.places(part.family, listOf(part.product)).map { PlannedPlace(it, it.units.mapNotNull(profile::unit)) }
 }
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -152,4 +177,29 @@ fun RecordPlaceSheet(family: String, onClose: () -> Unit) {
             TextButton(onClick = onClose) { Text(stringResource(R.string.cancel)) }
         }
     }
+}
+
+/** The pictogram of a component family. A family that this version does not know gets the sign of a box. */
+fun familyIcon(family: String): String = when (family) {
+    "books" -> "book"
+    "players-aids" -> "note"
+    "map-tiles" -> "tiles"
+    "town-boards" -> "town"
+    "hero-cards" -> "helmet"
+    "unit-cards" -> "people"
+    "neutral-cards" -> "dragon"
+    "might-magic-cards", "ai-cards", "battlefield-cards" -> "cards"
+    "astrologers" -> "star"
+    "fortification" -> "tower"
+    "combat-board" -> "swords"
+    "battlefield-board" -> "hex"
+    "battlefield-obstacles" -> "stone"
+    "round-tracker" -> "clock"
+    "dice" -> "attack-die"
+    "tokens" -> "gold"
+    "plastic-tokens" -> "drop"
+    "map-models" -> "chest"
+    "models" -> "tray"
+    "naval" -> "ship"
+    else -> "box"
 }

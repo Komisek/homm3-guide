@@ -57,7 +57,8 @@ sealed interface Route {
     @Serializable data class Box(val id: String) : Route
     @Serializable data class Place(val id: String) : Route
     @Serializable data class Component(val family: String) : Route
-    @Serializable data class Tray(val id: String) : Route
+    /** A tray for models; [code] marks one compartment. */
+    @Serializable data class Tray(val id: String, val code: String? = null) : Route
     @Serializable data object FindComponent : Route
     @Serializable data object Catalogue : Route
     @Serializable data class CatalogueSection(val id: String) : Route

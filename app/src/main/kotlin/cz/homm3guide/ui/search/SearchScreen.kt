@@ -10,7 +10,6 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.LinearProgressIndicator
@@ -21,7 +20,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -50,6 +48,8 @@ import cz.homm3guide.ui.components.Panel
 import cz.homm3guide.ui.components.Screen
 import cz.homm3guide.ui.components.Tag
 import cz.homm3guide.ui.components.asTitle
+import cz.homm3guide.ui.components.rememberListFor
+import cz.homm3guide.ui.components.rememberResult
 import cz.homm3guide.ui.components.TagRow
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Navigator
@@ -65,21 +65,16 @@ fun SearchScreen(initial: String) {
     var type by rememberSaveable { mutableStateOf<DocType?>(null) }
     var onlyOwned by rememberSaveable { mutableStateOf(false) }
     val focus = remember { FocusRequester() }
-    val result by produceState<SearchResult?>(null, query, onlyOwned, guide) {
-        if (query.isBlank()) {
-            value = null
-        } else {
-            delay(TYPING_PAUSE)
-            value = app.search.find(query, guide.lang, guide.profile, guide.filter, onlyOwned)
-        }
+    val result: SearchResult? = rememberResult(listOf(query, onlyOwned, guide)) {
+        if (query.isBlank()) return@rememberResult null
+        delay(TYPING_PAUSE)
+        app.search.find(query, guide.lang, guide.profile, guide.filter, onlyOwned)
     }
-    val list = rememberLazyListState()
     LaunchedEffect(Unit) { if (query.isEmpty()) focus.requestFocus() }
-    LaunchedEffect(query, type) { list.scrollToItem(0) }
     Screen(
         title = stringResource(R.string.search),
         showSearch = false,
-        state = list,
+        state = rememberListFor("$query/$type/$onlyOwned"),
         spacing = 8,
         header = {
             Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {

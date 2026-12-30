@@ -111,13 +111,13 @@ fun OpenLinkButtons(url: String, label: String, modifier: Modifier = Modifier) {
     val noApp = stringResource(R.string.no_browser)
     val copied = stringResource(R.string.copied)
     Row(modifier, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        Button(onClick = { if (!openUrl(context, url)) scope.launch { snackbar.showSnackbar(noApp) } }) {
+        Button(onClick = { if (!openUrl(context, url)) scope.launch { snackbar.tell(noApp) } }) {
             GuideIcon("link", Modifier.padding(end = 8.dp).size(18.dp), size = 18.dp)
             Text(label)
         }
         TextButton(onClick = {
             copyText(context, url)
-            scope.launch { snackbar.showSnackbar(copied) }
+            scope.launch { snackbar.tell(copied) }
         }) { Text(stringResource(R.string.copy_link)) }
     }
 }

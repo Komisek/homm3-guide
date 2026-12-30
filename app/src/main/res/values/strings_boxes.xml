@@ -15,4 +15,112 @@
     <string name="place_box">Box</string>
     <string name="place_inside">Place in the box, for example “small bag in the lid”</string>
     <string name="place_replaces">Your record replaces all places that the profile names for this.</string>
+    <!-- The first screen of the tab and the pages of a box -->
+    <string name="boxes_profile">Where things are: %s</string>
+    <string name="boxes_none">The guide knows what belongs to the game, but not where you keep it. Load the example, or record a place for each component.</string>
+    <string name="boxes_yours">Your boxes</string>
+    <plurals name="boxes_places">
+        <item quantity="one">%d place</item>
+        <item quantity="other">%d places</item>
+    </plurals>
+    <string name="boxes_more">More</string>
+    <string name="box_top_down">From the top to the bottom</string>
+    <string name="box_loose">Other places in this box</string>
+    <string name="box_recorded">Recorded by you</string>
+    <string name="box_layer">Layer %s from the top</string>
+    <string name="box_pack">How to pack this box</string>
+    <string name="box_pack_left">Not in this order: %s</string>
+    <string name="place_contents">What belongs here</string>
+    <string name="place_tray_open">Show the tray with its codes</string>
+    <string name="place_open_box">Open the box</string>
+    <string name="place_change">Change your record</string>
+    <!-- A component family -->
+    <string name="component_recognise">How to recognise it</string>
+    <string name="component_places">Where it is</string>
+    <string name="component_parts">What it consists of</string>
+    <string name="component_parts_note">Counts from the Content Guides of the products.</string>
+    <string name="component_no_place">Nobody has recorded where it is.</string>
+    <plurals name="pieces">
+        <item quantity="one">%d piece</item>
+        <item quantity="other">%d pieces</item>
+    </plurals>
+    <!-- Trays -->
+    <string name="trays">Model trays</string>
+    <string name="trays_note">The trays of the two big storage boxes. A letter stands for the faction: 1 to 7 are units, 8 and 9 Heroes, 10 the Town.</string>
+    <string name="tray_title">Box %1$s, tray %2$s</string>
+    <plurals name="tray_count">
+        <item quantity="one">%d compartment</item>
+        <item quantity="other">%d compartments</item>
+    </plurals>
+    <string name="tray_order">Sorted by code. The Trays Guide shows how the compartments really lie.</string>
+    <string name="tray_slip">Slip in the Trays Guide</string>
+    <string name="tray_not_in_profile">Your storage profile does not name this tray.</string>
+    <string name="kind_unit">Unit</string>
+    <string name="kind_hero">Hero</string>
+    <string name="kind_town">Town</string>
+    <string name="kind_machine">War Machine</string>
+    <string name="kind_location">Location</string>
+    <string name="cavity_card">Card of the unit</string>
+    <!-- Finding a component -->
+    <string name="find_hint">Name, code or type: N8, dice, Monolith</string>
+    <string name="find_field">Name, code or type</string>
+    <string name="find_about">Searches the models in the trays and every line of the official Content Guides. Many cards only have their English name here.</string>
+    <string name="find_empty">Nothing found. Try the English name, or fewer letters.</string>
+    <plurals name="find_more">
+        <item quantity="one">%d more result. Type more to narrow the list.</item>
+        <item quantity="other">%d more results. Type more to narrow the list.</item>
+    </plurals>
+    <string name="find_model">Model</string>
+    <string name="find_families">Groups of components</string>
+    <string name="find_parts">Single components</string>
+    <string-array name="find_examples">
+        <item>dice</item>
+        <item>Halberdiers</item>
+        <item>N8</item>
+        <item>Round tracker</item>
+        <item>Monolith</item>
+    </string-array>
+    <!-- The catalogue -->
+    <string name="catalogue_about">What the official Content Guides list. Parts keep their printed name where no official Czech one is known.</string>
+    <string name="catalogue_guide">Content Guide</string>
+    <plurals name="catalogue_lines">
+        <item quantity="one">%d kind</item>
+        <item quantity="other">%d kinds</item>
+    </plurals>
+    <string name="catalogue_slips">Slips in the guide</string>
+    <string name="catalogue_printed">printed: %s</string>
+    <string name="catalogue_listed">listed: %s</string>
+    <string name="catalogue_differ">The printed total does not match the list.</string>
+    <string name="catalogue_size">Size in mm</string>
+    <string name="catalogue_list">List</string>
+    <string name="catalogue_no_count">no count printed</string>
+    <string name="page_short">p. %s</string>
+    <!-- What is missing in the records -->
+    <string name="gaps">What is not recorded</string>
+    <string name="gaps_about">The profile says only what somebody has seen or written down. These points are open.</string>
+    <string name="gaps_none">The profile has no open points.</string>
+    <string name="gaps_without_place">Without a place</string>
+    <string name="gaps_without_note">Record a place once, and every list of the guide will show it.</string>
+    <string name="gap_general">Not in any box</string>
+    <string name="gap_why">What it affects</string>
+    <string name="gap_fix">What helps</string>
+    <!-- Storage profile -->
+    <string name="profile">Storage profile</string>
+    <string name="profile_about">A profile says which component lies in which box and tray. The setup list, the search and putting away use it.</string>
+    <string name="profile_none">No profile</string>
+    <string name="profile_none_about">Only the places you record yourself.</string>
+    <string name="profile_example">Example: two big boxes</string>
+    <string name="profile_example_about">How one owner packed both campaigns into the two storage boxes. Places without a record say so.</string>
+    <string name="profile_own">Imported profile</string>
+    <string name="profile_own_missing">Nothing imported yet.</string>
+    <string name="profile_export">Save as a file</string>
+    <string name="profile_import">Load from a file</string>
+    <string name="profile_export_note">The file has the chosen profile together with the places you recorded. Another owner can load it.</string>
+    <string name="profile_imported">Profile loaded</string>
+    <string name="profile_import_failed">This file is not a storage profile of this guide.</string>
+    <string name="profile_recorded">Places you recorded</string>
+    <string name="profile_recorded_none">Nothing yet. You can record a place at every component.</string>
+    <string name="file_saved">Saved</string>
+    <string name="file_not_saved">The file could not be written.</string>
+    <string name="file_not_read">The file could not be read.</string>
 </resources>

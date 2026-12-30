@@ -15,4 +15,122 @@
     <string name="place_box">Krabice</string>
     <string name="place_inside">Místo v krabici, třeba „malý sáček ve víku“</string>
     <string name="place_replaces">Váš záznam nahradí všechna místa, která k tomu uvádí profil.</string>
+    <!-- The first screen of the tab and the pages of a box -->
+    <string name="boxes_profile">Uložení: %s</string>
+    <string name="boxes_none">Průvodce ví, co do hry patří, ale ne, kde to máte. Načtěte příklad, nebo zapište místo každé komponenty.</string>
+    <string name="boxes_yours">Vaše krabice</string>
+    <plurals name="boxes_places">
+        <item quantity="one">%d místo</item>
+        <item quantity="few">%d místa</item>
+        <item quantity="many">%d míst</item>
+        <item quantity="other">%d míst</item>
+    </plurals>
+    <string name="boxes_more">Další</string>
+    <string name="box_top_down">Odshora dolů</string>
+    <string name="box_loose">Další místa v krabici</string>
+    <string name="box_recorded">Vaše záznamy</string>
+    <string name="box_layer">Vrstva %s odshora</string>
+    <string name="box_pack">Jak krabici zabalit</string>
+    <string name="box_pack_left">V tomto pořadí chybí: %s</string>
+    <string name="place_contents">Co sem patří</string>
+    <string name="place_tray_open">Ukázat tác s kódy</string>
+    <string name="place_open_box">Otevřít krabici</string>
+    <string name="place_change">Změnit váš záznam</string>
+    <!-- A component family -->
+    <string name="component_recognise">Jak to poznáte</string>
+    <string name="component_places">Kde to je</string>
+    <string name="component_parts">Z čeho se skládá</string>
+    <string name="component_parts_note">Počty podle průvodců obsahem.</string>
+    <string name="component_no_place">Nikdo nezapsal, kde to je.</string>
+    <plurals name="pieces">
+        <item quantity="one">%d kus</item>
+        <item quantity="few">%d kusy</item>
+        <item quantity="many">%d kusů</item>
+        <item quantity="other">%d kusů</item>
+    </plurals>
+    <!-- Trays -->
+    <string name="trays">Tácy na figurky</string>
+    <string name="trays_note">Tácy ze dvou velkých krabic. Písmeno znamená frakci: 1 až 7 jsou jednotky, 8 a 9 hrdinové, 10 město.</string>
+    <string name="tray_title">Krabice %1$s, tác %2$s</string>
+    <plurals name="tray_count">
+        <item quantity="one">%d přihrádka</item>
+        <item quantity="few">%d přihrádky</item>
+        <item quantity="many">%d přihrádek</item>
+        <item quantity="other">%d přihrádek</item>
+    </plurals>
+    <string name="tray_order">Seřazeno podle kódů. Jak přihrádky opravdu leží, ukazuje průvodce tácy.</string>
+    <string name="tray_slip">Chyba v průvodci tácy</string>
+    <string name="tray_not_in_profile">Váš profil uložení tento tác neuvádí.</string>
+    <string name="kind_unit">Jednotka</string>
+    <string name="kind_hero">Hrdina</string>
+    <string name="kind_town">Město</string>
+    <string name="kind_machine">Válečný stroj</string>
+    <string name="kind_location">Lokace</string>
+    <string name="cavity_card">Karta jednotky</string>
+    <!-- Finding a component -->
+    <string name="find_hint">Název, kód nebo druh: N8, kostky, Monolith</string>
+    <string name="find_field">Název, kód nebo druh</string>
+    <string name="find_about">Prohledá figurky v tácech a všechny řádky oficiálních průvodců obsahem. Řada karet tu má jen anglický název.</string>
+    <string name="find_empty">Nic se nenašlo. Zkuste anglický název nebo méně písmen.</string>
+    <plurals name="find_more">
+        <item quantity="one">Ještě %d výsledek. Upřesněte hledání.</item>
+        <item quantity="few">Ještě %d výsledky. Upřesněte hledání.</item>
+        <item quantity="many">Ještě %d výsledků. Upřesněte hledání.</item>
+        <item quantity="other">Ještě %d výsledků. Upřesněte hledání.</item>
+    </plurals>
+    <string name="find_model">Figurka</string>
+    <string name="find_families">Skupiny komponent</string>
+    <string name="find_parts">Jednotlivé komponenty</string>
+    <string-array name="find_examples">
+        <item>kostky</item>
+        <item>halapartníci</item>
+        <item>N8</item>
+        <item>počítadlo kol</item>
+        <item>Monolith</item>
+    </string-array>
+    <!-- The catalogue -->
+    <string name="catalogue_about">Co uvádějí oficiální průvodci obsahem. Kde neznáme oficiální český název, zůstává ten natištěný.</string>
+    <string name="catalogue_guide">Průvodce obsahem</string>
+    <plurals name="catalogue_lines">
+        <item quantity="one">%d druh</item>
+        <item quantity="few">%d druhy</item>
+        <item quantity="many">%d druhů</item>
+        <item quantity="other">%d druhů</item>
+    </plurals>
+    <string name="catalogue_slips">Chyby v průvodci</string>
+    <string name="catalogue_printed">natištěno: %s</string>
+    <string name="catalogue_listed">vypsáno: %s</string>
+    <string name="catalogue_differ">Natištěný počet nesouhlasí se seznamem.</string>
+    <string name="catalogue_size">Rozměr v mm</string>
+    <string name="catalogue_list">Seznam</string>
+    <string name="catalogue_no_count">počet není uveden</string>
+    <string name="page_short">s. %s</string>
+    <!-- What is missing in the records -->
+    <string name="gaps">Co ještě není zapsané</string>
+    <string name="gaps_about">Profil říká jen to, co někdo viděl nebo zapsal. Tato místa jsou otevřená.</string>
+    <string name="gaps_none">Profil nemá žádná otevřená místa.</string>
+    <string name="gaps_without_place">Bez místa</string>
+    <string name="gaps_without_note">Jednou zapište místo a uvidíte ho ve všech seznamech průvodce.</string>
+    <string name="gap_general">V žádné krabici</string>
+    <string name="gap_why">Na co to má vliv</string>
+    <string name="gap_fix">Co pomůže</string>
+    <!-- Storage profile -->
+    <string name="profile">Profil uložení</string>
+    <string name="profile_about">Profil říká, která komponenta je ve které krabici a tácu. Používá ho příprava hry, hledání i úklid.</string>
+    <string name="profile_none">Bez profilu</string>
+    <string name="profile_none_about">Jen místa, která si zapíšete.</string>
+    <string name="profile_example">Příklad: dvě velké krabice</string>
+    <string name="profile_example_about">Jak má jeden majitel obě kampaně ve dvou velkých krabicích. Kde záznam chybí, je to vidět.</string>
+    <string name="profile_own">Načtený profil</string>
+    <string name="profile_own_missing">Zatím nic nenačteno.</string>
+    <string name="profile_export">Uložit do souboru</string>
+    <string name="profile_import">Načíst ze souboru</string>
+    <string name="profile_export_note">Soubor obsahuje zvolený profil i s vašimi zapsanými místy. Jiný majitel si ho může načíst.</string>
+    <string name="profile_imported">Profil načten</string>
+    <string name="profile_import_failed">Tento soubor není profil uložení tohoto průvodce.</string>
+    <string name="profile_recorded">Místa, která jste zapsali</string>
+    <string name="profile_recorded_none">Zatím nic. Místo můžete zapsat u každé komponenty.</string>
+    <string name="file_saved">Uloženo</string>
+    <string name="file_not_saved">Soubor se nepodařilo zapsat.</string>
+    <string name="file_not_read">Soubor se nepodařilo přečíst.</string>
 </resources>

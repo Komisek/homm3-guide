@@ -46,6 +46,12 @@ import cz.homm3guide.ui.nav.Route
 /** Short messages, for example "Copied". One host for the whole app. */
 val LocalSnackbar = staticCompositionLocalOf { SnackbarHostState() }
 
+/** Shows a short message at once, in place of an older one. */
+suspend fun SnackbarHostState.tell(message: String) {
+    currentSnackbarData?.dismiss()
+    showSnackbar(message)
+}
+
 /** Lines longer than this are hard to read; on a tablet the text stays in the middle. */
 private val MAX_WIDTH = 760.dp
 

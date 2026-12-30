@@ -6,6 +6,16 @@ package cz.homm3guide.ui
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.compose.composable
 import androidx.navigation.toRoute
+import cz.homm3guide.ui.boxes.BoxScreen
+import cz.homm3guide.ui.boxes.BoxesHome
+import cz.homm3guide.ui.boxes.CatalogueScreen
+import cz.homm3guide.ui.boxes.ComponentScreen
+import cz.homm3guide.ui.boxes.FindScreen
+import cz.homm3guide.ui.boxes.GapsScreen
+import cz.homm3guide.ui.boxes.PlaceScreen
+import cz.homm3guide.ui.boxes.ProfileScreen
+import cz.homm3guide.ui.boxes.SectionScreen
+import cz.homm3guide.ui.boxes.TrayScreen
 import cz.homm3guide.ui.nav.Route
 import cz.homm3guide.ui.play.CombatScreen
 import cz.homm3guide.ui.play.GameScreen
@@ -89,7 +99,16 @@ fun NavGraphBuilder.scenarioScreens() {
 }
 
 fun NavGraphBuilder.boxScreens() {
-    composable<Route.Boxes> { cz.homm3guide.ui.components.Missing() }
+    composable<Route.Boxes> { BoxesHome() }
+    composable<Route.Box> { BoxScreen(it.toRoute<Route.Box>().id) }
+    composable<Route.Place> { PlaceScreen(it.toRoute<Route.Place>().id) }
+    composable<Route.Component> { ComponentScreen(it.toRoute<Route.Component>().family) }
+    composable<Route.Tray> { entry -> entry.toRoute<Route.Tray>().let { TrayScreen(it.id, it.code) } }
+    composable<Route.FindComponent> { FindScreen() }
+    composable<Route.Catalogue> { CatalogueScreen() }
+    composable<Route.CatalogueSection> { SectionScreen(it.toRoute<Route.CatalogueSection>().id) }
+    composable<Route.Gaps> { GapsScreen() }
+    composable<Route.Profile> { ProfileScreen() }
 }
 
 fun NavGraphBuilder.moreScreens() {
