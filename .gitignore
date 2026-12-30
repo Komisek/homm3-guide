@@ -14,8 +14,9 @@ dist/
 *.apk
 *.aab
 
-# Signing material - never commit
+# Signing material - never commit (the example file holds no real values)
 keystore*
+!keystore.properties.example
 *.jks
 *.keystore
 signing.properties

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Single-colour version for themed icons (Android 13+). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FF000000" android:pathData="M81.50,63.87 L76.30,72.88 L65.90,72.88 L60.70,63.87 L65.90,54.87 L76.30,54.87 Z" />
+    <path android:fillColor="#FF000000" android:pathData="M64.40,73.75 L59.20,82.75 L48.80,82.75 L43.60,73.75 L48.80,64.74 L59.20,64.74 Z" />
+    <path android:fillColor="#FF000000" android:pathData="M47.30,63.87 L42.10,72.88 L31.70,72.88 L26.50,63.87 L31.70,54.87 L42.10,54.87 Z" />
+    <path android:fillColor="#FF000000" android:pathData="M47.30,44.13 L42.10,53.13 L31.70,53.13 L26.50,44.13 L31.70,35.12 L42.10,35.12 Z" />
+    <path android:fillColor="#FF000000" android:pathData="M64.40,34.25 L59.20,43.26 L48.80,43.26 L43.60,34.25 L48.80,25.25 L59.20,25.25 Z" />
+    <path android:fillColor="#FF000000" android:pathData="M81.50,44.13 L76.30,53.13 L65.90,53.13 L60.70,44.13 L65.90,35.12 L76.30,35.12 Z" />
+    <path android:fillColor="#FF000000" android:pathData="M53.2,50.4 C51.2,49.2 49.2,49 47.6,49.3 L47.6,58 C49.2,57.7 51.2,57.9 53.2,59 Z" />
+    <path android:fillColor="#FF000000" android:pathData="M54.8,50.4 C56.8,49.2 58.8,49 60.4,49.3 L60.4,58 C58.8,57.7 56.8,57.9 54.8,59 Z" />
+</vector>

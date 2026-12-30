@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launcher_background">#123F3C</color>
+    <!-- Window background shown before Compose draws; matches the surface colours in ui/theme/Theme.kt. -->
+    <color name="window_background">#F6FAF9</color>
+</resources>

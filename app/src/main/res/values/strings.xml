@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HoMM3 Board Game Guide (unofficial)</string>
+    <!-- Required attribution. Shown word for word in both languages, never translated. -->
+    <string name="attribution" translatable="false">Unofficial fan-made guide. Heroes of Might &amp; Magic III: The Board Game © Archon Studio; Heroes of Might and Magic is a trademark of Ubisoft. Not affiliated.</string>
+</resources>

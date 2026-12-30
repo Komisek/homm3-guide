@@ -1,0 +1,32 @@
+NOTICE
+
+Unofficial fan-made guide. Heroes of Might & Magic III: The Board Game © Archon Studio; Heroes of Might and Magic is a trademark of Ubisoft. Not affiliated.
+
+This project is an unofficial, fan-made guide to the board game
+"Heroes of Might & Magic III: The Board Game". It is not affiliated with,
+endorsed by or sponsored by Archon Studio or Ubisoft.
+
+Heroes of Might & Magic III: The Board Game (c) Archon Studio.
+Heroes of Might and Magic is a trademark of Ubisoft.
+
+Game content. All game content of Heroes of Might & Magic III: The Board
+Game - rules, scenarios, names of units, heroes, towns, cards and locations,
+game terms, statistics and component lists - belongs to Archon Studio and
+its licensors. The files in analysis/, content/ and
+app/src/main/assets/content/ describe that game: facts and numbers are taken
+from the official rulebooks, mission books and content guides; all
+explanatory texts are summaries written for this project and are not
+official rules. No official artwork, card scan, component photograph or
+rulebook page is included. The MIT License in LICENSE does not apply to
+the game content.
+
+Official sources. The official documents are published by Archon Studio at
+https://archon-studio.com/downloads/heroes-iii . This project links to them
+and does not redistribute them. The list of documents and pages used is in
+app/src/main/assets/content/sources.json.
+
+Icons and diagrams in this project are original drawings made for it.
+
+If you represent a rights holder and want something changed or removed,
+please open an issue in the project repository
+(https://github.com/Komisek/homm3-guide/issues) or contact the maintainer.

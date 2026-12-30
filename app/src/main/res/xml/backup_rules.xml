@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and older: back up user data only. The search index is rebuilt from the bundled content. -->
+<full-backup-content>
+    <include domain="database" path="guide-user.db" />
+    <include domain="file" path="datastore/" />
+</full-backup-content>
