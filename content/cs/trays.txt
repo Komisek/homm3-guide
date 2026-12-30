@@ -2,8 +2,8 @@
 
 # B1-TM1 F1
 The code F1 is printed twice in the legend and marks two cavities in the diagram.
-~ Kód F1 je v legendě natištěný dvakrát a v nákresu označuje dvě prohlubně.
+~ Kód F1 je v legendě natištěný dvakrát a v nákresu označuje dvě přihrádky.
 
 # B1-TM3 T10
 The cavity T10 is marked in the diagram (white town model between D10 and R10) but the printed legend has no T10 line. 'Tower Town' is inferred from the code pattern (x10 = town) and the Tower + Stretch Goals content guide p27, which lists a Tower Town miniature.
-~ Prohlubeň T10 je v nákresu označená (bílý model města mezi D10 a R10), ale v natištěné legendě řádek T10 chybí. „Tower Town“ je odvozeno ze vzoru kódů (x10 = město) a z průvodce obsahem Tower + Stretch Goals, s. 27, který uvádí figurku Tower Town.
+~ Přihrádka T10 je v nákresu označená (bílý model města mezi D10 a R10), ale v natištěné legendě řádek T10 chybí. „Tower Town“ je odvozeno ze vzoru kódů (x10 = město) a z průvodce obsahem Tower + Stretch Goals, s. 27, který uvádí figurku Tower Town.

@@ -1,0 +1,98 @@
+# Names for the headings of the Content Guides, and the storage family that each part belongs to.
+# The guides print the headings in several spellings ("Spell card", "Spells card"); the app shows one name for one thing.
+# printed heading | storage family | English | Czech
+# Cards of the expansions keep their English name, with a Czech explanation where one helps.
+
+Ability card | might-magic-cards | Ability cards | Karty dovedností
+Artifact card | might-magic-cards | Artifact cards | Karty artefaktů
+Spell card | might-magic-cards | Spell cards | Karty kouzel
+Spells card | might-magic-cards | Spell cards | Karty kouzel
+Specialty card | might-magic-cards | Specialty cards | Karty zaměření
+Statistics card | might-magic-cards | Statistic cards | Základní karty
+Empowered statistics | might-magic-cards | Empowered Statistic cards | Karty Empowered Statistic (posílené základní karty)
+Spell scroll card | might-magic-cards | Spell Scroll cards | Karty Spell Scroll (svitky kouzel)
+
+Unit card (double-sided) | unit-cards | Unit cards | Karty jednotek
+Summoned units (double-sided) | unit-cards | Summoned Unit cards | Karty Summoned Unit (přivolané jednotky)
+Neutral unit | neutral-cards | Neutral Unit cards | Karty neutrálních jednotek
+Neutral units | neutral-cards | Neutral Unit cards | Karty neutrálních jednotek
+Hero card | hero-cards | Hero cards | Karty hrdinů
+
+Astrologers proclaim | astrologers | Astrologers Proclaim cards | Hvězdářské vyhlášky
+Ai hero card | ai-cards | AI cards | Karty AI
+Event card | ai-cards | Event cards | Karty Event (události)
+War machines | ai-cards | War Machine cards | Karty War Machine (válečné stroje)
+Pandora card | ai-cards | Pandora's Box cards | Karty Pandora's Box
+Random town card | ai-cards | Town cards for the Random Town | Karty Town pro náhodné město (Random Town)
+Arrow tower | fortification | Arrow Tower card | Karta střílny
+Gates & walls card | fortification | Wall and Gate cards | Karty hradeb a brány
+
+Adventures card | battlefield-cards | Adventure cards | Karty Adventure
+Positive morale card | battlefield-cards | Positive Morale cards | Karty pozitivní morálky
+Negative morale card | battlefield-cards | Negative Morale cards | Karty negativní morálky
+Battlefield board | battlefield-board | Battlefield board | Deska Battlefield
+Obstacle token | battlefield-obstacles | Obstacles | Překážky
+Initiative token | battlefield-obstacles | Initiative token | Žeton iniciativy
+
+Combat board | combat-board | Combat board | Deska bojiště
+Round tracker | round-tracker | Round tracker | Počítadlo kol
+Town board + tiles | town-boards | Town Board with building tiles | Deska města s dílky budov
+Map tile | map-tiles | Map tiles | Dílky mapy
+Dice | dice | Dice | Kostky
+Acrylic cubes | cubes | Cubes | Kostičky
+
+Gold token | tokens | Gold tokens | Žetony zlaťáků
+Building materials | tokens | Building Materials tokens | Žetony stavebních materiálů
+Valuables | tokens | Valuables tokens | Žetony cenností
+Damage token | tokens | Damage tokens | Žetony poškození
+Defense / paralysis | tokens | Paralysis/Defense tokens | Žetony ochromení/obrany
+Movement token | tokens | Movement tokens | Žetony pohybu
+Morale token | tokens | Morale tokens | Žetony morálky
+Build token | tokens | Build tokens | Žetony výstavby
+Population token | tokens | Population tokens | Žetony populace
+Spell book token | tokens | Spell Book tokens | Žetony knihy kouzel
+Spells book token | tokens | Spell Book tokens | Žetony knihy kouzel
+Grail token | tokens | Grail token | Žeton Grálu
+Attack token | tokens | Attack tokens | Žetony Attack
+Weakness token | tokens | Weakness tokens | Žetony Weakness
+Corrosion token | tokens | Corrosion tokens | Žetony Corrosion
+Clone token | tokens | Clone tokens | Žetony Clone
+Time token | tokens | Time tokens | Žetony Time
+Summon token (double-sided) | tokens | Summon tokens | Žetony Summon
+Monolith token (double-sided) | tokens | Monolith tokens | Žetony Monolith
+Subterranean gate token | tokens | Subterranean Gate tokens | Žetony Subterranean Gate (podzemní brána)
+Whirlpool token | tokens | Whirlpool tokens | Žetony Whirlpool (mořský vír)
+Quicksand token | tokens | Quicksand tokens | Žetony Quicksand
+Landmine token | tokens | Land Mine tokens | Žetony Land Mine
+Force field token | tokens | Force Field tokens | Žetony Force Field
+Fire wall token | tokens | Fire Wall tokens | Žetony Fire Wall
+
+Hero model | models | Hero models | Figurky hrdinů
+Miniatures | models | Models | Figurky
+Town miniatures | models | Town models | Modely měst
+Map replacements | map-models | Plastic map elements | Plastové prvky mapy
+Plastic tokens | plastic-tokens | Plastic resource tokens | Plastové žetony surovin
+
+Book | books | Books | Knihy
+Books | books | Books | Knihy
+Designer’s commentary | books | Astrologers Answer | Astrologers Answer
+Player’s aid | players-aids | Player's Aids | Přehledové karty
+Hota insert leaflet | books | HotA leaflet | Leták HotA
+Location leaflet | books | Location leaflet | List s lokacemi
+Unit leaflet | books | Unit leaflets | Letáky s jednotkami
+
+Creature bank card | naval | Creature Bank cards | Karty Creature Bank (banky tvorů)
+Empowered abilities card | naval | Empowered Ability cards | Karty Empowered Ability (posílené dovednosti)
+Location tile | naval | Creature Bank location tiles | Dílky lokací Creature Bank
+Combat boards | naval | Combat boards | Desky bojiště
+Tokens | naval | Tokens | Žetony
+
+# Single parts that belong somewhere else than the rest of their heading: section > printed name | family | English | Czech
+sg-regular/miniatures-p31 > Wound Tokens 1/2 | plastic-tokens | Damage tokens 1/2 | Žetony poškození 1/2
+sg-regular/miniatures-p31 > Wound Tokens 3/5 | plastic-tokens | Damage tokens 3/5 | Žetony poškození 3/5
+sg-regular/miniatures-p31 > Paralyze/Defense Tokens | plastic-tokens | Paralysis/Defense tokens | Žetony ochromení/obrany
+sg-regular/miniatures-p31 > Retaliation Tokens | plastic-tokens | Retaliation tokens | Žetony odvetného útoku
+
+# The same for whole sections, named by their id
+naval-battles/book-p7 | naval | Books | Knihy
+naval-battles/dice-p9 | naval | Dice | Kostky

@@ -104,8 +104,7 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
     /** The places of a family in the boxes that hold one of the [products]. */
     private fun places(family: String, products: Collection<String>, firstOnly: Boolean): List<PlannedPlace> {
         val storage = profile ?: return emptyList()
-        val boxes = storage.boxes.filter { box -> box.products.any { it in products } }.map { it.id }
-        val found = storage.family(family).filter { it.box == null || it.box in boxes }.sortedBy { boxes.indexOf(it.box) }
+        val found = storage.places(family, products)
         return (if (firstOnly) found.take(1) else found).map { entry -> PlannedPlace(entry, entry.units.mapNotNull(storage::unit)) }
     }
 
@@ -114,7 +113,7 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
         val storage = profile ?: return emptyList()
         return content.trays.mapNotNull { tray ->
             val codes = tray.cavities.filter { it.kind == kind && it.group == faction }.map { it.code }
-            val unit = storage.boxes.flatMap { it.units }.firstOrNull { it.tray == tray.id }
+            val unit = storage.unitOfTray(tray.id)
             val family = storage.family("models").firstOrNull { unit != null && unit.id in it.units }
             if (codes.isEmpty() || unit == null || family == null) null else PlannedPlace(family, listOf(unit), codes.joinToString(", "))
         }

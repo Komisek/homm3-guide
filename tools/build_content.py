@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
 from h3g.cites import Citations  # noqa: E402
+from h3g.parts import PartNames  # noqa: E402
 from h3g.text import ContentError, Record, localized, read_pairs, read_records, read_rows  # noqa: E402
 
 DATA = ROOT / "analysis" / "data"
@@ -404,6 +405,7 @@ class Builder:
             }))
             self.factions[t["faction"]] = t["product"]
         self.files["towns"] = result
+        self.faction_names = {t["faction"]: t.get("nameCs") or t["faction"] for t in result}
 
     def tiles(self) -> None:
         result = []
@@ -442,16 +444,35 @@ class Builder:
 
     def components(self) -> None:
         data = load("components.json")
+        names = {cells[0]: cells[1:] for cells in read_rows(CONTENT / "component-names.txt", 4)}
+        parts = PartNames(self.terms.values(), self.faction_names)
+        used = set()
+
+        def named(*keys: str) -> tuple[str, dict | str]:
+            """The storage family and the name for the first key that has an entry."""
+            for key in keys:
+                if key in names:
+                    used.add(key)
+                    family, en, cs = names[key]
+                    return family, localized(en, cs)
+            raise ContentError(f"content/component-names.txt: '{keys[-1]}' is missing")
+
+        def item(section: dict, i: dict, section_family: str) -> dict:
+            printed = i.get("name") or i.get("caption")
+            own = f"{section['id']} > {printed}"
+            family, name = named(own) if own in names else \
+                (None, localized(printed, parts.czech(printed, section["title_as_printed"].capitalize(), section_family)))
+            return compact({"name": name, "count": i.get("count"), "page": i.get("pdf_page"), "family": family})
+
         result = []
         for product in data["products"]:
             guide = self._guide(product["id"])
             sections = []
             for s in product["sections"]:
-                items = [compact({"name": i.get("name") or i.get("caption"), "count": i.get("count"),
-                                  "page": i.get("pdf_page")})
-                         for i in s["items"] if i.get("kind") != "reverse_side" and (i.get("name") or i.get("caption"))]
+                family, title = named(s["id"], s["title_as_printed"].capitalize())
+                items = [item(s, i, family) for i in s["items"] if i.get("kind") != "reverse_side" and (i.get("name") or i.get("caption"))]
                 sections.append(compact({
-                    "id": s["id"], "title": s["title_as_printed"].capitalize(), "category": s["category"],
+                    "id": s["id"], "title": title, "category": s["category"], "family": family,
                     "total": s.get("printed_total"), "sum": s.get("sum_of_listed_counts"),
                     "agree": s.get("totals_agree"), "size": s.get("size_mm"), "items": items,
                     "cites": [f"{guide}:{pages(s['pdf_pages'])}"] if guide and s.get("pdf_pages") else [],
@@ -460,19 +481,51 @@ class Builder:
         issues = [compact({"product": i["product"], "page": i["pdf_page"],
                            "text": self.tr("components", i["id"], i["assessment"])})
                   for i in data["publisher_caption_issues"]]
+        if unknown := set(names) - used:
+            raise ContentError(f"content/component-names.txt: not in the guides: {sorted(unknown)}")
         self.files["components"] = {"products": result, "issues": issues}
 
     def trays(self) -> None:
-        result = []
-        for t in load("trays.json")["trays"]:
-            result.append({
-                "id": t["id"], "box": t["box"], "guide": t["guide"], "page": t["page"],
-                "cavities": [compact({
-                    "code": c["code"], "content": c["content"], "kind": c["kind"], "group": c.get("group"),
-                    "product": c.get("product"), "note": self.tr("trays", f"{t['id']} {c['code']}", c.get("note")),
-                }) for c in t["cavities"]],
+        names = {key: localized(en, cs) for key, en, cs in read_rows(CONTENT / "tray-names.txt", 3)}
+        used = set()
+
+        def own(key: str) -> dict | str | None:
+            if key in names:
+                used.add(key)
+            return names.get(key)
+
+        def cavity(tray: str, c: dict) -> dict:
+            unit = self._unit_of(c) if c["kind"] in ("unit", "war_machine") else None
+            return compact({
+                "code": c["code"], "name": own(c["code"]) or self._cavity_name(c, unit), "kind": c["kind"],
+                "group": c.get("group"), "groupName": None if c.get("group") in self.factions else own(c.get("group")),
+                "product": c.get("product"), "unit": unit and unit["id"], "note": self.tr("trays", f"{tray} {c['code']}", c.get("note")),
             })
-        self.files["trays"] = result
+
+        self.files["trays"] = [{"id": t["id"], "box": t["box"], "guide": t["guide"], "page": t["page"],
+                                "cavities": [cavity(t["id"], c) for c in t["cavities"]]} for t in load("trays.json")["trays"]]
+        if unknown := set(names) - used:
+            raise ContentError(f"content/tray-names.txt: not in the trays: {sorted(unknown)}")
+
+    def _unit_of(self, cavity: dict) -> dict:
+        """The unit card that belongs to a model. The Trays Guide prints some names in the singular."""
+        name = cavity["content"]
+        found = [u for u in self.files["units"] if u["name"] in (name, name + "s")]
+        found.sort(key=lambda u: (u.get("faction") != cavity.get("group"), u["kind"] not in ("neutral_unit", "war_machine", "faction_unit")))
+        if not found:
+            raise ContentError(f"trays.json: no unit card for '{name}' ({cavity['code']})")
+        return found[0]
+
+    def _cavity_name(self, cavity: dict, unit: dict | None):
+        name = cavity["content"].replace(" (inferred)", "")
+        if unit:
+            return localized(name, unit.get("nameCs"))
+        faction = self.faction_names.get(cavity.get("group"), cavity.get("group"))
+        if cavity["kind"] == "hero":
+            return localized(name, f"{faction}: hrdina {name.split()[-1]}")
+        if cavity["kind"] == "town":
+            return localized(name, f"{faction}: model města")
+        raise ContentError(f"content/tray-names.txt: '{cavity['code']}' has no name")
 
     # ------------------------------------------------------------------ setup, tables, engine data
 
@@ -621,7 +674,7 @@ class Builder:
         mapping = load("box-mapping.json")
         records = read_records(CONTENT / "storage.txt")
         profile = next(r for r in records if r.id.startswith("profile "))
-        boxes, families, packing, gaps = [], [], [], []
+        boxes, kinds, families, packing, gaps = [], [], [], [], []
         locations = mapping["component_locations"]
         for r in records:
             kind, _, name = r.id.partition(" ")
@@ -636,20 +689,28 @@ class Builder:
                     "layer": int(r.head["layer"]), "tray": r.head.get("tray"), "state": r.head.get("state"),
                     "blocks": self.blocks(r),
                 }))
+            elif kind == "component":
+                kinds.append({"id": name, "name": r.text("title"), "recognise": r.text("recognise")})
         units = {u["id"] for b in boxes for u in b["units"]}
         for r in records:
             kind, _, name = r.id.partition(" ")
             where = f"{r.file}:{r.line}"
             if kind == "family":
                 family, box = name.split()
-                source = locations[int(r.head["map"])]
+                if "inferred" in r.head:
+                    recorded = next(u for b in mapping["boxes"] for u in b["storage_units"] if u["id"] == r.head["inferred"])
+                    if not any("inferred" in line for line in recorded["contents"]):
+                        raise ContentError(f"{where}: the record of '{recorded['id']}' has no inferred contents")
+                    confidence = "inferred"
+                else:
+                    confidence = locations[int(r.head["map"])]["confidence"]
                 used = [] if r.head["units"] == "-" else r.words("units")
                 for unit in used:
                     if unit not in units or not unit.startswith(box + "/"):
                         raise ContentError(f"{where}: unknown storage unit '{unit}'")
                 families.append(compact({
                     "family": family, "box": None if box == "-" else box, "units": used, "title": r.text("title"),
-                    "recognise": r.text("recognise"), "note": r.text("note"), "confidence": source["confidence"],
+                    "recognise": r.text("recognise"), "note": r.text("note"), "confidence": confidence,
                 }))
             elif kind == "put-away":
                 steps = []
@@ -668,13 +729,18 @@ class Builder:
                                      "fix": r.text("fix")}))
         if len(gaps) != len(mapping["gaps"]):
             raise ContentError(f"content/storage.txt: {len(gaps)} gaps, the data has {len(mapping['gaps'])}")
-        covered = {int(r.head["map"]) for r in records if r.id.startswith("family ")}
+        covered = {int(r.head["map"]) for r in records if r.id.startswith("family ") and "map" in r.head}
         if covered != set(range(len(locations))):
             raise ContentError(f"content/storage.txt: component locations {sorted(set(range(len(locations))) - covered)} are missing")
         self.family_ids = {f["family"] for f in families}
+        if differ := self.family_ids ^ {k["id"] for k in kinds}:
+            raise ContentError(f"content/storage.txt: 'component' and 'family' records do not belong together: {sorted(differ)}")
+        sections = [s for p in self.files["components"]["products"] for s in p["sections"]]
+        if unknown := {x["family"] for s in sections for x in [s, *s.get("items", [])] if "family" in x} - self.family_ids:
+            raise ContentError(f"content/component-names.txt: unknown storage families {sorted(unknown)}")
         self.files["storage"] = {
             "id": profile.id.split()[1], "title": profile.text("title"), "note": localized(profile.blocks[0].en, profile.blocks[0].cs),
-            "boxes": boxes, "families": families, "packing": packing, "gaps": gaps,
+            "boxes": boxes, "kinds": kinds, "families": families, "packing": packing, "gaps": gaps,
         }
 
     # ------------------------------------------------------------------ scenarios

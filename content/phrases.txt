@@ -73,8 +73,8 @@ setup.rounds-none = No last round is printed.
 ~ Poslední kolo není uvedeno.
 setup.events = Mark the event rounds with black cubes on the tracker: {rounds}
 ~ Kola s událostmi označte na počítadle černými kostičkami: {rounds}
-setup.cavity = Tray {tray}, cavity {code}
-~ Tác {tray}, prohlubeň {code}
+setup.cavity = Tray {tray}, compartment {code}
+~ Tác {tray}, přihrádka {code}
 setup.ai-models = Models of the Enemy Heroes stand on the map only if the scenario says so.
 ~ Figurky nepřátelských hrdinů stojí na mapě jen tehdy, když to scénář říká.
 setup.slip = Inconsistent in the book: {text}
@@ -131,6 +131,8 @@ tile.two-way-monolith = Two-way Monolith
 ~ Two-way Monolith (obousměrný monolit)
 storage.unknown = Place not recorded
 ~ Místo není zaznamenané
+storage.own = My boxes
+~ Moje krabice
 storage.compartment = compartment not recorded
 ~ přihrádka není zaznamenaná
 # ---------------------------------------------------------------- export of the table rulings

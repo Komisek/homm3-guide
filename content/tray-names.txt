@@ -1,0 +1,12 @@
+# Names for the trays of the two storage boxes. Units take their Czech name from the unit cards, Heroes and Towns from their
+# faction; this list has the rest. First cell: the code of a cavity, or the group as the Trays Guide prints it.
+# code or group | English | Czech
+
+U16 | Dragon Utopia | Dračí utopie
+G9 | Tarnum (Hero) | Tarnum (hrdina)
+G10 | Random Town | Náhodné město (Random Town)
+G11 | Temple of the Sea | Temple of the Sea
+
+Neutral / Stretch Goals (first wave) | Neutral Units | Neutrální jednotky
+War Machines | War Machines | Válečné stroje
+Stretch Goals (second wave) | More models | Další figurky

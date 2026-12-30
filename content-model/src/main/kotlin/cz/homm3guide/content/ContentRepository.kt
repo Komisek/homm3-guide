@@ -34,7 +34,6 @@ class ContentRepository(private val source: ContentSource, private val json: Jso
     val tiles: List<MapTile> by file("tiles.json")
     val locations: List<MapLocation> by file("locations.json")
     val symbols: List<GameSymbol> by file("symbols.json")
-    val components: ComponentCatalogue by file("components.json")
     val trays: List<Tray> by file("trays.json")
     val setup: List<SetupStep> by file("setup.json")
     val modules: List<ModuleParts> by file("modules.json")
@@ -44,6 +43,11 @@ class ContentRepository(private val source: ContentSource, private val json: Jso
     val storage: StorageProfile by file("storage.json")
     val scenarioHeads: List<ScenarioHead> by file("scenario-index.json")
     val tutorial: Tutorial by file("tutorial.json")
+    private val componentFile = file<ComponentCatalogue>("components.json")
+    val components: ComponentCatalogue by componentFile
+
+    /** The same without waiting: null as long as nobody has read the file. */
+    val componentsIfLoaded: ComponentCatalogue? get() = if (componentFile.isInitialized()) componentFile.value else null
 
     private val books = mutableMapOf<String, List<Scenario>>()
 
@@ -61,6 +65,7 @@ class ContentRepository(private val source: ContentSource, private val json: Jso
     private val locationsById by lazy { locations.associateBy { it.id } }
     private val headsById by lazy { scenarioHeads.associateBy { it.id } }
     private val tablesById by lazy { tables.associateBy { it.id } }
+    private val sectionsById by lazy { components.products.flatMap { it.sections }.associateBy { it.id } }
 
     fun document(id: String): SourceDocument? = documentsById[id]
     fun product(id: String): Product? = productsById[id]
@@ -76,6 +81,8 @@ class ContentRepository(private val source: ContentSource, private val json: Jso
     fun location(id: String): MapLocation? = locationsById[id]
     fun scenarioHead(id: String): ScenarioHead? = headsById[id]
     fun table(id: String): GuideTable? = tablesById[id]
+    fun componentSection(id: String): ComponentSection? = sectionsById[id]
+    fun tray(id: String): Tray? = trays.firstOrNull { it.id == id }
 
     /** All scenarios of a mission book, or an empty list for books without scenario data. */
     @Synchronized

@@ -73,12 +73,15 @@ data class ProfileFile(@EncodeDefault val format: String = FORMAT, @EncodeDefaul
             return file.profile.takeIf { file.format == FORMAT && file.version <= VERSION && isSound(it) }
         }
 
+        private fun isUnique(ids: List<Any>): Boolean = ids.toSet().size == ids.size
+
         // Gaps are not checked: one can stand for a product that is in no box at all.
         private fun isSound(profile: StorageProfile): Boolean {
             val boxes = profile.boxes.map { it.id }
             val units = profile.boxes.flatMap { box -> box.units.map { it.id } }
-            return profile.boxes.isNotEmpty() && boxes.distinct().size == boxes.size && units.distinct().size == units.size &&
-                profile.families.all { family -> (family.box == null || family.box in boxes) && family.units.all { it in units } } &&
+            return profile.boxes.isNotEmpty() && isUnique(boxes) && isUnique(units) && isUnique(profile.kinds.map { it.id }) &&
+                isUnique(profile.families.map { it.family to it.box }) && isUnique(profile.packing.map { it.box }) &&
+                profile.families.all { family -> profile.kind(family.family) != null && (family.box == null || family.box in boxes) && family.units.all { it in units } } &&
                 profile.packing.all { order -> order.box in boxes && order.steps.all { step -> step.units.all { it in units } } }
         }
     }

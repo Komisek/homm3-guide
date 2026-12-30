@@ -41,7 +41,7 @@ class GuideState(
     /** The storage profile in use, with the places that the user recorded on top. */
     val profile: StorageProfile = when (settings.profile) {
         ProfileChoice.EXAMPLE -> content.storage
-        ProfileChoice.OWN -> data.ownProfile ?: empty()
+        ProfileChoice.OWN -> data.ownProfile?.withKinds(content.storage.kinds) ?: empty()
         ProfileChoice.NONE -> empty()
     }.with(data.places)
 

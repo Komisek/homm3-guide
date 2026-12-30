@@ -24,6 +24,14 @@ class StorageAndSetupTest {
     }
 
     @Test
+    fun `every family has a general name that fits all boxes`() {
+        assertEquals(storage.kinds.map { it.id }.toSet(), storage.families.map { it.family }.toSet())
+        assertEquals(storage.kinds.size, storage.kinds.distinctBy { it.id }.size)
+        // Counts belong to the boxes of the example, not to every collection.
+        for (kind in storage.kinds) assertTrue(kind.name.en, Lang.entries.all { kind.name[it].none(Char::isDigit) })
+    }
+
+    @Test
     fun `the setup steps only ask for families of the profile`() {
         val known = storage.families.map { it.family }.toSet()
         val asked = content.setup.flatMap { step -> step.take.map { it.family } }.toSet()
@@ -86,5 +94,30 @@ class StorageAndSetupTest {
         assertEquals(listOf("Shoebox"), profile.boxes.map { it.title.en })
         assertEquals(listOf("left", "right"), profile.boxes.single().units.map { it.title.en })
         assertEquals(profile.boxes.single(), profile.boxOfUnit(profile.family(first).single().units.single()))
+    }
+
+    @Test
+    fun `another owner can record places on top of a published profile`() {
+        val family = storage.kinds.first().id
+        val mine = storage.with(listOf(UserPlace(family, "Shoebox", "left"))).published(LText.same("Mine"))
+
+        assertEquals("Mine", mine.title.en)
+        assertTrue(mine.boxes.flatMap { it.units }.none { it.confidence == Confidence.USER || it.layer == StorageProfile.USER_LAYER })
+        assertEquals("left", mine.unit(mine.family(family).single().units.single())?.title?.en)
+        assertEquals("Shoebox", mine.box(mine.family(family).single().box)?.title?.en)
+
+        val theirs = mine.with(listOf(UserPlace(family, "Shoebox", "right")))
+        val units = theirs.boxes.flatMap { box -> box.units.map { it.id } }
+        assertEquals(units.size, units.toSet().size)
+        assertEquals("right", theirs.unit(theirs.family(family).single().units.single())?.title?.en)
+    }
+
+    @Test
+    fun `an older profile learns new kinds of components`() {
+        val old = storage.copy(kinds = storage.kinds.drop(1), families = storage.families.filter { it.family != storage.kinds.first().id })
+        val completed = old.withKinds(storage.kinds)
+        assertEquals(storage.kinds.toSet(), completed.kinds.toSet())
+        assertEquals(Confidence.UNKNOWN, completed.family(storage.kinds.first().id).single().confidence)
+        assertEquals(storage, storage.withKinds(storage.kinds))
     }
 }

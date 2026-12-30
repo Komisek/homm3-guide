@@ -57,8 +57,8 @@ s Directly under the insert.
 ~ Přímo pod vložkou.
 - Small units of Castle, Dungeon, Necropolis, Tower, Rampart and Fortress
 ~ Malé jednotky frakcí Hrad, Kobky, Nekropole, Tower, Rampart a Fortress
-- 12 Hero models of these factions (cavities 8 and 9)
-~ 12 figurek hrdinů těchto frakcí (prohlubně 8 a 9)
+- 12 Hero models of these factions (compartments 8 and 9)
+~ 12 figurek hrdinů těchto frakcí (přihrádky 8 a 9)
 - Neutral Rogues, Sharpshooters and Enchanters
 ~ Neutrální Rogues, Sharpshooters a Enchanters
 - Small red, yellow and black pieces: most likely the plastic resource tokens (our conclusion from the colours)
@@ -114,8 +114,8 @@ s On the left.
 ~ Vlevo.
 - Inferno units and Heroes (I1 to I9)
 ~ Jednotky a hrdinové Inferna (I1 až I9)
-- Town models and the Dragon Utopia (cavities ending in 10, and U16)
-~ Modely měst a Dračí utopie (prohlubně končící na 10 a U16)
+- Town models and the Dragon Utopia (compartments ending in 10, and U16)
+~ Modely měst a Dračí utopie (přihrádky končící na 10 a U16)
 - Archangels, Pegasi and nine neutral units
 ~ Archandělé, Pegasi a devět neutrálních jednotek
 
@@ -270,12 +270,152 @@ title.cs: Tác s figurkami 2
 confidence: photo
 layer: 5
 tray: B2-T2
-s At the very bottom. One cavity marked * is empty on purpose.
-~ Úplně dole. Jedna prohlubeň označená * je prázdná záměrně.
+s At the very bottom. One compartment marked * is empty on purpose.
+~ Úplně dole. Jedna přihrádka označená * je prázdná záměrně.
 - Large units, three Town models, Random Town, Temple of the Sea
 ~ Velké jednotky, tři modely měst, náhodné město (Random Town), Temple of the Sea
 - Ballistas, Catapults, Cannons, Tarnum, Fangarm
 ~ Ballistas, Catapults, Cannons, Tarnum, Fangarm
+
+# ---------------------------------------------------------------- components in general, whatever box they lie in
+
+=== component books
+title: Rulebooks and Mission Books
+title.cs: Pravidla a Knihy misí
+recognise: title on the cover
+recognise.cs: název na obálce
+
+=== component players-aids
+title: Player's Aids
+title.cs: Přehledové karty
+recognise: A5 sheets
+recognise.cs: listy A5
+
+=== component map-tiles
+title: Map tiles
+title.cs: Dílky mapy
+recognise: The back shows the field level: I, II-III, IV-V or VI-VII. The code is on the face: S, F, N, C, U or W and a number, with # for Stretch Goals.
+recognise.cs: Na rubu je úroveň pole: I, II-III, IV-V nebo VI-VII. Kód je na líci: S, F, N, C, U nebo W a číslo, u Stretch Goals se znakem #.
+
+=== component town-boards
+title: Town Boards and building tiles
+title.cs: Desky měst a dílky budov
+recognise: faction artwork, faction name on the back
+recognise.cs: motiv frakce, název frakce na zadní straně
+
+=== component hero-cards
+title: Hero cards
+title.cs: Karty hrdinů
+recognise: portrait and name, frame in the faction colour
+recognise.cs: portrét a jméno, rám v barvě frakce
+
+=== component unit-cards
+title: Unit cards of the factions
+title.cs: Karty frakčních jednotek
+recognise: frame in the faction colour, "# PACK" on the reverse
+recognise.cs: rám v barvě frakce, na zadní straně „# PACK“
+
+=== component neutral-cards
+title: Neutral Unit cards
+title.cs: Karty neutrálních jednotek
+recognise: brown back with a bronze, silver, gold or blue star
+recognise.cs: hnědý rub s bronzovou, stříbrnou, zlatou nebo modrou hvězdou
+
+=== component might-magic-cards
+title: Ability, Artifact, Spell, Specialty and Statistic cards
+title.cs: Karty dovedností, artefaktů, kouzel, zaměření a základní karty
+recognise: red back with a gold emblem, sort them by the face
+recognise.cs: červený rub se zlatým znakem, třiďte podle líce
+
+=== component astrologers
+title: Astrologers Proclaim cards
+title.cs: Hvězdářské vyhlášky
+recognise: landscape cards with a star emblem
+recognise.cs: karty na šířku s hvězdným znakem
+
+=== component ai-cards
+title: AI, Event, War Machine and Town cards
+title.cs: Karty AI, událostí, válečných strojů a měst
+recognise: see the Content Guide of the product
+recognise.cs: viz průvodce obsahem daného produktu
+
+=== component fortification
+title: Fortification cards
+title.cs: Karty opevnění
+recognise: green fortification pictures: Walls, a Gate and an Arrow Tower
+recognise.cs: zelené obrázky opevnění: hradby, brána a střílna
+
+=== component battlefield-cards
+title: Battlefield cards
+title.cs: Karty Battlefield
+recognise: see the Battlefield Content Guide
+recognise.cs: viz průvodce obsahem Battlefield
+
+=== component combat-board
+title: Combat board
+title.cs: Deska bojiště
+recognise: small rectangular board with rows of squares
+recognise.cs: malá obdélníková deska s řadami čtverců
+
+=== component battlefield-board
+title: Battlefield board
+title.cs: Deska Battlefield
+recognise: large green board with hexagons
+recognise.cs: velká zelená deska se šestiúhelníky
+
+=== component battlefield-obstacles
+title: Battlefield obstacles and Initiative token
+title.cs: Překážky Battlefield a žeton iniciativy
+recognise: pieces of 1, 2 or 3 hexagons: skeleton, skull, log, rocks
+recognise.cs: dílky z 1, 2 nebo 3 šestiúhelníků: kostra, lebka, kláda, kameny
+
+=== component round-tracker
+title: Round tracker
+title.cs: Počítadlo kol
+recognise: small board with spaces 1 to 16
+recognise.cs: malá deska s poli 1 až 16
+
+=== component dice
+title: Dice
+title.cs: Kostky
+recognise: go by the faces: Attack, Resource and Treasure dice show different symbols
+recognise.cs: řiďte se stranami: kostky útoku, surovin a pokladu mají různé symboly
+
+=== component cubes
+title: Faction cubes and black cubes
+title.cs: Kostičky frakcí a černé kostičky
+recognise: colour of the faction
+recognise.cs: barva frakce
+
+=== component tokens
+title: Cardboard tokens
+title.cs: Kartonové žetony
+recognise: printed symbol and value
+recognise.cs: natištěný symbol a hodnota
+
+=== component plastic-tokens
+title: Plastic tokens
+title.cs: Plastové žetony
+recognise: small coloured pieces of plastic
+recognise.cs: malé barevné plastové dílky
+
+=== component map-models
+title: Plastic map elements
+title.cs: Plastové prvky mapy
+recognise: for example the Grail, Treasure Chests and Campfires
+recognise.cs: například Grál, truhly a ohniště
+
+=== component models
+title: Models
+title.cs: Figurky
+recognise: In the trays of the big storage boxes a code stands next to each compartment, for example N8.
+recognise.cs: V tácech velkých krabic je u každé přihrádky kód, například N8.
+
+=== component naval
+title: Naval Battles components
+title.cs: Komponenty Naval Battles
+recognise: neoprene Combat boards, Creature Bank cards and tokens, Stack tokens, 4 more Attack dice
+recognise.cs: neoprenové desky bojiště, karty a žetony bank tvorů, žetony Stack, 4 další kostky útoku
 
 # ---------------------------------------------------------------- component families. "map" = index in box-mapping.json
 
@@ -467,13 +607,23 @@ title.cs: Plastové žetony surovin
 recognise: red, yellow and black pieces
 recognise.cs: červené, žluté a černé dílky
 
+=== family map-models B1
+inferred: B1/TM3
+units: B1/TM3
+title: Plastic map elements (10): Grail, Treasure Chests, Campfires, hourglass
+title.cs: Plastové prvky mapy (10): Grál, truhly, ohniště, přesýpací hodiny
+recognise: small yellow pieces in compartments without a code
+recognise.cs: malé žluté dílky v přihrádkách bez kódu
+note: That these pieces are the ten map elements is our conclusion from the number and the colour.
+note.cs: Že jde o těchto deset prvků, usuzujeme z počtu a barvy.
+
 === family models B1
 map: 20
 units: B1/TM1 B1/TM2 B1/TM3
 title: Unit, Hero and Town models
 title.cs: Figurky jednotek a hrdinů, modely měst
-recognise: code next to the cavity, for example N8
-recognise.cs: kód u prohlubně, například N8
+recognise: code next to the compartment, for example N8
+recognise.cs: kód u přihrádky, například N8
 
 === family books B2
 map: 21
@@ -482,6 +632,14 @@ title: Mission Books, Introduction Scenario, leaflets
 title.cs: Knihy misí, úvodní scénář, letáky
 recognise: title on the cover
 recognise.cs: název na obálce
+
+=== family players-aids B2
+map: 21
+units: B2/DOCS
+title: Player's Aids
+title.cs: Přehledové karty
+recognise: A5 sheets
+recognise.cs: listy A5
 
 === family map-tiles B2
 map: 22
@@ -537,6 +695,16 @@ recognise.cs: popisek na zapečetěném balíčku
 note: Inside the sealed packs. Which pack is not recorded for the Regular Stretch Goals.
 note.cs: V zapečetěných balíčcích. U Regular Stretch Goals není zaznamenané, ve kterém.
 
+=== family astrologers B2
+map: 26
+units: B2/PACKS
+title: Astrologers Proclaim cards of Box 2
+title.cs: Hvězdářské vyhlášky z krabice 2
+recognise: label on the sealed pack
+recognise.cs: popisek na zapečetěném balíčku
+note: Inside the sealed packs. Which pack is not recorded for the Regular Stretch Goals.
+note.cs: V zapečetěných balíčcích. U Regular Stretch Goals není zaznamenané, ve kterém.
+
 === family ai-cards B2
 map: 26
 units: B2/PACKS
@@ -586,8 +754,8 @@ map: 31
 units: B2/T1 B2/T2
 title: Unit, Hero, Town, War Machine and ship models, map elements
 title.cs: Figurky jednotek, hrdinů, modely měst, válečné stroje, lodě a prvky mapy
-recognise: code next to the cavity; shapes
-recognise.cs: kód u prohlubně; tvary
+recognise: code next to the compartment; shapes
+recognise.cs: kód u přihrádky; tvary
 
 === family naval -
 map: 32

@@ -65,7 +65,7 @@ class SearchDocuments(private val content: ContentRepository) {
                 family.title,
                 profile.box(family.box)?.title,
                 joined(places + listOfNotNull(family.recognise, family.note)),
-                keywords = listOf(family.family),
+                keywords = listOfNotNull(family.family, profile.kind(family.family)?.name?.en, profile.kind(family.family)?.name?.cs),
             )
         }
         return families + units
@@ -203,9 +203,9 @@ class SearchDocuments(private val content: ContentRepository) {
             SearchDocument(
                 type = DocType.COMPONENT,
                 ref = section.id,
-                title = LText(section.title),
+                title = section.title,
                 subtitle = content.product(product.product)?.short,
-                body = LText.same(section.items.joinToString(", ") { it.name }),
+                body = LText(section.items.joinToString(", ") { it.name.en }, section.items.joinToString(", ") { it.name[Lang.CS] }),
                 products = listOf(product.product),
             )
         }

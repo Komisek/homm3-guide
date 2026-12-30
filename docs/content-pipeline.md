@@ -73,11 +73,12 @@ Body marks. Each English line is followed by its Czech version after `~ `.
 | `# ` | subheading | `n ` | note |
 | `! ` | caution | `# --` | comment, not shipped |
 
-Header keys: `title`, `title.cs`, `cites`, `status`, `findings`, `terms`, `related`, `aliases`, `products`, `default`, and for
-setup steps the repeatable `take: component family | count or ? | English | Czech`.
+Header keys: `title`, `title.cs`, `cites`, `status`, `findings`, `terms`, `related`, `aliases`, `products`, `default`. Setup steps
+also have the repeatable `take: component family | count or ? | English | Czech` and `modes`, the kinds of games with this step
+(`standard`, `adventure`, `skirmish`; without it only standard games).
 
 `@@ RB30 AA4` at the end of a line gives its sources. The code names the document (`content/sources.txt`), the number is the
-page of the PDF. Examples: `RB30` Core Rulebook p. 30, `AA3` Additional Attachment p. 3, `BF7` Battlefield p. 7.
+page of the PDF. Examples: `RB30` Core Rulebook p. 30, `AA3` Astrologers Answer p. 3, `BF7` Battlefield p. 7.
 
 | Status of an article | Meaning in the app |
 |---|---|
@@ -93,21 +94,43 @@ page of the PDF. Examples: `RB30` Core Rulebook p. 30, `AA3` Additional Attachme
 | `rules/*.txt` | rule articles, one file per group |
 | `rulings.txt` | open points: what each text says, the possible readings, the preselected one |
 | `setup.txt`, `phrases.txt` | steps of the setup wizard and the sentences the engine fills in |
-| `storage.txt` | the default storage profile: boxes, trays, packing order, gaps, confidence labels |
+| `storage.txt` | the example storage profile, see below |
+| `component-names.txt`, `tray-names.txt` | names of the headings in the Content Guides and of the tray groups, and the storage family they belong to |
 | `locations.txt`, `symbols.txt` | map locations and symbols |
 | `products.txt`, `sources.txt`, `groups.txt`, `tables.txt` | names and labels |
 | `unit-abilities.txt` | abilities whose printed icons were identified with the Rulebook; what stays unreadable on the official pictures |
 | `modules.txt` | what an expansion adds to the table when its rules are used |
-| `scenario-extras.txt`, `tutorial-takes.txt` | facts from a scenario's text in a form the app can calculate with; what the Introduction Scenario takes from the boxes |
+| `scenario-extras.txt`, `tutorial-takes.txt` | facts from a scenario's text in a form the app can calculate with (levels, rounds, `start` for a different starting position); what the Introduction Scenario takes from the boxes |
 | `aliases.txt`, `glossary-extra.txt` | other words for the search; expansion terms without a verified Czech form |
 | `slips.txt`, `en-fixes.txt` | known slips in scenarios; corrected or dropped English texts of the data |
 | `cs/*.txt` | Czech texts for everything that comes from `analysis/data` |
+
+### Storage profile
+
+`content/storage.txt` describes one owner's two big boxes. Its records are:
+
+| Record | Meaning |
+|---|---|
+| `box B1` | a box, with its products |
+| `unit B1/TM1` | a tray, bag or layer of the box: `layer` counts from the top (0 = no layer), `confidence`, `state: sealed` or `unpunched`, `tray` for a tray with codes |
+| `component dice` | a family of components in general: a name and how to recognise it, true for every collection |
+| `family dice B1` | where this family lies in this box. `map` is the number of the entry in `box-mapping.json`; `inferred` names a unit whose record says that the contents are a conclusion |
+| `put-away B1` | the packing order, from the bottom to the top |
+| `gap 0` | an open point, by its number in `box-mapping.json` |
+
+The build stops when a family has no general name, when an entry of `box-mapping.json` is missing, or when a part of a Content
+Guide belongs to an unknown family.
+
+### Names of components
+
+The Content Guides exist only in English. `tools/h3g/parts.py` builds Czech names for parts whose words all have an official
+Czech form, for example "Near Tile". Every other part keeps its printed name.
 
 ## Czech texts
 
 * Authored records always have both languages.
 * Texts from `analysis/data` are English. `content/cs/<scope>.txt` holds pairs of an English line and its Czech version.
-  A text without a pair stays English in the app and is marked there. See [translation-guide.md](translation-guide.md).
+  A text without a pair stays English in the app. See [translation-guide.md](translation-guide.md).
 * Official Czech terms come only from `analysis/data/glossary.json` and the Czech Rulebook.
 
 `python3 tools/cs_todo.py` shows how much is still open.
@@ -118,5 +141,4 @@ page of the PDF. Examples: `RB30` Core Rulebook p. 30, `AA3` Additional Attachme
   only where the exact word decides, marked as quotes.
 * No official artwork, card images, scans, component photos, PDF pages or logos.
 * Nothing is guessed. What the data marks as unknown or uncertain is shown that way.
-* The storage profile says where a component lies, how sure that is (`confidence`) and in what state (`state: sealed`,
-  `state: unpunched`). It never says more than the records of phase 1.
+* The storage profile never says more than the records of phase 1.

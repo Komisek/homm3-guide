@@ -337,27 +337,58 @@ data class GameSymbol(
 )
 
 @Serializable
-data class ComponentCatalogue(val products: List<ProductComponents>, val issues: List<ComponentIssue> = emptyList())
+data class ComponentCatalogue(val products: List<ProductComponents>, val issues: List<ComponentIssue> = emptyList()) {
+    /** The parts of one storage family: its sections, each with only the parts that belong there. */
+    fun of(family: String): List<ProductComponents> = products.mapNotNull { product ->
+        product.sections.mapNotNull { it.only(family) }.takeIf { it.isNotEmpty() }?.let { ProductComponents(product.product, it) }
+    }
+
+    /** Slips of the guide on the pages of a section. */
+    fun issues(section: ComponentSection): List<ComponentIssue> =
+        issues.filter { issue -> issue.product == section.product && section.cites.any { issue.page in it.first..it.last } }
+}
 
 @Serializable
 data class ProductComponents(val product: String, val sections: List<ComponentSection>)
 
-/** [total] is the printed number, [sum] the sum of the items. [agree] is false when the two differ. */
+/**
+ * A heading of a Content Guide with its parts. [total] is the printed number, [sum] the sum of the items; [agree] is false when
+ * the two differ. [family] names the storage family that the parts belong to.
+ */
 @Serializable
 data class ComponentSection(
     val id: String,
-    val title: String,
+    val title: LText,
     val category: String,
+    val family: String,
     val total: Int? = null,
     val sum: Int? = null,
     val agree: Boolean = true,
     val size: String? = null,
     val items: List<ComponentItem> = emptyList(),
     val cites: List<Cite> = emptyList(),
-)
+) {
+    /** Ids start with the product, for example "core/dice-p31". */
+    val product: String get() = id.substringBefore('/')
 
+    /** How many pieces there are: the printed number, or what the list adds up to. */
+    val pieces: Int? get() = total ?: sum
+
+    /** The families of all parts. Most sections have only one. */
+    val families: List<String> get() = if (items.isEmpty()) listOf(family) else items.map { it.family ?: family }.distinct()
+
+    /** The section without the parts of other families, or null when nothing is left. */
+    fun only(family: String): ComponentSection? {
+        if (families == listOf(family)) return this
+        val own = items.filter { (it.family ?: this.family) == family }
+        if (own.isEmpty()) return null
+        return copy(items = own, total = null, sum = if (own.any { it.count == null }) null else own.sumOf { it.count!! }, agree = true)
+    }
+}
+
+/** [family] is only set when the part belongs somewhere else than the rest of its section. */
 @Serializable
-data class ComponentItem(val name: String, val count: Int? = null, val page: Int? = null)
+data class ComponentItem(val name: LText, val count: Int? = null, val page: Int? = null, val family: String? = null)
 
 @Serializable
 data class ComponentIssue(val product: String, val page: Int, val text: LText)
@@ -365,14 +396,19 @@ data class ComponentIssue(val product: String, val page: Int, val text: LText)
 @Serializable
 data class Tray(val id: String, val box: String, val guide: String, val page: Int, val cavities: List<Cavity>)
 
-/** A place in a tray insert. */
+/**
+ * A place for a model in a tray insert. [group] is the faction, or the heading of the Trays Guide, which then has a
+ * [groupName]. [unit] is the id of the unit card.
+ */
 @Serializable
 data class Cavity(
     val code: String,
-    val content: String,
+    val name: LText,
     val kind: String,
     val group: String? = null,
+    val groupName: LText? = null,
     val product: String? = null,
+    val unit: String? = null,
     val note: LText? = null,
 )
 
@@ -439,6 +475,7 @@ data class StorageProfile(
     val title: LText,
     val note: LText? = null,
     val boxes: List<StorageBox>,
+    val kinds: List<ComponentKind>,
     val families: List<StorageFamily>,
     val packing: List<PackingOrder> = emptyList(),
     val gaps: List<StorageGap> = emptyList(),
@@ -446,35 +483,80 @@ data class StorageProfile(
     fun box(id: String?): StorageBox? = boxes.firstOrNull { it.id == id }
     fun unit(id: String?): StorageUnit? = boxes.firstNotNullOfOrNull { box -> box.units.firstOrNull { it.id == id } }
     fun boxOfUnit(id: String?): StorageBox? = boxes.firstOrNull { box -> box.units.any { it.id == id } }
+
+    /** The place of a tray of the publisher, see [Tray.id]. */
+    fun unitOfTray(tray: String): StorageUnit? = boxes.firstNotNullOfOrNull { box -> box.units.firstOrNull { it.tray == tray } }
+    fun kind(id: String?): ComponentKind? = kinds.firstOrNull { it.id == id }
+
     /** A family can have a place in every box, for example map tiles in both. */
     fun family(id: String): List<StorageFamily> = families.filter { it.family == id }
+
+    /**
+     * Where a family lies in the boxes that hold one of the [products], in the order of the boxes. A place that the user has
+     * recorded counts for every product.
+     */
+    fun places(family: String, products: Collection<String>): List<StorageFamily> {
+        val order = boxes.filter { box -> box.products.any { it in products } }.map { it.id }
+        return family(family).filter { it.box == null || it.box in order || it.confidence == Confidence.USER }.sortedBy { order.indexOf(it.box) }
+    }
 
     /** The same components without any place: the start for people who do not use the example. */
     fun withoutPlaces(title: LText): StorageProfile = StorageProfile(
         id = NO_PLACES,
         title = title,
         boxes = emptyList(),
-        families = families.distinctBy { it.family }.map { it.copy(box = null, units = emptyList(), note = null, confidence = Confidence.UNKNOWN) },
+        kinds = kinds,
+        families = kinds.map { StorageFamily(it.id, title = it.name, recognise = it.recognise, confidence = Confidence.UNKNOWN) },
     )
+
+    /** Adds what this profile does not know yet, for example because a file comes from an older version of the app. */
+    fun withKinds(known: List<ComponentKind>): StorageProfile {
+        val new = known.filter { kind(it.id) == null }
+        return copy(kinds = kinds + new, families = families + new.map { StorageFamily(it.id, title = it.name, recognise = it.recognise, confidence = Confidence.UNKNOWN) })
+    }
+
+    /**
+     * The profile for somebody else. Places that the user recorded turn into ordinary ones with the word of a written list,
+     * so the next owner can put own records on top of them.
+     */
+    fun published(title: LText): StorageProfile {
+        fun name(id: String) = if (id.startsWith(RECORDED)) NOTED + id.removePrefix(RECORDED) else id
+        fun word(confidence: Confidence) = if (confidence == Confidence.USER) Confidence.INVENTORY else confidence
+        return copy(
+            id = PUBLISHED,
+            title = title,
+            boxes = boxes.map { box ->
+                box.copy(
+                    id = name(box.id),
+                    units = box.units.map { it.copy(id = name(it.id), confidence = word(it.confidence), layer = if (it.layer == USER_LAYER) 0 else it.layer) },
+                )
+            },
+            families = families.map { it.copy(box = it.box?.let(::name), units = it.units.map(::name), confidence = word(it.confidence)) },
+        )
+    }
 
     /** Puts places recorded by the user over the ones of the profile. A family with a recorded place has only that one. */
     fun with(places: List<UserPlace>): StorageProfile = places.fold(this) { profile, place -> profile.with(place) }
 
     private fun with(place: UserPlace): StorageProfile {
-        val known = families.firstOrNull { it.family == place.family } ?: return this
-        val unit = StorageUnit("user/${place.family}", LText.same(place.place), Confidence.USER, layer = USER_LAYER)
+        val kind = kind(place.family) ?: return this
+        val unit = StorageUnit(RECORDED + place.family, LText.same(place.place), Confidence.USER, layer = USER_LAYER)
         val old = boxes.firstOrNull { it.title.en.equals(place.box, true) || it.title.cs.equals(place.box, true) }
-        val box = old ?: StorageBox("user/${place.box.lowercase()}", LText.same(place.box))
+        val box = old ?: StorageBox(RECORDED + place.box.lowercase(), LText.same(place.box))
         val filled = box.copy(units = box.units + unit)
         return copy(
             boxes = if (old == null) boxes + filled else boxes.map { if (it.id == old.id) filled else it },
             families = families.filter { it.family != place.family } +
-                known.copy(box = box.id, units = listOf(unit.id), note = null, confidence = Confidence.USER),
+                StorageFamily(kind.id, box.id, listOf(unit.id), kind.name, kind.recognise, confidence = Confidence.USER),
         )
     }
 
     companion object {
         const val NO_PLACES = "none"
+        const val PUBLISHED = "published"
+        private const val RECORDED = "user/"
+        private const val NOTED = "noted/"
+
         /** Recorded places are listed after the layers that the profile describes. */
         const val USER_LAYER = 99
     }
@@ -504,6 +586,10 @@ data class StorageUnit(
     val state: String? = null,
     val blocks: List<Block> = emptyList(),
 )
+
+/** A family of components in general, whatever box it lies in. */
+@Serializable
+data class ComponentKind(val id: String, val name: LText, val recognise: LText? = null)
 
 /** Where a family of components (for example "neutral-units") is kept. */
 @Serializable
