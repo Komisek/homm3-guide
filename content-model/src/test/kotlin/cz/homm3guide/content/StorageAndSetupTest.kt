@@ -55,4 +55,34 @@ class StorageAndSetupTest {
     fun `setup steps are numbered without gaps`() {
         assertEquals((1..content.setup.size).toList(), content.setup.map { it.n })
     }
+
+    @Test
+    fun `a recorded place replaces the one of the example`() {
+        val family = content.storage.families.first { it.units.isNotEmpty() }.family
+        val box = content.storage.boxes.first()
+
+        val profile = content.storage.with(listOf(UserPlace(family, box.title.en, "small bag")))
+
+        val found = profile.family(family).single()
+        assertEquals(box.id, found.box)
+        assertEquals(Confidence.USER, found.confidence)
+        assertEquals("small bag", profile.unit(found.units.single())?.title?.en)
+        assertEquals(content.storage.boxes.size, profile.boxes.size)
+        assertEquals(content.storage.families.map { it.family }.toSet(), profile.families.map { it.family }.toSet())
+    }
+
+    @Test
+    fun `without the example every family is there but has no place until one is recorded`() {
+        val empty = content.storage.withoutPlaces(LText.same("nothing"))
+        assertTrue(empty.boxes.isEmpty())
+        assertTrue(empty.families.all { it.units.isEmpty() && it.confidence == Confidence.UNKNOWN })
+        assertEquals(empty.families.size, empty.families.distinctBy { it.family }.size)
+
+        val (first, second) = empty.families.map { it.family }
+        val profile = empty.with(listOf(UserPlace(first, "Shoebox", "left"), UserPlace(second, "shoebox", "right"), UserPlace("no-such-family", "Shoebox", "")))
+
+        assertEquals(listOf("Shoebox"), profile.boxes.map { it.title.en })
+        assertEquals(listOf("left", "right"), profile.boxes.single().units.map { it.title.en })
+        assertEquals(profile.boxes.single(), profile.boxOfUnit(profile.family(first).single().units.single()))
+    }
 }

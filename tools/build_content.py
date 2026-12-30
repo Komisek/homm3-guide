@@ -34,6 +34,7 @@ WORDING = [(re.compile(pattern), text) for pattern, text in [
     (r"the spoiler item in additional_rules", "the spoiler under the additional rules"),
     (r"recorded under starting_income", "listed with the starting income"),
     (r"round_limit_rule", "the round limit"),
+    (r"\s*\(see (issues|'locations')\)", ""),
     (r"\b(under|see) (timed|additional)_(events|rules)", r"\1 the \2 \3"),
     (r"\s*(All t|The t|T)ile counts( in the picture| in both pictures)? match the (MAP SETUP )?lists?( \([^)]*\))?\.", ""),
 ]]

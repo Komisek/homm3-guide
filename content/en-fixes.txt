@@ -27,3 +27,23 @@ Not a tile: Subterranean Gate token(s) named in the NOTE under the MAP SETUP lis
 ~ These are Subterranean Gate tokens, not tiles. The layout shows which two tiles each token joins. Here: N3 and N5.
 Not a tile: Subterranean Gate token(s) named in the NOTE under the MAP SETUP list; kept here so the count is machine-readable. The layout shows which two tiles each token joins. Here: Center tile <-> one Subterranean tile, and one surface Near tile <-> the other Subterranean tile.
 ~ These are Subterranean Gate tokens, not tiles. The layout shows which two tiles each token joins. Here: the Center tile and one Subterranean tile, and one surface Near tile and the other Subterranean tile.
+printed as 1 per player; the totals are my multiplication
+~ 1 per player
+printed as 2 per player; the totals are my multiplication
+~ 2 per player
+Two-way Monolith tokens or models, not tiles - printed in the MAP SETUP list as 1 per player + 1 additional; the totals are my addition
+~ Two-way Monolith tokens or models, not tiles: 1 per player and 1 more
+If a Neutral Army guards the field, skip that regular Combat and fight the Crystal Guards instead. After defeating them move your Main Hero to the Obelisk that holds your faction cube and replace that cube with a Black cube.
+~ Fight the Crystal Guards. If a Neutral Army guards the field, its regular Combat is left out. After defeating them move your Main Hero to the Obelisk that holds your faction cube and replace that cube with a Black cube.
+If a Neutral Army guards the field, skip that regular Combat and fight the Fire Keepers instead. After defeating them move your Hero to the Obelisk that holds your faction cube and replace that cube with a Black cube.
+~ Fight the Fire Keepers. If a Neutral Army guards the field, its regular Combat is left out. After defeating them move your Hero to the Obelisk that holds your faction cube and replace that cube with a Black cube.
+If a Neutral Army guards the field, skip that regular Combat and fight the Eternal Ocean instead. After defeating it move your Hero to the Obelisk that holds your faction cube and replace that cube with a Black cube.
+~ Fight the Eternal Ocean. If a Neutral Army guards the field, its regular Combat is left out. After defeating it move your Hero to the Obelisk that holds your faction cube and replace that cube with a Black cube.
+At the start of each turn - after income and the Astrologers Proclaim card - the active player rolls an Attack die. On a result of -1 that player shuffles the AI Spell deck, draws the top card, resolves the effect listed for that card and shuffles it back.
+~ At the start of each turn - after income and the Astrologers Proclaim card - the active player rolls an Attack die. On a result of -1 that player may shuffle the AI Spell deck, draw the top card, resolve the effect listed for that card and shuffle it back.
+Eight tiles: the Tower Starting tile is face-up in the centre with the hero portrait, ringed by seven face-down tiles. The single Near tile is at the top; the six Far tiles occupy the upper-left, upper-right, left, right, lower-left and lower-right positions. According to the MAP SETUP the six Far tiles are mixed and laid face-down in any order, so the positions of the four Settlement tiles are unknown at the start. No tile IDs are printed in the picture.
+~ Eight tiles: the Tower Starting tile is face-up in the centre with the hero portrait. The six Far tiles surround it: upper left, upper right, left, right, lower left and lower right. The single Near tile lies above them at the top. According to the MAP SETUP the six Far tiles are mixed and laid face-down in any order, so the positions of the four Settlement tiles are unknown at the start. No tile IDs are printed in the picture.
+Azure Neutral Unit deck (Dragons for the bonus, for recruiting at the Dragon Utopia and for Ordwald's army) and Gold Neutral Unit deck
+~ Azure Neutral Unit deck (Dragons for the bonus and for recruiting at the Dragon Utopia, a random unit for Ordwald's army) and Gold Neutral Unit deck
+No separate loss list is printed; the universal Clash elimination rules (p4) apply unless the scenario overrides them: no Town or Settlement for 3 rounds, or Main Hero defeated while defending the last Town.
+~ No separate loss list is printed; the universal Clash elimination rules (p4) apply unless the scenario overrides them: no Town or Settlement for 3 rounds, or Main Hero defeated while defending a besieged Town when no other Town or Settlement is left.

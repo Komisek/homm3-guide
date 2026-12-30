@@ -124,7 +124,7 @@ tile.random_town = Random Town
 tile.elemental = Elemental
 ~ elementální
 tile.subterranean-gate-token = Subterranean Gate token
-~ žeton Subterranean Gate (brána do podzemí)
+~ žeton Subterranean Gate (podzemní brána)
 tile.one-way-monolith = One-way Monolith
 ~ One-way Monolith (jednosměrný monolit)
 tile.two-way-monolith = Two-way Monolith

@@ -18,7 +18,7 @@ take: might-magic-cards | 20 | Spell Scroll cards | karty Spell Scroll (svitky k
 take: tokens | 11 | Time tokens | žetony Time
 take: tokens | 8 | Attack tokens | žetony Attack
 take: tokens | 6 | Corrosion tokens | žetony Corrosion
-take: tokens | 6 | Subterranean Gate tokens | žetony Subterranean Gate (brána do podzemí)
+take: tokens | 6 | Subterranean Gate tokens | žetony Subterranean Gate (podzemní brána)
 take: tokens | 12 | Quicksand tokens | žetony Quicksand
 related: rules/modules/subterranean rules/modules/spell-scrolls rules/modules/time-tokens rules/modules/board-tokens rules/modules/status-tokens
 

@@ -445,8 +445,8 @@ Attack die
 ~ kostka útoku
 
 # mb-sg/blood-thirsty component 4
-Azure Neutral Unit deck (Dragons for the bonus, for recruiting at the Dragon Utopia and for Ordwald's army) and Gold Neutral Unit deck
-~ balíček azurových neutrálních jednotek (draci pro bonus, pro verbování v Dračí utopii a pro armádu hrdiny Ordwald) a balíček zlatých neutrálních jednotek
+Azure Neutral Unit deck (Dragons for the bonus and for recruiting at the Dragon Utopia, a random unit for Ordwald's army) and Gold Neutral Unit deck
+~ balíček azurových neutrálních jednotek (draci pro bonus a pro verbování v Dračí utopii, náhodná jednotka pro armádu hrdiny Ordwald) a balíček zlatých neutrálních jednotek
 
 # mb-sg/blood-thirsty component 5
 Dungeon unit cards used by the enemies: Troglodytes, Evil Eyes, Manticores
@@ -1189,8 +1189,8 @@ Near tile 'with a Pandora's Box': Castle
 ~ Blízký dílek „s Pandora's Box“: Hrad
 
 # mb-sg/faerie-dragons map layout
-Eight tiles: the Tower Starting tile is face-up in the centre with the hero portrait, ringed by seven face-down tiles. The single Near tile is at the top; the six Far tiles occupy the upper-left, upper-right, left, right, lower-left and lower-right positions. According to the MAP SETUP the six Far tiles are mixed and laid face-down in any order, so the positions of the four Settlement tiles are unknown at the start. No tile IDs are printed in the picture.
-~ Osm dílků: startovní dílek Tower leží uprostřed lícem nahoru a je na něm portrét hrdiny, kolem něj je sedm dílků lícem dolů. Jediný blízký dílek je nahoře; šest dalekých dílků zabírá místa vlevo nahoře, vpravo nahoře, vlevo, vpravo, vlevo dole a vpravo dole. Podle přípravy mapy (MAP SETUP) se šest dalekých dílků zamíchá a položí lícem dolů v libovolném pořadí, takže na začátku nevíte, kde leží čtyři dílky s Osadou. Na nákresu nejsou žádná ID dílků.
+Eight tiles: the Tower Starting tile is face-up in the centre with the hero portrait. The six Far tiles surround it: upper left, upper right, left, right, lower left and lower right. The single Near tile lies above them at the top. According to the MAP SETUP the six Far tiles are mixed and laid face-down in any order, so the positions of the four Settlement tiles are unknown at the start. No tile IDs are printed in the picture.
+~ Osm dílků: startovní dílek Tower leží uprostřed lícem nahoru a je na něm portrét hrdiny. Obklopuje ho šest dalekých dílků: vlevo nahoře, vpravo nahoře, vlevo, vpravo, vlevo dole a vpravo dole. Jediný blízký dílek leží nad nimi úplně nahoře. Podle přípravy mapy (MAP SETUP) se šest dalekých dílků zamíchá a položí lícem dolů v libovolném pořadí, takže na začátku nevíte, kde leží čtyři dílky s Osadou. Na nákresu nejsou žádná ID dílků.
 
 # mb-sg/faerie-dragons bonus
 Choose one of two bonuses: +4 Valuables; or Reinforce the Magi unit. No difficulty-level variants are printed; a scripted increase of the combat difficulty level occurs during the story (see the spoiler-flagged timed events).

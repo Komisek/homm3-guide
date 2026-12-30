@@ -541,8 +541,8 @@ Flagging the enemy Town brings no reward in this scenario and gives no access to
 ~ Obsazení nepřátelského města nepřináší v tomto scénáři žádnou odměnu a nezpřístupní vám, co k tomu městu patří. Hráč, který je tři celá kola bez svého města, ale prohrává.
 
 # later rounds 18
-Fields are Visitable (one use, marked with a Black cube), Revisitable or Flaggable; the booklet lists the 17 locations that can turn up on this scenario's tiles (see 'locations').
-~ Políčka jsou k objevení (jedno použití, označí se černou kostičkou), k navštěvování, nebo k vlastnění. Knížka uvádí 17 lokací, které se mohou objevit na dílcích tohoto scénáře (viz „lokace“).
+Fields are Visitable (one use, marked with a Black cube), Revisitable or Flaggable; the booklet lists the 17 locations that can turn up on this scenario's tiles.
+~ Políčka jsou k objevení (jedno použití, označí se černou kostičkou), k navštěvování, nebo k vlastnění. Knížka uvádí 17 lokací, které se mohou objevit na dílcích tohoto scénáře.
 
 # tutorial only 1
 In round 1 each player draws the whole 9-card starting deck instead of drawing up to the hand limit of 4. The starting decks are therefore never shuffled, and the surplus cards have to be discarded when the normal hand rules start in round 2.

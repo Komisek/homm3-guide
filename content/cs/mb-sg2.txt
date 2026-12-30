@@ -1,0 +1,885 @@
+# Czech texts of the scope 'mb-sg2'. Format and style: docs/translation-guide.md.
+
+# mb-sg2/ascension tile note 1
+2 in each area; dashed outline, red in Area B and blue in Area A
+~ 2 v každé oblasti; čárkovaný obrys, v oblasti B červený, v oblasti A modrý
+
+# mb-sg2/ascension tile note 2
+3 in each area
+~ 3 v každé oblasti
+
+# mb-sg2/ascension tile note 3
+1 in each area
+~ 1 v každé oblasti
+
+# mb-sg2/ascension tile note 4
+4 in each area
+~ 4 v každé oblasti
+
+# mb-sg2/ascension teams
+Fixed teams: two teams of two (2 vs 2), formed before the start. Both members of a team start on the same half of the map (Area A or Area B) and decide together who takes which Starting tile. Teammates are allies: they cannot attack each other and may pass resources to each other. The winner is decided only by two end-of-game duels between the teams.
+~ Pevné týmy: dva týmy po dvou (2 proti 2), sestavené před začátkem. Oba členové týmu začínají na stejné polovině mapy (oblast A nebo oblast B) a společně rozhodnou, kdo si vezme který startovní dílek. Spoluhráči jsou spojenci: nesmějí na sebe útočit a smějí si předávat suroviny. O vítězi rozhodnou jen dva duely mezi týmy na konci hry.
+
+# mb-sg2/ascension factions
+No faction or hero restriction is printed. No player may have a Secondary Hero.
+~ Scénář neuvádí žádné omezení frakcí ani hrdinů. Žádný hráč nesmí mít sekundárního hrdinu.
+
+# mb-sg2/ascension map layout
+All 20 tiles are printed face-down in two separate, mirror-image groups labelled AREA B (upper half of the page) and AREA A (lower half). Each group is a triangle of 10 tiles: an outer row of four (Starting - Far - Far - Starting), a row of three (Far - Near - Far), a row of two Near tiles and one Center tile at the tip. The tips point at each other, but the two Center tiles do not touch: a visible gap separates the two areas. Starting tiles carry a dashed outline (red in Area B, blue in Area A).
+~ Všech 20 dílků je zakreslených lícem dolů ve dvou oddělených, navzájem zrcadlových skupinách s popisky AREA B (horní polovina strany) a AREA A (dolní polovina). Každá skupina je trojúhelník z 10 dílků: vnější řada čtyř dílků (startovní – daleký – daleký – startovní), řada tří (daleký – blízký – daleký), řada dvou blízkých dílků a na špičce jeden středový dílek. Špičky míří proti sobě, ale dva středové dílky se nedotýkají: obě oblasti odděluje viditelná mezera. Startovní dílky mají čárkovaný obrys (v oblasti B červený, v oblasti A modrý).
+
+# mb-sg2/ascension rule 1
+The players split into two teams of two. Both members of a team start on the same half of the map and choose their individual Starting tiles together.
+~ Hráči se rozdělí do dvou týmů po dvou. Oba členové týmu začínají na stejné polovině mapy a své startovní dílky si vybírají společně.
+
+# mb-sg2/ascension rule 3
+Players of the same team are allies and cannot attack each other.
+~ Hráči jednoho týmu jsou spojenci a nesmějí na sebe útočit.
+
+# mb-sg2/ascension rule 4
+Allies may transfer resources to each other through the Trading Post.
+~ Spojenci si smějí předávat suroviny přes Tržiště.
+
+# mb-sg2/ascension win 1
+The game ends when all duels have been resolved; the team that wins all of them wins the scenario.
+~ Hra končí, jakmile jsou vyhodnocené všechny duely. Scénář vyhraje tým, který vyhrál všechny.
+
+# mb-sg2/ascension win 2
+If both teams have won the same number of duels, the game is a draw.
+~ Pokud oba týmy vyhrály stejný počet duelů, hra končí remízou.
+
+# mb-sg2/ascension round limit
+When every player has finished their turn in round 10, the teams fight a series of two battles (duels). Each team rolls an Attack die, repeating until one team rolls higher. That team unanimously names the first pair of duelists - one of its own members and one member of the opposing team; the two remaining players form the second pair.
+~ Když všichni hráči dokončí svůj tah v 10. kole, svedou týmy sérii dvou bitev (duelů). Každý tým hodí kostkou útoku; házejte znovu, dokud jeden tým nehodí víc. Tento tým jednomyslně určí první dvojici duelantů: jednoho ze svých členů a jednoho člena soupeřova týmu. Dva zbývající hráči tvoří druhou dvojici.
+
+# mb-sg2/ascension event 1
+Resources may be handed to other players without a visit to the Trading Post.
+~ Suroviny smíte předávat jiným hráčům i bez návštěvy Tržiště.
+
+# mb-sg2/emerald-isles tile note 2
+regular (land) Near tiles
+~ běžné (pevninské) blízké dílky
+
+# mb-sg2/emerald-isles tile note 3
+Sea Map tiles
+~ dílky mapy Sea (mořské)
+
+# mb-sg2/emerald-isles teams
+None - free-for-all for exactly 4 players with player elimination: a player who loses their Town is out, and the player who defeats all the others wins. If more than one player is left after round 16 the game is a draw.
+~ Žádné – každý proti každému, přesně pro 4 hráče a s vyřazováním. Hráč, který přijde o své město, vypadává. Vyhrává hráč, který porazí všechny ostatní. Pokud po 16. kole zůstane ve hře víc než jeden hráč, hra končí remízou.
+
+# mb-sg2/emerald-isles map layout
+All 20 tiles are printed face-down as one connected, point-symmetric map; Sea tiles are recognisable by the wave pattern on their backs. The tiles form five slanted rows. The middle row is the two Sea Center tiles side by side. The rows directly above and below it each read Starting - Sea Near - Near - Sea Near - Starting. The two outermost rows are arcs of four Far tiles each. Every Starting tile touches exactly one Far tile and one Sea Near tile. Two Starting tiles are joined overland by each Far arc, but the upper and lower halves of the map connect only through the two Sea Center tiles (each Center tile touches one Sea Near and the regular Near tile of both neighbouring rows).
+~ Všech 20 dílků je zakreslených lícem dolů jako jedna souvislá, středově souměrná mapa. Dílky Sea (mořské) poznáte podle vzoru vln na rubu. Dílky tvoří pět šikmých řad. Prostřední řada jsou dva mořské středové dílky vedle sebe. Řady přímo nad ní a pod ní mají obě pořadí startovní – mořský blízký – blízký – mořský blízký – startovní. Dvě krajní řady jsou oblouky, každý ze čtyř dalekých dílků. Každý startovní dílek se dotýká přesně jednoho dalekého a jednoho mořského blízkého dílku. Každý oblouk dalekých dílků spojuje po souši dva startovní dílky, ale horní a dolní polovina mapy jsou propojené jen přes dva mořské středové dílky (každý středový dílek se v obou sousedních řadách dotýká jednoho mořského blízkého dílku a běžného blízkého dílku).
+
+# mb-sg2/emerald-isles rule 1
+A Hero who begins the turn on a Sea tile rolls the Attack die before moving and gains Movement Points equal to the result.
+~ Hrdina, který začíná tah na dílku Sea (mořském), hodí před pohybem kostkou útoku a získá tolik bodů pohybu, kolik padlo.
+
+# mb-sg2/emerald-isles rule 2
+A player who loses their Town immediately removes their Heroes from the game and has lost.
+~ Hráč, který přijde o své město, ihned odebere své hrdiny ze hry a prohrává.
+
+# mb-sg2/emerald-isles win 1
+Defeat all the other players.
+~ Porazte všechny ostatní hráče.
+
+# mb-sg2/emerald-isles loss 1
+Losing your Town: your Heroes are removed and you are out of the game.
+~ Ztráta vašeho města: vaši hrdinové jsou odebráni a jste vyřazeni ze hry.
+
+# mb-sg2/emerald-isles round limit
+If no one has won by the end of round 16, the players still in the game finish in a draw.
+~ Pokud do konce 16. kola nikdo nevyhrál, končí hra pro všechny zbývající hráče remízou.
+
+# mb-sg2/emerald-isles component 1
+Sea Map tiles: 4 Near (IV-V) and 2 Center (VI-VII) - the same numbers as in this book's component list
+~ dílky mapy Sea (mořské): 4 blízké (IV-V) a 2 středové (VI-VII) – stejné počty jako v seznamu komponent této knihy
+
+# mb-sg2/emerald-isles component 2
+Ship models - not mentioned by the scenario; optional Hero markers under the Ship rule (p. 6), and not in this book's component list
+~ modely Ship (lodě) – scénář je nezmiňuje; podle pravidla o lodích (s. 6) jsou to nepovinné značky hrdinů a v seznamu komponent této knihy nejsou
+
+# mb-sg2/realm-of-chaos tile note 4
+the Center tile with the Dragon Utopia field; same for both player counts
+~ středový dílek s políčkem Dračí utopie; stejný pro oba počty hráčů
+
+# mb-sg2/realm-of-chaos teams
+No teams are defined, and the objective is not player-versus-player: every player races to defeat the same AI-controlled army guarding the Dragon Utopia. The wording allows several winners (each faction that beats the army marks it with a cube, and 'the players' who defeat it win), and all players lose together if nobody has done so by the end of round 14. Only 2 or 4 players are supported; there is no 3-player setup.
+~ Týmy nejsou určené a cílem není porazit ostatní hráče: každý se snaží co nejdřív porazit tutéž armádu řízenou AI, která hlídá Dračí utopii. Text připouští víc vítězů (každá frakce, která armádu porazí, ji označí kostičkou a vyhrávají „hráči“, kteří ji porazili). Pokud to do konce 14. kola nikdo nedokáže, prohrávají všichni hráči společně. Scénář je jen pro 2 nebo 4 hráče; příprava pro 3 hráče v knize není.
+
+# mb-sg2/realm-of-chaos factions
+No restriction for the players. One additional faction that is 'available' is drawn at random with the Town cards to supply the units of the AI army defending the Dragon Utopia.
+~ Pro hráče žádné omezení. Pomocí Town cards (karet měst) se náhodně vybere ještě jedna „dostupná“ frakce. Její jednotky tvoří armádu AI, která brání Dračí utopii.
+
+# mb-sg2/realm-of-chaos map layout
+Two layouts on one page, all tiles face-down. 2-PLAYER SCENARIO (upper half, 13 tiles): a point-symmetric band with the Center tile in the middle; on each side come three Near tiles (two of them touching the Center), then two Far tiles, and a Starting tile at the far left / far right end. On each side a one-hex hole is enclosed by the Starting tile, the two Far tiles and the middle Near tile. 4-PLAYER SCENARIO (lower half, 15 tiles): the Center tile in the middle with one wing on its left and one on its right; each wing consists of two Near tiles stacked next to the Center, a column of three Far tiles on the outside and one Starting tile at the top end and one at the bottom end, so every Starting tile touches one Far and one Near tile.
+~ Dvě rozložení na jedné straně, všechny dílky lícem dolů. 2-PLAYER SCENARIO (horní polovina, 13 dílků): středově souměrný pás se středovým dílkem uprostřed. Na každé straně následují tři blízké dílky (dva z nich se dotýkají středového dílku), pak dva daleké dílky a na samém konci (úplně vlevo / úplně vpravo) startovní dílek. Na každé straně je mezera velikosti jednoho políčka, kterou uzavírají startovní dílek, dva daleké dílky a prostřední blízký dílek. 4-PLAYER SCENARIO (dolní polovina, 15 dílků): středový dílek je uprostřed, jedno křídlo vlevo a jedno vpravo od něj. Každé křídlo tvoří dva blízké dílky nad sebou vedle středového dílku, na vnější straně sloupec tří dalekých dílků a po jednom startovním dílku na horním a na dolním konci. Každý startovní dílek se tedy dotýká jednoho dalekého a jednoho blízkého dílku.
+
+# mb-sg2/realm-of-chaos enemies
+Not an AI Hero on the map but an AI-run garrison of the Dragon Utopia. Faction: drawn at random with the Town cards from the available factions. Army: 1 Pack of that faction's Bronze unit with the highest Recruitment cost, 2 Packs of Silver units, 2 Few Gold units. AI Spell deck: 2 Magic Arrow, 1 Lightning Bolt, 1 Haste, 1 Disrupting Ray. AI deck: 3 Might cards, 2 Magic cards. The same AI Spell deck doubles as an event deck for the start-of-turn Attack die roll.
+~ Není to hrdina AI na mapě, ale posádka Dračí utopie řízená AI. Frakce: náhodně vybraná pomocí Town cards (karet měst) z dostupných frakcí. Armáda: 1 tlupa bronzové jednotky této frakce s nejvyšší cenou naverbování, 2 tlupy stříbrných jednotek, 2 hrstky zlatých jednotek. Balíček kouzel AI: 2 x Magický šíp, 1 x Lightning Bolt, 1 x Haste, 1 x Disrupting Ray. Balíček AI: 3 karty síly, 2 karty magie. Tentýž balíček kouzel AI slouží také jako balíček událostí pro hod kostkou útoku na začátku tahu.
+
+# mb-sg2/realm-of-chaos rule 1
+Use the Town cards to pick an available faction at random and build from its units the AI army that defends the Dragon Utopia: 1 Pack of the Bronze unit with the highest Recruitment cost, 2 Packs of Silver units, 2 Few Gold units.
+~ Pomocí Town cards (karet měst) náhodně vyberte dostupnou frakci a z jejích jednotek sestavte armádu AI, která brání Dračí utopii: 1 tlupa bronzové jednotky s nejvyšší cenou naverbování, 2 tlupy stříbrných jednotek, 2 hrstky zlatých jednotek.
+
+# mb-sg2/realm-of-chaos rule 2
+Prepare the AI Spell deck: 2 Magic Arrow, 1 Lightning Bolt, 1 Haste, 1 Disrupting Ray.
+~ Připravte balíček kouzel AI: 2 x Magický šíp, 1 x Lightning Bolt, 1 x Haste, 1 x Disrupting Ray.
+
+# mb-sg2/realm-of-chaos rule 3
+Prepare the AI deck: 3 Might cards and 2 Magic cards.
+~ Připravte balíček AI: 3 karty síly a 2 karty magie.
+
+# mb-sg2/realm-of-chaos rule 4
+A Hero entering the Dragon Utopia field triggers Combat. A Hero who wins marks the location as visited with a faction cube. The Dragon Utopia can be visited several times, each time by a different faction, so several cubes may lie on it.
+~ Když hrdina vstoupí na políčko s Dračí utopií, začíná souboj. Hrdina, který vyhraje, položí na lokaci kostičku své frakce, a tím ji označí jako navštívenou. Dračí utopii lze navštívit víckrát, ale pokaždé to musí být jiná frakce. Může na ní proto ležet víc kostiček.
+
+# mb-sg2/realm-of-chaos rule 5
+When the AI army has been defeated (the book phrases this for the starting player), every player still takes a turn so that all have played the same number of turns; then the game ends.
+~ Když je armáda AI poražena (kniha to formuluje pro začínajícího hráče), odehraje každý hráč ještě svůj tah, aby všichni odehráli stejný počet tahů. Potom hra končí.
+
+# mb-sg2/realm-of-chaos rule 6
+At the start of each turn - after income and the Astrologers Proclaim card - the active player rolls an Attack die. On a result of -1 that player may shuffle the AI Spell deck, draw the top card, resolve the effect listed for that card and shuffle it back.
+~ Na začátku každého tahu – po příjmu a hvězdářské vyhlášce – hodí hráč, který je na tahu, kostkou útoku. Padne-li -1, může zamíchat balíček kouzel AI, vzít vrchní kartu, vyhodnotit efekt uvedený pro tuto kartu a zamíchat ji zpět.
+
+# mb-sg2/realm-of-chaos rule 7
+Magic Arrow drawn: choose one of your units, on its Pack or Few side, and dismiss it from your unit deck.
+~ Když vezmete Magický šíp: vyberte jednu ze svých jednotek (na straně tlupy nebo hrstky) a propusťte ji ze svého balíčku jednotek.
+
+# mb-sg2/realm-of-chaos rule 8
+Lightning Bolt drawn: choose a Few Silver unit or a Pack of Bronze among your units and dismiss it from your unit deck.
+~ Když vezmete Lightning Bolt: vyberte ze svých jednotek hrstku stříbrné jednotky nebo tlupu bronzové jednotky a propusťte ji ze svého balíčku jednotek.
+
+# mb-sg2/realm-of-chaos rule 9
+Haste drawn: your Main Hero gains +1 Movement Point.
+~ Když vezmete Haste: váš hlavní hrdina získá +1 bod pohybu.
+
+# mb-sg2/realm-of-chaos rule 10
+Disrupting Ray drawn: during your first Combat this turn against Neutral Units of level I-V, those units cannot use their special abilities.
+~ Když vezmete Disrupting Ray: neutrální jednotky úrovně I-V nesmějí ve vašem prvním souboji s nimi v tomto tahu použít své zvláštní schopnosti.
+
+# mb-sg2/realm-of-chaos win 1
+Victory goes to the players who beat the AI army that defends the Dragon Utopia (the wording allows more than one winner).
+~ Vyhrávají hráči, kteří porazí armádu AI bránící Dračí utopii (text připouští víc než jednoho vítěze).
+
+# mb-sg2/realm-of-chaos loss 1
+If the AI army has not been defeated by the end of round 14, all players lose.
+~ Pokud armáda AI není do konce 14. kola poražena, prohrávají všichni hráči.
+
+# mb-sg2/realm-of-chaos round limit
+If the victory condition has not been met by the end of round 14, every player loses.
+~ Pokud podmínka vítězství není do konce 14. kola splněna, prohrávají všichni hráči.
+
+# mb-sg2/realm-of-chaos component 1
+Town cards (to draw the faction of the AI army)
+~ Town cards (karty měst) k vylosování frakce armády AI
+
+# mb-sg2/realm-of-chaos component 2
+Center tile C1 with the Dragon Utopia field
+~ středový dílek C1 s políčkem Dračí utopie
+
+# mb-sg2/realm-of-chaos component 3
+Unit cards of one faction not played by anyone (1 Bronze, 2 Silver and 2 Gold units)
+~ karty jednotek jedné frakce, za kterou nikdo nehraje (1 bronzová, 2 stříbrné a 2 zlaté jednotky)
+
+# mb-sg2/realm-of-chaos component 4
+AI deck cards: 3 Might, 2 Magic
+~ karty balíčku AI: 3 karty síly, 2 karty magie
+
+# mb-sg2/realm-of-chaos component 5
+Spell cards for the AI Spell deck: 2 Magic Arrow, 1 Lightning Bolt, 1 Haste, 1 Disrupting Ray
+~ karty kouzel pro balíček kouzel AI: 2 x Magický šíp, 1 x Lightning Bolt, 1 x Haste, 1 x Disrupting Ray
+
+# mb-sg2/loss-of-innocence tile note 4
+the Center tile with the Grail field
+~ středový dílek s políčkem Grálu
+
+# mb-sg2/loss-of-innocence teams
+None defined - three players, each playing for themselves, with elimination; exactly one player wins (last one standing, or the one who brings the Grail home). The introductory flavour text talks about 'you and your ally', but no alliance rule is printed.
+~ Žádné – tři hráči, každý hraje sám za sebe, s vyřazováním. Vyhrává přesně jeden hráč (poslední, který zůstane ve hře, nebo ten, kdo přinese Grál domů). Úvodní příběh mluví o „vás a vašem spojenci“, ale žádné pravidlo o alianci v knize není.
+
+# mb-sg2/loss-of-innocence map layout
+All 10 tiles are printed face-down as a three-armed star. The Center tile sits in the middle and three straight arms leave it - one to the left, one upward and one down to the right. Every arm is a chain Near - Far - Starting, with the Starting tile at the outer end, so each player is three tiles away from the Center and the arms touch one another only at the Center.
+~ Všech 10 dílků je zakreslených lícem dolů ve tvaru hvězdy se třemi rameny. Středový dílek leží uprostřed a vedou z něj tři rovná ramena: jedno doleva, jedno nahoru a jedno doprava dolů. Každé rameno je řetěz blízký – daleký – startovní; startovní dílek leží na vnějším konci. Každý hráč je tedy tři dílky od středu a ramena se navzájem dotýkají jen u středového dílku.
+
+# mb-sg2/loss-of-innocence rule 2
+The Hero carrying the Grail has 1 Movement Point less.
+~ Hrdina, který nese Grál, má o 1 bod pohybu méně.
+
+# mb-sg2/loss-of-innocence rule 3
+A player whose Main Hero is defeated in a fight against an enemy Hero loses the scenario and is eliminated.
+~ Hráč, jehož hlavní hrdina je poražen v souboji s nepřátelským hrdinou, prohrává scénář a je vyřazen ze hry.
+
+# mb-sg2/loss-of-innocence rule 4
+A player who defeats a Main Hero gains 15 Gold.
+~ Hráč, který porazí hlavního hrdinu, získá 15 zlatých.
+
+# mb-sg2/loss-of-innocence rule 5
+A Hero who defeats the Hero holding the Grail token also takes the token.
+~ Hrdina, který porazí hrdinu s žetonem Grálu, si vezme i tento žeton.
+
+# mb-sg2/loss-of-innocence rule 6
+If the Hero holding the Grail token surrenders during Combat, the token is left on the hex where the surrender happened.
+~ Pokud se hrdina s žetonem Grálu v souboji vzdá, žeton zůstane na políčku, kde se vzdal.
+
+# mb-sg2/loss-of-innocence rule 7
+If a Neutral Army defeats the Hero holding the Grail token, the token is left on the field where that Hero was defeated.
+~ Pokud hrdinu s žetonem Grálu porazí neutrální armáda, žeton zůstane na políčku, kde byl tento hrdina poražen.
+
+# mb-sg2/loss-of-innocence win 1
+Be the only player left in the game.
+~ Zůstaňte ve hře jako jediný hráč.
+
+# mb-sg2/loss-of-innocence win 2
+Or transport the Grail to your own Town - the game ends and that player wins.
+~ Nebo dopravte Grál do vlastního města – hra končí a hráč, který to dokázal, vyhrává.
+
+# mb-sg2/loss-of-innocence loss 1
+Your Main Hero is defeated in Combat against an enemy Hero: you are eliminated.
+~ Váš hlavní hrdina je poražen v souboji s nepřátelským hrdinou: jste vyřazeni ze hry.
+
+# mb-sg2/loss-of-innocence loss 2
+Nobody has won by the end of round 11: all players lose.
+~ Do konce 11. kola nikdo nevyhrál: prohrávají všichni hráči.
+
+# mb-sg2/loss-of-innocence round limit
+If neither victory condition has been met by the end of round 11, all players lose.
+~ Pokud do konce 11. kola není splněna žádná z obou podmínek vítězství, prohrávají všichni hráči.
+
+# mb-sg2/loss-of-innocence component 1
+Center tile C2 with the Grail field
+~ středový dílek C2 s políčkem Grálu
+
+# mb-sg2/crimson-and-clover tile note 1
+1 per player
+~ 1 na hráče
+
+# mb-sg2/crimson-and-clover tile note 2
+2 per player
+~ 2 na hráče
+
+# mb-sg2/crimson-and-clover tile note 3
+fixed number; they form the shared central island
+~ pevný počet; tvoří společný prostřední ostrov
+
+# mb-sg2/crimson-and-clover tile note 4
+Two-way Monolith tokens or models, not tiles: 1 per player and 1 more
+~ žetony nebo modely Two-way Monolith (obousměrný monolit), ne dílky: 1 na hráče a 1 navíc
+
+# mb-sg2/crimson-and-clover teams
+None - free-for-all for 2 to 4 players. Each player starts on a separate three-tile island; the islands are linked only through the interconnected Two-way Monoliths. A player is knocked out by losing control of their Faction Town or by having their Hero defeated in any Combat; the player who has defeated the most other players at the end of round 14 wins.
+~ Žádné – každý proti každému, pro 2 až 4 hráče. Každý hráč začíná na samostatném ostrově ze tří dílků. Ostrovy spojují jen navzájem propojené Two-way Monoliths (obousměrné monolity). Hráč vypadává, když ztratí kontrolu nad městem své frakce nebo když je jeho hrdina poražen v kterémkoli souboji. Na konci 14. kola vyhrává hráč, který porazil nejvíc ostatních hráčů.
+
+# mb-sg2/crimson-and-clover map layout
+All tiles are printed face-down. Each player has a separate island of three mutually touching tiles - one Starting tile and two Far tiles. The islands of Player 1 and Player 2 are drawn in full colour in the upper half of the picture; those of Player 3 and Player 4 are drawn faded at the lower left and lower right (they are added only for a third and fourth player). At the bottom centre lies a fifth island made of the three Near tiles set in a triangle. No island touches another. Every Two-way Monolith is drawn as a single highlighted hex outside the tiles: in the notch between the two Far tiles of each player island, and in the one-hex hole enclosed by the three Near tiles.
+~ Všechny dílky jsou zakreslené lícem dolů. Každý hráč má samostatný ostrov ze tří dílků, které se všechny navzájem dotýkají: jeden startovní a dva daleké. Ostrovy hráčů 1 a 2 (Player 1, Player 2) jsou v plných barvách v horní polovině nákresu. Ostrovy hráčů 3 a 4 (Player 3, Player 4) jsou zakreslené vybledle vlevo dole a vpravo dole (přidávají se jen pro třetího a čtvrtého hráče). Dole uprostřed leží pátý ostrov ze tří blízkých dílků uspořádaných do trojúhelníku. Žádný ostrov se nedotýká jiného. Každý Two-way Monolith (obousměrný monolit) je zakreslený jako jedno zvýrazněné políčko mimo dílky: na ostrově každého hráče v zářezu mezi dvěma dalekými dílky a dole v mezeře velikosti jednoho políčka, kterou uzavírají tři blízké dílky.
+
+# mb-sg2/crimson-and-clover rule 1
+Place the Two-way Monolith tokens as shown in the layout. If the number of players needs more Two-way Monoliths than you have tokens (or models), stand in any other kind of token for the missing ones and treat them as Two-way Monoliths.
+~ Žetony Two-way Monolith (obousměrný monolit) umístěte podle nákresu. Pokud je na váš počet hráčů potřeba víc obousměrných monolitů, než máte žetonů (nebo modelů), použijte místo chybějících žetony jakéhokoli jiného druhu a zacházejte s nimi jako s obousměrnými monolity.
+
+# mb-sg2/crimson-and-clover rule 2
+All Two-way Monoliths are connected with one another.
+~ Všechny Two-way Monoliths (obousměrné monolity) jsou navzájem propojené.
+
+# mb-sg2/crimson-and-clover rule 3
+Losing control of the Faction Town, or having one's Hero defeated in any Combat, means losing the game.
+~ Hráč prohrává hru, když ztratí kontrolu nad městem své frakce nebo když je jeho hrdina poražen v kterémkoli souboji.
+
+# mb-sg2/crimson-and-clover rule 4
+Players cannot surrender.
+~ Hráči se nesmějí vzdát.
+
+# mb-sg2/crimson-and-clover rule 5
+A player who defeats a Main Hero gains 20 Gold.
+~ Hráč, který porazí hlavního hrdinu, získá 20 zlatých.
+
+# mb-sg2/crimson-and-clover win 1
+The player who has defeated the greatest number of other players by the end of round 14 wins.
+~ Vyhrává hráč, který do konce 14. kola porazil nejvíc ostatních hráčů.
+
+# mb-sg2/crimson-and-clover loss 2
+Having your Hero defeated in any Combat.
+~ Porážka vašeho hrdiny v kterémkoli souboji.
+
+# mb-sg2/crimson-and-clover round limit
+Printed rule: if 'the above condition' is not met by the end of round 14, all players lose. This clashes with the victory condition, which is itself decided at the end of round 14.
+~ Vytištěné pravidlo: pokud „výše uvedená podmínka“ není do konce 14. kola splněna, prohrávají všichni hráči. To odporuje podmínce vítězství, o které se samotné rozhoduje až na konci 14. kola.
+
+# mb-sg2/crimson-and-clover component 1
+Two-way Monolith tokens or models: 1 per player + 1 (3 for 2 players, 4 for 3, 5 for 4); substitutes are allowed if you have too few
+~ žetony nebo modely Two-way Monolith (obousměrný monolit): 1 na hráče + 1 (3 pro 2 hráče, 4 pro 3, 5 pro 4); máte-li jich málo, smíte použít náhradu
+
+# mb-sg2/a-devilish-plan tile note 1
+S3 Castle, S4 Rampart, S6 Inferno (the player's tile; face-up and already discovered)
+~ S3 Hrad, S4 Rampart, S6 Inferno (dílek hráče; lícem nahoru a už objevený)
+
+# mb-sg2/a-devilish-plan tile note 2
+3 tiles drawn at random from this pool of six: Castle F3, F6, F9 and Rampart F10-F12
+~ 3 dílky náhodně vybrané z této zásoby šesti dílků: Hrad F3, F6, F9 a Rampart F10-F12
+
+# mb-sg2/a-devilish-plan tile note 3
+N3 = Castle tile with an Obelisk, N7 = Rampart tile with an Obelisk
+~ N3 = dílek Hradu s Obeliskem, N7 = dílek Rampart s Obeliskem
+
+# mb-sg2/a-devilish-plan tile note 4
+Center tile with a Dragon Utopia
+~ středový dílek s Dračí utopií
+
+# mb-sg2/a-devilish-plan factions
+Player: Inferno faction with any Inferno Hero (no specific Hero is named). AI opponents: the Gold Dragon Queen - a stationary army on the Dragon Utopia field of the Center tile, represented by the Rampart 'Gold Dragons' unit model - and the Rampart Scouts, represented by three Rampart / Castle Hero models that enter the map through timed events.
+~ Hráč: frakce Inferno s libovolným hrdinou frakce Inferno (konkrétní hrdina uveden není). Soupeři AI: Gold Dragon Queen – nehybná armáda, kterou představuje figurka jednotky Gold Dragons frakce Rampart na políčku s Dračí utopií na středovém dílku – a Rampart Scouts, které představují tři figurky hrdinů frakcí Rampart / Hrad. Ty přicházejí na mapu časovanými událostmi.
+
+# mb-sg2/a-devilish-plan map layout
+Nine tiles; all are face-down except the Inferno Starting tile, which lies face-up at the right end with a Hero portrait marker on it. Lower band from left to right: the Center tile at the far left, a Near tile, a Far tile in the middle (set slightly higher), a second Near tile, and the Inferno Starting tile. Above each Near tile lies a Far tile: the left one also touches the Center tile and the middle Far tile, the right one touches the middle Far tile and the Inferno Starting tile. The Castle Starting tile (blue outline, caption misspelt 'Casle Starting tile') is placed directly above the left Far tile and the Rampart Starting tile (green outline) directly above the right Far tile; each of these two touches only that Far tile. The picture does not show which Near position holds N3 and which N7, or where the randomly drawn Far tiles go.
+~ Devět dílků; všechny leží lícem dolů kromě startovního dílku Inferno. Ten leží lícem nahoru na pravém konci a je na něm značka s portrétem hrdiny. Dolní pás zleva doprava: úplně vlevo středový dílek, pak blízký dílek, uprostřed daleký dílek (posunutý o něco výš), druhý blízký dílek a startovní dílek Inferno. Nad každým blízkým dílkem leží daleký dílek: levý se dotýká také středového dílku a prostředního dalekého dílku, pravý se dotýká prostředního dalekého dílku a startovního dílku Inferno. Startovní dílek Hradu (modrý obrys, popisek s překlepem „Casle Starting tile“) leží přímo nad levým dalekým dílkem a startovní dílek Rampart (zelený obrys) přímo nad pravým dalekým dílkem. Každý z těchto dvou se dotýká jen tohoto jednoho dalekého dílku. Nákres neukazuje, na které blízké pozici leží N3 a na které N7, ani kam patří náhodně vybrané daleké dílky.
+
+# mb-sg2/a-devilish-plan income note
+Not printed on the scenario pages. Value taken from the Campaign Rules (p. 23, 'Setting the Player's Income'), which apply at the start of every campaign scenario unless a scenario's special rules change them; this scenario changes nothing.
+~ Na stránkách scénáře to uvedeno není. Hodnota pochází z pravidel kampaně (s. 23, „Setting the Player's Income“), která platí na začátku každého scénáře kampaně, pokud je nezmění zvláštní pravidla scénáře. Tento scénář nic nemění.
+
+# mb-sg2/a-devilish-plan unit 1
+Few Magogs
+~ hrstka jednotky Magogs
+
+# mb-sg2/a-devilish-plan unit 2
+Few Cerberi
+~ hrstka jednotky Cerberi
+
+# mb-sg2/a-devilish-plan bonus
+Choose one bonus: (a) Search (4) the Artifact deck; (b) draw cards from the Spell deck until two School of Fire Magic spells have turned up, take one of them into your hand, discard everything else drawn and shuffle the Spell deck; (c) +7 Gold. Per the Campaign Rules (p. 22) this replaces the default starting bonus. No difficulty levels are printed.
+~ Vyberte si jeden bonus: (a) Nahlédněte (4) do balíčku artefaktů; (b) berte karty z balíčku kouzel, dokud se neobjeví dvě kouzla ze školy ohně (School of Fire Magic), jedno z nich si vezměte do ruky, všechny ostatní vzaté karty odhoďte a balíček kouzel zamíchejte; (c) +7 zlatých. Podle pravidel kampaně (s. 22) tento bonus nahrazuje běžný počáteční bonus. Úrovně obtížnosti uvedeny nejsou.
+
+# mb-sg2/a-devilish-plan enemies
+Enemy Heroes: Gold Dragon Queen and Rampart Scouts. Gold Dragon Queen's Army: Pack of Gold Dragons, Pack of Unicorns, Black Dragons (Gold-tier Neutral Unit card), Faerie Dragons (Azure-tier Neutral Unit card); AI deck 3 Might + 3 Magic. Rampart Scouts: a Neutral Army whose level is half the current round number, rounded up; an army of fewer than 5 units additionally gets a Pack of Elves; AI deck 2 Might + 1 Magic. Enemy Spell Deck: 1 Weakness. Special targeting: the abilities of the Gold Dragons and Black Dragons make them look for groups of adjacent player units so as to damage more than one target - preferring the group with more higher-tier units, then the group containing the unit closest to perishing (smallest HP minus current damage), then the player's choice; if no player units stand next to each other they target units that are not adjacent to any AI unit. The Faerie Dragons' special ability is aimed at the highest-tier unit, ties broken by closeness to perishing. Movement: the Queen's army never moves; the Scouts have 2 MP and walk the shortest path to the Queen's army, ignoring the AI movement priority list.
+~ Nepřátelští hrdinové: Gold Dragon Queen a Rampart Scouts. Armáda Gold Dragon Queen: tlupa jednotky Gold Dragons, tlupa jednotky Unicorns, černí draci (karta neutrální jednotky zlatého stupně), Faerie Dragons (karta neutrální jednotky azurového stupně); balíček AI: 3 karty síly + 3 karty magie. Rampart Scouts: neutrální armáda, jejíž úroveň je polovina čísla aktuálního kola, zaokrouhleno nahoru; armáda s méně než 5 jednotkami dostane navíc tlupu jednotky Elves; balíček AI: 2 karty síly + 1 karta magie. Nepřátelský balíček kouzel: 1 x Weakness. Zvláštní výběr cílů: Gold Dragons a černí draci kvůli svým schopnostem hledají skupiny sousedících jednotek hráče, aby způsobili poškození víc než jednomu cíli. Přednost má skupina s více jednotkami vyššího stupně, potom skupina s jednotkou, která je nejblíž zničení (nejmenší HP po odečtení aktuálního poškození), potom vybírá hráč. Pokud žádné jednotky hráče nestojí vedle sebe, míří na jednotky, které nesousedí s žádnou jednotkou AI. Zvláštní schopnost Faerie Dragons míří na jednotku nejvyššího stupně, při shodě na tu, která je nejblíž zničení. Pohyb: armáda Gold Dragon Queen se nikdy nepohybuje; Rampart Scouts mají 2 body pohybu a jdou k ní nejkratší cestou bez ohledu na seznam priorit pohybu AI.
+
+# mb-sg2/a-devilish-plan rule 1
+Model setup: your Hero starts on the Town field of the Inferno Starting tile, which is already discovered. Put the Rampart 'Gold Dragons' unit model on the Dragon Utopia field of the Center tile for the Queen's army. Keep three Rampart / Castle Hero models at hand as Rampart Scouts.
+~ Rozmístění figurek: váš hrdina začíná na políčku města na startovním dílku Inferno; tento dílek je už objevený. Na políčko s Dračí utopií na středovém dílku postavte figurku jednotky Gold Dragons frakce Rampart, která představuje armádu Gold Dragon Queen. Připravte si tři figurky hrdinů frakcí Rampart / Hrad jako Rampart Scouts.
+
+# mb-sg2/a-devilish-plan rule 2
+The borders on the Starting Map tiles are ignored.
+~ Čáry okraje na startovních dílcích mapy ignorujte.
+
+# mb-sg2/a-devilish-plan rule 3
+The Rampart Scouts have only 2 MP; they ignore the AI Movement priority list and go straight to the Gold Dragon Queen's Army by the shortest path.
+~ Rampart Scouts mají jen 2 body pohybu. Ignorují seznam priorit pohybu AI a jdou nejkratší cestou přímo k armádě Gold Dragon Queen.
+
+# mb-sg2/a-devilish-plan rule 4
+The Gold Dragon Queen's Army does not move.
+~ Armáda Gold Dragon Queen se nepohybuje.
+
+# mb-sg2/a-devilish-plan rule 5
+Each time you defeat an Enemy AI Hero you gain 8 Gold.
+~ Pokaždé, když porazíte nepřátelského hrdinu AI, získáte 8 zlatých.
+
+# mb-sg2/a-devilish-plan rule 6
+Obelisk fields trigger a story event when entered (see the timed events).
+~ Vstup na políčko s Obeliskem spustí událost příběhu (viz časované události).
+
+# mb-sg2/a-devilish-plan rule 8
+Obelisk story event 'Seer's Hut' (printed in the story section, p. 28): choose one of two options, resolve it, then put your faction cube on the field.
+~ Událost příběhu u Obelisku „Seer's Hut“ (vytištěná v příběhové části, s. 28): vyberte jednu ze dvou možností, vyhodnoťte ji a potom položte na políčko kostičku své frakce.
+
+# mb-sg2/a-devilish-plan rule 9
+Seer's Hut option 'Shaman's Advice': discover one Far Map tile and put a faction cube on every location that provides resources; when you later resolve such a location, take the cube back and double the resources gained. For Mines and Settlements only the one-time bonus is doubled, not the income.
+~ „Seer's Hut“, možnost „Shaman's Advice“: objevte jeden daleký dílek mapy a na každou lokaci, která dává suroviny, položte kostičku své frakce. Až takovou lokaci později vyhodnotíte, vezměte si kostičku zpět a získané suroviny zdvojnásobte. U dolů a Osad se zdvojnásobí jen jednorázový bonus, ne příjem.
+
+# mb-sg2/a-devilish-plan rule 10
+Seer's Hut option 'Rummaging through the Ruins': spend 1 Movement Point to roll 2 Resource dice; results that give Valuables are resolved normally, and every other result gives 1 Building Material instead.
+~ „Seer's Hut“, možnost „Rummaging through the Ruins“: utraťte 1 bod pohybu a hoďte 2 kostkami surovin. Výsledky, které dávají cennosti, vyhodnoťte běžným způsobem; každý jiný výsledek dává místo toho 1 stavební materiál.
+
+# mb-sg2/a-devilish-plan win 1
+Defeat the Gold Dragon Queen's Army.
+~ Porazte armádu Gold Dragon Queen.
+
+# mb-sg2/a-devilish-plan loss 1
+A Rampart Scouts model reaches the field on which the Gold Dragon Queen's Army model stands.
+~ Figurka Rampart Scouts dojde na políčko, na kterém stojí figurka armády Gold Dragon Queen.
+
+# mb-sg2/a-devilish-plan loss 3
+You lose control of your Faction Town.
+~ Ztratíte kontrolu nad městem své frakce.
+
+# mb-sg2/a-devilish-plan loss 4
+You have not secured victory by the end of round 12.
+~ Do konce 12. kola jste nezvítězili.
+
+# mb-sg2/a-devilish-plan round limit
+If victory is not secured by the end of round 12, the scenario is lost.
+~ Pokud do konce 12. kola nezvítězíte, scénář je prohraný.
+
+# mb-sg2/a-devilish-plan event 1
+The Main Hero loses one Movement Point. Read the story section 'Xex Loyalty'.
+~ Hlavní hrdina ztrácí jeden bod pohybu. Přečtěte si část příběhu „Xex Loyalty“.
+
+# mb-sg2/a-devilish-plan event 2
+Read the story section 'Report on AvLee Forces'. A Rampart Scouts model goes onto the Town field of the Castle Starting tile.
+~ Přečtěte si část příběhu „Report on AvLee Forces“. Na políčko města na startovním dílku Hradu postavte figurku Rampart Scouts.
+
+# mb-sg2/a-devilish-plan event 3
+Read the story section 'Warships on the Southern Coast'. A Rampart Scouts model goes onto the Town field of the Rampart Starting tile.
+~ Přečtěte si část příběhu „Warships on the Southern Coast“. Na políčko města na startovním dílku Rampart postavte figurku Rampart Scouts.
+
+# mb-sg2/a-devilish-plan event 4
+A Rampart Scouts model goes onto the Town field of the Castle Starting tile.
+~ Na políčko města na startovním dílku Hradu postavte figurku Rampart Scouts.
+
+# mb-sg2/a-devilish-plan event 5
+Last round: if victory is not secured by its end, you are defeated.
+~ Poslední kolo: pokud do jeho konce nezvítězíte, prohráváte.
+
+# mb-sg2/a-devilish-plan event 6 trigger
+entering a field with an Obelisk that does not hold your faction cube
+~ vstup na políčko s Obeliskem, na kterém neleží kostička vaší frakce
+
+# mb-sg2/a-devilish-plan event 6
+Resolve the story event 'Seer's Hut': pick one of its two options (see the additional rules), then put your faction cube on the field.
+~ Vyhodnoťte událost příběhu „Seer's Hut“: vyberte jednu z jejích dvou možností (viz další pravidla) a potom položte na políčko kostičku své frakce.
+
+# mb-sg2/a-devilish-plan event 7 trigger
+completing the scenario
+~ dokončení scénáře
+
+# mb-sg2/a-devilish-plan event 7
+Read the story section 'The Iron Approach'.
+~ Přečtěte si část příběhu „The Iron Approach“.
+
+# mb-sg2/a-devilish-plan component 1
+Inferno faction components (town, units, any Inferno Hero)
+~ komponenty frakce Inferno (město, jednotky, libovolný hrdina frakce Inferno)
+
+# mb-sg2/a-devilish-plan component 2
+Rampart 'Gold Dragons' unit model (marks the Gold Dragon Queen's Army)
+~ figurka jednotky Gold Dragons frakce Rampart (označuje armádu Gold Dragon Queen)
+
+# mb-sg2/a-devilish-plan component 3
+Rampart and Castle Hero models - three in total, used as Rampart Scouts
+~ figurky hrdinů frakcí Rampart a Hrad – celkem tři, použité jako Rampart Scouts
+
+# mb-sg2/a-devilish-plan component 4
+Unit cards listed in Few / Pack notation for the enemy armies: Gold Dragons, Unicorns, Elves (the book does not name the decks they come from)
+~ karty jednotek pro nepřátelské armády (v knize zapsané jako hrstka / tlupa): Gold Dragons, Unicorns, Elves; z jakých balíčků pocházejí, kniha neuvádí
+
+# mb-sg2/a-devilish-plan component 5
+Neutral Unit cards: Black Dragons (Gold tier) and Faerie Dragons (Azure tier), plus the Neutral Unit decks for the Scouts' Neutral Armies
+~ karty neutrálních jednotek: černí draci (zlatý stupeň) a Faerie Dragons (azurový stupeň), k tomu balíčky neutrálních jednotek pro neutrální armády Rampart Scouts
+
+# mb-sg2/a-devilish-plan component 6
+AI deck cards (Might, Magic) and a 'Weakness' Spell card
+~ karty balíčku AI (síla, magie) a karta kouzla „Weakness“
+
+# mb-sg2/a-devilish-plan component 7
+Map tiles S3, S4, S6; three of F3, F6, F9, F10, F11, F12; N3 and N7 (both with an Obelisk); C1 (Dragon Utopia)
+~ dílky mapy S3, S4, S6; tři z F3, F6, F9, F10, F11, F12; N3 a N7 (oba s Obeliskem); C1 (Dračí utopie)
+
+# mb-sg2/a-devilish-plan campaign
+Nothing scenario-specific is printed. General rule (Campaign Rules, p. 22): after the scenario the deck is rebuilt into the Starting deck of the next one - all Statistic cards and the level 1 Specialty card plus 5 freely chosen cards from the rest of the deck (every other Specialty card is removed). The Hero's Experience Level restarts at 1 in each scenario and Spell Scrolls are not kept. If the scenario is lost, the deck is reset to the current Starting deck before retrying. Army, resources and buildings for scenario 2 are set by its own Player Setup.
+~ Nic zvláštního pro tento scénář uvedeno není. Obecné pravidlo (pravidla kampaně, s. 22): po scénáři se z balíčku sestaví startovní balíček pro další scénář – všechny základní karty, karta zaměření úrovně 1 a 5 libovolně vybraných karet ze zbytku balíčku (všechny ostatní karty zaměření se vyřadí). Úroveň zkušenosti hrdiny začíná v každém scénáři znovu na 1 a Spell Scrolls (svitky kouzel) si nenecháváte. Pokud scénář prohrajete, vraťte před dalším pokusem balíček do podoby současného startovního balíčku. Armádu, suroviny a budovy pro scénář 2 určuje jeho vlastní příprava hráče.
+
+# mb-sg2/strike-the-iron-while-its-cold tile note 1
+S3 Castle (face-down in the top-left corner; holds the Castle Town to be captured), S6 Inferno (face-up, player start, already discovered)
+~ S3 Hrad (lícem dolů v levém horním rohu; je na něm město Hradu, které máte dobýt), S6 Inferno (lícem nahoru, hráč tu začíná, už objevený)
+
+# mb-sg2/strike-the-iron-while-its-cold tile note 2
+'for the top of the map': 2 tiles drawn at random from Inferno (F16-F18), Necropolis (F1, F4, F7) and Dungeon (F2, F5, F8)
+~ „pro horní část mapy“: 2 dílky náhodně vybrané z frakcí Inferno (F16-F18), Nekropole (F1, F4, F7) a Kobky (F2, F5, F8)
+
+# mb-sg2/strike-the-iron-while-its-cold tile note 3
+'for the bottom of the map': all Far tiles of Castle (F3, F6, F9) and Rampart (F10-F12)
+~ „pro dolní část mapy“: všechny daleké dílky frakcí Hrad (F3, F6, F9) a Rampart (F10-F12)
+
+# mb-sg2/strike-the-iron-while-its-cold tile note 4
+2 Necropolis (N1, N4) and 2 Inferno (N11, N12)
+~ 2 Nekropole (N1, N4) a 2 Inferno (N11, N12)
+
+# mb-sg2/strike-the-iron-while-its-cold tile note 5
+Center tile with a Random Town
+~ středový dílek s lokací Random Town (náhodné město)
+
+# mb-sg2/strike-the-iron-while-its-cold factions
+Player: Inferno faction with any Inferno Hero; a Secondary Hero is available only through the first bonus option (recruiting one is forbidden). AI opponents: General Kendal, who has no model and never appears on the map - his army is fought when the player's Hero enters the Town field of the Castle Starting tile - and the Ironfist Vanguard, which arrives through timed events and is shown by Rampart and Castle models.
+~ Hráč: frakce Inferno s libovolným hrdinou frakce Inferno. Sekundárního hrdinu lze získat jen první možností bonusu (naverbovat ho je zakázáno). Soupeři AI: General Kendal, který nemá figurku a na mapě se nikdy neobjeví – s jeho armádou se bojuje, když hrdina hráče vstoupí na políčko města na startovním dílku Hradu – a Ironfist Vanguard, která přichází časovanými událostmi a představují ji figurky frakcí Rampart a Hrad.
+
+# mb-sg2/strike-the-iron-while-its-cold map layout
+Fifteen tiles on the lower half of p. 33, all face-down except the Inferno Starting tile (face-up, with a Hero portrait marker). The Center tile lies in the middle with the Inferno Starting tile directly to its right. Above this pair the two 'top' Far tiles sit side by side, leaving a one-hex hole between themselves and the pair below. A chain of four Near tiles starts at the Castle Starting tile in the top-left corner (blue outline, captioned 'Castle Starting tile') and runs to the right; its last two tiles lie side by side directly above the two top Far tiles. Below, two arms of three Far tiles each hang down: one Far tile at the lower left of the Center tile and one at the lower right of the Inferno Starting tile, each followed by a pair of Far tiles at the bottom edge. In both pairs the inner tile reaches lowest on the page. The picture does not show which Near or Far tile goes where.
+~ Patnáct dílků v dolní polovině s. 33, všechny lícem dolů kromě startovního dílku Inferno (lícem nahoru, se značkou s portrétem hrdiny). Středový dílek leží uprostřed a startovní dílek Inferno přímo vpravo od něj. Nad touto dvojicí leží vedle sebe dva „horní“ daleké dílky; mezi nimi a dvojicí pod nimi zůstává mezera velikosti jednoho políčka. Řetěz čtyř blízkých dílků začíná u startovního dílku Hradu v levém horním rohu (modrý obrys, popisek „Castle Starting tile“) a vede doprava; jeho poslední dva dílky leží vedle sebe přímo nad dvěma horními dalekými dílky. Dole visí dvě ramena, každé ze tří dalekých dílků: jeden daleký dílek je vlevo dole od středového dílku a jeden vpravo dole od startovního dílku Inferno, za každým z nich následuje dvojice dalekých dílků u dolního okraje. V obou dvojicích sahá na straně nejníž vnitřní dílek. Nákres neukazuje, který blízký nebo daleký dílek kam patří.
+
+# mb-sg2/strike-the-iron-while-its-cold building 4
+Castle Gate
+~ Castle Gate
+
+# mb-sg2/strike-the-iron-while-its-cold bonus
+Choose one bonus: (a) gain a Secondary Hero and add a Few Demons to your army; (b) +20 Gold; (c) your army gains a Few Evil Eyes, a Few Medusas and a Few Minotaurs. Per the Campaign Rules (p. 22) this replaces the default starting bonus. No difficulty levels are printed.
+~ Vyberte si jeden bonus: (a) získejte sekundárního hrdinu a přidejte do své armády hrstku jednotky Demons; (b) +20 zlatých; (c) vaše armáda získá hrstku zlohledů, hrstku medúz a hrstku minotaurů. Podle pravidel kampaně (s. 22) tento bonus nahrazuje běžný počáteční bonus. Úrovně obtížnosti uvedeny nejsou.
+
+# mb-sg2/strike-the-iron-while-its-cold enemies
+Enemy Heroes: General Kendal, First Wave of the Ironfist Vanguard, Second Wave of the Ironfist Vanguard. General Kendal's Army: Pack of Elves, Pack of Zealots, Pack of Unicorns, Few Pegasi, Few Archangels, plus the Wall, Gate and Arrow Tower cards; AI deck 2 Might + 4 Magic. First Wave: Pack of Marksmen + a Level IV Neutral Army; AI deck 1 Might + 1 Magic. Second Wave: Pack of Crusaders + a Level V Neutral Army; AI deck 3 Might + 1 Magic. Enemy Spell Deck: 1 Cure, 1 Weakness. The number of Neutral Units to draw follows the Field Difficulty Level Table on page 35 of the Core Rulebook. Movement: Enemy Heroes ignore the AI Movement rules, keep 3 MP and take the shortest path to the nearest player Hero model or Town. General rules that apply here: siege behaviour of the Arrow Tower, Gate and Walls (Campaign Rules, p. 23) and the handling of Cure and Weakness ('Rules for More Complex Spells', p. 24).
+~ Nepřátelští hrdinové: General Kendal, první vlna Ironfist Vanguard (First Wave), druhá vlna Ironfist Vanguard (Second Wave). Armáda hrdiny General Kendal: tlupa jednotky Elves, tlupa fanatiků, tlupa jednotky Unicorns, hrstka jednotky Pegasi, hrstka archandělů a k tomu karty hradeb, brány a střílny; balíček AI: 2 karty síly + 4 karty magie. První vlna: tlupa elitních střelců + neutrální armáda úrovně IV; balíček AI: 1 karta síly + 1 karta magie. Druhá vlna: tlupa křižáků + neutrální armáda úrovně V; balíček AI: 3 karty síly + 1 karta magie. Nepřátelský balíček kouzel: 1 x Cure, 1 x Weakness. Kolik neutrálních jednotek vzít, určuje Tabulka obtížnosti setkání dle políček (pravidla základní hry, s. 35). Pohyb: nepřátelští hrdinové ignorují pravidla pohybu AI, nechávají si 3 body pohybu a jdou nejkratší cestou k nejbližší figurce hrdiny hráče nebo k nejbližšímu městu hráče. Obecná pravidla, která tu platí: chování střílny, brány a hradeb při obléhání (pravidla kampaně, s. 23) a použití kouzel Cure a Weakness („Rules for More Complex Spells“, s. 24).
+
+# mb-sg2/strike-the-iron-while-its-cold rule 1
+Model setup: your Hero starts on the Town field of the Inferno Starting tile, which is already discovered. Keep Rampart and Castle models at hand for the Ironfist Vanguard. General Kendal has no model and does not appear on the map.
+~ Rozmístění figurek: váš hrdina začíná na políčku města na startovním dílku Inferno; tento dílek je už objevený. Připravte si figurky frakcí Rampart a Hrad pro Ironfist Vanguard. General Kendal nemá figurku a na mapě se neobjeví.
+
+# mb-sg2/strike-the-iron-while-its-cold rule 2
+Build a deck called Delaying Troops Reinforcements from these cards (the book says to find them in the Neutral Unit decks): Bronze - Harpies, Evil Eyes, Troglodytes, Familiars, Magogs, Cerberi; Silver - Medusas, Minotaurs, Demons, Pit Lords; Gold - Manticores, Black Dragons, Efreet, Arch Devils.
+~ Sestavte balíček zvaný Delaying Troops Reinforcements z těchto karet (podle knihy je najdete v balíčcích neutrálních jednotek): bronzové – harpyje, zlohledi, troglodyti, Familiars, Magogs, Cerberi; stříbrné – medúzy, minotauři, Demons, Pit Lords; zlaté – mantikory, černí draci, Efreet, Arch Devils.
+
+# mb-sg2/strike-the-iron-while-its-cold rule 3
+You cannot Recruit a Secondary Hero.
+~ Nesmíte naverbovat sekundárního hrdinu.
+
+# mb-sg2/strike-the-iron-while-its-cold rule 4
+Ignore any Astrologers Proclaim card that would change how many Movement Points are available or take Black cubes off the map, and draw a replacement.
+~ Každou hvězdářskou vyhlášku, která by změnila počet dostupných bodů pohybu nebo odstranila z mapy černé kostičky, ignorujte a vezměte místo ní jinou.
+
+# mb-sg2/strike-the-iron-while-its-cold rule 6
+The AI Movement rules do not apply to Enemy Heroes, who keep their 3 MP and go straight to the nearest player Hero model or Town by the shortest path.
+~ Pro nepřátelské hrdiny neplatí pravidla pohybu AI. Nechávají si své 3 body pohybu a jdou nejkratší cestou přímo k nejbližší figurce hrdiny hráče nebo k nejbližšímu městu hráče.
+
+# mb-sg2/strike-the-iron-while-its-cold rule 7
+Each time you defeat an Enemy AI Hero you gain 10 Gold.
+~ Pokaždé, když porazíte nepřátelského hrdinu AI, získáte 10 zlatých.
+
+# mb-sg2/strike-the-iron-while-its-cold rule 8
+A Town of yours that is defeated gets a Black cube, and the AI army model responsible is taken off the map; afterwards AI Heroes regard that Town as an empty field.
+~ Na své poražené město položte černou kostičku a figurku armády AI, která ho porazila, odeberte z mapy. Hrdinové AI pak toto město berou jako prázdné políčko.
+
+# mb-sg2/strike-the-iron-while-its-cold rule 9
+Delaying Troops: a stack of unit cards, separate from your Hero's Army, that defends your Towns while your Hero is away. It starts empty; you get a first chance to recruit into it at the start of the game, and later, whenever you use the Population token to Recruit, you may recruit into the Delaying Troops instead of your Army - taking the units from the Delaying Troops Reinforcements deck, not from your faction units.
+~ Delaying Troops: samostatná hromádka karet jednotek, oddělená od armády vašeho hrdiny. Brání vaše města, když je hrdina pryč. Na začátku je prázdná. První příležitost do ní verbovat dostanete na začátku hry. Později, kdykoli použijete žeton populace k verbování, smíte místo do své armády verbovat do Delaying Troops. Jednotky pak berete z balíčku Delaying Troops Reinforcements, ne z jednotek své frakce.
+
+# mb-sg2/strike-the-iron-while-its-cold rule 10
+Both of your Heroes and the Delaying Troops may use your Might and Magic deck and Expert effects.
+~ Oba vaši hrdinové i Delaying Troops smějí používat váš balíček síly a magie a pokročilé efekty.
+
+# mb-sg2/strike-the-iron-while-its-cold rule 11
+After a Combat, if your hand is at least 2 cards below your hand limit, draw 2 cards.
+~ Pokud máte po souboji v ruce alespoň o 2 karty méně, než je váš limit karet v ruce, doberte 2 karty.
+
+# mb-sg2/strike-the-iron-while-its-cold rule 13
+Instruction printed inside the story section 'Final Connection' (p. 35): when General Kendal's Army is set up on the Combat board, its Pack of Unicorns is placed in front of the Gate card, on Kendal's side of the board.
+~ Pokyn vytištěný uvnitř části příběhu „Final Connection“ (s. 35): při rozmisťování armády hrdiny General Kendal na desku bojiště postavte její tlupu jednotky Unicorns před kartu brány, a to na stranu hrdiny General Kendal.
+
+# mb-sg2/strike-the-iron-while-its-cold win 1
+Flag all Obelisks on the map, then take the Castle Town (entering the Town field of the Castle Starting tile starts the Combat with General Kendal's Army).
+~ Obsaďte všechny Obelisky na mapě a potom dobuďte město Hradu (vstup na políčko města na startovním dílku Hradu zahájí souboj s armádou hrdiny General Kendal).
+
+# mb-sg2/strike-the-iron-while-its-cold loss 2
+Probably also: you lose control of any of your Towns - the printed Lose paragraph is garbled at this point and clashes with the Black-cube rules.
+~ Pravděpodobně také: ztratíte kontrolu nad kterýmkoli ze svých měst. Vytištěný odstavec o prohře je na tomto místě zmatený a odporuje pravidlům o černých kostičkách.
+
+# mb-sg2/strike-the-iron-while-its-cold loss 3
+You have not secured victory by the end of round 13.
+~ Do konce 13. kola jste nezvítězili.
+
+# mb-sg2/strike-the-iron-while-its-cold loss 4
+Further defeat triggers come into force through timed events during play (see the spoilers under the timed events).
+~ Další podmínky prohry začnou platit během hry při časovaných událostech (viz spoilery u časovaných událostí).
+
+# mb-sg2/strike-the-iron-while-its-cold round limit
+If victory is not secured by the end of round 13, the scenario is lost.
+~ Pokud do konce 13. kola nezvítězíte, scénář je prohraný.
+
+# mb-sg2/strike-the-iron-while-its-cold event 1
+Read the story section 'Marching Through Hell to Create Hell'. Your Hero immediately gains one level of Experience, but instead of Searching (2) the Ability deck you take a 'Logistics' Ability card into your starting hand. Recruit units into your Delaying Troops (this is not a town action and does not flip the Population token). Mark the Random Town on the Center tile with your faction cube - it is under your control. Discover the 2 bottommost Far tiles of the map, rotating them if possible so that their empty fields are at the very bottom, then put 2 Castle (blue) faction cubes on one of those empty fields and 3 on the other.
+~ Přečtěte si část příběhu „Marching Through Hell to Create Hell“. Váš hrdina ihned získá jednu úroveň zkušenosti, ale místo Nahlédnutí (2) do balíčku dovedností si vezměte do startovní ruky kartu dovednosti „Logistics“. Naverbujte jednotky do Delaying Troops (není to městská akce a žeton populace se neotáčí). Lokaci Random Town (náhodné město) na středovém dílku označte kostičkou své frakce – máte ji pod kontrolou. Objevte 2 daleké dílky, které leží na mapě úplně nejníž. Pokud to jde, natočte je tak, aby jejich prázdná políčka byla úplně dole. Potom na jedno z těchto prázdných políček položte 2 kostičky frakce Hrad (modré) a na druhé 3.
+
+# mb-sg2/strike-the-iron-while-its-cold event 2 trigger
+round 2
+~ 2. kolo
+
+# mb-sg2/strike-the-iron-while-its-cold event 2
+An Ironfist Vanguard model goes onto the field that holds 2 Castle faction cubes. Until round 8 every Ironfist Vanguard model on the map is the First Wave.
+~ Na políčko se 2 kostičkami frakce Hrad postavte figurku Ironfist Vanguard. Do 8. kola představuje každá figurka Ironfist Vanguard na mapě první vlnu (First Wave).
+
+# mb-sg2/strike-the-iron-while-its-cold event 3
+An Ironfist Vanguard model goes onto the field that holds 3 Castle faction cubes.
+~ Na políčko se 3 kostičkami frakce Hrad postavte figurku Ironfist Vanguard.
+
+# mb-sg2/strike-the-iron-while-its-cold event 4
+An Ironfist Vanguard model goes onto the field that holds 2 Castle faction cubes.
+~ Na políčko se 2 kostičkami frakce Hrad postavte figurku Ironfist Vanguard.
+
+# mb-sg2/strike-the-iron-while-its-cold event 6 trigger
+round 6 (lasting rule)
+~ 6. kolo (trvalé pravidlo)
+
+# mb-sg2/strike-the-iron-while-its-cold event 6
+From this round on, as soon as 2 of your Towns carry a Black cube a countdown starts: you must win before the end of the following round or you lose the scenario.
+~ Od tohoto kola platí: jakmile na 2 vašich městech leží černá kostička, začíná odpočet. Musíte zvítězit do konce následujícího kola, jinak scénář prohráváte.
+
+# mb-sg2/strike-the-iron-while-its-cold event 7
+Read the story section 'We Are Surrounded'. From now on every Ironfist Vanguard model on the map is the Second Wave.
+~ Přečtěte si část příběhu „We Are Surrounded“. Od této chvíle představuje každá figurka Ironfist Vanguard na mapě druhou vlnu (Second Wave).
+
+# mb-sg2/strike-the-iron-while-its-cold event 8 trigger
+round 10 (lasting rule)
+~ 10. kolo (trvalé pravidlo)
+
+# mb-sg2/strike-the-iron-while-its-cold event 8
+From now on a single Town marked with a Black cube is enough to start the countdown: win before the end of the next round or lose the scenario.
+~ Od této chvíle stačí ke spuštění odpočtu jediné město označené černou kostičkou: zvítězte do konce dalšího kola, jinak scénář prohráváte.
+
+# mb-sg2/strike-the-iron-while-its-cold event 9
+Last round: if victory is not secured by its end, you lose.
+~ Poslední kolo: pokud do jeho konce nezvítězíte, prohráváte.
+
+# mb-sg2/strike-the-iron-while-its-cold event 10
+Pay 5 Gold and 1 Valuable and put your faction cube on the Obelisk (if you cannot pay, skip this step). Gain 1 Movement Point.
+~ Zaplaťte 5 zlatých a 1 cennost a položte na Obelisk kostičku své frakce (pokud zaplatit nemůžete, tento krok vynechte). Získejte 1 bod pohybu.
+
+# mb-sg2/strike-the-iron-while-its-cold event 11 trigger
+your Hero enters the Town field of the Castle Starting tile
+~ váš hrdina vstoupí na políčko města na startovním dílku Hradu
+
+# mb-sg2/strike-the-iron-while-its-cold event 11
+Read the story section 'Final Connection' and start Combat with General Kendal's Army.
+~ Přečtěte si část příběhu „Final Connection“ a zahajte souboj s armádou hrdiny General Kendal.
+
+# mb-sg2/strike-the-iron-while-its-cold event 12
+Read the story section 'A Victory Nobody Needed'.
+~ Přečtěte si část příběhu „A Victory Nobody Needed“.
+
+# mb-sg2/strike-the-iron-while-its-cold component 1
+Inferno faction components (town with the Castle Gate building, units, any Inferno Hero)
+~ komponenty frakce Inferno (město s budovou Castle Gate, jednotky, libovolný hrdina frakce Inferno)
+
+# mb-sg2/strike-the-iron-while-its-cold component 2
+Center tile C5 with a Random Town
+~ středový dílek C5 s lokací Random Town (náhodné město)
+
+# mb-sg2/strike-the-iron-while-its-cold component 3
+Map tiles S3 and S6; two of F16-F18 / F1, F4, F7 / F2, F5, F8; all of F3, F6, F9, F10-F12; N1, N4, N11, N12
+~ dílky mapy S3 a S6; dva z F16-F18 / F1, F4, F7 / F2, F5, F8; všechny dílky F3, F6, F9, F10-F12; N1, N4, N11, N12
+
+# mb-sg2/strike-the-iron-while-its-cold component 4
+Castle faction cubes (5, as markers of the two spawn fields) and Black cubes
+~ kostičky frakce Hrad (5, označují dvě políčka, na kterých se objevují nepřátelské figurky) a černé kostičky
+
+# mb-sg2/strike-the-iron-while-its-cold component 5
+Rampart and Castle models for the Ironfist Vanguard (four placements are scheduled)
+~ figurky frakcí Rampart a Hrad pro Ironfist Vanguard (naplánovaná jsou čtyři umístění)
+
+# mb-sg2/strike-the-iron-while-its-cold component 7
+Unit cards listed in Few / Pack notation for the enemy armies: Elves, Zealots, Unicorns, Pegasi, Archangels, Marksmen, Crusaders (the book does not name the decks they come from)
+~ karty jednotek pro nepřátelské armády (v knize zapsané jako hrstka / tlupa): Elves, fanatici, Unicorns, Pegasi, archandělé, elitní střelci, křižáci; z jakých balíčků pocházejí, kniha neuvádí
+
+# mb-sg2/strike-the-iron-while-its-cold component 8
+Unit cards for the bonus options: Demons; Evil Eyes, Medusas, Minotaurs
+~ karty jednotek pro možnosti bonusu: Demons; zlohledi, medúzy, minotauři
+
+# mb-sg2/strike-the-iron-while-its-cold component 9
+Neutral Unit decks (Level IV and Level V Neutral Armies)
+~ balíčky neutrálních jednotek (neutrální armády úrovně IV a úrovně V)
+
+# mb-sg2/strike-the-iron-while-its-cold component 10
+Unit cards for the Delaying Troops Reinforcements deck, to be taken from the Neutral Unit decks: Harpies, Evil Eyes, Troglodytes, Familiars, Magogs, Cerberi, Medusas, Minotaurs, Demons, Pit Lords, Manticores, Black Dragons, Efreet, Arch Devils
+~ karty jednotek pro balíček Delaying Troops Reinforcements, vezměte je z balíčků neutrálních jednotek: harpyje, zlohledi, troglodyti, Familiars, Magogs, Cerberi, medúzy, minotauři, Demons, Pit Lords, mantikory, černí draci, Efreet, Arch Devils
+
+# mb-sg2/strike-the-iron-while-its-cold component 11
+'Logistics' Ability card; 'Cure' and 'Weakness' Spell cards; AI deck cards (Might, Magic)
+~ karta dovednosti „Logistics“; karty kouzel „Cure“ a „Weakness“; karty balíčku AI (síla, magie)
+
+# mb-sg2/strike-the-iron-while-its-cold component 12
+A Secondary Hero (only if the first bonus option is chosen)
+~ sekundární hrdina (jen pokud zvolíte první možnost bonusu)
+
+# mb-sg2/strike-the-iron-while-its-cold campaign
+Nothing scenario-specific is printed. General rule (Campaign Rules, p. 22): after the scenario the deck is rebuilt into the Starting deck of the next one - all Statistic cards and the level 1 Specialty card plus 5 freely chosen cards from the rest of the deck (every other Specialty card is removed). The Hero's Experience Level restarts at 1 in each scenario and Spell Scrolls are not kept. If the scenario is lost, the deck is reset to the current Starting deck before retrying. Army, resources and buildings for scenario 3 are set by its own Player Setup.
+~ Nic zvláštního pro tento scénář uvedeno není. Obecné pravidlo (pravidla kampaně, s. 22): po scénáři se z balíčku sestaví startovní balíček pro další scénář – všechny základní karty, karta zaměření úrovně 1 a 5 libovolně vybraných karet ze zbytku balíčku (všechny ostatní karty zaměření se vyřadí). Úroveň zkušenosti hrdiny začíná v každém scénáři znovu na 1 a Spell Scrolls (svitky kouzel) si nenecháváte. Pokud scénář prohrajete, vraťte před dalším pokusem balíček do podoby současného startovního balíčku. Armádu, suroviny a budovy pro scénář 3 určuje jeho vlastní příprava hráče.
+
+# mb-sg2/keepers-of-sorrows tile note 1
+Inferno; face-up and already discovered
+~ Inferno; lícem nahoru a už objevený
+
+# mb-sg2/keepers-of-sorrows tile note 2
+2 tiles drawn at random from the Inferno Far tiles F16-F18
+~ 2 dílky náhodně vybrané z dalekých dílků Inferno F16-F18
+
+# mb-sg2/keepers-of-sorrows tile note 3
+all Near tiles from the Core Game (N1-N6)
+~ všechny blízké dílky ze základní hry (N1-N6)
+
+# mb-sg2/keepers-of-sorrows tile note 4
+1 random Elemental Fire tile (N14 or N15), 1 random Elemental Water tile (N16 or N17) and 1 random Elemental Earth tile (N20 or N21); each lies apart from the main map
+~ 1 náhodný dílek Elemental Fire (N14 nebo N15), 1 náhodný dílek Elemental Water (N16 nebo N17) a 1 náhodný dílek Elemental Earth (N20 nebo N21); každý leží mimo hlavní mapu
+
+# mb-sg2/keepers-of-sorrows tile note 5
+One-way Monolith tokens, not tiles - printed as a NOTE under the MAP SETUP list: place 3 of them as shown in the layout (one at each Elemental tile)
+~ žetony One-way Monolith (jednosměrný monolit), ne dílky – v knize jsou v poznámce NOTE pod seznamem MAP SETUP: umístěte 3 podle nákresu (po jednom u každého dílku Elemental)
+
+# mb-sg2/keepers-of-sorrows factions
+Player: Inferno faction with any Inferno Hero as Main Hero; a Secondary Hero is placed on the Inferno Starting tile in round 1 (it may not enter Obelisk fields). AI opponents: three Enemy Heroes - Eternal Ocean, Crystal Guards and Fire Keepers - that have no models and never appear on the map; each is fought on its own Elemental Near tile.
+~ Hráč: frakce Inferno s libovolným hrdinou frakce Inferno jako hlavním hrdinou. V 1. kole se na startovní dílek Inferno postaví sekundární hrdina (nesmí vstoupit na políčka s Obeliskem). Soupeři AI: tři nepřátelští hrdinové – Eternal Ocean, Crystal Guards a Fire Keepers – kteří nemají figurky a na mapě se nikdy neobjeví; s každým se bojuje na jeho vlastním blízkém dílku Elemental.
+
+# mb-sg2/keepers-of-sorrows map layout
+Twelve tiles on the lower part of p. 38. Main map on the right: the Inferno Starting tile lies face-up near the bottom with a Hero portrait marker; one Far tile touches it at the lower left and another at the upper right. These three tiles share one dark-red outline and the caption 'Inferno Map tile'. Above them is a compact cluster of the six face-down Near tiles with a one-hex hole inside it; the lower-left Far tile touches the bottom Near tile of the cluster and the upper-right Far tile touches its right-hand Near tile, while the Starting tile itself touches no Near tile. On the left, the three Elemental Near tiles are drawn one below the other, each isolated from everything else: Elemental Earth (brown outline) at the top, Elemental Fire (red outline) in the middle and Elemental Water (blue outline) at the bottom. Each has a pale-yellow hex sitting in its top notch, outside the tile - the place of its One-way Monolith token.
+~ Dvanáct dílků v dolní části s. 38. Hlavní mapa je vpravo: startovní dílek Inferno leží lícem nahoru blízko dolního okraje a je na něm značka s portrétem hrdiny; jeden daleký dílek se ho dotýká vlevo dole a druhý vpravo nahoře. Tyto tři dílky mají společný tmavě červený obrys a popisek „Inferno Map tile“. Nad nimi je těsná skupina šesti blízkých dílků lícem dolů a uvnitř ní je mezera velikosti jednoho políčka. Levý dolní daleký dílek se dotýká spodního blízkého dílku skupiny a pravý horní daleký dílek jejího pravého blízkého dílku; samotný startovní dílek se žádného blízkého dílku nedotýká. Vlevo jsou pod sebou zakreslené tři blízké dílky Elemental, každý oddělený od všeho ostatního: nahoře Elemental Earth (hnědý obrys), uprostřed Elemental Fire (červený obrys) a dole Elemental Water (modrý obrys). Každý má v horním zářezu, mimo dílek, světle žluté políčko – místo pro svůj žeton One-way Monolith (jednosměrný monolit).
+
+# mb-sg2/keepers-of-sorrows resources note
+Only Gold and Valuables are printed; the line gives no Building Materials value (the other two campaign scenarios list all three resources).
+~ Uvedeno je jen zlato a cennosti; hodnota pro stavební materiály v řádku chybí (dva zbývající scénáře kampaně uvádějí všechny tři suroviny).
+
+# mb-sg2/keepers-of-sorrows building 5
+Brimstone Stormclouds
+~ Brimstone Stormclouds
+
+# mb-sg2/keepers-of-sorrows unit 1
+Few Familiars
+~ hrstka jednotky Familiars
+
+# mb-sg2/keepers-of-sorrows bonus
+Choose one bonus: (a) Search (5) the Artifact deck; (b) draw cards from the Spell deck until three School of Fire Magic spells have turned up, take one of them into your hand, discard everything else drawn and shuffle the Spell deck; (c) Reinforce the Few Cerberi to a Pack. Per the Campaign Rules (p. 22) this replaces the default starting bonus. No difficulty levels are printed.
+~ Vyberte si jeden bonus: (a) Nahlédněte (5) do balíčku artefaktů; (b) berte karty z balíčku kouzel, dokud se neobjeví tři kouzla ze školy ohně (School of Fire Magic), jedno z nich si vezměte do ruky, všechny ostatní vzaté karty odhoďte a balíček kouzel zamíchejte; (c) posilte hrstku jednotky Cerberi na tlupu. Podle pravidel kampaně (s. 22) tento bonus nahrazuje běžný počáteční bonus. Úrovně obtížnosti uvedeny nejsou.
+
+# mb-sg2/keepers-of-sorrows enemies
+Enemy Heroes: Eternal Ocean, Crystal Guards, Fire Keepers (no models; never on the map). Eternal Ocean's Army: Pack of Storm Elementals, Pack of Ice Elementals, Pack of Magic Elementals, Enchanters (Gold-tier Neutral Unit card); AI deck 1 Might + 2 Magic + 3 Skill; Skill = 'Summon Water Elemental' Spell card. Crystal Guards' Army: Pack of Magma Elementals, Diamond Golems (Gold-tier Neutral Unit card), Crystal Dragons (Azure-tier Neutral Unit card); AI deck 4 Might + 2 Skill; Skill = 'Summon Earth Elemental' Spell card. Fire Keepers' Army: Pack of Energy Elementals, Pack of Phoenixes, and 'Phoenixes' printed once more with the Azure tier icon of a Neutral Unit card; AI deck 1 Might + 3 Magic + 2 Skill; Skill = 'Summon Fire Elemental' Spell card. Enemy Spell Deck: 1 Chain Lightning, 1 Cure. Skill handling: every time the Skill card is activated, put one Conflux faction cube on the Summon spell card. Whenever two cubes are on it and the AI Army in the Combat has fewer than 2 Fire, Earth or Water Elementals, remove the cubes and cast Summon Elemental with Spell Power 4; the summoned unit goes on the first empty frontline space counted from the AI player's leftmost side. If the AI deck runs out while a cube is still on the card, cast Summon Elemental with Spell Power 2. General rule that applies here: the handling of Chain Lightning and Cure ('Rules for More Complex Spells', p. 24).
+~ Nepřátelští hrdinové: Eternal Ocean, Crystal Guards, Fire Keepers (bez figurek; nikdy nejsou na mapě). Armáda Eternal Ocean: tlupa jednotky Storm Elementals, tlupa jednotky Ice Elementals, tlupa jednotky Magic Elementals, Enchanters (karta neutrální jednotky zlatého stupně); balíček AI: 1 karta síly + 2 karty magie + 3 karty dovedností; dovednost = karta kouzla „Summon Water Elemental“. Armáda Crystal Guards: tlupa jednotky Magma Elementals, Diamond Golems (karta neutrální jednotky zlatého stupně), Crystal Dragons (karta neutrální jednotky azurového stupně); balíček AI: 4 karty síly + 2 karty dovedností; dovednost = karta kouzla „Summon Earth Elemental“. Armáda Fire Keepers: tlupa jednotky Energy Elementals, tlupa jednotky Phoenixes a „Phoenixes“ vytištěné ještě jednou se symbolem azurového stupně karty neutrální jednotky; balíček AI: 1 karta síly + 3 karty magie + 2 karty dovedností; dovednost = karta kouzla „Summon Fire Elemental“. Nepřátelský balíček kouzel: 1 x Chain Lightning, 1 x Cure. Použití dovednosti: při každé aktivaci karty dovedností položte na kartu kouzla Summon jednu kostičku frakce Conflux. Kdykoli na ní leží dvě kostičky a armáda AI má v tomto souboji méně než 2 jednotky Fire, Earth nebo Water Elementals, kostičky odeberte a sešlete Summon Elemental s mocí 4; přivolaná jednotka obsadí první prázdné pole přední linie, počítáno od levého kraje hráče AI. Pokud balíček AI dojde a na kartě ještě leží kostička, sešlete Summon Elemental s mocí 2. Obecné pravidlo, které tu platí: použití kouzel Chain Lightning a Cure („Rules for More Complex Spells“, s. 24).
+
+# mb-sg2/keepers-of-sorrows rule 1
+Model setup: your Hero starts on the Town field of the Inferno Starting tile, which is already discovered. The AI Heroes have no models and do not appear on the map. Place 3 One-way Monolith tokens as shown in the layout, one at each Elemental tile.
+~ Rozmístění figurek: váš hrdina začíná na políčku města na startovním dílku Inferno; tento dílek je už objevený. Hrdinové AI nemají figurky a na mapě se neobjeví. Umístěte 3 žetony One-way Monolith (jednosměrný monolit) podle nákresu, po jednom u každého dílku Elemental.
+
+# mb-sg2/keepers-of-sorrows rule 2
+Each time you defeat an Enemy AI Hero you gain 5 Gold.
+~ Pokaždé, když porazíte nepřátelského hrdinu AI, získáte 5 zlatých.
+
+# mb-sg2/keepers-of-sorrows rule 3
+Your Secondary Hero cannot enter fields with an Obelisk.
+~ Váš sekundární hrdina nesmí vstoupit na políčka s Obeliskem.
+
+# mb-sg2/keepers-of-sorrows rule 4
+Obelisk fields trigger an event when entered (see the timed events).
+~ Vstup na políčko s Obeliskem spustí událost (viz časované události).
+
+# mb-sg2/keepers-of-sorrows win 1
+Defeat all three Enemy Heroes (Eternal Ocean, Crystal Guards, Fire Keepers).
+~ Porazte všechny tři nepřátelské hrdiny (Eternal Ocean, Crystal Guards, Fire Keepers).
+
+# mb-sg2/keepers-of-sorrows round limit
+If victory is not secured by the end of round 13, the scenario is lost. Earlier interim deadlines are set by timed events (see the spoilers under the timed events).
+~ Pokud do konce 13. kola nezvítězíte, scénář je prohraný. Dřívější průběžné termíny určují časované události (viz spoilery u časovaných událostí).
+
+# mb-sg2/keepers-of-sorrows event 1
+Read the story section 'Changes, Changes'. Your Hero immediately gains one level of Experience, with Search (4) of the Ability deck instead of the usual Search (2). The Secondary Hero enters play on the Inferno Starting tile's empty field. From now until the end of the scenario all Near tiles except the Elemental ones have their Combat difficulty lowered by one level (IV becomes III, V becomes IV; the book refers to the Field Difficulty Level Table on page 35 of the Core Rulebook).
+~ Přečtěte si část příběhu „Changes, Changes“. Váš hrdina ihned získá jednu úroveň zkušenosti; místo obvyklého Nahlédnutí (2) přitom Nahlédněte (4) do balíčku dovedností. Sekundární hrdina vstoupí do hry na prázdném políčku startovního dílku Inferno. Od této chvíle do konce scénáře mají všechny blízké dílky kromě dílků Elemental o jednu úroveň nižší obtížnost souboje (z IV je III, z V je IV; kniha odkazuje na Tabulku obtížnosti setkání dle políček, pravidla základní hry, s. 35).
+
+# mb-sg2/keepers-of-sorrows event 2
+Read the story section 'The Truth Will Set You Free'.
+~ Přečtěte si část příběhu „The Truth Will Set You Free“.
+
+# mb-sg2/keepers-of-sorrows event 3
+Read the story section 'Patience Is Not Devils' Strong Suit'.
+~ Přečtěte si část příběhu „Patience Is Not Devils' Strong Suit“.
+
+# mb-sg2/keepers-of-sorrows event 4
+Read the story section 'Plans in the Plans'.
+~ Přečtěte si část příběhu „Plans in the Plans“.
+
+# mb-sg2/keepers-of-sorrows event 5 trigger
+round 9 (deadline)
+~ 9. kolo (termín)
+
+# mb-sg2/keepers-of-sorrows event 5
+Deadline: unless at least one AI Hero has been defeated by the time this round ends, the scenario is lost.
+~ Termín: pokud do konce tohoto kola není poražen alespoň jeden hrdina AI, scénář je prohraný.
+
+# mb-sg2/keepers-of-sorrows event 6 trigger
+round 9 (lasting rule)
+~ 9. kolo (trvalé pravidlo)
+
+# mb-sg2/keepers-of-sorrows event 6
+From now until the end of the scenario all Elemental Near tiles have their Combat difficulty raised by one level (IV becomes V, V becomes VI).
+~ Od této chvíle do konce scénáře mají všechny blízké dílky Elemental o jednu úroveň vyšší obtížnost souboje (z IV je V, z V je VI).
+
+# mb-sg2/keepers-of-sorrows event 7
+Read the story section 'About Your Mother'.
+~ Přečtěte si část příběhu „About Your Mother“.
+
+# mb-sg2/keepers-of-sorrows event 8 trigger
+round 11 (deadline)
+~ 11. kolo (termín)
+
+# mb-sg2/keepers-of-sorrows event 8
+Deadline: unless at least two AI Heroes have been defeated by the time this round ends, the scenario is lost.
+~ Termín: pokud do konce tohoto kola nejsou poraženi alespoň dva hrdinové AI, scénář je prohraný.
+
+# mb-sg2/keepers-of-sorrows event 10 trigger
+visiting an Obelisk that has no Black cube
+~ návštěva Obelisku, na kterém neleží černá kostička
+
+# mb-sg2/keepers-of-sorrows event 10
+Mark the Obelisk with your faction cube and gain 1 Movement Point; your Main Hero is then moved onto the Monolith token next to an undiscovered tile.
+~ Označte Obelisk kostičkou své frakce a získejte 1 bod pohybu. Potom přesuňte svého hlavního hrdinu na žeton Monolith (monolit) vedle neobjeveného dílku.
+
+# mb-sg2/keepers-of-sorrows event 11 trigger
+your Hero enters the last non-Flagged, non-empty field of the Elemental Earth tile
+~ váš hrdina vstoupí na poslední neobsazené a neprázdné políčko dílku Elemental Earth
+
+# mb-sg2/keepers-of-sorrows event 11
+Fight the Crystal Guards. If a Neutral Army guards the field, its regular Combat is left out. After defeating them move your Main Hero to the Obelisk that holds your faction cube and replace that cube with a Black cube.
+~ Bojujte s Crystal Guards. Pokud políčko hlídá neutrální armáda, běžný souboj s ní se vynechá. Po vítězství nad nimi přesuňte svého hlavního hrdinu na Obelisk, na kterém leží kostička vaší frakce, a tuto kostičku vyměňte za černou.
+
+# mb-sg2/keepers-of-sorrows event 12 trigger
+your Hero enters the last non-Flagged, non-empty field of the Elemental Fire tile
+~ váš hrdina vstoupí na poslední neobsazené a neprázdné políčko dílku Elemental Fire
+
+# mb-sg2/keepers-of-sorrows event 12
+Fight the Fire Keepers. If a Neutral Army guards the field, its regular Combat is left out. After defeating them move your Hero to the Obelisk that holds your faction cube and replace that cube with a Black cube.
+~ Bojujte s Fire Keepers. Pokud políčko hlídá neutrální armáda, běžný souboj s ní se vynechá. Po vítězství nad nimi přesuňte svého hrdinu na Obelisk, na kterém leží kostička vaší frakce, a tuto kostičku vyměňte za černou.
+
+# mb-sg2/keepers-of-sorrows event 13 trigger
+your Hero enters the last non-Flagged, non-empty field of the Elemental Water tile
+~ váš hrdina vstoupí na poslední neobsazené a neprázdné políčko dílku Elemental Water
+
+# mb-sg2/keepers-of-sorrows event 13
+Fight the Eternal Ocean. If a Neutral Army guards the field, its regular Combat is left out. After defeating it move your Hero to the Obelisk that holds your faction cube and replace that cube with a Black cube.
+~ Bojujte s hrdinou Eternal Ocean. Pokud políčko hlídá neutrální armáda, běžný souboj s ní se vynechá. Po vítězství nad ním přesuňte svého hrdinu na Obelisk, na kterém leží kostička vaší frakce, a tuto kostičku vyměňte za černou.
+
+# mb-sg2/keepers-of-sorrows event 14
+Read the story section 'All's Well That Ends Bad'.
+~ Přečtěte si část příběhu „All's Well That Ends Bad“.
+
+# mb-sg2/keepers-of-sorrows component 1
+Inferno faction components (town with the Castle Gate and Brimstone Stormclouds buildings, units, any Inferno Hero and a Secondary Hero)
+~ komponenty frakce Inferno (město s budovami Castle Gate a Brimstone Stormclouds, jednotky, libovolný hrdina frakce Inferno a sekundární hrdina)
+
+# mb-sg2/keepers-of-sorrows component 2
+Elemental Near tiles: one of N14 / N15 (Fire), one of N16 / N17 (Water), one of N20 / N21 (Earth)
+~ blízké dílky Elemental: jeden z N14 / N15 (Fire), jeden z N16 / N17 (Water), jeden z N20 / N21 (Earth)
+
+# mb-sg2/keepers-of-sorrows component 3
+One-way Monolith tokens x 3
+~ 3 x žeton One-way Monolith (jednosměrný monolit)
+
+# mb-sg2/keepers-of-sorrows component 4
+Core Game Near tiles N1-N6; Inferno tiles S6 and two of F16-F18
+~ blízké dílky základní hry N1-N6; dílky Inferno S6 a dva z F16-F18
+
+# mb-sg2/keepers-of-sorrows component 5
+Unit cards listed in Pack notation for the enemy armies: Storm, Ice, Magic, Magma and Energy Elementals, Phoenixes (the book does not name the decks; the requirement line names the Conflux Expansion)
+~ karty jednotek pro nepřátelské armády (v knize zapsané jako tlupa): Storm, Ice, Magic, Magma a Energy Elementals, Phoenixes; z jakých balíčků pocházejí, kniha neuvádí (řádek s požadavky jmenuje rozšíření Conflux)
+
+# mb-sg2/keepers-of-sorrows component 6
+Units summoned by the Skill cards: Fire, Earth and Water Elementals
+~ jednotky přivolané kartami dovedností: Fire, Earth a Water Elementals
+
+# mb-sg2/keepers-of-sorrows component 7
+Neutral Unit cards: Enchanters and Diamond Golems (Gold tier), Crystal Dragons and - as printed - Phoenixes (Azure tier)
+~ karty neutrálních jednotek: Enchanters a Diamond Golems (zlatý stupeň), Crystal Dragons a – podle knihy – Phoenixes (azurový stupeň)
+
+# mb-sg2/keepers-of-sorrows component 8
+Spell cards: Summon Water Elemental, Summon Earth Elemental, Summon Fire Elemental, Chain Lightning, Cure
+~ karty kouzel: Summon Water Elemental, Summon Earth Elemental, Summon Fire Elemental, Chain Lightning, Cure
+
+# mb-sg2/keepers-of-sorrows component 10
+Conflux faction cubes (counters on the Summon spell cards) and Black cubes
+~ kostičky frakce Conflux (počítadla na kartách kouzel Summon) a černé kostičky
+
+# mb-sg2/keepers-of-sorrows campaign
+Last scenario of the campaign; nothing is printed about anything following it. General rule (Campaign Rules, p. 22): after the scenario the deck is rebuilt into the Starting deck of the next one - all Statistic cards and the level 1 Specialty card plus 5 freely chosen cards from the rest of the deck (every other Specialty card is removed). The Hero's Experience Level restarts at 1 in each scenario and Spell Scrolls are not kept. If the scenario is lost, the deck is reset to the current Starting deck before retrying.
+~ Poslední scénář kampaně; o tom, co by po něm následovalo, kniha nic neuvádí. Obecné pravidlo (pravidla kampaně, s. 22): po scénáři se z balíčku sestaví startovní balíček pro další scénář – všechny základní karty, karta zaměření úrovně 1 a 5 libovolně vybraných karet ze zbytku balíčku (všechny ostatní karty zaměření se vyřadí). Úroveň zkušenosti hrdiny začíná v každém scénáři znovu na 1 a Spell Scrolls (svitky kouzel) si nenecháváte. Pokud scénář prohrajete, vraťte před dalším pokusem balíček do podoby současného startovního balíčku.

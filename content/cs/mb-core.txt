@@ -45,8 +45,8 @@ Your Hero is defeated in Combat by the opponent (mirror of the victory condition
 ~ Soupeř porazí vašeho hrdinu v souboji (opak podmínky vítězství; zvlášť uvedeno není).
 
 # mb-core/monks-retreat loss 2
-No separate loss list is printed; the universal Clash elimination rules (p4) apply unless the scenario overrides them: no Town or Settlement for 3 rounds, or Main Hero defeated while defending the last Town.
-~ Samostatný seznam podmínek prohry kniha neuvádí. Pokud scénář neříká jinak, platí obecná pravidla módu Střet o vyřazení ze hry (s. 4): 3 kola bez města i bez Osady, nebo porážka hlavního hrdiny při obraně posledního města.
+No separate loss list is printed; the universal Clash elimination rules (p4) apply unless the scenario overrides them: no Town or Settlement for 3 rounds, or Main Hero defeated while defending a besieged Town when no other Town or Settlement is left.
+~ Samostatný seznam podmínek prohry kniha neuvádí. Pokud scénář neříká jinak, platí obecná pravidla módu Střet o vyřazení ze hry (s. 4): 3 kola bez města i bez Osady, nebo porážka hlavního hrdiny při obraně obléhaného města, když už nemáte jiné město ani Osadu.
 
 # mb-core/monks-retreat round limit
 If nobody has won by the end of round 7, both players refill their hands to the hand limit and fight one final Combat that decides the winner. The player whose Hero has the higher Experience Level attacks; if both Main Heroes have the same Experience, both players roll 2 Resource dice, add up the resources shown, and the higher total attacks.
@@ -341,8 +341,8 @@ Only 15 Gold and 1 Valuable are listed. Building Materials are not mentioned at 
 ~ Uvedeno je jen 15 zlatých a 1 cennost. Stavební materiály kniha vůbec nezmiňuje (jiné scénáře uvádějí „0 x“); hráč zřejmě začíná bez nich.
 
 # mb-core/homecoming income note
-Not printed on the scenario page. Value taken from the general campaign rule on p18: income is set to 10 Gold, 0 Building Materials, 0 Valuables at the start of every campaign scenario. This scenario adds that every round is a Resource round but income is gained only from Mines and Settlements, so it is unclear whether the 10 Gold is ever collected (see issues).
-~ Na stránce scénáře to uvedeno není. Hodnota pochází z obecného pravidla kampaně na s. 18: na začátku každého scénáře kampaně se příjem nastaví na 10 zlatých, 0 stavebních materiálů a 0 cenností. Tento scénář dodává, že každé kolo je Výrobní, ale příjem se získává jen z dolů a Osad. Není proto jasné, zda těch 10 zlatých vůbec někdy dostanete (viz nejasnosti).
+Not printed on the scenario page. Value taken from the general campaign rule on p18: income is set to 10 Gold, 0 Building Materials, 0 Valuables at the start of every campaign scenario. This scenario adds that every round is a Resource round but income is gained only from Mines and Settlements, so it is unclear whether the 10 Gold is ever collected.
+~ Na stránce scénáře to uvedeno není. Hodnota pochází z obecného pravidla kampaně na s. 18: na začátku každého scénáře kampaně se příjem nastaví na 10 zlatých, 0 stavebních materiálů a 0 cenností. Tento scénář dodává, že každé kolo je Výrobní, ale příjem se získává jen z dolů a Osad. Není proto jasné, zda těch 10 zlatých vůbec někdy dostanete.
 
 # mb-core/homecoming unit 1
 Few Halberdiers

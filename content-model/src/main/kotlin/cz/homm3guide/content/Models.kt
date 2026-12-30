@@ -446,7 +446,41 @@ data class StorageProfile(
     fun boxOfUnit(id: String?): StorageBox? = boxes.firstOrNull { box -> box.units.any { it.id == id } }
     /** A family can have a place in every box, for example map tiles in both. */
     fun family(id: String): List<StorageFamily> = families.filter { it.family == id }
+
+    /** The same components without any place: the start for people who do not use the example. */
+    fun withoutPlaces(title: LText): StorageProfile = StorageProfile(
+        id = NO_PLACES,
+        title = title,
+        boxes = emptyList(),
+        families = families.distinctBy { it.family }.map { it.copy(box = null, units = emptyList(), note = null, confidence = Confidence.UNKNOWN) },
+    )
+
+    /** Puts places recorded by the user over the ones of the profile. A family with a recorded place has only that one. */
+    fun with(places: List<UserPlace>): StorageProfile = places.fold(this) { profile, place -> profile.with(place) }
+
+    private fun with(place: UserPlace): StorageProfile {
+        val known = families.firstOrNull { it.family == place.family } ?: return this
+        val unit = StorageUnit("user/${place.family}", LText.same(place.place), Confidence.USER, layer = USER_LAYER)
+        val old = boxes.firstOrNull { it.title.en.equals(place.box, true) || it.title.cs.equals(place.box, true) }
+        val box = old ?: StorageBox("user/${place.box.lowercase()}", LText.same(place.box))
+        val filled = box.copy(units = box.units + unit)
+        return copy(
+            boxes = if (old == null) boxes + filled else boxes.map { if (it.id == old.id) filled else it },
+            families = families.filter { it.family != place.family } +
+                known.copy(box = box.id, units = listOf(unit.id), note = null, confidence = Confidence.USER),
+        )
+    }
+
+    companion object {
+        const val NO_PLACES = "none"
+        /** Recorded places are listed after the layers that the profile describes. */
+        const val USER_LAYER = 99
+    }
 }
+
+/** Where the user keeps a family of components: the name of the box and the place inside, in their own words. */
+@Serializable
+data class UserPlace(val family: String, val box: String, val place: String)
 
 @Serializable
 data class StorageBox(

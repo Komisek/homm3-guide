@@ -26,7 +26,7 @@ ASSETS = ROOT / "app" / "src" / "main" / "assets" / "content"
 PRIVATE = re.compile(
     r"pavel|komisek|rypien|homm3-board-game-skill|skill/|SKILL\.md|/home/|\bdpi\b|text layer|text-layer|placeholder|"
     r"\bbrief's\b|low-resolution|low resolution|barcode|\bwork/|our count from|\bmy count|this job|machine-readable|data set|"
-    r"\b[a-z]+_[a-z_]+\b|counts match", re.IGNORECASE)
+    r"\b[a-z]+_[a-z_]+\b|counts match|\bsee issues\b|\bmy (?:multiplication|addition|reading|guess)\b", re.IGNORECASE)
 # Number words. "both", "second" and the like are left out: they rarely match one to one between the languages.
 WORDS = {
     "en": {"two": 2, "twice": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10},
