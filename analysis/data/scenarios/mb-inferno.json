@@ -1,0 +1,1196 @@
+{
+  "book_id": "mb-inferno",
+  "source_file": "homm-inferno-mission-book_EN.pdf",
+  "printed_title": "Inferno Mission Book",
+  "version": "1.0 ENG",
+  "pdf_page_count": 16,
+  "printed_equals_pdf_page": true,
+  "page_note": "Printed page numbers 2-14 are identical to the PDF page index. PDF p1 (front cover), p15 (full-page illustration; a '15' exists in the text layer but is not visible on the page) and p16 (back cover with the game logo only) show no page number.",
+  "component_list": {
+    "pdf_pages": [
+      2
+    ],
+    "printed_pages": [
+      2
+    ],
+    "items": [
+      {
+        "name": "Map tile",
+        "count": 7,
+        "breakdown": [
+          {
+            "name": "Starting tile",
+            "count": 1
+          },
+          {
+            "name": "Far tile",
+            "count": 3
+          },
+          {
+            "name": "Near tile",
+            "count": 2
+          },
+          {
+            "name": "Center tile",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "name": "Town board",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Mission book",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Player's Aid",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Hero model",
+        "count": 2,
+        "breakdown": []
+      },
+      {
+        "name": "Town model",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Unit model",
+        "count": 7,
+        "breakdown": []
+      },
+      {
+        "name": "Hero card (double-sided)",
+        "count": 2,
+        "breakdown": []
+      },
+      {
+        "name": "Unit card",
+        "count": 7,
+        "breakdown": []
+      },
+      {
+        "name": "Town Building tile",
+        "count": 7,
+        "breakdown": []
+      },
+      {
+        "name": "Neutral Unit card",
+        "count": 7,
+        "breakdown": []
+      },
+      {
+        "name": "Astrologers Proclaim card",
+        "count": 3,
+        "breakdown": []
+      },
+      {
+        "name": "Artifact card",
+        "count": 4,
+        "breakdown": []
+      },
+      {
+        "name": "Spell card",
+        "count": 6,
+        "breakdown": []
+      },
+      {
+        "name": "Ability card",
+        "count": 5,
+        "breakdown": []
+      },
+      {
+        "name": "Specialty card",
+        "count": 12,
+        "breakdown": []
+      },
+      {
+        "name": "Statistic card",
+        "count": 7,
+        "breakdown": [
+          {
+            "name": "Attack card",
+            "count": 2
+          },
+          {
+            "name": "Defense card",
+            "count": 2
+          },
+          {
+            "name": "Power card",
+            "count": 2
+          },
+          {
+            "name": "Knowledge card",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "name": "Empowered Statistics card",
+        "count": 20,
+        "breakdown": []
+      },
+      {
+        "name": "Gold token",
+        "count": 9,
+        "breakdown": [
+          {
+            "name": "'1 Gold'",
+            "count": 3
+          },
+          {
+            "name": "'3 Gold'",
+            "count": 3
+          },
+          {
+            "name": "'10 Gold'",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "name": "Building Material(s) token",
+        "count": 7,
+        "breakdown": [
+          {
+            "name": "'1 Building Material'",
+            "count": 3
+          },
+          {
+            "name": "'3 Building Materials'",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "name": "Valuable(s) token",
+        "count": 5,
+        "breakdown": [
+          {
+            "name": "'1 Valuable'",
+            "count": 3
+          },
+          {
+            "name": "'3 Valuables'",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "name": "Damage token",
+        "count": 4,
+        "breakdown": [
+          {
+            "name": "'1 Damage/2 Damage' (double-sided)",
+            "count": 2
+          },
+          {
+            "name": "'3 Damage/5 Damage' (double-sided)",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "name": "Build token",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Population token",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Spell Book token",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Morale token",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Acrylic cubes",
+        "count": 30,
+        "breakdown": [
+          {
+            "name": "'Black'",
+            "count": 10
+          },
+          {
+            "name": "'Red'",
+            "count": 20
+          }
+        ]
+      }
+    ],
+    "note": "27 entries, listed in printed order (three columns). Every printed breakdown adds up to its heading (7 Map tiles, 7 Statistic cards, 9 Gold tokens, 7 Building Material tokens, 5 Valuable tokens, 4 Damage tokens, 30 cubes). The list does not break down the 20 Empowered cards by type, nor the Unit, Spell, Artifact or Ability cards by name."
+  },
+  "rules_sections": [
+    {
+      "id": "mb-inferno/introduction-and-contents",
+      "title": "Introduction and Table of Contents",
+      "kind": "other",
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "summary": "A flavour paragraph about the Inferno faction, one sentence on what the expansion adds, and the table of contents. The sentence promises Empowered Statistic cards, a new faction, 'a new scenario' and optional rules for the Core Game; the book actually contains three scenarios (one Alliance, two Clash). The version line is at the bottom of the page.",
+      "key_points": [
+        "Version line: 1.0 ENG.",
+        "Stated contents of the expansion: a new faction, the Empowered Statistic cards, 'a new scenario' (singular) and optional rules for the Core Game.",
+        "TOC chapter 1: Component List - p2.",
+        "TOC chapter 2: New Elements - p3; Empowered Statistic Card p3; Summon p3; Random Town p3; Efreet Units Immunity p4; Schools of Magic p4; Map Locations p4 and p12.",
+        "TOC chapter 3: Alliance Mode - p5; Additional Rules p5; Tale of Two Lands p6.",
+        "TOC chapter 4: Clash Mode - p8; Manifest Destiny p8; Carpe Diem p10.",
+        "TOC chapters 5 and 6: Notes - p13; Credits - p14.",
+        "All TOC page numbers were checked and are correct. There is no separate Clash chapter page: p8 is the first Clash scenario."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-inferno/component-list",
+      "title": "Component List",
+      "kind": "other",
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "summary": "Lists the contents of the Inferno expansion in three columns: 7 Map tiles, the Inferno Town board and models, the faction's cards, 20 Empowered Statistics cards, resource, damage and status tokens and 30 acrylic cubes. The full list with exact counts is in component_list.",
+      "key_points": [
+        "7 Map tiles: 1 Starting, 3 Far, 2 Near, 1 Center.",
+        "Models: 2 Hero models, 1 Town model, 7 Unit models; plus 1 Town board, 1 Mission book, 1 Player's Aid.",
+        "Cards: 2 double-sided Hero cards, 7 Unit cards, 7 Neutral Unit cards, 3 Astrologers Proclaim cards, 4 Artifact cards, 6 Spell cards, 5 Ability cards, 12 Specialty cards, 7 Statistic cards (2 Attack, 2 Defense, 2 Power, 1 Knowledge), 20 Empowered Statistics cards.",
+        "7 Town Building tiles.",
+        "Tokens: 9 Gold (3 each of value 1, 3 and 10), 7 Building Materials (3 of value 1, 4 of value 3), 5 Valuables (3 of value 1, 2 of value 3), 4 double-sided Damage tokens (2 x 1/2, 2 x 3/5), 1 Build, 1 Population, 1 Spell Book, 1 Morale.",
+        "30 acrylic cubes: 10 Black and 20 Red.",
+        "All printed sub-totals add up to their headings."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-inferno/empowered-statistic-card",
+      "title": "New Elements: Empowered Statistic Card",
+      "kind": "new-element",
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "summary": "Introduces a stronger variant of the Statistic cards. An Empowered card has a single effect that is used without spending the Hero's Expert allowance. The main way to get one is the new Star Axis map location, which swaps a normal Statistic card for an Empowered card of the same type; other new cards can also grant them. A diagram compares the two card layouts.",
+      "key_points": [
+        "Empowered Statistic cards work like Statistic cards but have only one effect and do not need the Hero's Expert use (crown icon, <Expert>).",
+        "Visiting a Star Axis lets a player swap one of their Statistic cards for an Empowered card of the same type.",
+        "Other sources can supply Empowered cards as well - for example new Artifact, Ability and Astrologers Proclaim cards.",
+        "Diagram: an Empowered Statistic Card has two labelled parts (1 Name, 2 Basic Effect); a regular Statistic Card has three (1 Name, 2 Basic Effect, 3 Expert Effect). The example shown is a Knowledge card in both versions.",
+        "The expansion contains 20 Empowered cards (component list, p2); the split by type is not printed.",
+        "The Star Axis entry on p12 adds that the replaced Statistic card is Removed from the player's hand."
+      ],
+      "modifies_core_rules": "Adds a new card type next to the core Statistic cards, which have a Basic and an Expert effect."
+    },
+    {
+      "id": "mb-inferno/summon",
+      "title": "New Elements: Summon",
+      "kind": "new-element",
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "summary": "Defines the Summon keyword: an action that puts an additional unit onto the Combat board during a Combat. It says where the summoned unit is placed, when it may activate in the round it appears and what happens to it afterwards. A note restricts the Pit Lords' summoning ability.",
+      "key_points": [
+        "Summon adds a unit to the Combat board during Combat.",
+        "The summoned unit is placed adjacent to the unit that performed the Summon action.",
+        "A summoned unit activates in the round it was summoned only if its initiative is lower than or equal to the initiative of the unit currently activating; otherwise it is treated as having already activated this Combat round.",
+        "After Combat, unless stated otherwise, summoned units are added to the player's unit deck.",
+        "NOTE: the Pit Lords' special action (spiral icon, <OAction> in the text layer) can be used only once per Combat.",
+        "NOTE: that effect cannot Summon the Demons from the Silver Neutral Unit deck.",
+        "NOTE: if the player chooses to Reinforce their Demons unit, they may pay no gold (the note does not explain the context further)."
+      ],
+      "modifies_core_rules": "Adds a new Combat keyword for unit abilities (the note names the Pit Lords and the Demons); it is not a change to an existing core rule."
+    },
+    {
+      "id": "mb-inferno/random-town",
+      "title": "New Elements: Random Town",
+      "kind": "new-element",
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "summary": "Rules for the new Random Town location. When its tile is discovered, a dice-off decides which player picks an unused faction whose units will garrison the town. Any Hero moving onto the field must fight a siege against a fixed default garrison. The income for holding the town is given with the map location entry on p12.",
+      "key_points": [
+        "When the location is discovered, each player rolls 2 Resource dice; whoever shows the highest raw total of resources picks a faction that is not yet in the game.",
+        "From then on the field is defended by that faction's units; only that faction's Unit cards need to be prepared.",
+        "A Hero that moves onto a Random Town field starts a siege Combat against those units.",
+        "Default garrison (unless stated otherwise): 1 Pack of a Bronze unit, 2 Packs of Silver units, 2 Few of Gold units.",
+        "Which Bronze unit defends is decided by the player controlling the defenders.",
+        "The 'Arrow Tower' card is not used during this siege.",
+        "p12 adds: Flagging a Random Town nobody has owned before gives 10 Gold at once, and it then yields 10 Gold at the start of each Resource round; the tile may be used only if at least 1 faction is unused in the game.",
+        "Not stated: who controls the defenders, how ties in the dice-off are broken, whether Wall and Gate cards are used in the siege, and whether the garrison is restored after an unsuccessful or a successful siege."
+      ],
+      "modifies_core_rules": "Adds a neutral, garrisoned town that is taken by a siege Combat. Orientation only: in the Core Rulebook (p17) a Citadel gives a besieged Town walls, a gate and an arrow tower; here the 'Arrow Tower' card is explicitly left out, and nothing is said about Wall or Gate cards."
+    },
+    {
+      "id": "mb-inferno/efreet-units-immunity",
+      "title": "New Elements: Efreet Units Immunity",
+      "kind": "new-element",
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "summary": "Clarifies the special ability of the Efreet: damage from Fire School spells is ignored. It applies to the Pack side of the Inferno Efreet unit and to the Efreet Neutral Unit, and only to damage - other spell effects still work. Two card pictures illustrate the units.",
+      "key_points": [
+        "Efreet ignore damage dealt by Fire School spells; this special ability belongs to the Pack side of the Inferno Efreet Unit card and to the Efreet Neutral Unit.",
+        "Any non-damage effect of such a spell still applies to them.",
+        "Fire School Spell cards can be recognised by the border around the symbol on the card.",
+        "Pictures: the Efreet Inferno Unit Card (Pack side) and the Efreet Neutral Unit Card. Their small ability text appears to read that the unit ignores any damage from Magic Arrows or from Fire School spells (low-resolution picture, uncertain reading).",
+        "The text names only the Pack side of the faction unit; nothing is said about the Few side."
+      ],
+      "modifies_core_rules": "Clarifies a unit ability and relies on the Schools of Magic introduced on the same page."
+    },
+    {
+      "id": "mb-inferno/schools-of-magic",
+      "title": "New Elements: Schools of Magic",
+      "kind": "new-element",
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "summary": "Explains that Spell cards are grouped into four Schools of Magic - Air, Fire, Earth and Water - because some cards refer to them. The School is shown on the Spell card by the symbol and its border. A note covers the special status of 'Magic Arrow'.",
+      "key_points": [
+        "Some cards refer to Schools of Magic; every Spell card belongs to one of four Schools: Air, Fire, Earth, Water.",
+        "Each School is recognised by what the book calls its own border around the symbol on the Spell card; the example magnifies a small flame ornament next to the picture on the Spell card 'Visions'.",
+        "NOTE: 'Magic Arrow' belongs to all Schools of Magic but can benefit from a bonus of only one School at a time.",
+        "Ornaments shown with captions: School of Fire - flames; School of Water - a shell with blue-violet ribbons; School of Air - a cloud; School of Earth - green leaves on a hooked twig."
+      ],
+      "modifies_core_rules": "Adds a classification of the existing Spell cards that new cards and abilities (e.g. the Efreet immunity) refer to."
+    },
+    {
+      "id": "mb-inferno/map-locations",
+      "title": "Map Locations",
+      "kind": "map-locations",
+      "pdf_pages": [
+        4,
+        12
+      ],
+      "printed_pages": [
+        4,
+        12
+      ],
+      "summary": "A short pointer on p4 (the expansion adds tiles with new locations) and the list itself on p12. The list has four entries, all categorised as Flaggable: Town and Settlement (shown in Inferno terrain art) and the two new locations Random Town and Star Axis. Details are in map_locations.",
+      "key_points": [
+        "p4: the Inferno Expansion brings more tiles with new locations; the complete list is on p12.",
+        "Town (Flaggable): a player's starting field; capturing a town gives a bonus that depends on the scenario.",
+        "Settlement (Flaggable): choose a reward when Flagging it; an extra bonus for the first owner (reference: Core Rulebook p25, 'Settlements' - checked, correct).",
+        "Random Town (Flaggable): 10 Gold immediately for the first player to Flag it, then 10 Gold at the start of each Resource round; usable only if at least 1 faction is unused in the game; details on p3.",
+        "Star Axis (Flaggable): Remove one Statistic card from your hand and replace it with an Empowered card of the same type; enemy faction cubes stay, so several cubes may lie on the field; a faction that has already visited it treats it as an empty field."
+      ],
+      "modifies_core_rules": "Extends the Core Rulebook's list of map locations with Random Town and Star Axis; the Star Axis follows the same cube logic as the core Obelisk."
+    },
+    {
+      "id": "mb-inferno/alliance-mode",
+      "title": "Alliance Mode - Additional Rules and Finishing Scenario",
+      "kind": "mode-rules",
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "summary": "The complete rules text for the 2-versus-2 team mode in this book: one requirement line, five bullet points and a short paragraph on how a scenario ends. It covers how teams are formed, what allies may trade and under which conditions, a ban on re-flagging an ally's locations, and the shared outcome. It does not cover turn order or any other interaction between allies.",
+      "key_points": [
+        "Requirement: at least one expansion and 4 players, forming two Alliances of 2 players (2 vs. 2).",
+        "Alliance = a pair of players; the pairing is settled when the game begins and holds until the chosen scenario is over.",
+        "Factions are picked individually by each player when the scenario begins.",
+        "Allies may exchange artifacts, but only while their Heroes occupy adjacent fields.",
+        "Allies may exchange resources without their Heroes being adjacent, freely, during the turn of either player of the team.",
+        "A player may not Flag a location that is already Flagged by the other player of the same Alliance.",
+        "Finishing Scenario: victory and defeat are common to both allies; the game does not go on to rank the partners by performance or contribution.",
+        "Not covered on this page: turn order or seating of the four players, whether allies may attack each other, share a field, use each other's Towns or exchange Spell cards or units."
+      ],
+      "modifies_core_rules": "The Core Rulebook (p6) leaves the Alliance rules to the expansion books. Related core rules: allied players may exchange Artifact or Spell cards one for another from hand when their Heroes are adjacent (Core Rulebook p36), an Allied Hero treats a field carrying its ally's faction cube as empty (p19), and in Clash or Alliance modes the player who has just finished their turn controls the Neutral Units (p29). This book repeats the adjacency rule for artifacts only and adds the free resource exchange."
+    },
+    {
+      "id": "mb-inferno/notes",
+      "title": "Notes",
+      "kind": "other",
+      "pdf_pages": [
+        13
+      ],
+      "printed_pages": [
+        13
+      ],
+      "summary": "An empty page headed 'Notes' with a watermark illustration, meant for the players' own notes. It contains no rules. The following pages are the credits (p14), a full-page illustration (PDF p15) and the back cover with the game logo (PDF p16).",
+      "key_points": [
+        "No rules content on p13.",
+        "PDF p15 and p16 carry no rules, tables or player aids (illustration and logo only)."
+      ],
+      "modifies_core_rules": null
+    }
+  ],
+  "map_locations": [
+    {
+      "name": "Town",
+      "category": "Flaggable",
+      "effect": "A player's starting field. A player who captures a town gains a bonus that depends on the scenario. The picture shows a town in Inferno terrain.",
+      "pdf_page": 12,
+      "printed_page": 12,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Settlement",
+      "category": "Flaggable",
+      "effect": "When Flagged, the player picks a reward from several bonuses; capturing a Settlement that no player has owned before gives an extra bonus. The entry refers to the Core Rulebook p25 ('Settlements') for the details. The picture shows a settlement in Inferno terrain.",
+      "pdf_page": 12,
+      "printed_page": 12,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Random Town",
+      "category": "Flaggable",
+      "effect": "Flagging a Random Town that no player has owned before gives 10 Gold immediately; afterwards it produces 10 Gold of income at the start of each Resource round. It is garrisoned by units of a faction not in the game and has to be taken in a siege Combat (rules on p3). The tile with this location may only be used if at least 1 faction is unused in the game.",
+      "pdf_page": 12,
+      "printed_page": 12,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Star Axis",
+      "category": "Flaggable",
+      "effect": "The visitor may Remove one Statistic card from their hand and replace it with an Empowered card of the same type. Visiting does not remove enemy faction cubes, so cubes of several factions can lie on the field; a faction that has already visited the Star Axis treats it as an empty field, as it would a Visitable field.",
+      "pdf_page": 12,
+      "printed_page": 12,
+      "new_in_this_book": true
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "mb-inferno/tale-of-two-lands",
+      "title": "Tale of Two Lands",
+      "mode": "alliance",
+      "mode_as_printed": "ALLIANCE MODE",
+      "campaign": null,
+      "players": {
+        "min": 4,
+        "max": 4,
+        "as_printed": "A scenario for 4 players (2 vs. 2)."
+      },
+      "teams": "Two Alliances of 2 players each (2 vs. 2), fixed at the beginning and kept for the whole scenario (p5). The map has 4 starting locations in 2 starting areas (labelled AREA A and AREA B in the layout, two Starting tiles each): the teams choose their areas first, then each player picks a starting position inside the team's area. Allies win or lose together.",
+      "length_rounds": {
+        "min": 11,
+        "max": 13,
+        "note": "The game ends with round 11. If an enemy Town is Flagged in round 10, play continues to the end of round 12; if it is Flagged in round 11, to the end of round 13."
+      },
+      "length_as_printed": "This scenario plays out over 11-13 rounds.",
+      "pdf_pages": [
+        6,
+        7
+      ],
+      "printed_pages": [
+        6,
+        7
+      ],
+      "factions_and_heroes": {
+        "restriction": "No faction or hero is prescribed; each player chooses a faction at the beginning of the scenario (Alliance rules, p5). The mode needs 4 players and at least one expansion (p5).",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 4,
+            "ids": [],
+            "note": "Orient each Starting tile so that its blocked field (the field with a yellow border on every edge) lies where the layout highlights a field."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 8,
+            "ids": [],
+            "note": "4 of the 8 must contain an Obelisk. Sort the Near tiles into a pile with an Obelisk and a pile without one, then lay them out in alternation; two Obelisk tiles must never touch."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 4,
+            "ids": [],
+            "note": "Placed on the map at setup as part of the printed layout."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 4,
+            "ids": [],
+            "note": "Not placed at setup: each player gets 1 of these tiles."
+          }
+        ],
+        "per_player_tile_pool": "Each player gets 1 Far (II-III) tile (4 in total). The Inferno book does not say what is done with it; in the Core Mission Book (p3) such personal Far tiles are added to the map while exploring.",
+        "layout_pdf_page": 7,
+        "layout_description": "Sixteen tiles, all face down; the four personal Far tiles are not drawn. The four Starting tiles sit in the middle like a pinwheel around a single empty field, so each of them touches two others and the diagonal pairs are separated by the gap. A white dashed outline labelled AREA A encloses the two upper Starting tiles, a red dashed outline labelled AREA B the two lower ones; each Starting tile therefore touches its ally's Starting tile and one enemy Starting tile. Around them lies a ring of eight tiles, alternately Near and Far. Each ring Near tile touches two Starting tiles (one sits between the two Area A tiles, one between the two Area B tiles, and one on each flank between an A and a B tile); each ring Far tile touches exactly one Starting tile. Four more Near tiles form the outer tips (top, right, bottom, left); each touches one ring Near tile and one ring Far tile, so the eight Near tiles form four touching pairs. Four further single-field gaps break the ring into four Far+Near pairs. Every Starting tile has one outer field highlighted with a yellow outline, showing where its blocked field must point: upper-left tile (A) - its upper-right field, next to the other A tile and the Near tile above; upper-right tile (A) - its lower-right field, next to the Area B tile below it and the Near tile on the right flank; lower-left tile (B) - its upper-left field, next to the Area A tile above it and the Near tile on the left flank; lower-right tile (B) - its lower-left field, next to the other B tile and the Near tile below. The whole picture is point-symmetric. Clockwise from the top, the twelve surrounding tiles read Near, Far, Near, Near, Far, Near, Near, Far, Near, Near, Far, Near.",
+        "layout_grid": "                        [N]\n                  [N]         [F]\n          [F]\n                        (A2)\n    [N]         (A1)           [N]\n          [N]            (B2)        [N]\n                  (B1)\n                               [F]\n            [F]         [N]\n                  [N]\n(A1),(A2) = Starting tiles of AREA A; (B1),(B2) = Starting tiles of AREA B; [N] = Near; [F] = Far; all face down. Approximate sketch - rely on the adjacency given in layout_description."
+      },
+      "starting_resources": {
+        "gold": 14,
+        "building_materials": 4,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_buildings": [
+        "Bronze Dwelling"
+      ],
+      "starting_units": [
+        "2 x Pack of Bronze units with the lowest Recruitment cost"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "The 4 starting locations form 2 starting areas. First each team takes an area, then each player takes one of the positions inside the team's area.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Optional balance recommendation: remove the cards, or ignore the effects, that let Heroes cross the yellow borders (obstacles on the map), for example 'Angel Wings'.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "A player who visits an Obelisk gains Positive Morale (one Morale icon is printed).",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player who pays gold to defend their Faction Town may use their Might and Magic deck in that Combat (orientation: in the Core Rulebook, p17, an army brought in for 8 gold fights without cards from hand).",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The general Alliance rules on p5 apply: allies may exchange artifacts when their Heroes are on adjacent fields, may exchange resources freely during either ally's turn without adjacency, and may not Flag a location already Flagged by their ally.",
+          "timing": "other",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "The Alliance Controls 12 tiles at the end of a round. Control of a tile means: one of its Mines or Settlements carries your Flag and no Enemy Hero stands anywhere on the tile.",
+        "Or: the Alliance takes an enemy Town and keeps Control of it through the following 2 rounds.",
+        "If both Alliances meet the victory conditions, the game is a draw."
+      ],
+      "loss_conditions": [
+        "Not listed separately: the opposing Alliance alone meets a victory condition (implied; allies share victory and defeat, p5).",
+        "If neither Alliance meets the victory conditions when the game ends, both Alliances lose."
+      ],
+      "round_limit_rule": "Printed under 'Round Tracker' (p7): if the victory condition is met, the game ends with round 11. If a player Flags an enemy Town in round 10 or 11, the game is extended to the end of round 12 or 13 respectively (apparently so that the 2-round hold can be completed). At the end, both teams meeting the conditions means a draw; no team meeting them means both Alliances lose.",
+      "timed_events": [
+        {
+          "trigger": "start of rounds 4 and 9",
+          "effect": "Every player rolls 1 Resource die and resolves it.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [],
+      "required_products_as_stated": "Alliance mode 'requires at least one expansion and 4 players' (p5). The scenario itself names no product.",
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "Turn order and seating of the four players (e.g. whether the teams alternate) are not defined, neither here nor in the Alliance rules on p5.",
+        "It is not stated which team chooses its starting area first or how a disagreement is settled.",
+        "It is not stated whether Controlling 12 tiles at the end of a round before round 11 ends the game at once, or whether the count only matters when the game ends (see issues).",
+        "Control is defined for tiles only (a Flagged Mine or Settlement); what keeping 'Control' of a captured Town requires is not defined, nor whether the 12 tiles are counted for the two allies together (the victory text says 'an Alliance', the note says 'You').",
+        "It is not stated what happens when both Alliances have Flagged a location on the same tile.",
+        "No tile IDs are prescribed; all tiles are drawn face down.",
+        "The layout does not show which Near positions take the Obelisk tiles; the setup note only forbids two Obelisk tiles touching.",
+        "How the deck is used in a paid Town defence (current hand or a fresh draw) is not explained.",
+        "Derived check, not stated in the book: Core Game (Core Rulebook p3: 3 Starting, 9 Far, 6 Near, 2 Center tiles) plus Inferno (p2: 1 Starting, 3 Far, 2 Near, 1 Center) give exactly the 4 Starting and 8 Near tiles needed here; whether 4 of those 8 Near tiles carry an Obelisk cannot be verified from the books.",
+        "The labels AREA A / AREA B are garbled in the text layer and were read from the page image."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 7,
+          "description": "The Round Tracker sentence can be read in two ways: the game always lasts until round 11 and the victory condition is then checked, or the game ends as soon as the condition is met. The victory text on p6 ('at the end of a round') suggests any round, the round-tracker text and the draw/both-lose clause suggest an evaluation at the end of the game.",
+          "quote": "If the above condition is met, the game ends with the 11th round."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 6,
+          "description": "The note defines Control only for tiles and only through a Flagged Mine or Settlement, yet the second victory condition asks to 'maintain Control' over a captured Town. Tiles without a Mine or Settlement can never be Controlled under this wording, and a tile on which both sides have Flagged a location would be Controlled by both.",
+          "quote": "You Control a tile if you have Flagged a Mine or Settlement on it"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 6,
+          "description": "Starting units: the line can mean the two cheapest Bronze units (each on its Pack side) or two Packs of the single cheapest one; the word 'units' is missing. The two Clash scenarios (p8, p10) use a slightly different wording ('1 x A Pack of ...').",
+          "quote": "2 × Pack of [Bronze] with the lowest Recruitment cost."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 7,
+          "description": "The extension rule speaks of one of the players Flagging an enemy Town, while the victory condition speaks of capturing it and maintaining Control; the two terms are not tied together, and nothing is said about a Town that is Flagged earlier than round 10 and held for 2 rounds.",
+          "quote": "If one of the players Flags an enemy Town in the 10th or 11th round"
+        }
+      ]
+    },
+    {
+      "id": "mb-inferno/manifest-destiny",
+      "title": "Manifest Destiny",
+      "mode": "clash",
+      "mode_as_printed": "CLASH MODE",
+      "campaign": null,
+      "players": {
+        "min": 3,
+        "max": 3,
+        "as_printed": "A scenario for 3 players."
+      },
+      "teams": null,
+      "length_rounds": {
+        "min": 12,
+        "max": 14,
+        "note": "The game ends with round 12. If an enemy Town is Flagged in round 11, play continues to the end of round 13; if it is Flagged in round 12, to the end of round 14."
+      },
+      "length_as_printed": "This scenario plays out over 12-14 rounds.",
+      "pdf_pages": [
+        8,
+        9
+      ],
+      "printed_pages": [
+        8,
+        9
+      ],
+      "factions_and_heroes": {
+        "restriction": null,
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 3,
+            "ids": [],
+            "note": "Orient each Starting tile so that its blocked field (the field with a yellow border on every edge) lies where the layout highlights a field."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 6,
+            "ids": [],
+            "note": "3 of the 6 must contain an Obelisk. Sort the Near tiles into a pile with an Obelisk and a pile without one, then lay them out in alternation; two Obelisk tiles must never touch."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 6,
+            "ids": [],
+            "note": "Not placed at setup: each player gets 2 of these tiles."
+          }
+        ],
+        "per_player_tile_pool": "Each player gets 2 Far (II-III) tiles (6 in total). The Inferno book does not say what is done with them; in the Core Mission Book (p3) such personal Far tiles are added to the map while exploring.",
+        "layout_pdf_page": 9,
+        "layout_description": "Nine tiles, all face down; no Far tiles are drawn. The three Starting tiles lie in the middle and all touch one another (left, upper right, bottom). The six Near tiles surround them in three touching pairs. Three of them sit in the notches between two Starting tiles and touch both (top: left and upper-right Starting tile; right: upper-right and bottom Starting tile; lower left: bottom and left Starting tile). The other three touch one Starting tile only (upper left: left tile; upper right: upper-right tile; bottom: bottom tile). Each Starting tile thus touches both enemy Starting tiles and three Near tiles. A yellow-outlined field on each Starting tile shows where its blocked field must point - always toward one of the shared Near tiles: upper-right tile - its upper-left field (toward the top Near tile); left tile - its lower-left field (toward the lower-left Near tile); bottom tile - its right field (toward the right Near tile). The arrangement has three-fold rotational symmetry.",
+        "layout_grid": "              [N2]\n      [N1]                  [N3]\n                    (S-b)\n            (S-a)\n                          [N4]\n                  (S-c)\n          [N5]\n                 [N6]\n(S-a),(S-b),(S-c) = Starting tiles, mutually adjacent; N2 touches S-a and S-b, N4 touches S-b and S-c, N5 touches S-c and S-a; N1 touches only S-a, N3 only S-b, N6 only S-c; Near pairs N1-N2, N3-N4, N5-N6 touch each other. Labels N1-N6 are mine, not printed. Approximate sketch."
+      },
+      "starting_resources": {
+        "gold": 12,
+        "building_materials": 4,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Mage Guild"
+      ],
+      "starting_units": [
+        "1 x Pack of Bronze units with the highest Recruitment cost"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "Optional balance recommendation: remove the cards, or ignore the effects, that let Heroes cross the yellow borders (obstacles on the map), for example 'Angel Wings'.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "A player who visits an Obelisk gains Positive Morale (one Morale icon is printed).",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player who pays gold to defend their Faction Town may use their Might and Magic deck in that Combat (orientation: in the Core Rulebook, p17, an army brought in for 8 gold fights without cards from hand).",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Control 7 tiles at the end of a round. Control of a tile means: one of its Mines or Settlements carries your Flag and no Enemy Hero stands anywhere on the tile.",
+        "Or: take an enemy Town and keep Control of it through the following 2 rounds.",
+        "Every player who meets the victory conditions wins (more than one winner is possible)."
+      ],
+      "loss_conditions": [
+        "Every player who does not meet the victory conditions loses.",
+        "No elimination rule is printed in the scenario. The Inferno book has no general Clash rules; the universal ones (elimination after 3 rounds without a Town or Settlement, etc.) are printed only in the Core Mission Book (p4), which this book never refers to."
+      ],
+      "round_limit_rule": "Printed under 'Round Tracker' (p9): if the victory condition is met, the game ends with round 12. If a player Flags an enemy Town in round 11 or 12, the game is extended to the end of round 13 or 14 respectively. All players who meet the victory conditions win; all others lose.",
+      "timed_events": [
+        {
+          "trigger": "start of rounds 4 and 9",
+          "effect": "Each Hero gains 1 Movement Point.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [],
+      "required_products_as_stated": null,
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "It is not stated whether the extra Movement Point from the timed event is permanent or lasts only for that round, nor whether it applies to Secondary Heroes too (the text says 'each Hero').",
+        "It is not stated whether Controlling 7 tiles at the end of a round before round 12 ends the game at once, or whether the count only matters when the game ends (see issues).",
+        "Control is defined for tiles only; what keeping 'Control' of a captured Town requires is not defined.",
+        "The scenario gives no rule for a player whose Town has been captured (elimination, continuing without a Town).",
+        "No tile IDs are prescribed; all tiles are drawn face down.",
+        "The layout does not show which Near positions take the Obelisk tiles; the setup note only forbids two Obelisk tiles touching.",
+        "How the deck is used in a paid Town defence (current hand or a fresh draw) is not explained.",
+        "The book does not say which products are needed; by the printed counts (3 Starting, 6 Near, 6 Far) the map needs no more tiles than the Core Rulebook's component list (p3) contains - a derived remark, not a statement of the book."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 9,
+          "description": "Same ambiguity as in Tale of Two Lands: either the game always runs to round 12 and the victory conditions are evaluated then (supported by 'all players who meet the Victory Conditions, win'), or it ends as soon as someone meets them (supported by 'at the end of a round' in the victory text).",
+          "quote": "If the above condition is met, the game ends with the 12th round."
+        },
+        {
+          "kind": "possible-conflict-with-core-rules",
+          "pdf_page": 9,
+          "description": "The Core Mission Book's universal Clash rules (p4) end the game at the end of the round in which a victory condition is met 'unless stated otherwise' and eliminate players without Towns or Settlements. This scenario allows several winners and a fixed end round but neither refers to those rules nor says that it replaces them.",
+          "quote": "All players who meet the Victory Conditions, win. All players who fail to do so, lose."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 9,
+          "description": "The timed event does not say whether the Movement Point is a one-off for the current round or a permanent increase, and 'each Hero' leaves open whether Secondary Heroes are included.",
+          "quote": "At the start of the 4th and 9th rounds, each Hero gains 1 [Movement]."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 9,
+          "description": "Control is defined for tiles through a Flagged Mine or Settlement, but the Town condition also uses 'Control' without a definition; the extension rule uses 'Flags an enemy Town' instead of 'capture'.",
+          "quote": "capture one of the enemy Towns and maintain Control over it for the next 2 rounds"
+        }
+      ]
+    },
+    {
+      "id": "mb-inferno/carpe-diem",
+      "title": "Carpe Diem",
+      "mode": "clash",
+      "mode_as_printed": "CLASH MODE",
+      "campaign": null,
+      "players": {
+        "min": 2,
+        "max": 2,
+        "as_printed": "A scenario for 2 players."
+      },
+      "teams": null,
+      "length_rounds": 14,
+      "length_as_printed": "This scenario plays out over 14 rounds.",
+      "pdf_pages": [
+        10,
+        11
+      ],
+      "printed_pages": [
+        10,
+        11
+      ],
+      "factions_and_heroes": {
+        "restriction": "No faction or hero is prescribed for the players. Because of the Random Town, at least 1 faction must remain unused in the game (p12); its Unit cards supply the town's garrison (p3).",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 2,
+            "ids": [],
+            "note": "Orient each Starting tile so that its blocked field (the field with a yellow border on every edge) lies where the layout highlights a field."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 4,
+            "ids": [],
+            "note": "2 of the 4 must contain an Obelisk. Sort the Near tiles into a pile with an Obelisk and a pile without one, then lay them out in alternation; two Obelisk tiles must never touch."
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": null,
+            "count": 1,
+            "ids": [],
+            "note": "The Center tile with the Random Town; drawn face down. No tile ID is given."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 4,
+            "ids": [],
+            "note": "Not placed at setup: each player gets 2 of these tiles."
+          }
+        ],
+        "per_player_tile_pool": "Each player gets 2 Far (II-III) tiles (4 in total). The Inferno book does not say what is done with them; in the Core Mission Book (p3) such personal Far tiles are added to the map while exploring.",
+        "layout_pdf_page": 11,
+        "layout_description": "Seven tiles, all face down; no Far tiles are drawn. The Center tile (back VI-VII) is in the middle. The two Starting tiles lie diagonally below it, to the lower left and lower right; each touches the Center tile directly, but they do not touch each other. Above each Starting tile is a Near tile that touches the Center tile and that Starting tile; further out is a second Near tile that touches the same Starting tile and the first Near tile but not the Center tile. Each player's side is thus a cluster of one Starting and two Near tiles, and the two sides are connected only through the Center tile. The yellow-outlined field on each Starting tile (where its blocked field must point) is the one at the junction with its two Near tiles - the upper-left field of the left tile and the upper-right field of the right tile - i.e. on the side away from the Center tile. The picture is mirror-symmetric.",
+        "layout_grid": "            [N]             [N]\n                    [C]\n      [N]                         [N]\n              (S)         (S)\n[C] = Center tile with the Random Town (face down); (S) = Starting; [N] = Near. Approximate sketch."
+      },
+      "starting_resources": {
+        "gold": 10,
+        "building_materials": 3,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Mage Guild"
+      ],
+      "starting_units": [
+        "1 x Pack of Bronze units with the highest Recruitment cost"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "Optional balance recommendation: remove the cards, or ignore the effects, that let Heroes cross the yellow borders (obstacles on the map), for example 'Angel Wings'.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "A player who visits an Obelisk gains Positive Morale (one Morale icon is printed).",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A Hero that is on the Center tile may not enter the enemy Starting tile.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player who pays gold to defend their Faction Town may use their Might and Magic deck in that Combat (orientation: in the Core Rulebook, p17, an army brought in for 8 gold fights without cards from hand).",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Random Town follows the New Elements rules (p3, p12): when the Center tile is discovered each player rolls 2 Resource dice and the highest total picks an unused faction as defender; the default garrison is 1 Pack of a Bronze unit, 2 Packs of Silver units and 2 Few of Gold units; moving onto the town starts a siege Combat without the 'Arrow Tower' card; the first player to Flag it gains 10 Gold at once and it then yields 10 Gold each Resource round.",
+          "timing": "other",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Be the player who conquers the Random Town that lies on the Center tile."
+      ],
+      "loss_conditions": [
+        "None printed. The only stated outcome besides a win is the draw at the end of round 14; that the other player loses when the Random Town is conquered is implied, not stated.",
+        "No elimination rule is printed in the scenario. The Inferno book has no general Clash rules; the universal ones (elimination after 3 rounds without a Town or Settlement, etc.) are printed only in the Core Mission Book (p4), which this book never refers to."
+      ],
+      "round_limit_rule": "If nobody has conquered the Random Town by the end of round 14, the game ends in a draw.",
+      "timed_events": [
+        {
+          "trigger": "start of rounds 3, 6 and 9",
+          "effect": "The second player's Main Hero gains 1 Movement Point.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "Center Map tile with the Random Town",
+        "Unit cards of a faction that is not in the game (Random Town garrison)"
+      ],
+      "required_products_as_stated": "Not stated for the scenario. The Map Locations page (p12) only notes that the tile with the Random Town can be used if at least 1 faction is unused in the game.",
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "'The second player' is not defined (presumably the player who is second in turn order); how the starting player is chosen is not stated in this book.",
+        "It is not stated whether the extra Movement Point from the timed event is permanent or lasts only for that round.",
+        "It is not stated whether the game ends the moment the Random Town is conquered or at the end of that round, nor what happens if the town changes hands afterwards.",
+        "Who controls the Random Town's defending units in a 2-player game, and how a tie in the faction dice-off is broken, is not stated (p3).",
+        "The ID of the Center tile with the Random Town is not given; the Inferno component list (p2) contains exactly 1 Center tile.",
+        "No tile IDs are prescribed for the other tiles; all tiles are drawn face down.",
+        "The layout does not show which Near positions take the Obelisk tiles; the setup note only forbids two Obelisk tiles touching.",
+        "How the deck is used in a paid Town defence (current hand or a fresh draw) is not explained."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 10,
+          "description": "The timed event favours 'the second player' without defining the term, and does not say whether the Movement Point is permanent or only for that round.",
+          "quote": "the second player’s Main Hero gains 1 [Movement]"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 10,
+          "description": "The movement ban is worded for a Hero standing on the Center tile. In the printed layout the two sides are joined only through the Center tile, so this closes the only printed route to the enemy Town; whether a route over later-placed Far tiles is meant to stay open is not addressed.",
+          "quote": "A Hero on the Center tile cannot enter the enemy Starting tile."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 10,
+          "description": "The victory condition says 'Conquer' whereas the Random Town rules speak of a siege Combat (p3) and of Flagging the town (p12); it is not said whether winning the siege, Flagging, or holding the town to the end of the round is required, and no loser is named.",
+          "quote": "Conquer the Random Town on the Center tile."
+        },
+        {
+          "kind": "typo",
+          "pdf_page": 10,
+          "description": "Inconsistent capitalisation inside the introductory text ('the Gods' in one sentence, 'the gods' two sentences later).",
+          "quote": "the Gods decided"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Random Town - default garrison",
+      "pdf_pages": [
+        3
+      ],
+      "data": [
+        {
+          "count": 1,
+          "side": "Pack",
+          "tier": "Bronze",
+          "note": "The player controlling the defenders decides which Bronze unit it is."
+        },
+        {
+          "count": 2,
+          "side": "Pack",
+          "tier": "Silver",
+          "note": null
+        },
+        {
+          "count": 2,
+          "side": "Few",
+          "tier": "Gold",
+          "note": null
+        }
+      ],
+      "note": "Printed as a three-line bullet list that applies 'unless stated otherwise'; the units belong to the unused faction chosen in the dice-off, and the 'Arrow Tower' card is not used in the siege. The text layer scrambles the three lines; the tiers were checked on the page image (bronze, silver and gold star). None of the three scenarios in this book states a different garrison."
+    },
+    {
+      "title": "Schools of Magic - ornaments on Spell cards",
+      "pdf_pages": [
+        4
+      ],
+      "data": [
+        {
+          "school": "Fire",
+          "ornament": "flames"
+        },
+        {
+          "school": "Water",
+          "ornament": "a shell with blue-violet ribbons"
+        },
+        {
+          "school": "Air",
+          "ornament": "a cloud"
+        },
+        {
+          "school": "Earth",
+          "ornament": "green leaves on a hooked twig"
+        }
+      ],
+      "note": "A picture legend, not a table: four captioned ornaments in the printed order Fire, Water, Air, Earth (the running text lists the Schools as Air, Fire, Earth, Water). The ornament descriptions are mine. 'Magic Arrow' belongs to all four Schools but benefits from the bonus of only one at a time."
+    },
+    {
+      "title": "Card anatomy - Empowered Statistic Card versus Statistic Card",
+      "pdf_pages": [
+        3
+      ],
+      "data": [
+        {
+          "card": "Empowered Statistic Card",
+          "numbered_parts": [
+            "1. Name",
+            "2. Basic Effect"
+          ]
+        },
+        {
+          "card": "Statistic Card",
+          "numbered_parts": [
+            "1. Name",
+            "2. Basic Effect",
+            "3. Expert Effect"
+          ]
+        }
+      ],
+      "note": "Legend of the boxed diagram on p3. Both pictures show a 'Knowledge' card; the Empowered version carries the word 'Empowered' under its name. The card texts in the pictures are too small to read reliably and were not extracted."
+    }
+  ],
+  "book_issues": [
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 5,
+      "description": "Alliance Mode is defined by five bullets and a two-sentence 'Finishing Scenario' paragraph. Not regulated anywhere in the book: turn order and seating of the four players (e.g. whether the teams alternate), whether allies may attack each other, share a field, use each other's Towns or Settlements, or hand over units or Spell cards, and what happens to a team when one member loses the Town. The Core Rulebook mentions the mode only on p6 (which refers to the expansion books for the rules), p19, p29 and p36.",
+      "quote": "When playing in this mode, the following rules apply:"
+    },
+    {
+      "kind": "possible-conflict-with-core-rules",
+      "pdf_page": 5,
+      "description": "Trading between allies is worded differently in the Core Rulebook (p36, beside the Trade Table): there allies may exchange Artifact or Spell cards, strictly one card for another, only from hand, with their Heroes on adjacent fields. The Inferno book mentions artifacts only and omits the one-for-one and from-hand conditions; it does not say whether it replaces or merely summarises the core rule.",
+      "quote": "Allied players can exchange artifacts. To do so, they need their heroes to occupy adjacent fields."
+    },
+    {
+      "kind": "possible-conflict-with-core-rules",
+      "pdf_page": 5,
+      "description": "The ban on Flagging an ally's Flagged location collides with locations that are categorised Flaggable but are meant to hold cubes of several factions - the Obelisk (Core Rulebook p24) and the Star Axis (p12). Read literally, a player could not use an Obelisk or Star Axis that the ally has already visited, although the only Alliance scenario rewards every Obelisk visit. The Core Rulebook (p19) says an Allied Hero treats a field with the partner's cube as an empty field.",
+      "quote": "Players in an Alliance cannot Flag locations that are already Flagged by another player from the same Alliance."
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 5,
+      "description": "Resource exchange between allies needs no adjacency and may happen during the turn of either ally, but 'exchange' and 'freely' are not defined: it is unclear whether one-way gifts are allowed, whether any amount may be moved, and whether it can be done in the middle of another action (for example to pay for a building or for a paid Town defence).",
+      "quote": "Members of an Alliance can exchange resources freely during the turn of either player in the team."
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 3,
+      "description": "Random Town leaves several points open: who 'controls the defending units' (the Core Rulebook p29 rule for Neutral Units in Clash or Alliance modes is not referred to), how a tie in the dice-off is broken, what the 'raw sum of resources' counts on dice showing different resource types, whether Wall and Gate cards are used in the siege (only the Arrow Tower card is excluded), and whether the garrison is rebuilt after a failed or a successful attack.",
+      "quote": "The player with the highest raw sum of resources on their dice gets to choose a faction"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 3,
+      "description": "Summon note: the last sentence about Reinforcing the Demons unit for no gold has no stated context. It does not say when this choice arises (apparently as an alternative result of the Pit Lords' ability) or whether it happens during or after Combat; the ability text itself is only on the Unit card, which the book does not show.",
+      "quote": "If you choose to Reinforce your Demons unit, you may pay no gold."
+    },
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 12,
+      "description": "Star Axis: p3 speaks of swapping 'one of your Statistic cards', p12 requires the card to be Removed 'from your hand' - the hand restriction appears only on p12. The entry is categorised Flaggable although it describes a once-per-faction visit in which cubes are not replaced and compares itself to a visitable field (the same pattern as the Obelisk entry in the Core Rulebook, p24). It also does not say where the Empowered card goes (hand, deck or discard pile) or what happens when no Empowered card of that type is left.",
+      "quote": "the Star Axis counts as an empty field for that faction, just like a visitable field would"
+    },
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 2,
+      "description": "The introduction promises 'a new scenario' (singular), but the table of contents on the same page and the book itself contain three scenarios (Tale of Two Lands, Manifest Destiny, Carpe Diem). It also announces 'optional rules for the Core Game' although no section is marked as such; the only thing labelled 'Optional' is the Angel Wings recommendation inside the scenarios.",
+      "quote": "including the Empowered Statistic cards, a new faction, a new scenario, as well as optional rules for the Core Game"
+    },
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 4,
+      "description": "Schools of Magic: the text says every Spell card belongs to one of the four Schools, and the note directly below says 'Magic Arrow' belongs to all of them. The 'border around the symbol' that is supposed to identify a School is pictured as a small ornament beside the card's picture (flames, shell, cloud, leaves), not as a border.",
+      "quote": "every Spell card belongs to one of the following four of them"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 4,
+      "description": "Efreet immunity is stated for 'a Pack of Efreet Unit' and for the Efreet Neutral Unit; the Few side of the faction unit is not mentioned, so it is unclear whether it has the ability. The small card pictures appear to name Magic Arrows next to Fire School spells (low-resolution reading); the rule text covers Magic Arrow only indirectly, through the note that it belongs to all Schools.",
+      "quote": "The special ability of a Pack of Efreet Unit and the Efreet Neutral Unit"
+    },
+    {
+      "kind": "other",
+      "pdf_page": 12,
+      "description": "The Town entry says that capturing a town gives a bonus depending on the scenario, but none of the three scenarios in this book defines a Town-capture bonus; capture only counts toward victory in Tale of Two Lands and Manifest Destiny.",
+      "quote": "If a player captures a town, they gain a bonus depending on the scenario."
+    },
+    {
+      "kind": "other",
+      "pdf_page": 8,
+      "description": "The book has no general Clash rules and no scenario-preparation steps (choosing the starting player, marking timed events on the Round tracker, what to do with the personal Far tiles). These are printed only in the Core Mission Book (p3-4), to which the Inferno book never refers; the TOC entry 'Clash Mode' (p8) leads straight to the first Clash scenario."
+    },
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 2,
+      "description": "Card name varies: the component list has '20 x Empowered Statistics card' two lines below '7 x Statistic card', while the introduction, the TOC and p3 say 'Empowered Statistic card(s)'. The list also gives no breakdown of the 20 Empowered cards by type, although it breaks down the 7 Statistic cards.",
+      "quote": "20 × Empowered Statistics card"
+    },
+    {
+      "kind": "typo",
+      "pdf_page": 5,
+      "description": "'heroes' is written in lower case in the artifact-exchange bullet, while the next bullet and the rest of the book capitalise the game term 'Heroes'.",
+      "quote": "they need their heroes to occupy adjacent fields"
+    },
+    {
+      "kind": "typo",
+      "pdf_page": 2,
+      "description": "Language slip in the introductory flavour paragraph: 'Shall' is used where a conditional 'Should' is meant.",
+      "quote": "Shall the hordes of demons march forth from the pits of hell, the land will tremble"
+    },
+    {
+      "kind": "other",
+      "pdf_page": 2,
+      "description": "Table of contents versus the book: all page numbers are correct (Map Locations is listed with both of its pages, 4 and 12). The internal references were checked as well and are correct: p4 to p12 (Map Locations), p12 to p3 ('Random Town') and p12 to the Core Rulebook p25 ('Settlements'). No wrong cross-reference was found in this book."
+    }
+  ],
+  "coverage": {
+    "pages_read": "1-16",
+    "pages_viewed_as_images": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "not_covered": [
+      "p14 Credits: read, intentionally not extracted.",
+      "p13 is an empty 'Notes' page, PDF p15 a full-page illustration and PDF p16 the back cover with the game logo only: nothing to extract.",
+      "Small print on the card pictures (p3 Knowledge cards, p4 Efreet cards and the 'Visions' Spell card) is too low-resolution to read reliably; only the Efreet ability line was read, and it is marked as uncertain."
+    ]
+  }
+}

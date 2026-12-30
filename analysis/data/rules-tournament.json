@@ -1,0 +1,649 @@
+{
+  "_about": {
+    "doc": "tournament-book",
+    "title_printed": "TOURNAMENT BOOK",
+    "game_title_printed": "Heroes of Might and Magic III: The Board Game (cover logo; named in full on page 3)",
+    "version_printed": "Version: 1.0 ENG",
+    "version_source": {"doc": "tournament-book", "page": 2},
+    "copyright_printed": "© 2022 Archon / © 2022 Ubisoft Entertainment.",
+    "pages": 12,
+    "printed_page_numbers": "Pages 2-11 carry a printed page number equal to the PDF page. Page 1 (front cover) and page 12 (back cover) are unnumbered.",
+    "relation_to_core": {"text": "The booklet is listed as a component of the Core game box ('1 × Tournament book').", "source": {"doc": "rulebook", "page": 3}},
+    "extraction": "Read from the page-marked and the layout-preserving text layers and checked against the page pictures (all 12 pages viewed at 110 dpi; the three Map Setup pictures on pages 5, 6 and 7 re-rendered at 300 dpi). Rule text is paraphrased; verbatim quotes are marked as quotes. Numbers, names and defined game terms are kept exactly. The Map Setup pictures are small and low resolution (about 72 ppi), so what is said about individual fields on the pictured tiles is marked as picture-derived. Entries with source doc 'rulebook' are Core Rulebook facts used only for comparison.",
+    "conventions": {
+      "resource_names": "Gold, Building Materials, Valuables (the booklet prints icons; names from Core Rulebook p.16).",
+      "unit_tiers": "The booklet prints a bronze / silver / gold star icon; written here as Bronze / Silver / Gold.",
+      "tile_types": "Starting (I), Far (II-III), Near (IV-V), Center (VI-VII), as printed in the booklet and in Core Rulebook p.18."
+    },
+    "toc_printed": [
+      {"no": "1", "heading": "Tournament Mode", "page": 3},
+      {"no": "1a", "heading": "Building the Scenario Map", "page": 3},
+      {"no": "1b", "heading": "Scoring Victory Points", "page": 3},
+      {"no": "1c", "heading": "Additional Rules", "page": 4},
+      {"no": "1d", "heading": "Optional Rules", "page": 4},
+      {"no": "2", "heading": "Scenarios", "page": 5},
+      {"no": "2a", "heading": "1. Last Chance", "page": 5},
+      {"no": "2b", "heading": "2. The Great Race", "page": 6},
+      {"no": "2c", "heading": "3. Unexpected Inheritance", "page": 7},
+      {"no": "3", "heading": "Scenario Creator", "page": 9},
+      {"no": "4", "heading": "Credits", "page": 11}
+    ],
+    "toc_check": "All eleven page references of the table of contents were checked against the pages and are correct.",
+    "page_coverage": [
+      {"page": 1, "content": "Front cover: game logo and the title 'TOURNAMENT BOOK'. No rules.", "sections": ["tb-covers"]},
+      {"page": 2, "content": "Introduction, table of contents, version line.", "sections": ["tb-intro"]},
+      {"page": 3, "content": "Tournament Mode: Building the Scenario Map (6 steps and a note box) and Scoring Victory Points.", "sections": ["tb-building-the-scenario-map", "tb-scoring-victory-points"]},
+      {"page": 4, "content": "Additional Rules (7 numbered rules, including the Redwood Observatory entry) and Optional Rules (split Artifact and Spell decks). One illustration.", "sections": ["tb-additional-rules", "tb-optional-rules"]},
+      {"page": 5, "content": "Scenario 1. Last Chance (complete on one page).", "sections": ["tb-scenarios-overview"], "scenarios": ["tournament/last-chance"]},
+      {"page": 6, "content": "Scenario 2. The Great Race (complete on one page).", "sections": ["tb-scenarios-overview"], "scenarios": ["tournament/the-great-race"]},
+      {"page": 7, "content": "Scenario 3. Unexpected Inheritance: story, map, resources, income, buildings, units and most scenario rules.", "sections": ["tb-scenarios-overview"], "scenarios": ["tournament/unexpected-inheritance"]},
+      {"page": 8, "content": "Scenario 3 continued: the 3 Victory Points rule, Victory Condition and Round Tracker. One illustration.", "sections": ["tb-scenarios-overview"], "scenarios": ["tournament/unexpected-inheritance"]},
+      {"page": 9, "content": "Scenario Creator: 13 steps with notes.", "sections": ["tb-scenario-creator"]},
+      {"page": 10, "content": "Blank scenario sheet to fill in.", "sections": ["tb-scenario-sheet"]},
+      {"page": 11, "content": "Credits and legal lines. No rules.", "sections": ["tb-credits"]},
+      {"page": 12, "content": "Back cover: game logo only.", "sections": ["tb-covers"]}
+    ]
+  },
+
+  "sections": [
+    {
+      "id": "tb-covers",
+      "title_printed": "TOURNAMENT BOOK (front cover) / back cover",
+      "pages": [1, 12],
+      "summary": "The front cover shows the game logo and the booklet title; the back cover shows only the logo. Neither page contains rules.",
+      "facts": [
+        {"key": "Booklet title", "value": "TOURNAMENT BOOK", "source": {"doc": "tournament-book", "page": 1}, "extraction": "fact"},
+        {"key": "Copyright line", "value": "© 2022 Archon / © 2022 Ubisoft Entertainment.", "source": {"doc": "tournament-book", "page": 1}, "extraction": "fact"},
+        {"key": "Back cover content", "value": "Logo only; no text", "source": {"doc": "tournament-book", "page": 12}, "extraction": "fact"}
+      ],
+      "differences_from_core_rules": []
+    },
+    {
+      "id": "tb-intro",
+      "title_printed": "(untitled introduction) / TABLE OF CONTENTS",
+      "pages": [2, 2],
+      "summary": "A short flavour text (the throne is empty and the players compete for it) followed by what the booklet holds: tournament rules and scenarios meant for two players facing each other. The new rules let the players lay out the land themselves, so every tile placement counts.",
+      "facts": [
+        {"key": "Intended player count", "value": "1 on 1 games", "source": {"doc": "tournament-book", "page": 2}, "extraction": "fact"},
+        {"key": "Contents", "value": ["Tournament Mode rules", "3 scenarios", "Scenario Creator", "Credits"], "source": {"doc": "tournament-book", "page": 2}, "extraction": "fact"},
+        {"key": "Selling point named in the intro", "value": "The players shape the map themselves.", "source": {"doc": "tournament-book", "page": 2}, "extraction": "paraphrase"},
+        {"key": "Version", "value": "1.0 ENG", "source": {"doc": "tournament-book", "page": 2}, "extraction": "fact"}
+      ],
+      "differences_from_core_rules": []
+    },
+    {
+      "id": "tb-building-the-scenario-map",
+      "title_printed": "TOURNAMENT MODE - BUILDING THE SCENARIO MAP",
+      "pages": [3, 3],
+      "summary": "A tournament scenario fixes only the middle of the map with a picture. Everything else is laid by the two players in a set order: after a dice roll decides who chooses the turn order, the centre tiles are placed and turned face up, then the players alternate placing Near tiles, then each places a Starting tile (the second one as far from the first as possible), and finally they alternate placing Far tiles. All tiles lie face up, may be rotated freely and are supposed to follow the Core tile placement rules.",
+      "steps": [
+        {"n": 1, "text": "Both players roll 2 Resource dice. The player whose two dice show the most resources in raw amount decides who starts and who goes second. The second player gains Positive Morale at the start of the game.", "source": {"doc": "tournament-book", "page": 3}},
+        {"n": 2, "text": "Put the scenario's centre tiles in the middle of the playing area so that they match the scenario's Map Setup picture.", "source": {"doc": "tournament-book", "page": 3}},
+        {"n": 3, "text": "The starting player discovers these tiles and may rotate them freely.", "source": {"doc": "tournament-book", "page": 3}},
+        {"n": 4, "text": "Beginning with the second player, the players take turns adding all of their Near tiles (if they have any) to the map, one tile at a time. (a) A Near tile must go beside a Center Map tile whenever that can be done. (b) Every scenario must include at least 2 Near tiles that have an Obelisk location.", "sub_steps": ["a) If possible, next to a Center Map tile.", "b) At least 2 Near tiles in every scenario must have an Obelisk (printed in bold)."], "source": {"doc": "tournament-book", "page": 3}},
+        {"n": 5, "text": "When all Near tiles are down, the first player places their Starting tile so that it touches at least one Near tile. The other player then places their Starting tile on the opposite side of the map, at the position that is furthest from the first player's Starting tile, counted in tiles.", "source": {"doc": "tournament-book", "page": 3}},
+        {"n": 6, "text": "Beginning with the first player, the players take turns adding their Far tiles to the map, one tile at a time. (a) Each player's first Far tile must touch that player's own Starting tile. (b) The remaining Far tiles follow the standard tile placement rules of Core Rulebook p.19.", "sub_steps": ["a) A player's first Far tile must be adjacent to their Starting tile.", "b) The other Far tiles follow the standard tile placement rules (Core Rulebook p.19)."], "source": {"doc": "tournament-book", "page": 3}}
+      ],
+      "facts": [
+        {"key": "What a scenario fixes", "value": "Only the centre of the map, shown in the scenario's Map Setup picture; where the other assigned tiles go is decided by the two players.", "source": {"doc": "tournament-book", "page": 3}, "extraction": "paraphrase"},
+        {"key": "General requirement", "value": "Every tile placement must follow the standard tile placement rules ('Map Tile Placement', Core Rulebook p.19). The requirement is stated three times on the page: in the opening paragraph, in step 6b and in the note box.", "source": {"doc": "tournament-book", "page": 3}, "extraction": "paraphrase"},
+        {"key": "Roll for turn order", "value": "2 Resource dice per player; highest raw amount of resources on the dice", "source": {"doc": "tournament-book", "page": 3}, "extraction": "fact"},
+        {"key": "Prize of the roll", "value": "The winner chooses who starts and who goes second (the winner does not automatically start).", "source": {"doc": "tournament-book", "page": 3}, "extraction": "paraphrase"},
+        {"key": "Compensation for the second player", "value": "gains Positive Morale at the start of the game (printed with the Positive Morale icon)", "source": {"doc": "tournament-book", "page": 3}, "extraction": "fact"},
+        {"key": "Order in which tile types are placed", "value": ["centre tiles from the picture", "Near tiles", "Starting tiles", "Far tiles"], "source": {"doc": "tournament-book", "page": 3}, "extraction": "fact"},
+        {"key": "Who places first in each phase", "value": "Near tiles: the second player. Starting tiles: the first player. Far tiles: the first player.", "source": {"doc": "tournament-book", "page": 3}, "extraction": "fact"},
+        {"key": "Near tile placement", "value": "next to a Center Map tile if possible", "source": {"doc": "tournament-book", "page": 3}, "extraction": "fact"},
+        {"key": "Obelisk requirement", "value": "at least 2 Near tiles with an Obelisk in every scenario", "source": {"doc": "tournament-book", "page": 3}, "extraction": "fact"},
+        {"key": "First Starting tile", "value": "adjacent to at least one Near tile", "source": {"doc": "tournament-book", "page": 3}, "extraction": "fact"},
+        {"key": "Second Starting tile", "value": "opposite side of the map, furthermost position from the first player's Starting tile (counted in tiles)", "source": {"doc": "tournament-book", "page": 3}, "extraction": "fact"},
+        {"key": "First Far tile of each player", "value": "adjacent to that player's Starting tile", "source": {"doc": "tournament-book", "page": 3}, "extraction": "fact"},
+        {"key": "Note box", "value": "Tiles go down face up in any rotation, and every tile on the table has to obey the standard placement rules.", "source": {"doc": "tournament-book", "page": 3}, "extraction": "paraphrase"},
+        {"key": "Core rule that is referred to (for reference)", "value": "A tile may be added only where it touches the placing player's Hero and no fewer than two tiles already on the map; a valid path must connect it with the other tiles; tiles may be rotated when placed.", "source": {"doc": "rulebook", "page": 19}, "extraction": "paraphrase"}
+      ],
+      "differences_from_core_rules": [
+        "The players build the map themselves around a small pictured centre; in the Core game the scenario's tile layout is taken from the Mission Book (Core Rulebook p.8, step 6).",
+        "Every tile, including Near and Center tiles, lies face up from the start; in the Core game Near and Center tiles are placed face down and stay hidden until a Hero discovers them (Core Rulebook p.19).",
+        "All Far tiles are laid during setup; in the Core game a player adds Far tiles from a personal face-down pool during play, at 1 MP per tile (Core Rulebook p.10 and p.19).",
+        "The turn order is settled by a roll of 2 Resource dice whose winner chooses, and the second player is compensated with Positive Morale; the Core setup uses a naming contest or an Attack die roll and has no compensation (Core Rulebook p.9, step 22).",
+        "The Starting tiles are positioned by the players under a maximum-distance rule; in the Core setup a player only rotates the Starting tile and puts the Hero on its Town field (Core Rulebook p.9, step 21)."
+      ]
+    },
+    {
+      "id": "tb-scoring-victory-points",
+      "title_printed": "SCORING VICTORY POINTS",
+      "pages": [3, 3],
+      "summary": "A tournament game ends when its round limit is reached or when a player completes the scenario's Victory Condition. Both players then add up Victory Points from a fixed list - defeated enemy Heroes, controlled Mines and Settlements, Town buildings, Artifacts, the Main Hero's level and scenario objectives - and the higher total wins.",
+      "facts": [
+        {"key": "When the game ends", "value": "Either the round limit of the scenario is hit or a player fulfils its Victory Condition.", "source": {"doc": "tournament-book", "page": 3}, "extraction": "paraphrase"},
+        {"key": "What happens at the end", "value": "Both players count their Victory Points.", "source": {"doc": "tournament-book", "page": 3}, "extraction": "paraphrase"},
+        {"key": "Winner", "value": "the player with the most Victory Points", "source": {"doc": "tournament-book", "page": 3}, "extraction": "fact"},
+        {"key": "Number of scoring categories", "value": "7 (six fixed ones plus 'X VP' for scenario objectives)", "source": {"doc": "tournament-book", "page": 3}, "extraction": "fact"},
+        {"key": "Scoring list", "value": "See 'victory_points_table'.", "source": {"doc": "tournament-book", "page": 3}, "extraction": "fact"},
+        {"key": "Abbreviation", "value": "VP = Victory Points", "source": {"doc": "tournament-book", "page": 3}, "extraction": "fact"}
+      ],
+      "differences_from_core_rules": [
+        "The winner is found by counting Victory Points; the Core game has no Victory Points and a scenario is won by meeting its victory condition, most commonly by taking every Town and Settlement of the enemy (Core Rulebook p.35).",
+        "Completing the scenario's Victory Condition only ends the game (or starts its last round); it does not by itself make that player the winner.",
+        "Defeating an enemy Hero scores points (4 VP Main Hero, 2 VP Secondary Hero); the Core rules instead hand a faction cube to the player who defeats a Secondary Hero (Core Rulebook p.11) and count such cubes only in scenarios that ask for them (Core Rulebook p.35)."
+      ]
+    },
+    {
+      "id": "tb-additional-rules",
+      "title_printed": "ADDITIONAL RULES",
+      "pages": [4, 4],
+      "summary": "Seven numbered rules that apply in every tournament scenario: one Ability card and one Artifact card are taken out, each player gets a one-time redraw of the first hand, the second player starts with a Morale token, the Morale token gains a new use (redo a Search), Removed Artifacts are kept and scored, and the Redwood Observatory lets a Hero rotate a neighbouring tile.",
+      "facts": [
+        {"key": "Scope", "value": "every tournament scenario", "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Rule 1 - Ability card removed from play", "value": "Diplomacy", "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Rule 2 - Artifact card removed from play", "value": "Hourglass of the Evil Hour", "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Rule 3 - one-time redraw of the first hand (mulligan)", "value": "Once, when round 1 of a scenario begins, a player may shuffle the cards in hand back into the deck of Might and Magic and draw a new starting hand. See 'mulligan_check' in this section.", "source": {"doc": "tournament-book", "page": 4}, "extraction": "paraphrase", "quote": "At the start of the first round of a scenario, each player can once reshuffle their hand of cards back into their deck"},
+        {"key": "Rule 4 - second player", "value": "starts with 1 Morale token", "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Rule 5 - additional Morale token action", "value": "During a Search, throw away all the cards just drawn and carry out the Search again. The rule adds that this can be used on the Artifact, Spell and Abilities decks.", "source": {"doc": "tournament-book", "page": 4}, "extraction": "paraphrase"},
+        {"key": "Rule 5 - printed example", "value": "A player Searches for 2 cards in the Artifact deck, looks at them, spends the Morale token to discard both and performs Search (2) on the Artifact deck once more.", "source": {"doc": "tournament-book", "page": 4}, "extraction": "paraphrase"},
+        {"key": "Rule 6 - Removed Artifact cards", "value": "They are put beside the player's deck of Might and Magic for the rest of the game; this 'Removed Artifacts' pile counts toward the final Victory Points score.", "source": {"doc": "tournament-book", "page": 4}, "extraction": "paraphrase"},
+        {"key": "Rule 7 - Map location REDWOOD OBSERVATORY", "value": "Category: Visitable. The visitor may pick 1 adjacent tile that has no Hero on it and rotate it freely; the tile must still follow the standard tile placement rules (Core Rulebook p.19).", "source": {"doc": "tournament-book", "page": 4}, "extraction": "paraphrase"},
+        {"key": "Core Morale token actions that rule 5 adds to (for reference)", "value": ["draw a card from the Might & Magic deck", "throw away any number of cards and draw the same number", "reroll a die"], "source": {"doc": "rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "Core Search rule (for reference)", "value": "Search (X) the Ability, Artifact or Spell deck: look at the top X cards, take one into hand and discard the others - or instead take the top card of that deck's discard pile.", "source": {"doc": "rulebook", "page": 13}, "extraction": "paraphrase"}
+      ],
+      "mulligan_check": {
+        "rule_number": 3,
+        "quote": "At the start of the first round of a scenario, each player can once reshuffle their hand of cards back into their deck",
+        "quote_word_count": 23,
+        "quote_source": {"doc": "tournament-book", "page": 4},
+        "rest_of_sentence_paraphrased": "The sentence continues: the deck meant is the deck of Might and Magic, and the purpose is to draw a new 'starting hand' of cards.",
+        "when_it_happens_as_printed": "Quoted timing: 'At the start of the first round of a scenario'. The rule names the round, not a turn; it does not say 'after drawing' and it does not place the redraw in setup.",
+        "who_and_how_often": "Each player; once; optional (the rule says 'can').",
+        "what_is_not_stated": ["how many cards the new hand has", "whether the redraw comes before or after any other start-of-turn step", "when the second player, whose turn comes later in the round, uses it"],
+        "core_rulebook_comparison": [
+          {"point": "Setup does not deal a hand", "text": "Setup steps 11-14 assemble the starting deck, shuffle it and leave it face down beside the Hero card; none of the 22 setup steps has a player draw a hand from that deck. (Only the starting bonus of step 16 can put Artifact cards into a hand, p.35 - and the Tournament Book does not say whether that bonus is used.)", "source": {"doc": "rulebook", "page": 9}},
+          {"point": "A round begins before any turn", "text": "The Round Order text treats the start of a round as its own moment (income at the start of a Resource round, an Astrologers Proclaim card at the start of an Astrologers' round); the players' turns follow.", "source": {"doc": "rulebook", "page": 9}},
+          {"point": "The first hand is drawn at the start of a player's own turn", "text": "Player Turns: when your turn starts you may discard any number of cards from your hand and then draw up to your hand limit. This is the first point at which the Core rules put cards into a player's hand.", "quote": "then you may draw cards up to your hand limit", "source": {"doc": "rulebook", "page": 10}},
+          {"point": "Size of that hand", "text": "The hand limit of a level 1 Hero is 4; the starting deck has 9 cards (p.13).", "source": {"doc": "rulebook", "page": 12}},
+          {"point": "Term", "text": "The Core Rulebook speaks of a 'starting deck' but never of a 'starting hand'.", "source": {"doc": "rulebook", "page": 9}}
+        ],
+        "finding": "Read literally, the redraw is timed for a moment at which, by the Core rules, no player has drawn a hand from the deck yet: the first hand is only drawn when a player's own first turn begins, and for the second player that is not the start of the round. The Tournament Book assumes a 'starting hand' that the Core Rulebook never deals.",
+        "possible_readings": [
+          "Each player may use the redraw at the start of their own first turn, right after drawing up to the hand limit (fits the Core turn structure; the Tournament Book does not say this).",
+          "Both players draw a hand when round 1 begins, before the first turn, and may redraw then (fits the printed timing; the Core Rulebook has no such draw)."
+        ],
+        "note": "Neither reading is confirmed by either booklet; this is reported as an open point, not as a rule."
+      },
+      "differences_from_core_rules": [
+        "The Ability card 'Diplomacy' is out of play; the Core rules describe Diplomacy as what lets a player Recruit a Neutral Unit and as the only way to Recruit Azure units (Core Rulebook p.28).",
+        "A one-time redraw of the first hand exists; the Core rules have none - the closest Core mechanisms are the optional discard before drawing at the start of every turn and the Positive Morale action of discarding and redrawing (Core Rulebook p.10).",
+        "The second player begins the game with a Morale token; the Core setup gives nobody a token (Core Rulebook p.8-9).",
+        "The Morale token has a fourth use, redoing a Search, on top of the three Core uses (Core Rulebook p.10).",
+        "Removed Artifact cards stay beside the owner's deck and are scored; in the Core game a Removed card leaves the game and goes back to the box (Core Rulebook p.13).",
+        "Redwood Observatory lets the visitor rotate an adjacent tile that has no Hero on it; the Core effect is to discover an adjacent tile (Core Rulebook p.21). With all tiles already face up in tournament play there is nothing left to discover."
+      ]
+    },
+    {
+      "id": "tb-optional-rules",
+      "title_printed": "OPTIONAL RULES",
+      "pages": [4, 4],
+      "summary": "Two optional changes that may be used in any scenario, tournament or not. The Artifact deck is divided into three decks by rarity and the Spell deck into two by level, and the type of map tile decides which of these decks a player may take cards from: the weakest cards near home, the strongest in the middle of the map.",
+      "facts": [
+        {"key": "Scope", "value": "any scenario, including regular games", "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Artifact deck split", "value": "3 separate decks by rarity: Minor, Major, Relic", "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Order of rarity", "value": "Minor → Major → Relic", "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Artifacts obtainable on Starting and Far tiles", "value": "Minor only", "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Artifacts obtainable on Near tiles", "value": "Major and Minor", "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Artifacts obtainable at the Center", "value": "Relic, Major and Minor", "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Spell deck split", "value": "2 separate decks: Basic Spells and Expert Spells", "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Magic Arrow", "value": "counts as a Basic Spell", "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Spells obtainable on Starting and Far tiles", "value": "Basic only", "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Spells obtainable on Near and Center tiles", "value": "Expert and Basic", "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Summary by tile type", "value": [
+          "Starting (I): Minor Artifacts; Basic Spells",
+          "Far (II-III): Minor Artifacts; Basic Spells",
+          "Near (IV-V): Major and Minor Artifacts; Expert and Basic Spells",
+          "Center (VI-VII): Relic, Major and Minor Artifacts; Expert and Basic Spells"
+        ], "source": {"doc": "tournament-book", "page": 4}, "extraction": "fact"},
+        {"key": "Core terms used (for reference)", "value": "The Core Rulebook divides Artifact cards into the levels Minor, Major and Relic and labels its two sample Spell cards 'Basic Spell' and 'Expert Spell'.", "source": {"doc": "rulebook", "page": 14}, "extraction": "paraphrase"}
+      ],
+      "differences_from_core_rules": [
+        "The Artifact cards form three decks by rarity instead of one; the Core rule is that all Artifact cards are shuffled into 1 deck at the beginning of the game (Core Rulebook p.14).",
+        "The Spell cards form two decks (Basic, Expert) instead of the single Spell deck of the Core setup (Core Rulebook p.9, step 15).",
+        "Which deck a card may come from depends on the type of tile; in the Core game an Artifact or Spell is always taken from the one deck, wherever the Hero is."
+      ]
+    },
+    {
+      "id": "tb-scenarios-overview",
+      "title_printed": "SCENARIO 1. LAST CHANCE / 2. THE GREAT RACE / 3. UNEXPECTED INHERITANCE",
+      "pages": [5, 8],
+      "summary": "Three scenarios of growing length (8, 11 and 14 rounds). All three are laid out the same way and share the same start: 10 Gold, 3 Building Materials and 1 Valuable, an income of 10 Gold only, a Bronze Dwelling and three Bronze units on their 'A Few' side. They differ in the tiles used, in what an Obelisk gives, in the objective that ends the game early and in extra Victory Points. Details are in the 'scenarios' list.",
+      "facts": [
+        {"key": "Headings of a scenario page, in printed order", "value": ["(story text)", "MAP SETUP", "STARTING RESOURCES", "SETTING A PLAYER'S INCOME", "STARTING BUILDINGS", "STARTING UNITS", "SCENARIO RULES", "VICTORY CONDITION", "ROUND TRACKER"], "source": {"doc": "tournament-book", "page": 5}, "extraction": "fact"},
+        {"key": "Sentence introducing each tile list", "value": "Each list tells the players to lay the pictured tiles first and then add the listed tiles by the 'Building the Scenario Map' rules of page 3.", "source": {"doc": "tournament-book", "page": 5}, "extraction": "paraphrase"},
+        {"key": "Starting resources in all three scenarios", "value": {"gold": 10, "building_materials": 3, "valuables": 1}, "source": {"doc": "tournament-book", "page": 5}, "extraction": "fact"},
+        {"key": "Starting income in all three scenarios", "value": {"gold": 10, "building_materials": 0, "valuables": 0}, "source": {"doc": "tournament-book", "page": 5}, "extraction": "fact"},
+        {"key": "Starting building in all three scenarios", "value": "Bronze Dwelling (printed as a bronze star icon followed by 'Dwelling')", "source": {"doc": "tournament-book", "page": 5}, "extraction": "fact"},
+        {"key": "Starting units in all three scenarios", "value": "3 × A Few Bronze units (printed with a bronze star icon)", "source": {"doc": "tournament-book", "page": 5}, "extraction": "fact"},
+        {"key": "Round limits", "value": "Last Chance: end of the 8th round. The Great Race: end of the 11th round. Unexpected Inheritance: end of the 14th round.", "source": {"doc": "tournament-book", "page": 8}, "extraction": "fact"},
+        {"key": "Tiles used (as listed)", "value": "Last Chance: 2 Starting, 4 Near, 4 Far. The Great Race: 2 Starting, 4 Near, 1 Center, 4 Far. Unexpected Inheritance: 2 Starting, 4 Near, 2 Center, 6 Far.", "source": {"doc": "tournament-book", "page": 7}, "extraction": "fact"},
+        {"key": "What an Obelisk does", "value": "Last Chance: gain a Morale token. The Great Race: one of 3 actions (Morale token, 1 Resource die, 1 Treasure die). Unexpected Inheritance: one of 2 actions (Resource die and Treasure die, keep one result; or Search (2) the Artifact deck).", "source": {"doc": "tournament-book", "page": 7}, "extraction": "paraphrase"},
+        {"key": "Not printed on any scenario page", "value": ["player count", "difficulty level", "additional starting bonuses", "timed events"], "source": {"doc": "tournament-book", "page": 5}, "extraction": "fact"},
+        {"key": "Core facts behind the starting army (for reference)", "value": "Each Core faction has exactly three Bronze units, and Bronze units need a Tier 1 Dwelling.", "source": {"doc": "rulebook", "page": 28}, "extraction": "fact"},
+        {"key": "Core tile supply (for reference)", "value": "20 Map tiles: 3 Starting, 9 Far, 6 Near, 2 Center", "source": {"doc": "rulebook", "page": 3}, "extraction": "fact"}
+      ],
+      "differences_from_core_rules": [
+        "No change in principle for the Obelisk and the Dragon Utopia: the Core list of locations leaves their effects to the scenario (Core Rulebook p.22 and p.24), and each tournament scenario supplies them.",
+        "In Unexpected Inheritance the Grail token costs 2 Movement Points and can change hands or be dropped; the Core location entry only says that a visitor gains a Grail token (Core Rulebook p.23)."
+      ]
+    },
+    {
+      "id": "tb-scenario-creator",
+      "title_printed": "SCENARIO CREATOR",
+      "pages": [9, 9],
+      "summary": "A thirteen-step checklist for writing your own scenario: name, player count, length, map, starting resources, income, buildings, units, optional starting bonuses, scenario rules, victory condition, what happens at the round limit, and timed events. It gives default values and design tips. See the 'scenario_creator' object for the steps.",
+      "facts": [
+        {"key": "Number of steps", "value": 13, "source": {"doc": "tournament-book", "page": 9}, "extraction": "fact"},
+        {"key": "Maximum players in the core game", "value": 3, "source": {"doc": "tournament-book", "page": 9}, "extraction": "fact"},
+        {"key": "Rounds the Round tracker can show", "value": 16, "source": {"doc": "tournament-book", "page": 9}, "extraction": "fact"},
+        {"key": "Recommended minimum tiles per player", "value": "1 × Starting (I), 2 × Near (IV-V), 2 × Far (II-III)", "source": {"doc": "tournament-book", "page": 9}, "extraction": "fact"},
+        {"key": "Default starting resources", "value": {"gold": 15, "building_materials": 3, "valuables": 1}, "source": {"doc": "tournament-book", "page": 9}, "extraction": "fact"},
+        {"key": "Default starting income", "value": {"gold": 10, "building_materials": 0, "valuables": 0}, "source": {"doc": "tournament-book", "page": 9}, "extraction": "fact"},
+        {"key": "Default starting units", "value": "3 × A Few Bronze units", "source": {"doc": "tournament-book", "page": 9}, "extraction": "fact"},
+        {"key": "Observation", "value": "The booklet's own three scenarios start with 10 Gold, not the default 15; their other starting values match the defaults.", "source": {"doc": "tournament-book", "page": 9}, "extraction": "fact", "note": "Comparison of p.9 with pp.5-7, made by us."}
+      ],
+      "differences_from_core_rules": []
+    },
+    {
+      "id": "tb-scenario-sheet",
+      "title_printed": "(blank scenario sheet: SCENARIO NAME, PLAYER COUNT, ...)",
+      "pages": [10, 10],
+      "summary": "A form with dotted lines for writing down a self-made scenario. Its fields follow the Scenario Creator steps and the layout of the printed scenarios, with four extra fields the printed scenarios do not use: player count, scenario length, additional starting bonuses and timed event.",
+      "facts": [
+        {"key": "Fields, in printed order (left column)", "value": ["SCENARIO NAME", "PLAYER COUNT ('... players.')", "SCENARIO LENGTH ('This scenario plays out over ... rounds.')", "MAP SETUP (empty drawing space and four tile-count lines: Starting (I), Near (IV-V), Center (VI-VII), Far (II-III))", "STARTING RESOURCES (Gold, Building Materials, Valuables)", "SETTING A PLAYERS' INCOME (Gold, Building Materials, Valuables)", "STARTING BUILDINGS (tick boxes)"], "source": {"doc": "tournament-book", "page": 10}, "extraction": "fact"},
+        {"key": "Fields, in printed order (right column)", "value": ["STARTING UNITS (5 lines)", "ADDITIONAL STARTING BONUSES ('Choose one of the following:', 3 lines)", "SCENARIO RULES (8 lines)", "VICTORY CONDITION (3 lines)", "ROUND TRACKER (3 lines)", "TIMED EVENT (3 entries)"], "source": {"doc": "tournament-book", "page": 10}, "extraction": "fact"},
+        {"key": "Starting building tick boxes", "value": ["Bronze Dwelling", "Silver Dwelling", "Gold Dwelling", "City Hall", "Citadel", "Mage Guild"], "source": {"doc": "tournament-book", "page": 10}, "extraction": "fact"},
+        {"key": "Tile types on the sheet", "value": ["Starting (I)", "Near (IV-V)", "Center (VI-VII)", "Far (II-III)"], "source": {"doc": "tournament-book", "page": 10}, "extraction": "fact"}
+      ],
+      "differences_from_core_rules": []
+    },
+    {
+      "id": "tb-credits",
+      "title_printed": "CREDITS",
+      "pages": [11, 11],
+      "summary": "Design, art, testing and legal credits; no rules. One role is listed as tournament rules design.",
+      "facts": [
+        {"key": "Tournament rules design credited to", "value": "Kamil Białkowski", "source": {"doc": "tournament-book", "page": 11}, "extraction": "fact"},
+        {"key": "Publisher address printed", "value": "Archon Studio, Warsztatowa 8 Street, Piła 64-920, Poland", "source": {"doc": "tournament-book", "page": 11}, "extraction": "fact"},
+        {"key": "Disclaimer", "value": "The actual components may differ from the ones pictured.", "source": {"doc": "tournament-book", "page": 11}, "extraction": "paraphrase"}
+      ],
+      "differences_from_core_rules": []
+    }
+  ],
+
+  "victory_points_table": [
+    {"what": "Defeating the Enemy's Main Hero", "vp": 4, "limit_or_note": "Once per scenario.", "scope": "all tournament scenarios", "source": {"doc": "tournament-book", "page": 3}},
+    {"what": "Defeating the Enemy's Secondary Hero", "vp": 2, "limit_or_note": "No limit is printed (compare the 'once per scenario' of the Main Hero line).", "scope": "all tournament scenarios", "source": {"doc": "tournament-book", "page": 3}},
+    {"what": "Each Mine or Settlement the player controls", "vp": 1, "limit_or_note": "Per Mine or Settlement.", "scope": "all tournament scenarios", "source": {"doc": "tournament-book", "page": 3}},
+    {"what": "Each Building in the player's Towns", "vp": 1, "limit_or_note": "Per Building.", "scope": "all tournament scenarios", "source": {"doc": "tournament-book", "page": 3}},
+    {"what": "Every 2 Artifact cards in the player's deck of Might and Magic", "vp": 1, "limit_or_note": "Per 2 cards; what happens with an odd card is not stated. The 'Removed Artifacts' pile also counts toward the final score (Additional Rule 6, p.4), without saying how.", "scope": "all tournament scenarios", "source": {"doc": "tournament-book", "page": 3}},
+    {"what": "Each Level of Experience of the Main Hero", "vp": 1, "limit_or_note": "Per level.", "scope": "all tournament scenarios", "source": {"doc": "tournament-book", "page": 3}},
+    {"what": "Additional objectives named in the scenario's description", "vp": null, "vp_printed": "X", "limit_or_note": "Amount set by the scenario; see the three scenario rows below.", "scope": "all tournament scenarios", "source": {"doc": "tournament-book", "page": 3}},
+    {"what": "Last Chance: scenario-specific objectives", "vp": null, "vp_printed": "none", "limit_or_note": "None are printed for this scenario; defeating the opponent's Main Hero, which ends the game, scores the general 4 VP.", "scope": "tournament/last-chance", "source": {"doc": "tournament-book", "page": 5}},
+    {"what": "The Great Race: controlling the Dragon Utopia at the end of the game", "vp": 3, "limit_or_note": "Scored at the end of the game by the player who controls it then.", "scope": "tournament/the-great-race", "source": {"doc": "tournament-book", "page": 6}},
+    {"what": "Unexpected Inheritance: controlling the Dragon Utopia at the end of the scenario", "vp": 3, "limit_or_note": "First of two conditions printed under one '3 Victory Points ... if' sentence; whether each condition scores 3 VP separately is not stated.", "scope": "tournament/unexpected-inheritance", "source": {"doc": "tournament-book", "page": 8}},
+    {"what": "Unexpected Inheritance: one of the player's Heroes has the Grail token at the end of the scenario", "vp": 3, "limit_or_note": "Second of the two conditions; see the row above.", "scope": "tournament/unexpected-inheritance", "source": {"doc": "tournament-book", "page": 8}}
+  ],
+
+  "scenarios": [
+    {
+      "id": "tournament/last-chance",
+      "number_printed": 1,
+      "title": "Last Chance",
+      "title_printed": "SCENARIO 1. LAST CHANCE",
+      "story_summary": "A King fed up with his quarrelling Lords decrees that only one of them shall hold the region; whoever makes the choice, blood will be shed.",
+      "players": {"min": 2, "max": 2, "note": "Not printed on the scenario page; the booklet is written for 1 on 1 games (p.2) and its rules speak of 'both players' (p.3)."},
+      "length_rounds": 8,
+      "pages": [5, 5],
+      "map": {
+        "tiles": [
+          {"type": "start", "count": 2, "note": "Starting (I) Map tile"},
+          {"type": "near", "count": 4, "note": "Near (IV-V) Map tile; 2 of the 4 must contain an Obelisk"},
+          {"type": "far", "count": 4, "note": "Far (II-III) Map tile"},
+          {"type": "center", "count": 0, "note": "No Center (VI-VII) tile is listed or pictured"}
+        ],
+        "pictured_centre_tiles": [{"type": "near", "count": 2, "face": "down", "note": "Tile backs marked 'IV-V'"}],
+        "layout_description": "The Map Setup picture shows only the middle of the map: two Near tiles lying face down (dark starry backs marked 'IV-V'), touching along one side, with the right-hand tile shifted up by half a tile so that the two interlock. The players lay these first; the starting player then turns them face up and may rotate them (p.3, step 3). All other tiles are added by the players under the 'Building the Scenario Map' rules: Near tiles first, then the two Starting tiles as far apart as possible, then the Far tiles.",
+        "source": {"doc": "tournament-book", "page": 5}
+      },
+      "starting_resources": {"gold": 10, "building_materials": 3, "valuables": 1},
+      "starting_income": {"gold": 10, "building_materials": 0, "valuables": 0},
+      "starting_buildings": ["Bronze Dwelling"],
+      "starting_units": "3 × A Few Bronze units",
+      "additional_rules": [
+        {"text": "A Hero who visits an Obelisk gains a Morale token.", "source": {"doc": "tournament-book", "page": 5}},
+        {"text": "The seven Additional Rules for all tournament scenarios also apply (cards removed, one-time redraw, second player's Morale token, extra Morale action, Removed Artifacts pile, Redwood Observatory).", "source": {"doc": "tournament-book", "page": 4}}
+      ],
+      "victory_conditions": "The scenario's Victory Condition is for one of a player's Heroes to defeat the opponent's Main Hero. The moment that happens the game ends and both players count Victory Points. If no Main Hero has fallen when round 8 is over, the game stops there and Victory Points are counted as well. In both cases the winner is the player with more Victory Points (p.3); defeating the Main Hero is worth 4 VP but does not decide the game by itself.",
+      "victory_source": {"doc": "tournament-book", "page": 5},
+      "scenario_vp_extras": [],
+      "gaps": [
+        "The text does not say whether the 2 face-down Near tiles in the picture are 2 of the 4 listed Near tiles or come on top of them (4 or 6 Near tiles in total).",
+        "How the Near and Far tiles are shared between the two players, and whether they are picked or dealt at random, is not stated.",
+        "Which Near tiles carry an Obelisk is not identified in the booklet; the players have to look at the tile faces.",
+        "Player count, difficulty level and any starting bonus are not printed for this scenario.",
+        "No timed event and no scenario-specific Victory Points are printed."
+      ]
+    },
+    {
+      "id": "tournament/the-great-race",
+      "number_printed": 2,
+      "title": "The Great Race",
+      "title_printed": "SCENARIO 2. THE GREAT RACE",
+      "story_summary": "A princess's wedding is called off after a scheming lord, who wants her for himself, frightens her father with a dire prophecy. The father locks her in a tower, and it is open whether the honest nobleman will free her.",
+      "players": {"min": 2, "max": 2, "note": "Not printed on the scenario page; the booklet is written for 1 on 1 games (p.2)."},
+      "length_rounds": 11,
+      "pages": [6, 6],
+      "map": {
+        "tiles": [
+          {"type": "start", "count": 2, "note": "Starting (I) Map tile"},
+          {"type": "near", "count": 4, "note": "Near (IV-V) Map tile; 2 of the 4 must contain an Obelisk"},
+          {"type": "center", "count": 1, "note": "Center (VI-VII) Map tile with the Dragon Utopia field"},
+          {"type": "far", "count": 4, "note": "Far (II-III) Map tile"}
+        ],
+        "pictured_centre_tiles": [{"type": "center", "count": 1, "face": "up", "note": "A seven-field tile whose middle field is marked VII and shows a large fortress-like building; one outer field has a solid yellow border"}],
+        "layout_description": "The Map Setup picture shows a single Center tile lying face up in the middle of the table. Its middle field is marked VII and carries a large fortress-like building; several outer fields are marked VI, and the outer field on the right has a solid yellow border, which the Core Rulebook (p.18) uses for a Blocked field. The tile list calls it the Center tile 'with the Dragon Utopia field'; the picture does not label which field that is. Since the list contains exactly 1 Center tile and the picture shows exactly 1, the pictured tile is evidently the listed one. The 4 Near, 2 Starting and 4 Far tiles are placed around it by the players under the page 3 rules.",
+        "picture_confidence": "picture-derived; the tile is about 180 pixels wide in the PDF, so individual locations cannot be named reliably",
+        "source": {"doc": "tournament-book", "page": 6}
+      },
+      "starting_resources": {"gold": 10, "building_materials": 3, "valuables": 1},
+      "starting_income": {"gold": 10, "building_materials": 0, "valuables": 0},
+      "starting_buildings": ["Bronze Dwelling"],
+      "starting_units": "3 × A Few Bronze units",
+      "additional_rules": [
+        {"text": "On visiting an Obelisk a player chooses one of 3 actions: gain a Morale token, roll 1 Resource die, or roll 1 Treasure die.", "source": {"doc": "tournament-book", "page": 6}},
+        {"text": "At the end of the game, the player who controls the Dragon Utopia gains 3 Victory Points.", "source": {"doc": "tournament-book", "page": 6}},
+        {"text": "The seven Additional Rules for all tournament scenarios also apply.", "source": {"doc": "tournament-book", "page": 4}}
+      ],
+      "victory_conditions": "The game heads for its end as soon as the Dragon Utopia is captured for the first time: one more round is played, after which the game is over and Victory Points are added up. If the Dragon Utopia is still uncaptured when round 11 is over, the game stops there and Victory Points are counted. The winner is the player with more Victory Points (p.3).",
+      "victory_source": {"doc": "tournament-book", "page": 6},
+      "scenario_vp_extras": [
+        {"what": "Controlling the Dragon Utopia at the end of the game", "vp": 3, "source": {"doc": "tournament-book", "page": 6}}
+      ],
+      "gaps": [
+        "The field with the Dragon Utopia is not marked in the picture, and the booklet gives no effect for capturing it other than the 3 Victory Points and the end-of-game trigger (the Core list says its effects depend on the scenario, Core Rulebook p.22).",
+        "It is not spelled out whether 'one additional round' means one full round after the round of the capture, or whether a round can be added after the 11th.",
+        "How the Near and Far tiles are shared between the two players, and whether they are picked or dealt at random, is not stated.",
+        "Which Near tiles carry an Obelisk is not identified in the booklet.",
+        "Player count, difficulty level and any starting bonus are not printed for this scenario; no timed event is printed."
+      ]
+    },
+    {
+      "id": "tournament/unexpected-inheritance",
+      "number_printed": 3,
+      "title": "Unexpected Inheritance",
+      "title_printed": "SCENARIO 3. UNEXPECTED INHERITANCE",
+      "story_summary": "A distant relative you had never heard of has died and left you a castle and lands - and, it seems, a long-running feud with the nearest neighbour.",
+      "players": {"min": 2, "max": 2, "note": "Not printed as a player count; the note under the tile list speaks of 'the two players' (p.7)."},
+      "length_rounds": 14,
+      "pages": [7, 8],
+      "map": {
+        "tiles": [
+          {"type": "start", "count": 2, "note": "Starting (I) Map tile"},
+          {"type": "near", "count": 2, "note": "Near (IV-V) Map tile with an Obelisk"},
+          {"type": "near", "count": 2, "note": "Near (IV-V) Map tile without an Obelisk"},
+          {"type": "center", "count": 2, "note": "Center (VI-VII) Map tile 'with the Grail and Dragon Utopia field' (as printed)"},
+          {"type": "far", "count": 6, "note": "Far (II-III) Map tile"}
+        ],
+        "tile_split_note": {"text": "Deal the Near tiles so that both players hold one of the Obelisk tiles.", "source": {"doc": "tournament-book", "page": 7}},
+        "pictured_centre_tiles": [{"type": "center", "count": 2, "face": "up", "note": "Left: the tile also pictured for The Great Race. Right: a tile whose middle field is marked VII and shows a golden chest-like object. Each tile has one outer field with a solid yellow border"}],
+        "layout_description": "The Map Setup picture shows two Center tiles face up, touching along one side, the right-hand tile shifted up by half a tile so that the two interlock. The left tile is the same tile, in the same orientation, as the one pictured for 'The Great Race' on page 6 (fortress-like building on the middle field marked VII), which that scenario calls the tile with the Dragon Utopia field; by elimination the right tile is the one with the Grail, but neither field is labelled in the picture. Each tile has one field with a solid yellow border, which the Core Rulebook (p.18) uses for a Blocked field. The Core box holds exactly 2 Center tiles (Core Rulebook p.3), so the 2 listed Center tiles are the 2 pictured ones. The 4 Near, 2 Starting and 6 Far tiles are placed around them by the players under the page 3 rules.",
+        "picture_confidence": "picture-derived; low resolution, so individual locations cannot be named reliably and the Dragon Utopia / Grail assignment is an inference",
+        "source": {"doc": "tournament-book", "page": 7}
+      },
+      "starting_resources": {"gold": 10, "building_materials": 3, "valuables": 1},
+      "starting_income": {"gold": 10, "building_materials": 0, "valuables": 0},
+      "starting_buildings": ["Bronze Dwelling"],
+      "starting_units": "3 × A Few Bronze units",
+      "additional_rules": [
+        {"text": "On visiting an Obelisk a player chooses one of 2 actions: roll 1 Resource die and 1 Treasure die, pick one of the two results and gain its bonus while ignoring the other die; or Search (2) the Artifact deck.", "source": {"doc": "tournament-book", "page": 7}},
+        {"text": "A player may not visit the Grail field until that player has visited at least 2 different Obelisks, or until the Grail token has been taken at least once by any hero.", "source": {"doc": "tournament-book", "page": 7}},
+        {"text": "Taking the Grail token costs a Hero 2 Movement Points, spent on the Grail field.", "source": {"doc": "tournament-book", "page": 7}},
+        {"text": "A Hero who defeats a Hero carrying the Grail token takes the token.", "source": {"doc": "tournament-book", "page": 7}},
+        {"text": "If a Neutral Army defeats the Hero carrying the Grail token, the token is put on the hex where that Hero was defeated.", "source": {"doc": "tournament-book", "page": 7}},
+        {"text": "If the Hero carrying the Grail token surrenders during Combat, the token is put on the hex where that Hero surrendered.", "source": {"doc": "tournament-book", "page": 7}},
+        {"text": "At the end of the scenario a player gains 3 Victory Points if they control the Dragon Utopia / if a Hero of theirs holds the Grail token (printed as two bullets under one sentence).", "source": {"doc": "tournament-book", "page": 8}},
+        {"text": "The seven Additional Rules for all tournament scenarios also apply.", "source": {"doc": "tournament-book", "page": 4}}
+      ],
+      "victory_conditions": "The check is made at the end of every round: once the Dragon Utopia has been captured and the Grail token has been taken, both players play one more round, after which the game ends and Victory Points are counted. If that state has not been reached when round 14 is over, the game stops there and Victory Points are counted. The winner is the player with more Victory Points (p.3).",
+      "victory_source": {"doc": "tournament-book", "page": 8},
+      "scenario_vp_extras": [
+        {"what": "Controlling the Dragon Utopia at the end of the scenario", "vp": 3, "source": {"doc": "tournament-book", "page": 8}},
+        {"what": "One of the player's Heroes has the Grail token at the end of the scenario", "vp": 3, "note": "Printed together with the row above under a single '3 Victory Points' sentence; it is not stated whether both can be scored (6 VP) or only 3 VP in total.", "source": {"doc": "tournament-book", "page": 8}}
+      ],
+      "gaps": [
+        "Which Center tile holds the Grail and which the Dragon Utopia is not labelled; the list words it as if both tiles had both fields.",
+        "Whether the 3 Victory Points are scored once or separately for the Dragon Utopia and for the Grail token is not stated.",
+        "How a Grail token lying on a hex (after a defeat by a Neutral Army or a surrender) is picked up again is not stated - by entering the hex, or again for 2 Movement Points.",
+        "How the Far tiles are shared between the players is not stated (the note covers only the Near tiles), nor whether tiles are picked or dealt at random.",
+        "How many Obelisks exist besides the 2 on the listed Near tiles is not given in the booklet, so it cannot be told from the text whether 'at least 2 different Obelisks' forces a player to reach the opponent's side.",
+        "Player count, difficulty level and any starting bonus are not printed for this scenario; no timed event is printed.",
+        "Pointer only (not extracted in this job): the Designer's Commentary booklet (doc 'astrologers-answer', p.4) has a question about whether a field with the Grail is renewable."
+      ]
+    }
+  ],
+
+  "scenario_creator": {
+    "summary": "Thirteen steps for designing a scenario, each with a short instruction and often a tip. The creator gives default values for starting resources, income and units, a recommended minimum of tiles per player, the limits of the core components (3 players, 16 rounds) and pointers to the Core Rulebook's Game Settings page for ideas. Page 10 is a blank form for the result.",
+    "pages": [9, 10],
+    "defaults": [
+      {"key": "Maximum player count in the core game", "value": 3, "note": "Expansions allow more.", "source": {"doc": "tournament-book", "page": 9}},
+      {"key": "Longest game the Round tracker supports", "value": "16 rounds", "note": "Going beyond is not recommended; split a longer idea into several smaller scenarios, like a campaign.", "source": {"doc": "tournament-book", "page": 9}},
+      {"key": "Recommended minimum tiles per player", "value": "1 × Starting (I), 2 × Near (IV-V), 2 × Far (II-III)", "note": "More tiles of any kind may be added.", "source": {"doc": "tournament-book", "page": 9}},
+      {"key": "Starting resources", "value": {"gold": 15, "building_materials": 3, "valuables": 1}, "source": {"doc": "tournament-book", "page": 9}},
+      {"key": "Starting income", "value": {"gold": 10, "building_materials": 0, "valuables": 0}, "source": {"doc": "tournament-book", "page": 9}},
+      {"key": "Starting units", "value": "3 × A Few Bronze units", "note": "May be changed freely.", "source": {"doc": "tournament-book", "page": 9}},
+      {"key": "Starting buildings", "value": "no default given - choose any", "source": {"doc": "tournament-book", "page": 9}},
+      {"key": "Starting bonuses", "value": "optional; usually used only in campaigns", "source": {"doc": "tournament-book", "page": 9}},
+      {"key": "Victory", "value": "A scenario may have several Victory Conditions; the first player to meet one of them is the winner.", "source": {"doc": "tournament-book", "page": 9}}
+    ],
+    "steps": [
+      {"n": 1, "title_printed": "Name your scenario.", "text": "Give the scenario a name and, if you like, a description.", "source": {"doc": "tournament-book", "page": 9}},
+      {"n": 2, "title_printed": "Choose the player count.", "text": "Decide how many players it is for. The core game supports at most 3; expansions raise that number.", "source": {"doc": "tournament-book", "page": 9}},
+      {"n": 3, "title_printed": "Set up the Scenario Length.", "text": "Decide the number of rounds. The Round tracker goes up to 16 rounds and the booklet advises against more; a longer idea is better cut into several smaller scenarios in the manner of a campaign.", "source": {"doc": "tournament-book", "page": 9}},
+      {"n": 4, "title_printed": "Design your map.", "text": "Use at least 1 × Starting (I), 2 × Near (IV-V) and 2 × Far (II-III) tiles for every player, adding more of any kind if wanted. Either draw the layout or let the players build it with the 'Building the Scenario Map' rules of page 3. Tip: give every player equal access to the different tile types so that the seat does not decide the winner.", "source": {"doc": "tournament-book", "page": 9}},
+      {"n": 5, "title_printed": "Choose the starting amount of resources for the players.", "text": "The default is 15 Gold, 3 Building Materials and 1 Valuable. Tip: raise or lower the amounts to speed the scenario up or slow it down; different amounts per player make an asymmetrical scenario.", "source": {"doc": "tournament-book", "page": 9}},
+      {"n": 6, "title_printed": "Set up the player income for this scenario.", "text": "The default income is '10' Gold, '0' Building Materials and '0' Valuables. Tip: for a faster game use fewer Far (II-III) tiles and give everyone a higher income.", "source": {"doc": "tournament-book", "page": 9}},
+      {"n": 7, "title_printed": "Choose the starting buildings available in this scenario.", "text": "Pick whichever buildings the players begin the game with.", "source": {"doc": "tournament-book", "page": 9}},
+      {"n": 8, "title_printed": "Choose the Starting Units available in the scenario.", "text": "The default is 3 × A Few Bronze units; this can be changed freely.", "source": {"doc": "tournament-book", "page": 9}},
+      {"n": 9, "title_printed": "Define the starting bonuses if you want to give players something additional to choose from.", "text": "Optionally list extra bonuses from which the players choose. The booklet notes that this part is normally used only in campaigns.", "source": {"doc": "tournament-book", "page": 9}},
+      {"n": 10, "title_printed": "Set up the Scenario rules.", "text": "Say what happens at special locations, above all the ones that cannot work without scenario rules, for example the Obelisk and the Dragon Utopia; the effect of any other location may be changed too. Tip: the 'Game Settings' page of the Core Rulebook (p.34) and the campaigns offer ideas.", "source": {"doc": "tournament-book", "page": 9}},
+      {"n": 11, "title_printed": "Set up the Victory Condition.", "text": "A scenario can have several Victory Conditions, and the first player to meet one of them wins. Tip: gathering resources, taking a location or beating a player are all possible conditions, and each player may be given a different one.", "source": {"doc": "tournament-book", "page": 9}},
+      {"n": 12, "title_printed": "Set up the Round tracker.", "text": "State what happens when the round limit is reached.", "source": {"doc": "tournament-book", "page": 9}},
+      {"n": 13, "title_printed": "Set a timed event.", "text": "Write events: instructions that apply when a round begins, or triggers that set an event off. Tip: 'Game Settings' (Core Rulebook p.34) or a campaign can serve as a source of ideas.", "source": {"doc": "tournament-book", "page": 9}}
+    ],
+    "sheet_fields": {
+      "value": ["Scenario name", "Player count", "Scenario length (rounds)", "Map setup (drawing space plus counts of Starting (I), Near (IV-V), Center (VI-VII) and Far (II-III) tiles)", "Starting resources (Gold, Building Materials, Valuables)", "Income (Gold, Building Materials, Valuables)", "Starting buildings (tick boxes: Bronze Dwelling, Silver Dwelling, Gold Dwelling, City Hall, Citadel, Mage Guild)", "Starting units", "Additional starting bonuses (choose one)", "Scenario rules", "Victory condition", "Round tracker", "Timed event"],
+      "source": {"doc": "tournament-book", "page": 10}
+    },
+    "cross_checks": [
+      {"text": "The page reference in steps 10 and 13 is correct: page 34 of the Core Rulebook is headed 'GAME SETTINGS' and holds the Optional Rules Table.", "source": {"doc": "rulebook", "page": 34}},
+      {"text": "The default starting resources (15 / 3 / 1) and income (10 / 0 / 0) are the same values the Battlefield Rulebook prescribes for its Adventure Mode.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+      {"text": "The three tournament scenarios of this booklet start with 10 Gold instead of the default 15; their other starting values equal the defaults.", "source": {"doc": "tournament-book", "page": 5}},
+      {"text": "Last Chance uses exactly the recommended minimum per player if its list is read as the full tile set: 2 Starting, 4 Near and 4 Far tiles for two players.", "source": {"doc": "tournament-book", "page": 5}}
+    ]
+  },
+
+  "issues": [
+    {
+      "kind": "ambiguity",
+      "page": 4,
+      "topic": "First-round mulligan: timing does not match when a hand is first drawn",
+      "description": "Additional Rule 3 lets each player, once, shuffle their hand back into the deck 'at the start of the first round of a scenario' to draw a new 'starting hand'. The Core Rulebook deals no hand during setup (p.9, steps 11-14 end with the shuffled deck face down beside the Hero card) and first puts cards into a hand at the start of each player's own turn (p.10: discard any number, then draw up to the hand limit). So at the literal start of round 1 nobody has drawn a hand, and the second player still has none when the first player's turn begins. The term 'starting hand' does not occur in the Core Rulebook. Not stated: whether the redraw is meant at the start of each player's own first turn after drawing, how many cards are drawn (presumably up to the hand limit, 4 at level 1, Core p.12), and whether it comes before or after other start-of-turn effects.",
+      "quote": "At the start of the first round of a scenario, each player can once reshuffle their hand of cards back into their deck",
+      "related": [{"doc": "rulebook", "page": 9}, {"doc": "rulebook", "page": 10}, {"doc": "rulebook", "page": 12}]
+    },
+    {
+      "kind": "contradiction",
+      "page": 3,
+      "topic": "'Standard tile placement rules' cannot be followed while building the map",
+      "description": "Page 3 says three times that every placement must follow the Core 'Map Tile Placement' rules. Those rules allow a tile only where it touches your Hero as well as two or more other tiles (Core Rulebook p.19). While the map is being built there are no Heroes on it (the Starting tiles, where Heroes begin, are placed only in step 5), and the first added tiles cannot touch two tiles: in The Great Race the map starts as a single tile, and in the two-tile centres the first Near tile can touch two tiles only in the two notches between them. Step 5 itself asks only that a Starting tile touch 'at least one' Near tile. In practice only the valid-path part of the Core rule, and the two-tile adjacency where the map allows it, can apply; the booklet does not say so.",
+      "quote": "The placement of all Map tiles must follow the standard tile placement rules",
+      "related": [{"doc": "rulebook", "page": 19}, {"doc": "tournament-book", "page": 6}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 5,
+      "topic": "Are the pictured centre tiles part of the listed tile counts?",
+      "description": "Each scenario says to place the tiles 'as shown above, then add the following tiles'. Read literally, the pictured tiles come in addition to the list. But in The Great Race (p.6) the list contains the 1 Center tile that is pictured, and in Unexpected Inheritance (p.7) it contains 2 Center tiles while 2 are pictured and the Core box has only 2 (Core Rulebook p.3) - so there the lists clearly include the pictured tiles. For Last Chance (p.5) this leaves open whether the 2 pictured face-down Near tiles are 2 of the 4 listed Near tiles (4 in total, 1 left for each player to place) or extra (6 in total, which is every Near tile in the Core box).",
+      "quote": "Place the Map tiles as shown above, then add the following tiles",
+      "related": [{"doc": "tournament-book", "page": 6}, {"doc": "tournament-book", "page": 7}, {"doc": "rulebook", "page": 3}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 3,
+      "topic": "'Center Map tile' in step 4a",
+      "description": "Step 4a says a Near tile must, if possible, be placed next to a 'Center Map tile'. In Last Chance there is no Center (VI-VII) tile at all; the middle of the map is made of two Near tiles (p.5). It is unclear whether 'Center Map tile' means the tile type or any tile laid in the centre in step 2. If it means the tile type, step 4a never applies in Last Chance.",
+      "quote": "If possible, a Near Map tile must be placed next to a Center Map tile.",
+      "related": [{"doc": "tournament-book", "page": 5}]
+    },
+    {
+      "kind": "missing",
+      "page": 3,
+      "topic": "How the tiles are chosen and shared between the players",
+      "description": "Steps 4 and 6 speak of each player's own Near and Far tiles ('their Near Map tiles', 'their Far Map tiles'), but the booklet never says how a scenario's tiles are selected from the box and divided: equally or not, chosen or random, seen or unseen. Only Unexpected Inheritance has a note, and only for its Near tiles (p.7). The requirement that certain Near tiles have an Obelisk implies the tiles are selected face up, unlike the Core practice of shuffling tiles face down (Core Rulebook p.19).",
+      "quote": null,
+      "related": [{"doc": "tournament-book", "page": 7}, {"doc": "rulebook", "page": 19}]
+    },
+    {
+      "kind": "missing",
+      "page": 3,
+      "topic": "Ties on the opening roll; 'starting player' and 'first player'",
+      "description": "Step 1 gives no rule for a tied roll of the 2 Resource dice. The page also switches terms: 'who starts' and 'second' (step 1), 'the starting player' (step 3), 'the first player' (steps 5 and 6). They evidently mean the same person, but this is not said.",
+      "quote": null,
+      "related": []
+    },
+    {
+      "kind": "ambiguity",
+      "page": 3,
+      "topic": "Placing the second Starting tile",
+      "description": "The second Starting tile goes 'at the opposite side' and 'on the furthermost position' from the first, counted in tiles. Not stated: what to do when several positions are equally far, and whether the second Starting tile must also touch a Near tile as the first one must.",
+      "quote": "on the furthermost position away from the first player's Starting Map tile (counted in tiles)",
+      "related": []
+    },
+    {
+      "kind": "missing",
+      "page": 3,
+      "topic": "No tie-breaker for Victory Points",
+      "description": "The player with the most Victory Points wins; nothing is said about equal totals.",
+      "quote": "The player with the most Victory Points wins the scenario.",
+      "related": []
+    },
+    {
+      "kind": "ambiguity",
+      "page": 3,
+      "topic": "Victory Points for a Secondary Hero",
+      "description": "The 4 VP for the Enemy's Main Hero are limited to once per scenario; the 2 VP for the Enemy's Secondary Hero carry no limit. Because a defeated Secondary Hero can be recruited again on the owner's next turn (Core Rulebook p.11), it is unclear whether the 2 VP can be scored repeatedly. The booklet also does not say how these points are remembered during play.",
+      "quote": "2 VP for defeating the Enemy's Secondary Hero.",
+      "related": [{"doc": "rulebook", "page": 11}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 4,
+      "topic": "Counting Artifacts and the 'Removed Artifacts' pile",
+      "description": "Page 3 scores 1 VP for every 2 Artifact cards 'in their decks of Might and Magic'. Additional Rule 6 says the 'Removed Artifacts' pile 'counts toward' the final score without saying how - presumably its cards are added to the Artifact count before halving. Also not stated: whether Artifact cards in hand and in the discard pile count as being in the deck, and what an odd card is worth.",
+      "quote": "This “Removed Artifacts” pile of cards counts toward your final Victory Points score.",
+      "related": [{"doc": "tournament-book", "page": 3}, {"doc": "rulebook", "page": 13}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 9,
+      "topic": "'Victory Condition' means two different things in the booklet",
+      "description": "In the tournament rules and scenarios, completing the Victory Condition only ends the game or starts its last round, and the winner is whoever has more Victory Points (p.3, p.5, p.6, p.8). In the Scenario Creator, step 11 says the first player to meet a Victory Condition is the winner. In Last Chance a player can therefore complete the 'Victory Condition' (defeat the Main Hero, 4 VP) and still lose on points.",
+      "quote": "The first player that meets one of them is the winner.",
+      "related": [{"doc": "tournament-book", "page": 3}, {"doc": "tournament-book", "page": 5}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 6,
+      "topic": "The extra round after the objective and the round limit",
+      "description": "The Great Race continues 'for one additional round' once the Dragon Utopia is first captured, without saying whether the current round is finished first (Unexpected Inheritance is clearer: the check is made at the end of a round, then one more round is played, p.8). Neither scenario says what happens when the trigger comes in the last listed round (11th or 14th): read literally, one more round is still played, taking the game past the printed limit. The general rule on page 3 says the game ends when a player completes the Victory Condition, which these two scenarios soften to 'one more round'.",
+      "quote": "the game continues for one additional round",
+      "related": [{"doc": "tournament-book", "page": 8}, {"doc": "tournament-book", "page": 3}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 8,
+      "topic": "Unexpected Inheritance: 3 Victory Points once or twice",
+      "description": "One sentence awards 3 Victory Points 'if:' followed by two bullets (control of the Dragon Utopia; a Hero of theirs holding the Grail token). It is not clear whether a player who fulfils both gets 3 or 6 Victory Points.",
+      "quote": "A player gains 3 Victory Points at the end of the scenario if:",
+      "related": []
+    },
+    {
+      "kind": "ambiguity",
+      "page": 7,
+      "topic": "Unexpected Inheritance: wording of the Center tile line",
+      "description": "The list asks for 2 Center tiles 'with the Grail and Dragon Utopia field' (singular 'field'), as if each tile had both. The Great Race uses one Center tile 'with the Dragon Utopia field' (p.6), so one tile evidently has the Dragon Utopia and the other the Grail. Which is which is not labelled in the picture.",
+      "quote": "2 × Center (VI-VII) Map tile with the Grail and Dragon Utopia field",
+      "related": [{"doc": "tournament-book", "page": 6}]
+    },
+    {
+      "kind": "missing",
+      "page": 7,
+      "topic": "Unexpected Inheritance: a dropped Grail token",
+      "description": "The Grail token is placed on a hex when its carrier is defeated by a Neutral Army or surrenders, but the booklet does not say how it is picked up from there: simply by entering the hex, or again for 2 Movement Points (that cost is tied to 'the field with the Grail'). The Obelisk requirement cannot matter at that point, because by its own wording it lapses once the token has been taken once. In the Core rules a Hero who surrenders is moved to a Town or Settlement (Core Rulebook p.32), which fits the token staying behind on the hex. Pointer only (not extracted in this job): the Designer's Commentary booklet (doc 'astrologers-answer', p.4) has a question on whether a field with the Grail is renewable.",
+      "quote": "the Grail token is placed on the hex where the Hero surrendered",
+      "related": [{"doc": "rulebook", "page": 32}, {"doc": "rulebook", "page": 23}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 4,
+      "topic": "Optional split decks: only tiles are covered",
+      "description": "The optional rules say which Artifact and Spell decks may be used 'on' each tile type. Not stated: which Spell deck is used for spells bought through the Mage Guild or gained in other ways that are not tied to a map field, whether the player chooses among the allowed decks for each Search, and how the per-deck discard piles of the Core rules (p.9 step 15, p.13) work once the two decks have become five.",
+      "quote": "On Starting and Far tiles you may only obtain Basic Spells.",
+      "related": [{"doc": "rulebook", "page": 13}, {"doc": "rulebook", "page": 14}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 4,
+      "topic": "Additional Morale token action: wording",
+      "description": "Rule 5 says the redo-a-Search action 'can also be used on Artifact, Spell, and Abilities decks'. In the Core rules Search is defined for exactly those three decks (Core Rulebook p.13), so it is unclear what 'also' adds. The rule does not say outright that the Morale token is spent (the example says the player decides 'to use their Morale token'), where the discarded cards go, or whether the redo may use the discard-pile option of Search.",
+      "quote": "This action can also be used on Artifact, Spell, and Abilities decks.",
+      "related": [{"doc": "rulebook", "page": 13}, {"doc": "rulebook", "page": 10}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 4,
+      "topic": "Morale-based rules and the Necropolis faction",
+      "description": "The second player's compensation is a Morale token (stated twice: p.3 step 1 and p.4 rule 4), the new action of rule 5 needs a Morale token, and an Obelisk in Last Chance gives a Morale token (p.5). The Core Rulebook notes that the Necropolis faction ignores any Morale effects (p.10). The Tournament Book does not say whether a Necropolis player receives or can use these tokens, i.e. whether a Necropolis second player gets any compensation.",
+      "quote": "The second player starts with 1 Morale token.",
+      "related": [{"doc": "tournament-book", "page": 3}, {"doc": "tournament-book", "page": 5}, {"doc": "rulebook", "page": 10}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 4,
+      "topic": "Redwood Observatory: rotating a tile in place",
+      "description": "The rotated tile 'must follow the standard tile placement rules', but those rules are about adding a tile next to a Hero and two other tiles (Core Rulebook p.19); for a tile that stays where it is, only the valid-path requirement can matter. Not stated: whether cubes, tokens and flags on the tile turn with it, and whether the rotation may cut off a path that existed.",
+      "quote": "You may freely rotate that tile, but it must follow the standard tile placement rules",
+      "related": [{"doc": "rulebook", "page": 19}, {"doc": "rulebook", "page": 21}]
+    },
+    {
+      "kind": "missing",
+      "page": 5,
+      "topic": "Difficulty level and starting bonus for tournament scenarios",
+      "description": "The Core setup has the players choose a difficulty, which sets a starting bonus and the number of Neutral Units met on the map (Core Rulebook p.9 step 16 and p.35). None of the three scenario pages (p.5-8) and none of the tournament rules (p.3-4) names a difficulty or says whether a starting bonus is taken; the Scenario Creator only remarks that starting bonuses are usually used in campaigns (p.9, step 9).",
+      "quote": null,
+      "related": [{"doc": "rulebook", "page": 35}, {"doc": "tournament-book", "page": 9}]
+    },
+    {
+      "kind": "layout",
+      "page": 5,
+      "topic": "Scenario pages do not use all fields of the booklet's own scenario sheet",
+      "description": "The blank sheet on page 10 has the fields 'Player count', 'Scenario length', 'Additional starting bonuses' and 'Timed event'. The three printed scenarios (p.5-8) have none of them; their length appears only inside the 'Round Tracker' paragraph and their player count only follows from the introduction on page 2.",
+      "quote": null,
+      "related": [{"doc": "tournament-book", "page": 10}, {"doc": "tournament-book", "page": 2}]
+    },
+    {
+      "kind": "typo",
+      "page": 5,
+      "topic": "Heading spelled two ways",
+      "description": "The income heading reads 'SETTING A PLAYER'S INCOME' on page 5 but 'SETTING A PLAYERS' INCOME' on pages 6, 7 and 10.",
+      "quote": "SETTING A PLAYER’S INCOME",
+      "related": [{"doc": "tournament-book", "page": 6}, {"doc": "tournament-book", "page": 7}, {"doc": "tournament-book", "page": 10}]
+    }
+  ]
+}

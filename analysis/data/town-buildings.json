@@ -1,0 +1,1678 @@
+{
+ "_about": {
+  "what": "Town boards and Town Building tiles (7 per faction), read from the pictures in the Content Guides.",
+  "factions_covered": [
+   "Castle",
+   "Necropolis",
+   "Dungeon",
+   "Tower",
+   "Rampart",
+   "Fortress",
+   "Inferno",
+   "Stronghold",
+   "Conflux",
+   "Cove"
+  ],
+  "factions_missing": [],
+  "extraction": {
+   "directly_extracted": "tile names and the three cost numbers (Gold / Building Materials / Valuables) printed on the back of each building tile; income-track numbers where legible",
+   "our_description": "badge_description and notes describe what the picture shows; they are not game terms"
+  },
+  "board_layout": "Every board has 7 slots for building tiles in the upper half, text boxes with building effects in the lower left, three income tracks of 8 spaces (Gold, Building Materials, Valuables) in the lower right and three recesses for the Build (hammer), Population ('#' symbol) and Spell Book (book) tokens.",
+  "income_tracks_common": "Legible on the second-wave boards: Gold 10-45 in steps of 5, Building Materials 0-14 in steps of 2, Valuables 0-7. On the first-wave boards the digits are too small to read; the track area looks the same.",
+  "limits": [
+   "Building EFFECTS printed in the text boxes of the boards are not legible in the guides and are not recorded (gap).",
+   "The role of each building (Tier 1/2/3 Dwelling, faction building) is printed as a badge on the tile; badges are described but not classified.",
+   "The Mage Guild purchase price printed on the board ('cost shown on the Town board', Rulebook p15) could not be read."
+  ],
+  "generated_by": "analysis/tools/build_cards_data.py from work/extract/towns-*.json"
+ },
+ "town_boards": [
+  {
+   "faction": "Castle",
+   "product": "core",
+   "box": "B1",
+   "source": {
+    "doc": "cg-core",
+    "page": 28
+   },
+   "caption_as_printed": "Castle Town Board (×1)",
+   "caption_matches_picture": true,
+   "income_tracks": {
+    "gold": null,
+    "building_materials": null,
+    "valuables": null,
+    "note": "Three zig-zag tracks of 8 number spaces each, marked (top to bottom) with a coin stack, white stones and a red crystal. The digits are about 3 px tall in the embedded picture and cannot be read, so the values are null. Visible structure only: gold track = eight two-digit numbers; building-materials track = five one-digit numbers followed by three two-digit numbers; valuables track = eight one-digit numbers. Unverified impression (NOT a reading, do not use without a better source): gold 10-15-20-25-30-35-40-45, building materials 0-2-4-6-8-10-12-14, valuables 0-1-2-3-4-5-6-7. The track area is pixel-identical on the Castle, Necropolis and Dungeon boards (max difference 2/255)."
+   },
+   "building_tiles": [
+    {
+     "name": "Brotherhood of the Sword",
+     "slot": 1,
+     "cost": {
+      "gold": 8,
+      "building_materials": 4,
+      "valuables": 0
+     },
+     "badge_description": "pale tent- or bell-shaped symbol",
+     "legible": "clear",
+     "uncertain_fields": [],
+     "reader_note": "gold digit is low-contrast; identified as 8 by glyph comparison (matches the clear 8s on other tiles, not 3/5/6)"
+    },
+    {
+     "name": "City Hall",
+     "slot": 2,
+     "cost": {
+      "gold": 10,
+      "building_materials": 4,
+      "valuables": 0
+     },
+     "badge_description": "small white building under a slanted pole with a knob (hammer- or lever-like)",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Blacksmith",
+     "slot": 3,
+     "cost": {
+      "gold": 4,
+      "building_materials": 3,
+      "valuables": 0
+     },
+     "badge_description": "reverse shows ONE badge: bronze (orange-brown) five-pointed star; front shows TWO badges: the bronze star and two pale discs, one larger and one smaller (wheel- or coin-like)",
+     "legible": "clear",
+     "uncertain_fields": [],
+     "reader_note": "materials digit is low-contrast; identified as 3 by glyph comparison. No Castle tile reverse names the bronze-star building itself."
+    },
+    {
+     "name": "Glory of Erathia",
+     "slot": 4,
+     "cost": {
+      "gold": 10,
+      "building_materials": 9,
+      "valuables": 4
+     },
+     "badge_description": "gold (yellow) five-pointed star",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Holy Grounds",
+     "slot": 5,
+     "cost": {
+      "gold": 8,
+      "building_materials": 6,
+      "valuables": 3
+     },
+     "badge_description": "silver (white) five-pointed star",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "slot": 6,
+     "cost": {
+      "gold": 8,
+      "building_materials": 5,
+      "valuables": 1
+     },
+     "badge_description": "pale three-towered fort with a gate",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mage Guild",
+     "slot": 7,
+     "cost": {
+      "gold": 4,
+      "building_materials": 2,
+      "valuables": 1
+     },
+     "badge_description": "pale ring of rays (sunburst / gear-like) around a dark centre",
+     "legible": "clear",
+     "uncertain_fields": []
+    }
+   ],
+   "text_printed_on_board": [
+    {
+     "name": "City Hall",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mage Guild",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Brotherhood of the Sword",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Blacksmith",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Brotherhood of the Sword",
+     "note": null,
+     "legible": "no",
+     "uncertain_fields": []
+    },
+    {
+     "name": "City Hall",
+     "note": null,
+     "legible": "no",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Glory of Erathia",
+     "note": null,
+     "legible": "no",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "note": null,
+     "legible": "no",
+     "uncertain_fields": []
+    }
+   ],
+   "board_uncertain_fields": [
+    "resource_tracks.gold",
+    "resource_tracks.building_materials",
+    "resource_tracks.valuables",
+    "printed_board_buildings"
+   ],
+   "reader_note": "Board front and reverse are on p.28 (embedded picture only 203x145 px, so no fine print is readable); the 7 tile fronts and 7 tile reverses are also on p.28 (66/67x140 px each). Tiles are listed left to right as printed; this order equals the slot order on the board (the board picture's slots 3, 5 and 7 correlate 0.93-0.96 with the fronts of tiles 3, 5 and 7). Tile fronts carry no text, only art and a badge; reverses carry name + cost in the order gold (coin stack) / building materials (white stones) / valuables (red crystal). All 21 cost digits of this faction were read at 11-12x and cross-checked by glyph comparison across all 21 tiles of the three factions. One tile (slot 3, Blacksmith) has a picture on both sides. A 'Mage Guild' text box and a 'Mage Guild' tile both exist for Castle; the bronze-star building has no named tile reverse."
+  },
+  {
+   "faction": "Necropolis",
+   "product": "core",
+   "box": "B1",
+   "source": {
+    "doc": "cg-core",
+    "page": 28
+   },
+   "caption_as_printed": "Necropolis Town Board (×1)",
+   "caption_matches_picture": true,
+   "income_tracks": {
+    "gold": null,
+    "building_materials": null,
+    "valuables": null,
+    "note": "Three zig-zag tracks of 8 number spaces each, marked (top to bottom) with a coin stack, white stones and a red crystal. The digits are about 3 px tall in the embedded picture and cannot be read, so the values are null. Visible structure only: gold track = eight two-digit numbers; building-materials track = five one-digit numbers followed by three two-digit numbers; valuables track = eight one-digit numbers. Unverified impression (NOT a reading, do not use without a better source): gold 10-15-20-25-30-35-40-45, building materials 0-2-4-6-8-10-12-14, valuables 0-1-2-3-4-5-6-7. The track area is pixel-identical on the Castle, Necropolis and Dungeon boards (max difference 2/255)."
+   },
+   "building_tiles": [
+    {
+     "name": "Old Cemetery",
+     "slot": 1,
+     "cost": {
+      "gold": 5,
+      "building_materials": 3,
+      "valuables": 1
+     },
+     "badge_description": "bronze (orange-brown) five-pointed star",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mausoleum Domain",
+     "slot": 2,
+     "cost": {
+      "gold": 8,
+      "building_materials": 6,
+      "valuables": 3
+     },
+     "badge_description": "silver (white) five-pointed star",
+     "legible": "partly",
+     "uncertain_fields": [
+      "name"
+     ],
+     "reader_note": "first word: 'Mau' and 'leum' are readable, the two letters in between are a blur; 'Mausoleum' is the best reading. 'Domain' and all three digits are clear."
+    },
+    {
+     "name": "Cover of Darkness",
+     "slot": 3,
+     "cost": {
+      "gold": 6,
+      "building_materials": 4,
+      "valuables": 1
+     },
+     "badge_description": "pale tent- or bell-shaped symbol",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "slot": 4,
+     "cost": {
+      "gold": 8,
+      "building_materials": 5,
+      "valuables": 1
+     },
+     "badge_description": "pale three-towered fort with a gate",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Necromancy Amplifier",
+     "slot": 5,
+     "cost": {
+      "gold": 7,
+      "building_materials": 3,
+      "valuables": 1
+     },
+     "badge_description": "reverse shows ONE badge: pale ring of rays (sunburst / gear-like) around a dark centre; front shows TWO badges: the sunburst ring and two pale discs, one larger and one smaller (wheel- or coin-like)",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "City Hall",
+     "slot": 6,
+     "cost": {
+      "gold": 10,
+      "building_materials": 4,
+      "valuables": 0
+     },
+     "badge_description": "small white building under a slanted pole with a knob (hammer- or lever-like)",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Vaults of Darkness",
+     "slot": 7,
+     "cost": {
+      "gold": 10,
+      "building_materials": 9,
+      "valuables": 4
+     },
+     "badge_description": "gold (yellow) five-pointed star",
+     "legible": "clear",
+     "uncertain_fields": []
+    }
+   ],
+   "text_printed_on_board": [
+    {
+     "name": "City Hall",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mage Guild",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Cover of Darkness",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Necromancy Amplifier",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Old Cemetery",
+     "note": null,
+     "legible": "no",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mausoleum Domain",
+     "note": null,
+     "legible": "no",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "note": null,
+     "legible": "no",
+     "uncertain_fields": []
+    },
+    {
+     "name": "City Hall",
+     "note": null,
+     "legible": "no",
+     "uncertain_fields": []
+    }
+   ],
+   "board_uncertain_fields": [
+    "resource_tracks.gold",
+    "resource_tracks.building_materials",
+    "resource_tracks.valuables",
+    "printed_board_buildings"
+   ],
+   "reader_note": "Board front and reverse are on p.28 (203x145 px picture, no fine print readable); the 7 tile fronts and 7 tile reverses are on p.29 (upper two rows). Tiles are listed left to right as printed; this order equals the slot order on the board (slots 3, 5 and 7 of the board picture correlate 0.89-0.95 with the fronts of tiles 3, 5 and 7). Cost order on the reverses: gold / building materials / valuables. One tile (slot 5, Necromancy Amplifier) has a picture on both sides. The board has a text box headed 'Mage Guild' (sunburst icon), but no Necropolis tile reverse is labelled 'Mage Guild': the sunburst badge appears only on the Necromancy Amplifier tile, so a Mage Guild cost cannot be read from these pictures."
+  },
+  {
+   "faction": "Dungeon",
+   "product": "core",
+   "box": "B1",
+   "source": {
+    "doc": "cg-core",
+    "page": 28
+   },
+   "caption_as_printed": "Dungeon Town Board (×1)",
+   "caption_matches_picture": true,
+   "income_tracks": {
+    "gold": null,
+    "building_materials": null,
+    "valuables": null,
+    "note": "Three zig-zag tracks of 8 number spaces each, marked (top to bottom) with a coin stack, white stones and a red crystal. The digits are about 3 px tall in the embedded picture and cannot be read, so the values are null. Visible structure only: gold track = eight two-digit numbers; building-materials track = five one-digit numbers followed by three two-digit numbers; valuables track = eight one-digit numbers. Unverified impression (NOT a reading, do not use without a better source): gold 10-15-20-25-30-35-40-45, building materials 0-2-4-6-8-10-12-14, valuables 0-1-2-3-4-5-6-7. The track area is pixel-identical on the Castle, Necropolis and Dungeon boards (max difference 2/255)."
+   },
+   "building_tiles": [
+    {
+     "name": "Warrens",
+     "slot": 1,
+     "cost": {
+      "gold": 5,
+      "building_materials": 3,
+      "valuables": 1
+     },
+     "badge_description": "bronze (orange-brown) five-pointed star",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mana Vortex",
+     "slot": 2,
+     "cost": {
+      "gold": 6,
+      "building_materials": 3,
+      "valuables": 1
+     },
+     "badge_description": "reverse shows ONE badge: pale ring of rays (sunburst / gear-like) around a dark centre; front shows TWO badges: the sunburst ring and two pale discs, one larger and one smaller (wheel- or coin-like)",
+     "legible": "clear",
+     "uncertain_fields": [],
+     "reader_note": "gold and materials digits are low-contrast (lighter bar background); identified as 6 and 3 by glyph comparison"
+    },
+    {
+     "name": "City Hall",
+     "slot": 3,
+     "cost": {
+      "gold": 10,
+      "building_materials": 4,
+      "valuables": 0
+     },
+     "badge_description": "small white building under a slanted pole with a knob (hammer- or lever-like)",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "slot": 4,
+     "cost": {
+      "gold": 8,
+      "building_materials": 5,
+      "valuables": 1
+     },
+     "badge_description": "pale three-towered fort with a gate",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Inner Labyrinths",
+     "slot": 5,
+     "cost": {
+      "gold": 8,
+      "building_materials": 6,
+      "valuables": 3
+     },
+     "badge_description": "silver (white) five-pointed star",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Portal of Summoning",
+     "slot": 6,
+     "cost": {
+      "gold": 7,
+      "building_materials": 3,
+      "valuables": 1
+     },
+     "badge_description": "pale tent- or bell-shaped symbol",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Ancient Lairs",
+     "slot": 7,
+     "cost": {
+      "gold": 10,
+      "building_materials": 9,
+      "valuables": 4
+     },
+     "badge_description": "gold (yellow) five-pointed star",
+     "legible": "clear",
+     "uncertain_fields": []
+    }
+   ],
+   "text_printed_on_board": [
+    {
+     "name": "City Hall",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mage Guild",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Portal of Summoning",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mana Vortex",
+     "note": null,
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Warrens",
+     "note": null,
+     "legible": "no",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mage Guild",
+     "note": null,
+     "legible": "no",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mana Vortex",
+     "note": null,
+     "legible": "no",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "note": null,
+     "legible": "no",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Portal of Summoning",
+     "note": null,
+     "legible": "no",
+     "uncertain_fields": []
+    }
+   ],
+   "board_uncertain_fields": [
+    "resource_tracks.gold",
+    "resource_tracks.building_materials",
+    "resource_tracks.valuables",
+    "printed_board_buildings"
+   ],
+   "reader_note": "Board front and reverse are on p.28 (203x145 px picture, no fine print readable); the 7 tile fronts and 7 tile reverses are on p.29 (lower two rows). Tiles are listed left to right as printed; this order equals the slot order on the board (slots 3, 5 and 7 of the board picture correlate 0.89-0.93 with the fronts of tiles 3, 5 and 7). Dungeon tile fronts have the badge at the bottom, not the top. Cost order on the reverses: gold / building materials / valuables. One tile (slot 2, Mana Vortex) has a picture on both sides. The board has a text box headed 'Mage Guild' (sunburst icon), but no Dungeon tile reverse is labelled 'Mage Guild'; slot 2 of the board shows two printed labels with cost bars, both unreadable, so a Mage Guild cost cannot be read from these pictures."
+  },
+  {
+   "faction": "Tower",
+   "product": "tower-sg",
+   "box": "B1",
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 21
+   },
+   "caption_as_printed": "Tower Town Board (×1)",
+   "caption_matches_picture": true,
+   "income_tracks": {
+    "gold": "coin-stack icon, then 8 cells in a zig-zag row, every cell a two-digit number; best reading 10, 15, 20, 25, 30, 35, 40, 45 (digits are only about 3 px high in the embedded picture, so this sequence is a best reading from digit shapes and from the one-/two-digit pattern of the cells, NOT a digit-by-digit certain transcription)",
+    "building_materials": "white stone-pile icon, then 8 cells: five one-digit numbers followed by three two-digit numbers; best reading 0, 2, 4, 6, 8, 10, 12, 14 (digits are only about 3 px high in the embedded picture, so this sequence is a best reading from digit shapes and from the one-/two-digit pattern of the cells, NOT a digit-by-digit certain transcription)",
+    "valuables": "red crystal icon, then 8 cells, all one-digit numbers; best reading 0, 1, 2, 3, 4, 5, 6, 7 (digits are only about 3 px high in the embedded picture, so this sequence is a best reading from digit shapes and from the one-/two-digit pattern of the cells, NOT a digit-by-digit certain transcription; the 6th cell is crossed by a crack line of the stone texture)",
+    "note": null
+   },
+   "building_tiles": [
+    {
+     "name": "City Hall",
+     "slot": 1,
+     "cost": {
+      "gold": 10,
+      "building_materials": 4,
+      "valuables": 0
+     },
+     "badge_description": "Reverse badge: white little house with a slanted pole/arm above it. Matching front side: 5th picture of the front row - gold-domed hall with columns; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Golden Temples",
+     "slot": 2,
+     "cost": {
+      "gold": 10,
+      "building_materials": 9,
+      "valuables": 4
+     },
+     "badge_description": "Reverse badge: yellow (gold) star. Matching front side: 6th picture of the front row - temples with blue and golden domes on a snowy slope; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Alchemical Workshops",
+     "slot": 3,
+     "cost": {
+      "gold": 5,
+      "building_materials": 3,
+      "valuables": 1
+     },
+     "badge_description": "Reverse badge: orange-red (bronze-coloured) star. Matching front side: 7th picture of the front row - workshop buildings with a windmill-like device; same badge. This front artwork is also what the board shows in panorama slot 3.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "slot": 4,
+     "cost": {
+      "gold": 8,
+      "building_materials": 5,
+      "valuables": 1
+     },
+     "badge_description": "Reverse badge: pale-yellow castle (three battlemented towers). Matching front side: 1st picture of the front row - tall castle with blue spires; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Artifact Merchants",
+     "slot": 5,
+     "cost": {
+      "gold": 8,
+      "building_materials": 6,
+      "valuables": 1
+     },
+     "badge_description": "Reverse badge: pale-yellow tent (bell-shaped). Matching front side: 2nd picture of the front row - gold-roofed building with a clock tower; same badge. This front artwork is also what the board shows in panorama slot 5.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Enchanted Towers",
+     "slot": 6,
+     "cost": {
+      "gold": 8,
+      "building_materials": 6,
+      "valuables": 3
+     },
+     "badge_description": "Reverse badge: white (silver-coloured) star. Matching front side: 3rd picture of the front row - buildings and towers on a mountain top; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Wall of Knowledge",
+     "slot": 7,
+     "cost": {
+      "gold": 6,
+      "building_materials": 4,
+      "valuables": 1
+     },
+     "badge_description": "Reverse badge: pale star-burst / spiky rosette ring. Unlike the other six reverses (plain brown leather look, badge above a centred plate) this reverse is a picture (striped round tower with a zig-zag stairway) with the single badge at the top and the name/cost plate at the bottom. Matching front side: 4th picture of the front row - the same scene with TWO badges (pale star-burst / spiky rosette ring + two pale cogwheel-like discs) and an additional smaller domed tower beside the main one. This front artwork is also what the board shows in panorama slot 7.",
+     "legible": "clear",
+     "uncertain_fields": []
+    }
+   ],
+   "text_printed_on_board": [
+    {
+     "name": "City Hall",
+     "note": "panorama slot 1: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Golden Temples",
+     "note": "panorama slot 2: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high). Two-line plate.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "note": "panorama slot 4: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Enchanted Towers",
+     "note": "panorama slot 6: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high). Two-line plate.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "City Hall",
+     "note": "text box 1 (lower left of the board): green header strip with an icon (white little house with a slanted pole/arm above it) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "note": "text box 2 (lower left of the board): green header strip with an icon (pale-yellow castle (three battlemented towers)) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mage Guild",
+     "note": "text box 3 (lower left of the board): green header strip with an icon (pale ring-like symbol (the star-burst badge at header size)) and this name; the effect text in the box under it is NOT legible. No tile of this faction is NAMED Mage Guild: the star-burst badge appears on the Wall of Knowledge tile (alone on its reverse, together with the cogwheel badge on its front).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Artifact Merchants",
+     "note": "text box 4 (lower left of the board): green header strip with an icon (pale-yellow tent (bell-shaped)) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Wall of Knowledge",
+     "note": "text box 5 (lower left of the board): green header strip with an icon (small pale two-part symbol (consistent with the cogwheel badge)) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    }
+   ],
+   "board_uncertain_fields": [],
+   "reader_note": "Page heading as printed: \"TOWN BOARD + TILES\", \"IN TOTAL: 1\", \"SIZE: 192×140 mm\". Other captions on the page: \"REVERSE - Tower Town Board\", \"Tower Town Board Tiles\", \"REVERSE - Tower Town Board Tiles\". The page shows 7 tile fronts (building picture + round badge, no text) and below them the 7 reverses (round badge, green name plate, cost row: number + coin stack = gold, number + white stone pile = building materials, number + red crystal = valuables). The reverses do NOT stand in the same left-to-right order as the fronts; fronts and reverses were paired by their badge. `building_tiles` lists the tiles in the left-to-right order of the REVERSE row. That order equals the order of the seven panorama slots of the board (tile 1 belongs to slot 1 ... tile 7 to slot 7: every slot either names that tile on its plate or shows that tile's front artwork); the FRONT row shows the same sequence starting with the tile of slot 4 (4, 5, 6, 7, 1, 2, 3). Tile names and all 21 cost digits were read from the embedded page images (66x140 px per tile, digits about 5 px high) enlarged 8-22x and cross-checked in a digit atlas (same-valued glyphs compared side by side) - legible. Header/plate lettering on the board front is only about 3 px high: names were identified from word shape and length and then checked by correlating each strip with the (shrunk) name plates of the tile reverses, which use the same lettering. Among the names of the same faction my reading always scored clearly highest; against all 21 different tile names of the four factions it scored highest every time as well (plates 0.60-0.97, headers 0.29-0.80), with two ties against a similar-looking name of another faction (Rampart plate \"Mystic Pond\" = Inferno \"Castle Gate\" 0.68; Inferno plate \"Citadel\" = Rampart \"Saplings\" 0.80). The names are therefore given with legible=\"partly\" (identified, not read letter by letter). Text boxes (text itself not legible, only its line pattern): the Citadel box and the Mage Guild box show the same line and icon pattern on all four boards of this job; the City Hall box does not (Tower: three lines, an icon pair, a short line, then two lines starting with an icon; Fortress: three lines, an icon pair, a short line, two more lines; Rampart: clearly shorter - two lines plus one line containing an icon pair; Inferno: three lines, an icon pair, a short line, a second icon pair). Panorama slots 3, 5 and 7 were matched to tile fronts by image correlation (0.99 Alchemical Workshops, 0.98 Artifact Merchants, 0.94 Wall of Knowledge; all other tile fronts below 0.6). The resource-track panel and the hammer/#/card panel are pixel-identical to those of the Rampart and Fortress boards (mean difference below 3 of 255). The reverse of Enchanted Towers shows a narrow strip of snowy landscape along its left edge. Board picture is only 203x145 px in the PDF, tiles 66x140 px."
+  },
+  {
+   "faction": "Rampart",
+   "product": "rampart",
+   "box": "B1",
+   "source": {
+    "doc": "cg-rampart",
+    "page": 15
+   },
+   "caption_as_printed": "Rampart Town Board (×1)",
+   "caption_matches_picture": true,
+   "income_tracks": {
+    "gold": "coin-stack icon, then 8 cells in a zig-zag row, every cell a two-digit number; best reading 10, 15, 20, 25, 30, 35, 40, 45 (digits are only about 3 px high in the embedded picture, so this sequence is a best reading from digit shapes and from the one-/two-digit pattern of the cells, NOT a digit-by-digit certain transcription)",
+    "building_materials": "white stone-pile icon, then 8 cells: five one-digit numbers followed by three two-digit numbers; best reading 0, 2, 4, 6, 8, 10, 12, 14 (digits are only about 3 px high in the embedded picture, so this sequence is a best reading from digit shapes and from the one-/two-digit pattern of the cells, NOT a digit-by-digit certain transcription)",
+    "valuables": "red crystal icon, then 8 cells, all one-digit numbers; best reading 0, 1, 2, 3, 4, 5, 6, 7 (digits are only about 3 px high in the embedded picture, so this sequence is a best reading from digit shapes and from the one-/two-digit pattern of the cells, NOT a digit-by-digit certain transcription; the 6th cell is crossed by a crack line of the stone texture)",
+    "note": null
+   },
+   "building_tiles": [
+    {
+     "name": "Housing Estate",
+     "slot": 1,
+     "cost": {
+      "gold": 5,
+      "building_materials": 3,
+      "valuables": 1
+     },
+     "badge_description": "Reverse badge: orange-red (bronze-coloured) star. Matching front side: 5th picture of the front row - cluster of small village houses; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Saplings",
+     "slot": 2,
+     "cost": {
+      "gold": 4,
+      "building_materials": 2,
+      "valuables": 1
+     },
+     "badge_description": "Reverse badge: pale-yellow castle (three battlemented towers). Unlike the other six reverses (plain brown leather look, badge above a centred plate) this reverse is a picture (timber fort on a green hill above village huts) with the single badge at the top and the name/cost plate at the bottom. Matching front side: 6th picture of the front row - the same scene with TWO badges (pale-yellow castle (three battlemented towers) + two pale cogwheel-like discs) and an added patch of young trees on the meadow.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Spring upon Arches",
+     "slot": 3,
+     "cost": {
+      "gold": 8,
+      "building_materials": 6,
+      "valuables": 3
+     },
+     "badge_description": "Reverse badge: white (silver-coloured) star. Matching front side: 7th picture of the front row - statue with a waterfall in the mist; same badge. This front artwork is also what the board shows in panorama slot 3.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "name"
+     ]
+    },
+    {
+     "name": "Mage Guild",
+     "slot": 4,
+     "cost": {
+      "gold": 4,
+      "building_materials": 2,
+      "valuables": 1
+     },
+     "badge_description": "Reverse badge: pale star-burst / spiky rosette ring. Matching front side: 1st picture of the front row - pagoda-like tower; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "City Hall",
+     "slot": 5,
+     "cost": {
+      "gold": 10,
+      "building_materials": 6,
+      "valuables": 0
+     },
+     "badge_description": "Reverse badge: white little house with a slanted pole/arm above it. Matching front side: 2nd picture of the front row - large thatched hall on stilts; same badge. This front artwork is also what the board shows in panorama slot 5.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mystic Pond",
+     "slot": 6,
+     "cost": {
+      "gold": 7,
+      "building_materials": 4,
+      "valuables": 0
+     },
+     "badge_description": "Reverse badge: pale-yellow tent (bell-shaped). Matching front side: 3rd picture of the front row - thatched house on stilts beside a pond; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Cliff behind the Glade",
+     "slot": 7,
+     "cost": {
+      "gold": 10,
+      "building_materials": 9,
+      "valuables": 4
+     },
+     "badge_description": "Reverse badge: yellow (gold) star. Matching front side: 4th picture of the front row - rocky cliff above a forest glade; same badge. This front artwork is also what the board shows in panorama slot 7.",
+     "legible": "clear",
+     "uncertain_fields": []
+    }
+   ],
+   "text_printed_on_board": [
+    {
+     "name": "Housing Estate",
+     "note": "panorama slot 1: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "note": "panorama slot 2 (upper plate): green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high). No tile reverse of this faction is named Citadel, so NO Citadel cost could be transcribed for Rampart from this page (the castle badge is on the Saplings tile). Name confirmed by correlation 0.93 with the \"Citadel\" plates of the Tower, Fortress and Inferno tiles.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Saplings",
+     "note": "panorama slot 2 (lower plate, directly under the Citadel plate): green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mage Guild",
+     "note": "panorama slot 4: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mystic Pond",
+     "note": "panorama slot 6: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "City Hall",
+     "note": "text box 1 (lower left of the board): green header strip with an icon (white little house with a slanted pole/arm above it) and this name; the effect text in the box under it is NOT legible. This box holds visibly less text than the City Hall boxes of the other three boards.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "note": "text box 2 (lower left of the board): green header strip with an icon (pale-yellow castle (three battlemented towers)) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mage Guild",
+     "note": "text box 3 (lower left of the board): green header strip with an icon (pale ring-like symbol (the star-burst badge at header size)) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mystic Pond",
+     "note": "text box 4 (lower left of the board): green header strip with an icon (pale-yellow tent (bell-shaped)) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Saplings",
+     "note": "text box 5 (lower left of the board): green header strip with an icon (small pale two-part symbol (consistent with the cogwheel badge)) and this name; the effect text in the box under it is NOT legible. The text of this box contains two small round coloured dots (one orange-red, one white) and, one line lower, a coin icon.",
+     "legible": "partly",
+     "uncertain_fields": []
+    }
+   ],
+   "board_uncertain_fields": [],
+   "reader_note": "Page heading as printed: \"TOWN BOARD + TILES\", \"IN TOTAL: 1\", \"SIZE: 192×140 mm\". Other captions on the page: \"REVERSE - Rampart Town Board\", \"Rampart Town Board Tiles\", \"REVERSE - Rampart Town Board Tiles\". The page shows 7 tile fronts (building picture + round badge, no text) and below them the 7 reverses (round badge, green name plate, cost row: number + coin stack = gold, number + white stone pile = building materials, number + red crystal = valuables). The reverses do NOT stand in the same left-to-right order as the fronts; fronts and reverses were paired by their badge. `building_tiles` lists the tiles in the left-to-right order of the REVERSE row. That order equals the order of the seven panorama slots of the board (tile 1 belongs to slot 1 ... tile 7 to slot 7: every slot either names that tile on its plate or shows that tile's front artwork); the FRONT row shows the same sequence starting with the tile of slot 4 (4, 5, 6, 7, 1, 2, 3). Tile names and all 21 cost digits were read from the embedded page images (66x140 px per tile, digits about 5 px high) enlarged 8-22x and cross-checked in a digit atlas (same-valued glyphs compared side by side) - legible. Header/plate lettering on the board front is only about 3 px high: names were identified from word shape and length and then checked by correlating each strip with the (shrunk) name plates of the tile reverses, which use the same lettering. Among the names of the same faction my reading always scored clearly highest; against all 21 different tile names of the four factions it scored highest every time as well (plates 0.60-0.97, headers 0.29-0.80), with two ties against a similar-looking name of another faction (Rampart plate \"Mystic Pond\" = Inferno \"Castle Gate\" 0.68; Inferno plate \"Citadel\" = Rampart \"Saplings\" 0.80). The names are therefore given with legible=\"partly\" (identified, not read letter by letter). Text boxes (text itself not legible, only its line pattern): the Citadel box and the Mage Guild box show the same line and icon pattern on all four boards of this job; the City Hall box does not (Tower: three lines, an icon pair, a short line, then two lines starting with an icon; Fortress: three lines, an icon pair, a short line, two more lines; Rampart: clearly shorter - two lines plus one line containing an icon pair; Inferno: three lines, an icon pair, a short line, a second icon pair). Panorama slots 3, 5 and 7 were matched to tile fronts by image correlation (1.00 Spring upon Arches, 1.00 City Hall, 0.97 Cliff behind the Glade; the other tile fronts reach at most 0.89 because all share the same misty sky). Tile name \"Spring upon Arches\": \"Spring\" and \"Arches\" are readable, the short middle word is blurred and read as \"upon\" (4 letters, second one with a descender) - flagged. Rampart is the only one of these four boards with two plates in one slot (Citadel above Saplings) and the only one whose tile set has no tile named Citadel. The resource-track panel and the hammer/#/card panel are pixel-identical to those of the Tower and Fortress boards. Reverses of Housing Estate and Spring upon Arches show a narrow strip of misty landscape along one edge. Board picture is only 203x145 px in the PDF, tiles 66x140 px."
+  },
+  {
+   "faction": "Fortress",
+   "product": "fortress",
+   "box": "B1",
+   "source": {
+    "doc": "cg-fortress",
+    "page": 16
+   },
+   "caption_as_printed": "Fortress Town Board (×1)",
+   "caption_matches_picture": true,
+   "income_tracks": {
+    "gold": "coin-stack icon, then 8 cells in a zig-zag row, every cell a two-digit number; best reading 10, 15, 20, 25, 30, 35, 40, 45 (digits are only about 3 px high in the embedded picture, so this sequence is a best reading from digit shapes and from the one-/two-digit pattern of the cells, NOT a digit-by-digit certain transcription)",
+    "building_materials": "white stone-pile icon, then 8 cells: five one-digit numbers followed by three two-digit numbers; best reading 0, 2, 4, 6, 8, 10, 12, 14 (digits are only about 3 px high in the embedded picture, so this sequence is a best reading from digit shapes and from the one-/two-digit pattern of the cells, NOT a digit-by-digit certain transcription)",
+    "valuables": "red crystal icon, then 8 cells, all one-digit numbers; best reading 0, 1, 2, 3, 4, 5, 6, 7 (digits are only about 3 px high in the embedded picture, so this sequence is a best reading from digit shapes and from the one-/two-digit pattern of the cells, NOT a digit-by-digit certain transcription; the 6th cell is crossed by a crack line of the stone texture)",
+    "note": null
+   },
+   "building_tiles": [
+    {
+     "name": "Mage Guild",
+     "slot": 1,
+     "cost": {
+      "gold": 4,
+      "building_materials": 2,
+      "valuables": 1
+     },
+     "badge_description": "Reverse badge: pale star-burst / spiky rosette ring. Matching front side: 5th picture of the front row - hide-covered hut with blue-green torches; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Swamp Lairs",
+     "slot": 2,
+     "cost": {
+      "gold": 8,
+      "building_materials": 6,
+      "valuables": 3
+     },
+     "badge_description": "Reverse badge: white (silver-coloured) star. Matching front side: 6th picture of the front row - stepped stone shrine topped by a horned skull; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Cage of Warlords",
+     "slot": 3,
+     "cost": {
+      "gold": 6,
+      "building_materials": 4,
+      "valuables": 1
+     },
+     "badge_description": "Reverse badge: orange-red (bronze-coloured) star. Unlike the other six reverses (plain brown leather look, badge above a centred plate) this reverse is a picture (tree houses around a big trunk with a red lantern) with the single badge at the top and the name/cost plate at the bottom. Matching front side: 7th picture of the front row - the same scene with TWO badges (orange-red (bronze-coloured) star + two pale cogwheel-like discs) and an added rounded structure at the top of the tree. This front artwork is also what the board shows in panorama slot 3.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "City Hall",
+     "slot": 4,
+     "cost": {
+      "gold": 10,
+      "building_materials": 4,
+      "valuables": 0
+     },
+     "badge_description": "Reverse badge: white little house with a slanted pole/arm above it. Matching front side: 1st picture of the front row - round tree house on a branch with a stone wall behind; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "slot": 5,
+     "cost": {
+      "gold": 8,
+      "building_materials": 5,
+      "valuables": 1
+     },
+     "badge_description": "Reverse badge: pale-yellow castle (three battlemented towers). Matching front side: 2nd picture of the front row - large stepped stone temple; same badge. This front artwork is also what the board shows in panorama slot 5.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Blood Obelisk",
+     "slot": 6,
+     "cost": {
+      "gold": 6,
+      "building_materials": 6,
+      "valuables": 0
+     },
+     "badge_description": "Reverse badge: pale-yellow tent (bell-shaped). Matching front side: 3rd picture of the front row - low stone wall with a small stepped tower in the swamp; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Nest upon the Pond",
+     "slot": 7,
+     "cost": {
+      "gold": 10,
+      "building_materials": 9,
+      "valuables": 4
+     },
+     "badge_description": "Reverse badge: yellow (gold) star. Matching front side: 4th picture of the front row - big nest of branches high between tree trunks; same badge. This front artwork is also what the board shows in panorama slot 7.",
+     "legible": "clear",
+     "uncertain_fields": []
+    }
+   ],
+   "text_printed_on_board": [
+    {
+     "name": "Mage Guild",
+     "note": "panorama slot 1: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Swamp Lairs",
+     "note": "panorama slot 2: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "City Hall",
+     "note": "panorama slot 4: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Blood Obelisk",
+     "note": "panorama slot 6: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "City Hall",
+     "note": "text box 1 (lower left of the board): green header strip with an icon (white little house with a slanted pole/arm above it) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "note": "text box 2 (lower left of the board): green header strip with an icon (pale-yellow castle (three battlemented towers)) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mage Guild",
+     "note": "text box 3 (lower left of the board): green header strip with an icon (pale ring-like symbol (the star-burst badge at header size)) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Blood Obelisk",
+     "note": "text box 4 (lower left of the board): green header strip with an icon (pale-yellow tent (bell-shaped)) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Cage of Warlords",
+     "note": "text box 5 (lower left of the board): green header strip with an icon (small pale two-part symbol (consistent with the cogwheel badge)) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    }
+   ],
+   "board_uncertain_fields": [],
+   "reader_note": "Page heading as printed: \"TOWN BOARD + TILES\", \"IN TOTAL: 1\", \"SIZE: 192×140 mm\". Other captions on the page: \"REVERSE - Fortress Town Board\", \"Fortress Town Board Tiles\", \"REVERSE - Fortress Town Board Tiles\". The page shows 7 tile fronts (building picture + round badge, no text) and below them the 7 reverses (round badge, green name plate, cost row: number + coin stack = gold, number + white stone pile = building materials, number + red crystal = valuables). The reverses do NOT stand in the same left-to-right order as the fronts; fronts and reverses were paired by their badge. `building_tiles` lists the tiles in the left-to-right order of the REVERSE row. That order equals the order of the seven panorama slots of the board (tile 1 belongs to slot 1 ... tile 7 to slot 7: every slot either names that tile on its plate or shows that tile's front artwork); the FRONT row shows the same sequence starting with the tile of slot 4 (4, 5, 6, 7, 1, 2, 3). Tile names and all 21 cost digits were read from the embedded page images (66x140 px per tile, digits about 5 px high) enlarged 8-22x and cross-checked in a digit atlas (same-valued glyphs compared side by side) - legible. Header/plate lettering on the board front is only about 3 px high: names were identified from word shape and length and then checked by correlating each strip with the (shrunk) name plates of the tile reverses, which use the same lettering. Among the names of the same faction my reading always scored clearly highest; against all 21 different tile names of the four factions it scored highest every time as well (plates 0.60-0.97, headers 0.29-0.80), with two ties against a similar-looking name of another faction (Rampart plate \"Mystic Pond\" = Inferno \"Castle Gate\" 0.68; Inferno plate \"Citadel\" = Rampart \"Saplings\" 0.80). The names are therefore given with legible=\"partly\" (identified, not read letter by letter). Text boxes (text itself not legible, only its line pattern): the Citadel box and the Mage Guild box show the same line and icon pattern on all four boards of this job; the City Hall box does not (Tower: three lines, an icon pair, a short line, then two lines starting with an icon; Fortress: three lines, an icon pair, a short line, two more lines; Rampart: clearly shorter - two lines plus one line containing an icon pair; Inferno: three lines, an icon pair, a short line, a second icon pair). Panorama slots 3, 5 and 7 were matched to tile fronts by image correlation (0.97 Cage of Warlords, 0.97 Citadel, 0.95 Nest upon the Pond; all other tile fronts below 0.7). The resource-track panel and the hammer/#/card panel are pixel-identical to those of the Tower and Rampart boards; this board gave the clearest view of the track numbers. Reverses of Swamp Lairs and City Hall show a narrow strip of dark swamp landscape along one edge. Board picture is only 203x145 px in the PDF, tiles 66x140 px."
+  },
+  {
+   "faction": "Inferno",
+   "product": "inferno",
+   "box": "B1",
+   "source": {
+    "doc": "cg-inferno",
+    "page": 16
+   },
+   "caption_as_printed": "Inferno Town Board (×1)",
+   "caption_matches_picture": true,
+   "income_tracks": {
+    "gold": "coin-stack icon, then 8 cells in a zig-zag row, every cell a two-digit number; best reading 10, 15, 20, 25, 30, 35, 40, 45 (digits are only about 3 px high in the embedded picture, so this sequence is a best reading from digit shapes and from the one-/two-digit pattern of the cells, NOT a digit-by-digit certain transcription) On this board the same track design is rendered a little blurrier than on the other three; layout and digit pattern look the same.",
+    "building_materials": "white stone-pile icon, then 8 cells: five one-digit numbers followed by three two-digit numbers; best reading 0, 2, 4, 6, 8, 10, 12, 14 (digits are only about 3 px high in the embedded picture, so this sequence is a best reading from digit shapes and from the one-/two-digit pattern of the cells, NOT a digit-by-digit certain transcription) On this board the same track design is rendered a little blurrier than on the other three; layout and digit pattern look the same.",
+    "valuables": "red crystal icon, then 8 cells, all one-digit numbers; best reading 0, 1, 2, 3, 4, 5, 6, 7 (digits are only about 3 px high in the embedded picture, so this sequence is a best reading from digit shapes and from the one-/two-digit pattern of the cells, NOT a digit-by-digit certain transcription; the 6th cell is crossed by a crack line of the stone texture) On this board the same track design is rendered a little blurrier than on the other three; layout and digit pattern look the same.",
+    "note": null
+   },
+   "building_tiles": [
+    {
+     "name": "City Hall",
+     "slot": 1,
+     "cost": {
+      "gold": 13,
+      "building_materials": 5,
+      "valuables": 0
+     },
+     "badge_description": "Reverse badge: white little house with a slanted pole/arm above it. Matching front side: 5th picture of the front row - building with teal-lit windows above a small lit house; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Castle Gate",
+     "slot": 2,
+     "cost": {
+      "gold": 7,
+      "building_materials": 5,
+      "valuables": 0
+     },
+     "badge_description": "Reverse badge: pale-yellow tent (bell-shaped). Matching front side: 6th picture of the front row - fiery gateway under crossed horn-like arches; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Brimstone Stormclouds",
+     "slot": 3,
+     "cost": {
+      "gold": 6,
+      "building_materials": 3,
+      "valuables": 2
+     },
+     "badge_description": "Reverse badge: orange-red (bronze-coloured) star. Unlike the other six reverses (plain brown leather look, badge above a centred plate) this reverse is a picture (twin-towered castle on a rock with a lava stream) with the single badge at the top and the name/cost plate at the bottom. Matching front side: 7th picture of the front row - the same scene with TWO badges (orange-red (bronze-coloured) star + two pale cogwheel-like discs) and an added black cloud in the sky. This front artwork is also what the board shows in panorama slot 3.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "slot": 4,
+     "cost": {
+      "gold": 9,
+      "building_materials": 4,
+      "valuables": 1
+     },
+     "badge_description": "Reverse badge: pale-yellow castle (three battlemented towers). Matching front side: 1st picture of the front row - dark twin-towered keep standing in lava; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Hellfire Palace",
+     "slot": 5,
+     "cost": {
+      "gold": 10,
+      "building_materials": 9,
+      "valuables": 4
+     },
+     "badge_description": "Reverse badge: yellow (gold) star. Matching front side: 2nd picture of the front row - horned, winged demon-skull palace above a lava lake; same badge. This front artwork is also what the board shows in panorama slot 5.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Gates of Abyss",
+     "slot": 6,
+     "cost": {
+      "gold": 9,
+      "building_materials": 6,
+      "valuables": 3
+     },
+     "badge_description": "Reverse badge: white (silver-coloured) star. Matching front side: 3rd picture of the front row - low spiky horned lair on dark rock; same badge.",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mage Guild",
+     "slot": 7,
+     "cost": {
+      "gold": 4,
+      "building_materials": 2,
+      "valuables": 1
+     },
+     "badge_description": "Reverse badge: pale star-burst / spiky rosette ring. Matching front side: 4th picture of the front row - glowing pagoda-like tower; same badge. This front artwork is also what the board shows in panorama slot 7.",
+     "legible": "clear",
+     "uncertain_fields": []
+    }
+   ],
+   "text_printed_on_board": [
+    {
+     "name": "City Hall",
+     "note": "panorama slot 1: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Castle Gate",
+     "note": "panorama slot 2: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "note": "panorama slot 4: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Gates of Abyss",
+     "note": "panorama slot 6: green name plate with a cost row under it (coin, stone and crystal icons with a number each); the cost digits are NOT legible on the board picture (about 2 px high).",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "City Hall",
+     "note": "text box 1 (lower left of the board): green header strip with an icon (white little house with a slanted pole/arm above it) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "note": "text box 2 (lower left of the board): green header strip with an icon (pale-yellow castle (three battlemented towers)) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mage Guild",
+     "note": "text box 3 (lower left of the board): green header strip with an icon (pale ring-like symbol (the star-burst badge at header size)) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Castle Gate",
+     "note": "text box 4 (lower left of the board): green header strip with an icon (pale-yellow tent (bell-shaped)) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Brimstone Stormclouds",
+     "note": "text box 5 (lower left of the board): green header strip with an icon (small pale two-part symbol (consistent with the cogwheel badge)) and this name; the effect text in the box under it is NOT legible.",
+     "legible": "partly",
+     "uncertain_fields": []
+    }
+   ],
+   "board_uncertain_fields": [],
+   "reader_note": "Page heading as printed: \"TOWN BOARD + TILES\", \"IN TOTAL: 1\", \"SIZE: 192×140 mm\". Other captions on the page: \"REVERSE - Inferno Town Board\", \"Inferno Town Board Tiles\", \"REVERSE - Inferno Town Board Tiles\". The page shows 7 tile fronts (building picture + round badge, no text) and below them the 7 reverses (round badge, green name plate, cost row: number + coin stack = gold, number + white stone pile = building materials, number + red crystal = valuables). The reverses do NOT stand in the same left-to-right order as the fronts; fronts and reverses were paired by their badge. `building_tiles` lists the tiles in the left-to-right order of the REVERSE row. That order equals the order of the seven panorama slots of the board (tile 1 belongs to slot 1 ... tile 7 to slot 7: every slot either names that tile on its plate or shows that tile's front artwork); the FRONT row shows the same sequence starting with the tile of slot 4 (4, 5, 6, 7, 1, 2, 3). Tile names and all 21 cost digits were read from the embedded page images (66x140 px per tile, digits about 5 px high) enlarged 8-22x and cross-checked in a digit atlas (same-valued glyphs compared side by side) - legible. Header/plate lettering on the board front is only about 3 px high: names were identified from word shape and length and then checked by correlating each strip with the (shrunk) name plates of the tile reverses, which use the same lettering. Among the names of the same faction my reading always scored clearly highest; against all 21 different tile names of the four factions it scored highest every time as well (plates 0.60-0.97, headers 0.29-0.80), with two ties against a similar-looking name of another faction (Rampart plate \"Mystic Pond\" = Inferno \"Castle Gate\" 0.68; Inferno plate \"Citadel\" = Rampart \"Saplings\" 0.80). The names are therefore given with legible=\"partly\" (identified, not read letter by letter). Text boxes (text itself not legible, only its line pattern): the Citadel box and the Mage Guild box show the same line and icon pattern on all four boards of this job; the City Hall box does not (Tower: three lines, an icon pair, a short line, then two lines starting with an icon; Fortress: three lines, an icon pair, a short line, two more lines; Rampart: clearly shorter - two lines plus one line containing an icon pair; Inferno: three lines, an icon pair, a short line, a second icon pair). Panorama slots 3, 5 and 7 were matched to tile fronts by image correlation (0.96 Brimstone Stormclouds, 0.97 Hellfire Palace, 0.97 Mage Guild; all other tile fronts below 0.8). City Hall gold cost reads 13 (two glyphs \"1\" and \"3\"): the second glyph was pixel-checked against the 3s and 5s of the other tiles (strokes on the right in its 2nd and 4th pixel rows = 3, not 5; not a ring = not 0), so 13 is given as a clear reading although City Hall costs 10 gold on the other three boards of this job. The \"3\" (building materials) of Brimstone Stormclouds is fainter than the other digits because its plate lies on a picture; same pixel check = 3. Reverses of Castle Gate (left edge) and Citadel (right edge) show a strip of red landscape. Board picture is only 202x148 px in the PDF, tiles 66x140 px."
+  },
+  {
+   "faction": "Stronghold",
+   "product": "stronghold",
+   "box": "B2",
+   "source": {
+    "doc": "cg-stronghold",
+    "page": 19
+   },
+   "caption_as_printed": "Stronghold Town Board (×1)",
+   "caption_matches_picture": true,
+   "income_tracks": {
+    "gold": "10, 15, 20, 25, 30, 35, 40, 45 (8 spaces, coin-stack icon at the left)",
+    "building_materials": "0, 2, 4, 6, 8, 10, 12, 14 (8 spaces, white-stones icon at the left)",
+    "valuables": "0, 1, 2, 3, 4, 5, 6, 7 (8 spaces, red-crystal icon at the left; the \"5\" is crossed by a pale marble-vein line of the background and was read from its remaining shape and its place in the row)",
+    "note": null
+   },
+   "building_tiles": [
+    {
+     "name": "City Hall",
+     "slot": 1,
+     "cost": {
+      "gold": 10,
+      "building_materials": 4,
+      "valuables": 0
+     },
+     "badge_description": "long trumpet/horn with a small hanging banner",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Fort under the Nest",
+     "slot": 2,
+     "cost": {
+      "gold": 8,
+      "building_materials": 6,
+      "valuables": 3
+     },
+     "badge_description": "solid silver (white) five-point star",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Hall of Valhalla",
+     "slot": 3,
+     "cost": {
+      "gold": 8,
+      "building_materials": 3,
+      "valuables": 0
+     },
+     "badge_description": "striped pavilion tent",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Freelancer's Guild",
+     "slot": 4,
+     "cost": {
+      "gold": 2,
+      "building_materials": 2,
+      "valuables": 0
+     },
+     "badge_description": "reverse side: solid bronze (orange-brown) five-point star at the BOTTOM of the tile; front side: two badges side by side - the same bronze star + a pair of cog wheels",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "slot": 5,
+     "cost": {
+      "gold": 8,
+      "building_materials": 4,
+      "valuables": 1
+     },
+     "badge_description": "castle wall with three battlement towers and a gate",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mage Guild",
+     "slot": 6,
+     "cost": {
+      "gold": 4,
+      "building_materials": 2,
+      "valuables": 1
+     },
+     "badge_description": "outlined five-point star ringed by small dots",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mountain Caves",
+     "slot": 7,
+     "cost": {
+      "gold": 10,
+      "building_materials": 8,
+      "valuables": 4
+     },
+     "badge_description": "solid gold (yellow) five-point star",
+     "legible": "clear",
+     "uncertain_fields": []
+    }
+   ],
+   "text_printed_on_board": [
+    {
+     "name": "City Hall",
+     "note": "Slot label cost row: three numbers before the coin / white-stones / red-crystal icons, about 3 px tall in the 316x227 px board picture - not reliably legible there (for the same building name the tile reverse clearly prints 10 / 4 / 0). Text box (partly legible): at the start of each Resource round choose one of two options, each introduced by a small yellow zig-zag icon: (a) draw 2 cards from the M&M Deck, or (b) \"2\" + white-stones icon, i.e. 2 building materials (no verb printed). Both digits are blurred; \"2\" is the best reading for each.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "label cost digits",
+      "text box digits (2 cards / 2 building materials)"
+     ]
+    },
+    {
+     "name": "Fort under the Nest",
+     "note": "Slot label cost row: three numbers before the coin / white-stones / red-crystal icons, about 3 px tall in the 316x227 px board picture - not reliably legible there (for the same building name the tile reverse clearly prints 8 / 6 / 3). No effect text printed on the board.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "label cost digits"
+     ]
+    },
+    {
+     "name": "Barracks Tower",
+     "note": "Name is a doubtful reading: two lines of about 8 and 5 letters, word shapes fit \"Barracks\" / \"Tower\" at 28x enlargement but the letters are only 2-3 px wide. Its cost row is NOT legible; the blurred glyph pattern looks like the board's own Mage Guild row (whose tile prints 4 / 2 / 1), which is a resemblance, not a reading - treat the cost as unknown. This label sits directly above the \"Freelancer's Guild\" label in the same slot, and nothing else on the page (tiles, text boxes, captions) repeats the name.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "name",
+      "cost (unread)"
+     ]
+    },
+    {
+     "name": "Freelancer's Guild",
+     "note": "Slot label cost row: three numbers before the coin / white-stones / red-crystal icons, about 3 px tall in the 316x227 px board picture - not reliably legible there (for the same building name the tile reverse clearly prints 2 / 2 / 0). Text box (partly legible): every win against Neutral Units pays 1 gold; for Reinforcing or Recruiting, building materials and valuables may be spent as if they were gold. The \"1\" is blurred.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "label cost digits",
+      "text box digit (gain 1 gold)"
+     ]
+    },
+    {
+     "name": "Mage Guild",
+     "note": "Slot label cost row: three numbers before the coin / white-stones / red-crystal icons, about 3 px tall in the 316x227 px board picture - not reliably legible there (for the same building name the tile reverse clearly prints 4 / 2 / 1). Text box (partly legible): on building it, Search (2) twice in the deck marked by a small yellow icon; afterwards, once per own turn, pay gold (hand icon + one digit) to Search (2) again. The price digit is unclear: it looks like 6 on this board (5 or 6).",
+     "legible": "partly",
+     "uncertain_fields": [
+      "label cost digits",
+      "text box digit (gold price to Search, 5 or 6)"
+     ]
+    },
+    {
+     "name": "Citadel",
+     "note": "Text box (partly legible): makes Reinforcing units available; when the town is under siege, 3 Walls, 1 Gate and 1 Arrow Tower cards are added to the Combat board. Digits are blurred but read 3 / 1 / 1 on this board.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "text box digits (3 Walls / 1 Gate / 1 Arrow Tower)"
+     ]
+    },
+    {
+     "name": "Hall of Valhalla",
+     "note": "Text box (partly legible): once each round one of your units gets +1 Attack (crossed-swords icon) for a single attack. The \"+1\" is blurred.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "text box digit (+1)"
+     ]
+    }
+   ],
+   "board_uncertain_fields": [
+    "printed_board_buildings: name \"Barracks Tower\" (doubtful reading) and its unread cost",
+    "printed_board_buildings: all digits inside the board's fine print (label cost rows, text boxes)"
+   ],
+   "reader_note": "Tiles: 7 fronts and 7 reverses are pictured, in the same left-to-right order in both rows; front/reverse pairs were matched by position and by the identical badge, and the order equals the slot order on the board (labels in slots 1, 2, 4, 6 and tile art in slots 3, 5, 7 agree with tiles 1-7). All 7 names and 21 cost numbers on the reverses are clear at 7x-15x enlargement (3/8/9 digits compared side by side). Mountain Caves has no text on the board (slot 7 shows only its art and gold star). ODDITY: the board prints one more building label than there are tiles - the upper label in slot 4 (best reading \"Barracks Tower\", cost unreadable). Because the Freelancer's Guild tile reverse already carries a bronze star and has its own label at the top, slot 4 seems to be a two-step slot, but that is an inference from the picture, not something printed. The embedded pictures are only 150 ppi (board front 316x227 px, board reverse 316x230 px, each tile 103x218 px), so a 300 dpi re-render of the PDF cannot add detail; board fine print is therefore only partly legible."
+  },
+  {
+   "faction": "Conflux",
+   "product": "conflux",
+   "box": "B2",
+   "source": {
+    "doc": "cg-conflux",
+    "page": 19
+   },
+   "caption_as_printed": "Inferno Town Board (×1)",
+   "caption_matches_picture": false,
+   "income_tracks": {
+    "gold": "10, 15, 20, 25, 30, 35, 40, 45 (8 spaces, coin-stack icon at the left)",
+    "building_materials": "0, 2, 4, 6, 8, 10, 12, 14 (8 spaces, white-stones icon at the left)",
+    "valuables": "0, 1, 2, 3, 4, 5, 6, 7 (8 spaces, red-crystal icon at the left; the \"5\" is crossed by a pale marble-vein line of the background and was read from its remaining shape and its place in the row)",
+    "note": null
+   },
+   "building_tiles": [
+    {
+     "name": "City Hall",
+     "slot": 1,
+     "cost": {
+      "gold": 10,
+      "building_materials": 4,
+      "valuables": 0
+     },
+     "badge_description": "long trumpet/horn with a small hanging banner",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Magic University",
+     "slot": 2,
+     "cost": {
+      "gold": 7,
+      "building_materials": 3,
+      "valuables": 0
+     },
+     "badge_description": "striped pavilion tent",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mage Guild",
+     "slot": 3,
+     "cost": {
+      "gold": 4,
+      "building_materials": 2,
+      "valuables": 1
+     },
+     "badge_description": "outlined five-point star ringed by small dots",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Altars of Fire and Earth",
+     "slot": 4,
+     "cost": {
+      "gold": 8,
+      "building_materials": 6,
+      "valuables": 3
+     },
+     "badge_description": "solid silver (white) five-point star",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Magical Pyre",
+     "slot": 5,
+     "cost": {
+      "gold": 9,
+      "building_materials": 8,
+      "valuables": 4
+     },
+     "badge_description": "solid gold (yellow) five-point star",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "slot": 6,
+     "cost": {
+      "gold": 8,
+      "building_materials": 4,
+      "valuables": 1
+     },
+     "badge_description": "castle wall with three battlement towers and a gate",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Garden of Life",
+     "slot": 7,
+     "cost": {
+      "gold": 2,
+      "building_materials": 1,
+      "valuables": 1
+     },
+     "badge_description": "reverse side: solid bronze (orange-brown) five-point star at the BOTTOM of the tile; front side: two badges side by side - the same bronze star + a pair of cog wheels",
+     "legible": "clear",
+     "uncertain_fields": []
+    }
+   ],
+   "text_printed_on_board": [
+    {
+     "name": "City Hall",
+     "note": "Slot label cost row: three numbers before the coin / white-stones / red-crystal icons, about 3 px tall in the 316x227 px board picture - not reliably legible there (for the same building name the tile reverse clearly prints 10 / 4 / 0). Text box (partly legible): at the start of each Resource round choose one of two options, each introduced by a small yellow zig-zag icon: (a) one digit + coin icon, i.e. an amount of gold (digit looks like 6 - unclear; the coin icon sits at the start of the following line), or (b) Search (2) in the deck marked by a small yellow icon.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "label cost digits",
+      "text box digit (gold amount, looks like 6)"
+     ]
+    },
+    {
+     "name": "Magic University",
+     "note": "Slot label cost row: three numbers before the coin / white-stones / red-crystal icons, about 3 px tall in the 316x227 px board picture - not reliably legible there (for the same building name the tile reverse clearly prints 7 / 3 / 0). Text box (partly legible): once each round, instead of Searching the deck marked by a small yellow icon, name a School of Magic, discard from the top of the Spell deck until a spell of that school turns up, and take that spell into your hand.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "label cost digits"
+     ]
+    },
+    {
+     "name": "Altars of Fire and Earth",
+     "note": "Slot label cost row: three numbers before the coin / white-stones / red-crystal icons, about 3 px tall in the 316x227 px board picture - not reliably legible there (for the same building name the tile reverse clearly prints 8 / 6 / 3). No effect text printed on the board.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "label cost digits"
+     ]
+    },
+    {
+     "name": "Citadel",
+     "note": "Slot label cost row: three numbers before the coin / white-stones / red-crystal icons, about 3 px tall in the 316x227 px board picture - not reliably legible there (for the same building name the tile reverse clearly prints 8 / 4 / 1). Text box (partly legible): makes Reinforcing units available; when the town is under siege, 3 Walls, 1 Gate and 1 Arrow Tower cards are added to the Combat board. Digits are blurred but read 3 / 1 / 1 on this board.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "label cost digits",
+      "text box digits (3 Walls / 1 Gate / 1 Arrow Tower)"
+     ]
+    },
+    {
+     "name": "Mage Guild",
+     "note": "Text box (partly legible): on building it, Search (2) twice in the deck marked by a small yellow icon; afterwards, once per own turn, pay gold (hand icon + one digit) to Search (2) again. The price digit is unclear: it looks like 5 on this board (5 or 6).",
+     "legible": "partly",
+     "uncertain_fields": [
+      "text box digit (gold price to Search, 5 or 6)"
+     ]
+    },
+    {
+     "name": "Garden of Life",
+     "note": "Text box (partly legible, last line faint): when each round begins you may Recruit or Reinforce Sprites for free.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "text box wording (last line \"for free\" is faint)"
+     ]
+    }
+   ],
+   "board_uncertain_fields": [
+    "printed_board_buildings: all digits inside the board's fine print (label cost rows, text boxes)"
+   ],
+   "reader_note": "CAPTION MISMATCH: the page captions the board, its reverse and both tile rows as \"Inferno ...\" while the pictures show the Conflux town board and Conflux building tiles (see caption_mismatch_note). Tiles: 7 fronts and 7 reverses are pictured in the same left-to-right order in both rows; pairs were matched by position and by the identical badge, and the order equals the slot order on the board. All 7 names and 21 cost numbers on the reverses are clear at 7x-15x enlargement. Altars of Fire and Earth and Magical Pyre have no text box on the board. The slot that holds the bronze-star tile (slot 7, Garden of Life) is covered by the tile in the picture, so whatever is printed underneath is not visible. Embedded pictures are only 150 ppi (board 316x227 px, tiles 103x218 px); board fine print is therefore only partly legible."
+  },
+  {
+   "faction": "Cove",
+   "product": "cove",
+   "box": "B2",
+   "source": {
+    "doc": "cg-cove",
+    "page": 18
+   },
+   "caption_as_printed": "Cove Town Board (×1)",
+   "caption_matches_picture": true,
+   "income_tracks": {
+    "gold": "10, 15, 20, 25, 30, 35, 40, 45 (8 spaces, coin-stack icon at the left)",
+    "building_materials": "0, 2, 4, 6, 8, 10, 12, 14 (8 spaces, white-stones icon at the left)",
+    "valuables": "0, 1, 2, 3, 4, 5, 6, 7 (8 spaces, red-crystal icon at the left; the \"5\" is crossed by a pale marble-vein line of the background and was read from its remaining shape and its place in the row)",
+    "note": null
+   },
+   "building_tiles": [
+    {
+     "name": "Thieves' Guild",
+     "slot": 1,
+     "cost": {
+      "gold": 4,
+      "building_materials": 2,
+      "valuables": 1
+     },
+     "badge_description": "striped pavilion tent",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "City Hall",
+     "slot": 2,
+     "cost": {
+      "gold": 10,
+      "building_materials": 4,
+      "valuables": 0
+     },
+     "badge_description": "long trumpet/horn with a small hanging banner",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Pub",
+     "slot": 3,
+     "cost": {
+      "gold": 3,
+      "building_materials": 2,
+      "valuables": 0
+     },
+     "badge_description": "reverse side: solid bronze (orange-brown) five-point star at the BOTTOM of the tile; front side: two badges side by side - the same bronze star + a pair of cog wheels",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Mage Guild",
+     "slot": 4,
+     "cost": {
+      "gold": 4,
+      "building_materials": 2,
+      "valuables": 1
+     },
+     "badge_description": "outlined five-point star ringed by small dots",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Redoubted Vortex",
+     "slot": 5,
+     "cost": {
+      "gold": 10,
+      "building_materials": 8,
+      "valuables": 4
+     },
+     "badge_description": "solid gold (yellow) five-point star",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Citadel",
+     "slot": 6,
+     "cost": {
+      "gold": 8,
+      "building_materials": 4,
+      "valuables": 1
+     },
+     "badge_description": "castle wall with three battlement towers and a gate",
+     "legible": "clear",
+     "uncertain_fields": []
+    },
+    {
+     "name": "Nests Towering the Sea",
+     "slot": 7,
+     "cost": {
+      "gold": 8,
+      "building_materials": 6,
+      "valuables": 3
+     },
+     "badge_description": "solid silver (white) five-point star",
+     "legible": "clear",
+     "uncertain_fields": []
+    }
+   ],
+   "text_printed_on_board": [
+    {
+     "name": "Thieves' Guild",
+     "note": "Slot label cost row: three numbers before the coin / white-stones / red-crystal icons, about 3 px tall in the 316x227 px board picture - not reliably legible there (for the same building name the tile reverse clearly prints 4 / 2 / 1). Text box (partly legible): once on your turn pick any single deck in the game, another player's M&M deck included; view its top 2 cards, discard one of them and return the other to the top. The \"2\" is blurred.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "label cost digits",
+      "text box digit (top 2 cards)"
+     ]
+    },
+    {
+     "name": "City Hall",
+     "note": "Slot label cost row: three numbers before the coin / white-stones / red-crystal icons, about 3 px tall in the 316x227 px board picture - not reliably legible there (for the same building name the tile reverse clearly prints 10 / 4 / 0). Text box (partly legible): at the start of each Resource round choose one of two options, each introduced by a small yellow zig-zag icon: (a) one digit + coin icon, i.e. an amount of gold (digit looks like 6 - unclear), or (b) remove 1 of what a small gold icon shows from your hand to gain 1 of what a pale rectangular icon shows. Neither of those two icons can be identified at this size.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "label cost digits",
+      "text box digit (gold amount, looks like 6)",
+      "text box icons (what is removed / gained)"
+     ]
+    },
+    {
+     "name": "Mage Guild",
+     "note": "Slot label cost row: three numbers before the coin / white-stones / red-crystal icons, about 3 px tall in the 316x227 px board picture - not reliably legible there (for the same building name the tile reverse clearly prints 4 / 2 / 1). Text box (partly legible): on building it, Search (2) twice in the deck marked by a small yellow icon; afterwards, once per own turn, pay gold (hand icon + one digit) to Search (2) again. The price digit is unclear: it looks like 5 on this board (5 or 6).",
+     "legible": "partly",
+     "uncertain_fields": [
+      "label cost digits",
+      "text box digit (gold price to Search, 5 or 6)"
+     ]
+    },
+    {
+     "name": "Citadel",
+     "note": "Slot label cost row: three numbers before the coin / white-stones / red-crystal icons, about 3 px tall in the 316x227 px board picture - not reliably legible there (for the same building name the tile reverse clearly prints 8 / 4 / 1). Text box (partly legible): makes Reinforcing units available; when the town is under siege, 3 Walls, 1 Gate and 1 Arrow Tower cards are added to the Combat board. Digits are blurred but read 3 / 1 / 1 on this board.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "label cost digits",
+      "text box digits (3 Walls / 1 Gate / 1 Arrow Tower)"
+     ]
+    },
+    {
+     "name": "Pub",
+     "note": "Text box (partly legible): once in a round whose name is blurred (best reading \"Astrologers' round\"), while Reinforcing a unit, lower the reinforcement cost by 3 gold, to a minimum of 0. The \"3\" is blurred.",
+     "legible": "partly",
+     "uncertain_fields": [
+      "text box wording (\"Astrologers' round\")",
+      "text box digit (reduce by 3 gold)"
+     ]
+    }
+   ],
+   "board_uncertain_fields": [
+    "printed_board_buildings: all digits and the icons inside the board's fine print (label cost rows, text boxes)"
+   ],
+   "reader_note": "Caption and picture agree (plaque on the reverse reads \"Cove\"). Tiles: 7 fronts and 7 reverses are pictured in the same left-to-right order in both rows; pairs were matched by position and by the identical badge, and the order equals the slot order on the board. All 7 names and 21 cost numbers on the reverses are clear at 7x-15x enlargement; the three unusual names (Thieves' Guild, Redoubted Vortex, Nests Towering the Sea) were re-read at 14x and are transcribed letter for letter as printed. Redoubted Vortex and Nests Towering the Sea have no text box on the board. The slot that holds the bronze-star tile (slot 3, Pub) is covered by the tile in the picture, so whatever is printed underneath is not visible. Embedded pictures are only 150 ppi (board 316x227 px, tiles 103x218 px); board fine print is therefore only partly legible."
+  }
+ ]
+}

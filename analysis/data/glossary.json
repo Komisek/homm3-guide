@@ -1,0 +1,1609 @@
+{
+ "_meta": {
+  "title": "Czech-English glossary of game terms",
+  "status": "directly extracted (terms as printed by the publisher); pairing of the Czech and English term done by us",
+  "en_source": {
+   "doc_id": "rulebook",
+   "file": "homm-rulebook_EN.pdf"
+  },
+  "cs_source": {
+   "doc_id": "rulebook-cz",
+   "file": "HoMM-Rulebook_CZ.pdf",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Rulebook_CZ.pdf"
+  },
+  "method": "Each English term was located in the English rulebook text layer and each Czech term in the Czech rulebook text layer (regex stems tolerate inflection). The page is the first page on which the term occurs; the two books share pagination (40 pages each).",
+  "limits": [
+   "Only the Czech RULEBOOK was read. The other 14 Czech companion PDFs (mission books, Battlefield rulebook, Tournament book, designer's commentary) were not read, so expansion terms (Tower, Rampart, Fortress, Inferno, Stronghold, Conflux, Cove, war machines, ships, elemental fields, ...) have NO verified Czech form here - gap.",
+   "Czech forms are given in the nominative as far as the rulebook prints them; a few are normalised from an inflected occurrence (e.g. 'k objevení').",
+   "Card names (spells, artifacts, abilities) are not covered."
+  ],
+  "count": 176,
+  "not_verified": []
+ },
+ "terms": [
+  {
+   "id": "rulebook",
+   "category": "component",
+   "en": "Rulebook",
+   "cs": "pravidla",
+   "en_first_page": 1,
+   "cs_first_page": 1,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "mission-book",
+   "category": "component",
+   "en": "Mission Book",
+   "cs": "Kniha misí",
+   "en_first_page": 3,
+   "cs_first_page": 3,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "tournament-book",
+   "category": "component",
+   "en": "Tournament Book",
+   "cs": "Kniha turnajů",
+   "en_first_page": 3,
+   "cs_first_page": 3,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "map-tile",
+   "category": "component",
+   "en": "Map tile",
+   "cs": "dílek mapy",
+   "en_first_page": 2,
+   "cs_first_page": 3,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "starting-tile",
+   "category": "component",
+   "en": "Starting tile",
+   "cs": "startovní dílek",
+   "en_first_page": 3,
+   "cs_first_page": 3,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "far-tile",
+   "category": "component",
+   "en": "Far tile",
+   "cs": "daleký dílek",
+   "en_first_page": 3,
+   "cs_first_page": 3,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "near-tile",
+   "category": "component",
+   "en": "Near tile",
+   "cs": "blízký dílek",
+   "en_first_page": 3,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "center-tile",
+   "category": "component",
+   "en": "Center tile",
+   "cs": "středový dílek",
+   "en_first_page": 3,
+   "cs_first_page": 3,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "player-s-aid",
+   "category": "component",
+   "en": "Player's Aid",
+   "cs": "přehledová karta",
+   "en_first_page": 3,
+   "cs_first_page": 3,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "combat-board",
+   "category": "component",
+   "en": "Combat Board",
+   "cs": "deska bojiště",
+   "en_first_page": 3,
+   "cs_first_page": 3,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "town-board",
+   "category": "component",
+   "en": "Town Board",
+   "cs": "deska města",
+   "en_first_page": 3,
+   "cs_first_page": 3,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "building-tile",
+   "category": "component",
+   "en": "Building tile",
+   "cs": "dílek (městské) budovy",
+   "en_first_page": 8,
+   "cs_first_page": 3,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "hero-model",
+   "category": "component",
+   "en": "Hero model",
+   "cs": "figurka hrdiny",
+   "en_first_page": 3,
+   "cs_first_page": 3,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "attack-die",
+   "category": "component",
+   "en": "Attack die",
+   "cs": "kostka útoku",
+   "en_first_page": 9,
+   "cs_first_page": 3,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "resource-die",
+   "category": "component",
+   "en": "Resource die",
+   "cs": "kostka surovin",
+   "en_first_page": 8,
+   "cs_first_page": 3,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "treasure-die",
+   "category": "component",
+   "en": "Treasure die",
+   "cs": "kostka pokladu",
+   "en_first_page": 14,
+   "cs_first_page": 3,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "round-tracker",
+   "category": "component",
+   "en": "Round tracker",
+   "cs": "počítadlo kol",
+   "en_first_page": 4,
+   "cs_first_page": 4,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "hero-card",
+   "category": "component",
+   "en": "Hero card",
+   "cs": "karta hrdiny",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "unit-card",
+   "category": "component",
+   "en": "Unit card",
+   "cs": "karta jednotky",
+   "en_first_page": 4,
+   "cs_first_page": 4,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "neutral-unit-card",
+   "category": "component",
+   "en": "Neutral Unit card",
+   "cs": "karta neutrální jednotky",
+   "en_first_page": 4,
+   "cs_first_page": 4,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "ability-card",
+   "category": "component",
+   "en": "Ability card",
+   "cs": "karta dovednosti",
+   "en_first_page": 4,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "artifact-card",
+   "category": "component",
+   "en": "Artifact card",
+   "cs": "karta artefaktu",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "spell-card",
+   "category": "component",
+   "en": "Spell card",
+   "cs": "karta kouzla",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "specialty-card",
+   "category": "component",
+   "en": "Specialty card",
+   "cs": "karta zaměření",
+   "en_first_page": 4,
+   "cs_first_page": 4,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "statistics-card",
+   "category": "component",
+   "en": "Statistics card",
+   "cs": "základní karta",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "ai-card",
+   "category": "component",
+   "en": "AI card",
+   "cs": "karta AI",
+   "en_first_page": 4,
+   "cs_first_page": 4,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "wall-card",
+   "category": "component",
+   "en": "Wall card",
+   "cs": "karta hradeb",
+   "en_first_page": 4,
+   "cs_first_page": 4,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "gate-card",
+   "category": "component",
+   "en": "Gate card",
+   "cs": "karta brány",
+   "en_first_page": 4,
+   "cs_first_page": 4,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "arrow-tower-card",
+   "category": "component",
+   "en": "Arrow Tower card",
+   "cs": "karta střílny",
+   "en_first_page": 4,
+   "cs_first_page": 4,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "astrologers-proclaim-card",
+   "category": "component",
+   "en": "Astrologers Proclaim card",
+   "cs": "hvězdářská vyhláška",
+   "en_first_page": 4,
+   "cs_first_page": 4,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "gold-token",
+   "category": "component",
+   "en": "Gold token",
+   "cs": "žeton zlaťáků",
+   "en_first_page": 5,
+   "cs_first_page": 5,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "build-token",
+   "category": "component",
+   "en": "Build token",
+   "cs": "žeton výstavby",
+   "en_first_page": 5,
+   "cs_first_page": 5,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "population-token",
+   "category": "component",
+   "en": "Population token",
+   "cs": "žeton populace",
+   "en_first_page": 5,
+   "cs_first_page": 5,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "spell-book-token",
+   "category": "component",
+   "en": "Spell Book token",
+   "cs": "žeton knihy kouzel",
+   "en_first_page": 5,
+   "cs_first_page": 5,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "damage-token",
+   "category": "component",
+   "en": "Damage token",
+   "cs": "žeton poškození",
+   "en_first_page": 5,
+   "cs_first_page": 5,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "paralysis-defense-token",
+   "category": "component",
+   "en": "Paralysis/Defense token",
+   "cs": "žeton ochromení/obrany",
+   "en_first_page": 5,
+   "cs_first_page": 30,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "movement-token",
+   "category": "component",
+   "en": "Movement token",
+   "cs": "žeton pohybu",
+   "en_first_page": 10,
+   "cs_first_page": 5,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "morale-token",
+   "category": "component",
+   "en": "Morale token",
+   "cs": "žeton morálky",
+   "en_first_page": 5,
+   "cs_first_page": 5,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "grail-token",
+   "category": "component",
+   "en": "Grail token",
+   "cs": "žeton Grálu",
+   "en_first_page": 5,
+   "cs_first_page": 5,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "faction-cube",
+   "category": "component",
+   "en": "Faction cube",
+   "cs": "akrylová kostička",
+   "en_first_page": 8,
+   "cs_first_page": 5,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "clash",
+   "category": "mode",
+   "en": "Clash",
+   "cs": "Střet",
+   "en_first_page": 6,
+   "cs_first_page": 6,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "campaign",
+   "category": "mode",
+   "en": "Campaign",
+   "cs": "Kampaň",
+   "en_first_page": 6,
+   "cs_first_page": 6,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "alliance",
+   "category": "mode",
+   "en": "Alliance",
+   "cs": "Aliance",
+   "en_first_page": 6,
+   "cs_first_page": 6,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "cooperative",
+   "category": "mode",
+   "en": "Cooperative",
+   "cs": "Kooperativní mód",
+   "en_first_page": 6,
+   "cs_first_page": 6,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "game-setup",
+   "category": "flow",
+   "en": "Game setup",
+   "cs": "Příprava hry",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "round-order",
+   "category": "flow",
+   "en": "Round order",
+   "cs": "Pořadí kol",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "resource-round",
+   "category": "flow",
+   "en": "Resource round",
+   "cs": "Výrobní kolo",
+   "en_first_page": 9,
+   "cs_first_page": 9,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "astrologers-round",
+   "category": "flow",
+   "en": "Astrologers' Round",
+   "cs": "Hvězdářské kolo",
+   "en_first_page": 9,
+   "cs_first_page": 9,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "player-turn",
+   "category": "flow",
+   "en": "Player turn",
+   "cs": "Tah hráče",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "movement-actions",
+   "category": "flow",
+   "en": "Movement actions",
+   "cs": "Pohybové akce",
+   "en_first_page": 10,
+   "cs_first_page": 10,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "town-actions",
+   "category": "flow",
+   "en": "Town actions",
+   "cs": "Městské akce",
+   "en_first_page": 10,
+   "cs_first_page": 10,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "morale-actions",
+   "category": "flow",
+   "en": "Morale actions",
+   "cs": "Akce morálky",
+   "en_first_page": 10,
+   "cs_first_page": 10,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "movement-points-mp",
+   "category": "flow",
+   "en": "Movement Points (MP)",
+   "cs": "body pohybu (BP)",
+   "en_first_page": 10,
+   "cs_first_page": 10,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "customising-the-game-optional-rules-difficulty",
+   "category": "flow",
+   "en": "Customising the game (optional rules, difficulty)",
+   "cs": "Přizpůsobení hry",
+   "en_first_page": 34,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "victory-conditions",
+   "category": "flow",
+   "en": "Victory conditions",
+   "cs": "Podmínky vítězství",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "starting-bonuses",
+   "category": "flow",
+   "en": "Starting bonuses",
+   "cs": "Počáteční bonusy",
+   "en_first_page": 9,
+   "cs_first_page": 9,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "difficulty-easy",
+   "category": "flow",
+   "en": "Difficulty: Easy",
+   "cs": "Snadná",
+   "en_first_page": 33,
+   "cs_first_page": 24,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "difficulty-normal",
+   "category": "flow",
+   "en": "Difficulty: Normal",
+   "cs": "Normální",
+   "en_first_page": 25,
+   "cs_first_page": 33,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "difficulty-hard",
+   "category": "flow",
+   "en": "Difficulty: Hard",
+   "cs": "Obtížná",
+   "en_first_page": 35,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "difficulty-impossible",
+   "category": "flow",
+   "en": "Difficulty: Impossible",
+   "cs": "Nemožná",
+   "en_first_page": 33,
+   "cs_first_page": 33,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "trade-table",
+   "category": "flow",
+   "en": "Trade table",
+   "cs": "Tabulka tržiště",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "symbols-overview",
+   "category": "flow",
+   "en": "Symbols overview",
+   "cs": "Přehled symbolů",
+   "en_first_page": 40,
+   "cs_first_page": 40,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "main-hero",
+   "category": "hero",
+   "en": "Main Hero",
+   "cs": "hlavní hrdina",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "secondary-hero",
+   "category": "hero",
+   "en": "Secondary Hero",
+   "cs": "sekundární hrdina",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "hero-of-might",
+   "category": "hero",
+   "en": "Hero of Might",
+   "cs": "hrdina síly",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "hero-of-magic",
+   "category": "hero",
+   "en": "Hero of Magic",
+   "cs": "hrdina magie",
+   "en_first_page": 11,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "level-effects",
+   "category": "hero",
+   "en": "Level effects",
+   "cs": "Efekty úrovní",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "experience",
+   "category": "hero",
+   "en": "Experience",
+   "cs": "zkušenost",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "hand-limit",
+   "category": "hero",
+   "en": "Hand limit",
+   "cs": "limit počtu karet v ruce",
+   "en_first_page": 10,
+   "cs_first_page": 10,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "expert-effect",
+   "category": "card",
+   "en": "Expert effect",
+   "cs": "pokročilý efekt",
+   "en_first_page": 12,
+   "cs_first_page": 12,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "search-x",
+   "category": "card",
+   "en": "Search (X)",
+   "cs": "Nahlédni (X)",
+   "en_first_page": 12,
+   "cs_first_page": 12,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "deckbuilding",
+   "category": "card",
+   "en": "Deckbuilding",
+   "cs": "Stavba balíčku",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "instant-effect",
+   "category": "card",
+   "en": "Instant effect",
+   "cs": "okamžitý efekt",
+   "en_first_page": 13,
+   "cs_first_page": 30,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "activation-effect",
+   "category": "card",
+   "en": "Activation effect",
+   "cs": "aktivační efekt",
+   "en_first_page": 13,
+   "cs_first_page": 39,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "map-effect",
+   "category": "card",
+   "en": "Map effect",
+   "cs": "mapový efekt",
+   "en_first_page": 40,
+   "cs_first_page": 39,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "ongoing-effect",
+   "category": "card",
+   "en": "Ongoing effect",
+   "cs": "dlouhodobý efekt",
+   "en_first_page": 13,
+   "cs_first_page": 30,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "discard-pile",
+   "category": "card",
+   "en": "Discard pile",
+   "cs": "odhazovací hromádka",
+   "en_first_page": 9,
+   "cs_first_page": 9,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "draw-deck",
+   "category": "card",
+   "en": "Draw deck",
+   "cs": "dobírací balíček",
+   "en_first_page": 2,
+   "cs_first_page": 10,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "minor-artifact",
+   "category": "card",
+   "en": "Minor Artifact",
+   "cs": "malý artefakt",
+   "en_first_page": 14,
+   "cs_first_page": 14,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "major-artifact",
+   "category": "card",
+   "en": "Major Artifact",
+   "cs": "velký artefakt",
+   "en_first_page": 14,
+   "cs_first_page": 14,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "relic",
+   "category": "card",
+   "en": "Relic",
+   "cs": "relikvie",
+   "en_first_page": 14,
+   "cs_first_page": 14,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "positive-morale",
+   "category": "card",
+   "en": "Positive Morale",
+   "cs": "pozitivní morálka",
+   "en_first_page": 10,
+   "cs_first_page": 10,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "negative-morale",
+   "category": "card",
+   "en": "Negative Morale",
+   "cs": "negativní morálka",
+   "en_first_page": 10,
+   "cs_first_page": 10,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "resources",
+   "category": "resource",
+   "en": "Resources",
+   "cs": "suroviny",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "gold",
+   "category": "resource",
+   "en": "Gold",
+   "cs": "zlato / zlaťáky",
+   "en_first_page": 5,
+   "cs_first_page": 9,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "building-materials",
+   "category": "resource",
+   "en": "Building Materials",
+   "cs": "stavební materiály",
+   "en_first_page": 16,
+   "cs_first_page": 5,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "valuables",
+   "category": "resource",
+   "en": "Valuables",
+   "cs": "cennosti",
+   "en_first_page": 5,
+   "cs_first_page": 5,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "town",
+   "category": "town",
+   "en": "Town",
+   "cs": "město",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "city-hall",
+   "category": "town",
+   "en": "City Hall",
+   "cs": "Radnice",
+   "en_first_page": 17,
+   "cs_first_page": 17,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "citadel",
+   "category": "town",
+   "en": "Citadel",
+   "cs": "Citadela",
+   "en_first_page": 17,
+   "cs_first_page": 17,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "dwellings",
+   "category": "town",
+   "en": "Dwellings",
+   "cs": "Příbytky jednotek",
+   "en_first_page": 17,
+   "cs_first_page": 17,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "mage-guild",
+   "category": "town",
+   "en": "Mage Guild",
+   "cs": "Cech mágů",
+   "en_first_page": 10,
+   "cs_first_page": 10,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "faction-buildings",
+   "category": "town",
+   "en": "Faction buildings",
+   "cs": "Frakční budovy",
+   "en_first_page": 17,
+   "cs_first_page": 17,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "castle",
+   "category": "faction",
+   "en": "Castle",
+   "cs": "Hrad",
+   "en_first_page": 8,
+   "cs_first_page": 8,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "dungeon",
+   "category": "faction",
+   "en": "Dungeon",
+   "cs": "Kobky",
+   "en_first_page": 8,
+   "cs_first_page": 8,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "necropolis",
+   "category": "faction",
+   "en": "Necropolis",
+   "cs": "Nekropole",
+   "en_first_page": 8,
+   "cs_first_page": 8,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "visitable",
+   "category": "location-category",
+   "en": "Visitable",
+   "cs": "k objevení",
+   "en_first_page": 19,
+   "cs_first_page": 19,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "flaggable",
+   "category": "location-category",
+   "en": "Flaggable",
+   "cs": "k vlastnění",
+   "en_first_page": 19,
+   "cs_first_page": 19,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "revisitable",
+   "category": "location-category",
+   "en": "Revisitable",
+   "cs": "k navštěvování",
+   "en_first_page": 19,
+   "cs_first_page": 19,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "water-wheel",
+   "category": "location",
+   "en": "Water Wheel",
+   "cs": "Vodní mlýn",
+   "en_first_page": 20,
+   "cs_first_page": 20,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "windmill",
+   "category": "location",
+   "en": "Windmill",
+   "cs": "Větrný mlýn",
+   "en_first_page": 20,
+   "cs_first_page": 20,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "mystical-garden",
+   "category": "location",
+   "en": "Mystical Garden",
+   "cs": "Mystická zahrada",
+   "en_first_page": 20,
+   "cs_first_page": 20,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "shrine-of-magic-gesture",
+   "category": "location",
+   "en": "Shrine of Magic Gesture",
+   "cs": "Svatyně magických gest",
+   "en_first_page": 21,
+   "cs_first_page": 21,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "shrine-of-magic-incantation",
+   "category": "location",
+   "en": "Shrine of Magic Incantation",
+   "cs": "Svatyně zaříkávání",
+   "en_first_page": 21,
+   "cs_first_page": 21,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "learning-stone",
+   "category": "location",
+   "en": "Learning Stone",
+   "cs": "Kámen prozření",
+   "en_first_page": 21,
+   "cs_first_page": 21,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "tree-of-knowledge",
+   "category": "location",
+   "en": "Tree of Knowledge",
+   "cs": "Strom poznání",
+   "en_first_page": 21,
+   "cs_first_page": 21,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "redwood-observatory",
+   "category": "location",
+   "en": "Redwood Observatory",
+   "cs": "Sekvojová rozhledna",
+   "en_first_page": 21,
+   "cs_first_page": 21,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "witch-hut",
+   "category": "location",
+   "en": "Witch Hut",
+   "cs": "Chýše čarodějnice",
+   "en_first_page": 21,
+   "cs_first_page": 21,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "temple",
+   "category": "location",
+   "en": "Temple",
+   "cs": "Chrám",
+   "en_first_page": 22,
+   "cs_first_page": 22,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "stables",
+   "category": "location",
+   "en": "Stables",
+   "cs": "Stáj",
+   "en_first_page": 22,
+   "cs_first_page": 22,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "warrior-s-tomb",
+   "category": "location",
+   "en": "Warrior's Tomb",
+   "cs": "Hrobka",
+   "en_first_page": 22,
+   "cs_first_page": 22,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "dragon-utopia",
+   "category": "location",
+   "en": "Dragon Utopia",
+   "cs": "Dračí utopie",
+   "en_first_page": 22,
+   "cs_first_page": 22,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "fountain-of-youth",
+   "category": "location",
+   "en": "Fountain of Youth",
+   "cs": "Fontána mládí",
+   "en_first_page": 22,
+   "cs_first_page": 22,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "magic-spring",
+   "category": "location",
+   "en": "Magic Spring",
+   "cs": "Magický pramen",
+   "en_first_page": 22,
+   "cs_first_page": 22,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "trading-post",
+   "category": "location",
+   "en": "Trading Post",
+   "cs": "Tržiště",
+   "en_first_page": 16,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "grail",
+   "category": "location",
+   "en": "Grail",
+   "cs": "Grál",
+   "en_first_page": 5,
+   "cs_first_page": 5,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "sanctuary",
+   "category": "location",
+   "en": "Sanctuary",
+   "cs": "Kostel",
+   "en_first_page": 23,
+   "cs_first_page": 23,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "obelisk",
+   "category": "location",
+   "en": "Obelisk",
+   "cs": "Obelisk",
+   "en_first_page": 24,
+   "cs_first_page": 24,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "settlement",
+   "category": "location",
+   "en": "Settlement",
+   "cs": "Osada",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "mine",
+   "category": "location",
+   "en": "Mine",
+   "cs": "Důl",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "gold-mine",
+   "category": "location",
+   "en": "Gold Mine",
+   "cs": "Zlatý důl",
+   "en_first_page": 25,
+   "cs_first_page": 25,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "ore-mine",
+   "category": "location",
+   "en": "Ore Mine",
+   "cs": "Rudný důl",
+   "en_first_page": 25,
+   "cs_first_page": 25,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "alchemist-s-lab",
+   "category": "location",
+   "en": "Alchemist's Lab",
+   "cs": "Alchymistická laboratoř",
+   "en_first_page": 25,
+   "cs_first_page": 25,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "crystal-mine",
+   "category": "location",
+   "en": "Crystal Mine",
+   "cs": "Křišťálový důl",
+   "en_first_page": 25,
+   "cs_first_page": 25,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "gem-pond",
+   "category": "location",
+   "en": "Gem Pond",
+   "cs": "Diamantové jezírko",
+   "en_first_page": 25,
+   "cs_first_page": 25,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "blocked-field",
+   "category": "location",
+   "en": "Blocked field",
+   "cs": "blokované políčko",
+   "en_first_page": 18,
+   "cs_first_page": 18,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "few-side-of-a-unit-card",
+   "category": "unit",
+   "en": "Few (side of a Unit card)",
+   "cs": "hrstka",
+   "en_first_page": 17,
+   "cs_first_page": 17,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "pack-side-of-a-unit-card",
+   "category": "unit",
+   "en": "Pack (side of a Unit card)",
+   "cs": "tlupa",
+   "en_first_page": 6,
+   "cs_first_page": 17,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "recruit",
+   "category": "unit",
+   "en": "Recruit",
+   "cs": "verbovat",
+   "en_first_page": 2,
+   "cs_first_page": 10,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "reinforce",
+   "category": "unit",
+   "en": "Reinforce",
+   "cs": "posílit",
+   "en_first_page": 10,
+   "cs_first_page": 10,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "ground-unit",
+   "category": "unit",
+   "en": "Ground unit",
+   "cs": "pozemní jednotka",
+   "en_first_page": 27,
+   "cs_first_page": 27,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "flying-unit",
+   "category": "unit",
+   "en": "Flying unit",
+   "cs": "létající jednotka",
+   "en_first_page": 27,
+   "cs_first_page": 27,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "ranged-unit",
+   "category": "unit",
+   "en": "Ranged unit",
+   "cs": "střílející jednotka",
+   "en_first_page": 27,
+   "cs_first_page": 27,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "combat-penalty",
+   "category": "unit",
+   "en": "Combat penalty",
+   "cs": "bojový postih",
+   "en_first_page": 27,
+   "cs_first_page": 27,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "bronze-unit",
+   "category": "unit",
+   "en": "Bronze unit",
+   "cs": "bronzová jednotka",
+   "en_first_page": 9,
+   "cs_first_page": 9,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "silver-unit",
+   "category": "unit",
+   "en": "Silver unit",
+   "cs": "stříbrná jednotka",
+   "en_first_page": 9,
+   "cs_first_page": 9,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "gold-unit",
+   "category": "unit",
+   "en": "Gold unit",
+   "cs": "zlatá jednotka",
+   "en_first_page": 9,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "azure-unit",
+   "category": "unit",
+   "en": "Azure unit",
+   "cs": "azurová jednotka",
+   "en_first_page": 9,
+   "cs_first_page": 9,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "neutral-unit",
+   "category": "unit",
+   "en": "Neutral unit",
+   "cs": "neutrální jednotka",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "combat",
+   "category": "combat",
+   "en": "Combat",
+   "cs": "souboj",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "combat-round",
+   "category": "combat",
+   "en": "Combat round",
+   "cs": "klání",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "backline",
+   "category": "combat",
+   "en": "Backline",
+   "cs": "zadní linie",
+   "en_first_page": 27,
+   "cs_first_page": 27,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "frontline",
+   "category": "combat",
+   "en": "Frontline",
+   "cs": "přední linie",
+   "en_first_page": 29,
+   "cs_first_page": 29,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "activation",
+   "category": "combat",
+   "en": "Activation",
+   "cs": "aktivace",
+   "en_first_page": 13,
+   "cs_first_page": 13,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "obstacles",
+   "category": "combat",
+   "en": "Obstacles",
+   "cs": "bojové překážky",
+   "en_first_page": 27,
+   "cs_first_page": 27,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "retaliation",
+   "category": "combat",
+   "en": "Retaliation",
+   "cs": "odvetný útok",
+   "en_first_page": 27,
+   "cs_first_page": 27,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "adjacent-unit",
+   "category": "combat",
+   "en": "Adjacent unit",
+   "cs": "sousedící jednotka",
+   "en_first_page": 19,
+   "cs_first_page": 27,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "paralysis",
+   "category": "combat",
+   "en": "Paralysis",
+   "cs": "ochromení",
+   "en_first_page": 5,
+   "cs_first_page": 5,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "defense",
+   "category": "combat",
+   "en": "Defense",
+   "cs": "obrana",
+   "en_first_page": 5,
+   "cs_first_page": 5,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "quick-combat",
+   "category": "combat",
+   "en": "Quick Combat",
+   "cs": "Rychlý souboj",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "end-of-combat",
+   "category": "combat",
+   "en": "End of combat",
+   "cs": "Konec souboje",
+   "en_first_page": 2,
+   "cs_first_page": 2,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "surrender",
+   "category": "combat",
+   "en": "Surrender",
+   "cs": "vzdát se",
+   "en_first_page": 29,
+   "cs_first_page": 19,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "retreat",
+   "category": "combat",
+   "en": "Retreat",
+   "cs": "ústup",
+   "en_first_page": 26,
+   "cs_first_page": 26,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "besiege-a-town-or-settlement",
+   "category": "combat",
+   "en": "Besiege (a Town or Settlement)",
+   "cs": "obléhat",
+   "en_first_page": 17,
+   "cs_first_page": 17,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "initiative",
+   "category": "combat",
+   "en": "Initiative",
+   "cs": "iniciativa",
+   "en_first_page": 26,
+   "cs_first_page": 26,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "halberdiers",
+   "category": "unit-name",
+   "en": "Halberdiers",
+   "cs": "halapartníci",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "marksmen",
+   "category": "unit-name",
+   "en": "Marksmen",
+   "cs": "elitní střelci",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "griffins",
+   "category": "unit-name",
+   "en": "Griffins",
+   "cs": "gryfové",
+   "en_first_page": 8,
+   "cs_first_page": 8,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "crusaders",
+   "category": "unit-name",
+   "en": "Crusaders",
+   "cs": "křižáci",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "zealots",
+   "category": "unit-name",
+   "en": "Zealots",
+   "cs": "fanatici",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "champions",
+   "category": "unit-name",
+   "en": "Champions",
+   "cs": "šampióni",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "archangels",
+   "category": "unit-name",
+   "en": "Archangels",
+   "cs": "archandělé",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "troglodytes",
+   "category": "unit-name",
+   "en": "Troglodytes",
+   "cs": "troglodyti",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "harpies",
+   "category": "unit-name",
+   "en": "Harpies",
+   "cs": "harpyje",
+   "en_first_page": 27,
+   "cs_first_page": 27,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "evil-eyes",
+   "category": "unit-name",
+   "en": "Evil Eyes",
+   "cs": "zlohledi",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "medusas",
+   "category": "unit-name",
+   "en": "Medusas",
+   "cs": "medúzy",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "minotaurs",
+   "category": "unit-name",
+   "en": "Minotaurs",
+   "cs": "minotauři",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "manticores",
+   "category": "unit-name",
+   "en": "Manticores",
+   "cs": "mantikory",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "black-dragons",
+   "category": "unit-name",
+   "en": "Black Dragons",
+   "cs": "černí draci",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "skeletons",
+   "category": "unit-name",
+   "en": "Skeletons",
+   "cs": "kostlivci",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "zombies",
+   "category": "unit-name",
+   "en": "Zombies",
+   "cs": "zombie",
+   "en_first_page": 27,
+   "cs_first_page": 27,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "wraiths",
+   "category": "unit-name",
+   "en": "Wraiths",
+   "cs": "přízraky",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "vampires",
+   "category": "unit-name",
+   "en": "Vampires",
+   "cs": "upíři",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "liches",
+   "category": "unit-name",
+   "en": "Liches",
+   "cs": "lichové",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "dread-knights",
+   "category": "unit-name",
+   "en": "Dread Knights",
+   "cs": "děsiví rytíři",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  },
+  {
+   "id": "ghost-dragons",
+   "category": "unit-name",
+   "en": "Ghost Dragons",
+   "cs": "přízrační draci",
+   "en_first_page": 28,
+   "cs_first_page": 28,
+   "verified_in_both_texts": true
+  }
+ ]
+}

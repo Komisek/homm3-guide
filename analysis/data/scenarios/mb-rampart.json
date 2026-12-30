@@ -1,0 +1,2494 @@
+{
+  "book_id": "mb-rampart",
+  "source_file": "homm-rampart-mission-book_EN.pdf",
+  "printed_title": "Rampart Mission Book",
+  "version": "1.0 ENG",
+  "pdf_page_count": 28,
+  "printed_equals_pdf_page": true,
+  "page_note": "Printed page numbers 2-27 equal the PDF page index. PDF p1 (front cover) and PDF p28 (back cover, logo only) carry no printed number.",
+  "component_list": {
+    "pdf_pages": [
+      2
+    ],
+    "printed_pages": [
+      2
+    ],
+    "items": [
+      {
+        "name": "Map tile",
+        "count": 7,
+        "breakdown": [
+          {
+            "name": "Starting tile",
+            "count": 1
+          },
+          {
+            "name": "Far tile",
+            "count": 3
+          },
+          {
+            "name": "Near tile",
+            "count": 2
+          },
+          {
+            "name": "Center tile",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "name": "Town board",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Mission book",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Player's Aid",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Hero model",
+        "count": 2,
+        "breakdown": []
+      },
+      {
+        "name": "Unit model",
+        "count": 7,
+        "breakdown": []
+      },
+      {
+        "name": "Hero card (double-sided)",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Unit card",
+        "count": 7,
+        "breakdown": []
+      },
+      {
+        "name": "Town Building tile",
+        "count": 7,
+        "breakdown": []
+      },
+      {
+        "name": "Neutral Unit card",
+        "count": 2,
+        "breakdown": []
+      },
+      {
+        "name": "Astrologers Proclaim card",
+        "count": 3,
+        "breakdown": []
+      },
+      {
+        "name": "Artifact card",
+        "count": 8,
+        "breakdown": []
+      },
+      {
+        "name": "Spell card",
+        "count": 20,
+        "breakdown": []
+      },
+      {
+        "name": "Ability card",
+        "count": 4,
+        "breakdown": []
+      },
+      {
+        "name": "Specialty card",
+        "count": 6,
+        "breakdown": []
+      },
+      {
+        "name": "War Machine",
+        "count": 12,
+        "breakdown": []
+      },
+      {
+        "name": "Statistic card",
+        "count": 7,
+        "breakdown": [
+          {
+            "name": "Attack card",
+            "count": 1
+          },
+          {
+            "name": "Defense card",
+            "count": 3
+          },
+          {
+            "name": "Power card",
+            "count": 1
+          },
+          {
+            "name": "Knowledge card",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "name": "Gold token",
+        "count": 9,
+        "breakdown": [
+          {
+            "name": "“1 Gold”",
+            "count": 3
+          },
+          {
+            "name": "“3 Gold”",
+            "count": 3
+          },
+          {
+            "name": "“10 Gold”",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "name": "Building Material(s) token",
+        "count": 6,
+        "breakdown": [
+          {
+            "name": "“1 Building Material”",
+            "count": 3
+          },
+          {
+            "name": "“3 Building Materials”",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "name": "Valuable(s) token",
+        "count": 4,
+        "breakdown": [
+          {
+            "name": "“1 Valuable”",
+            "count": 3
+          },
+          {
+            "name": "“3 Valuables”",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "name": "Build token",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Population token",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Spell Book token",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Morale token",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Acrylic cubes",
+        "count": 30,
+        "breakdown": [
+          {
+            "name": "“Black”",
+            "count": 10
+          },
+          {
+            "name": "“Green”",
+            "count": 20
+          }
+        ]
+      }
+    ],
+    "note": "Items are given in printed order (three columns, read top to bottom, left to right). Every printed breakdown adds up to its headline count (7 tiles, 7 Statistic cards, 9 Gold tokens, 6 Building Material tokens, 4 Valuable tokens, 30 cubes). The line for the new card type is printed as '12 × War Machine' without the word 'card'. Tile IDs are not given in the list; the campaign setups name the Rampart tiles as S4 (Starting), F10-F12 (Far) and N7, N8 (Near). No Center tile is labelled as Rampart anywhere in the book (campaign scenario 3 offers the Center tiles C1 or C3 without a faction label). The list does not say which other products are needed to play."
+  },
+  "rules_sections": [
+    {
+      "id": "mb-rampart/introduction-and-contents",
+      "title": "Introduction and Table of Contents",
+      "kind": "other",
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "summary": "Top half of page 2. A short flavour text presents the Rampart expansion and lists what it adds to the game, followed by the table of contents of the whole book. The page contains no rules of its own.",
+      "key_points": [
+        "The book describes itself as an expansion for Heroes of Might and Magic III: The Board Game.",
+        "Advertised contents: the new War Machine cards, one more faction, one new scenario, some optional rules for the Core Game and a campaign of its own.",
+        "The campaign is announced as a journey with the heroes Gem and Gelu.",
+        "Table of contents: 1 Component List (p. 2); 2 New Elements (p. 3) with a) Permanent Cards (p. 3), b) Map Locations (pp. 3, 25), c) War Machine (p. 3); 3 Alliance Mode (p. 4) with a) Additional Rules (p. 4), b) Finishing Scenario (p. 4), c) The Challenge (p. 5); 4 Clash Mode (p. 7) with a) Dwarven Gold (p. 7); 5 Rampart Campaign (p. 10) with a) 1: Search for a Killer (p. 10), b) 2: Final Peace (p. 15), c) 3: Agents of Vengeance (p. 19); 6 Credits (p. 27).",
+        "All table-of-contents page numbers were checked against the book and are correct.",
+        "Version line at the foot of the page: 1.0 ENG."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-rampart/component-list",
+      "title": "Component List",
+      "kind": "other",
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "summary": "Bottom half of page 2: the printed inventory of the Rampart expansion in three columns. The complete list with all breakdowns is stored in the component_list field of this file; the points below only highlight what is specific to this box.",
+      "key_points": [
+        "7 Map tiles: 1 Starting, 3 Far, 2 Near, 1 Center.",
+        "Faction material: 1 Town board, 7 Town Building tiles, 7 Unit models, 7 Unit cards, 2 Hero models, 1 double-sided Hero card, 20 Green acrylic cubes.",
+        "Cards: 3 Astrologers Proclaim, 8 Artifact, 20 Spell, 4 Ability, 6 Specialty, 2 Neutral Unit, 7 Statistic (1 Attack, 3 Defense, 1 Power, 2 Knowledge).",
+        "12 War Machine cards - the card type unique to this expansion.",
+        "Tokens: 9 Gold (3 each of value 1, 3 and 10), 6 Building Material (3 of value 1, 3 of value 3), 4 Valuable (3 of value 1, 1 of value 3), 1 Build, 1 Population, 1 Spell Book, 1 Morale.",
+        "10 Black acrylic cubes, 1 Mission book and 1 Player's Aid complete the list."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-rampart/permanent-cards",
+      "title": "Permanent Cards",
+      "kind": "new-element",
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "summary": "Introduces Permanent cards, recognisable by an infinity-shaped icon. A Permanent card is not discarded when played: it is laid out in front of its owner and keeps working, either as a standing bonus or as an effect that waits for a condition. The section limits each Hero to one such card at a time and adds a note on how Basic and Expert effects behave while the card lies in play.",
+      "key_points": [
+        "Icon: an infinity symbol (∞) printed before the effect text.",
+        "A Permanent card either provides a bonus or holds a condition waiting to be met.",
+        "When played, the card is placed in front of the player and stays there.",
+        "It leaves play only when it is discarded or when another Permanent card replaces it.",
+        "Limit: a Hero may have only 1 Permanent card at a time.",
+        "While the card is in play its effects, Basic or Expert, can still be used.",
+        "Basic and Expert effects do not stack: when the Expert effect is used, the Basic effect is not added to it.",
+        "The book does not list which cards are Permanent; the sample Ballista War Machine card on the same page shows the ∞ icon on its effect line."
+      ],
+      "modifies_core_rules": "Adds a new card-effect type next to the core timings (Instant, Activation, Map, Ongoing); the Core Rulebook has no Permanent cards."
+    },
+    {
+      "id": "mb-rampart/war-machines",
+      "title": "War Machine",
+      "kind": "new-element",
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "summary": "Introduces War Machine cards, a new card type that Heroes buy on the map. The section itself only regulates how the cards are obtained: at the new War Machine Factory location or, with a surcharge and a restriction, at a Trading Post. A labelled sample card (Ballista) shows the card layout with its two prices. What a War Machine does in play is left to the text on each card; the book prints no list of the 12 cards.",
+      "key_points": [
+        "The box contains 12 War Machine cards (component list, p. 2).",
+        "War Machines can be obtained at a War Machine Factory or at a Trading Post.",
+        "Buying at a Trading Post costs 3 Gold more than the machine's price at a War Machine Factory.",
+        "A Hero who buys a War Machine at a Trading Post may not use any other Trading Post action during that visit.",
+        "The War Machine deck is placed within reach of all players.",
+        "Card layout (callouts on the sample card): 1 Name, 2 Effect, 3 War Machine Factory cost, 4 Trading Post cost.",
+        "Sample card: Ballista - Factory cost 7 Gold, Trading Post cost 10 Gold (read from a low-resolution illustration; consistent with the +3 Gold rule). Its effect line starts with the ∞ Permanent icon and acts at the beginning of each Combat round; the rest of the wording is partly covered by a callout marker.",
+        "Only two War Machines are named in the whole book: Ballista (sample card; skill of the AI Town Army in campaign scenario 1) and Ammo Cart (one of the starting-bonus options in campaign scenario 1).",
+        "Related map-location entries (p. 26): War Machine Factory - Revisitable, a Hero can buy a War Machine there; Trading Post - Revisitable, buying a War Machine is listed as a third option.",
+        "Not regulated in this book: how many War Machines a Hero may own, where a purchased card is kept, how it is lost, and whether it counts as a Permanent card for the one-card limit."
+      ],
+      "modifies_core_rules": "Extends the core Trading Post (Core Rulebook p. 23: exchange resources or Remove a card) with a third, exclusive action - buying a War Machine for its Factory price plus 3 Gold."
+    },
+    {
+      "id": "mb-rampart/map-locations",
+      "title": "Map Locations",
+      "kind": "map-locations",
+      "pdf_pages": [
+        3,
+        25,
+        26
+      ],
+      "printed_pages": [
+        3,
+        25,
+        26
+      ],
+      "summary": "A two-sentence paragraph on page 3 says the Rampart tiles bring new locations and points to the list at the back. Pages 25-26 then describe five locations with artwork and category: Town, Settlement, Mine: Sawmill, Trading Post and War Machine Factory. Town and Settlement repeat the core wording with Rampart artwork, the Trading Post entry is extended by War Machine purchases, and Sawmill and War Machine Factory are additions. The individual entries are stored in map_locations.",
+      "key_points": [
+        "The pointer on p. 3 names p. 25 as the place of the complete list; the list actually runs over pp. 25-26.",
+        "Town - Flaggable: a player's starting field; capturing a town gives a scenario-dependent bonus.",
+        "Settlement - Flaggable: choose a reward when Flagging it; extra bonus for capturing a Settlement nobody owned before (the entry refers to Core Rulebook p. 25, 'Settlements').",
+        "Mine: Sawmill - Flaggable: works like any other mine; pays its income immediately when captured for the first time and then at the start of each Resource round; income 2 Building Materials.",
+        "Trading Post - Revisitable: exchange resources, Remove a card, or buy a War Machine.",
+        "War Machine Factory - Revisitable: a Hero can buy a War Machine.",
+        "The list does not mark which entries are new compared with the Core Rulebook, and gives no prices for War Machines (they are on the cards)."
+      ],
+      "modifies_core_rules": "Adds the Sawmill as a further mine type (the Core Rulebook p. 25 lists Ore Mine, Alchemist's Lab, Crystal Mine, Gem Pond and Gold Mine) and the War Machine Factory as a new location; extends the Trading Post with War Machine purchases. Town and Settlement match the Core Rulebook entries."
+    },
+    {
+      "id": "mb-rampart/alliance-mode",
+      "title": "Alliance Mode (requirements)",
+      "kind": "mode-rules",
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "summary": "Opening sentence of the Alliance chapter. It states what is needed to play the team mode: an expansion and four players who split into two teams of two. The actual rules follow in the sub-sections Additional Rules and Finishing Scenario and in the scenario The Challenge.",
+      "key_points": [
+        "The mode requires at least one expansion.",
+        "It requires 4 players, forming an Alliance of 2 players against 2 players.",
+        "The sentence does not name the Core Game, specific factions or any other product.",
+        "Nothing in the chapter sets the turn order of the four players, the seating, or how the teams alternate."
+      ],
+      "modifies_core_rules": "Supplies the Alliance rules that the Core Rulebook (p. 6) leaves to the expansion books; the Core Rulebook there also says a 4-player game needs an expansion pack."
+    },
+    {
+      "id": "mb-rampart/alliance-additional-rules",
+      "title": "Alliance Mode - Additional Rules",
+      "kind": "mode-rules",
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "summary": "Five bullet rules valid for every Alliance game. They define the team, let every player choose a faction, and say what teammates may pass to each other: artifacts only between adjacent Heroes, resources freely. A last rule forbids Flagging a location already Flagged by the teammate. Turn order, sharing of units, spells or other cards, and fights between allies are not addressed.",
+      "key_points": [
+        "An Alliance means two players forming one team.",
+        "The teams are fixed before play starts and stay unchanged until the scenario is over.",
+        "Every player picks a faction individually when the scenario starts.",
+        "Allied players can exchange artifacts; their Heroes must occupy adjacent fields to do so.",
+        "Resources can be exchanged without the Heroes being adjacent.",
+        "Resource exchange between teammates is free of restrictions and can happen during the turn of either player of the team.",
+        "A player cannot Flag a location that is already Flagged by the other player of the same Alliance.",
+        "Not regulated here: turn/activation order, exchange of Spell or other cards, exchange of units, any exchange rate or limit, and whether allied Heroes or Towns can be attacked."
+      ],
+      "modifies_core_rules": "The Core Rulebook words ally trading differently (p. 36: allied players may exchange Artifact or Spell cards, one card for another, from hand, with adjacent Heroes) and already states (p. 19) that an allied Hero treats a field carrying the ally's faction cube as empty. The free exchange of resources between allies is added by this book."
+    },
+    {
+      "id": "mb-rampart/alliance-finishing-scenario",
+      "title": "Alliance Mode - Finishing Scenario",
+      "kind": "mode-rules",
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "summary": "Two sentences on how an Alliance game is decided. Victory and defeat are shared by the two members of a team, and the game has no extra step that ranks the partners against each other. The concrete conditions come from the scenario being played.",
+      "key_points": [
+        "Both members of an Alliance win together and lose together.",
+        "There is no additional comparison of who did better or who contributed more to the victory - no individual winner inside a team.",
+        "The section does not say what happens to a team when one of its two players is eliminated."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-rampart/campaign-overview",
+      "title": "Rampart Campaign - Dead-Cold Revenge (structure and recurring rules)",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        10,
+        11,
+        15,
+        16,
+        19,
+        20,
+        21
+      ],
+      "printed_pages": [
+        10,
+        11,
+        15,
+        16,
+        19,
+        20,
+        21
+      ],
+      "summary": "The book has no separate campaign-rules chapter; this entry is a synthesis of what the three campaign scenarios share. Each scenario prints Scenario Length, Player Setup, AI Hero Setup, Map Setup, Heroes Placement, Additional Rules, Win/Lose Conditions and Timed Events, followed by story sections whose red paragraphs contain further instructions. The opponent is always an AI-controlled Necropolis force. General campaign procedures such as the base income, the handling of AI cards, the choice of difficulty or what is kept between scenarios are not printed in this book.",
+      "key_points": [
+        "Campaign title: Dead-Cold Revenge. Three scenarios: 1 Search for a Killer (11 rounds, hero Gelu), 2 Final Peace (13 rounds, hero Gem), 3 Agents of Vengeance (12 rounds, heroes Gem and Gelu).",
+        "The player always plays Rampart, starts with a Few Centaurs, a Few Dwarves and a Few Elves, and owns a Bronze Dwelling, a Silver Dwelling and a Citadel.",
+        "Every scenario grants 'additional +5 Gold production' and one starting bonus chosen from three options.",
+        "Recurring additional rules: the player moves before the Enemy Heroes (all three); a blocked field can be entered if an Enemy Hero stands on it (scenarios 1 and 2); defeating an Enemy Hero's army gives 2 Valuables (all three); Obelisks trigger story events (all three).",
+        "Difficulty increases refer to the Field Difficulty Level Table on p. 35 of the Core Rulebook (scenario 1 from round 7, scenario 2 after a story event, scenario 3 on Necropolis tiles for the whole game).",
+        "Each AI force is defined by an army list, an AI deck given as numbers of Might / Magic / Skill cards and, for spell casters, a Spell deck; two forces also have a skill card (Ballista War Machine, Sorcery Ability).",
+        "Enemy Heroes use the two Necropolis Faction Hero models and enter the map through timed or story events instead of starting on it.",
+        "Fights at enemy towns add Wall and Gate cards to the enemy side; quantities are printed only in scenario 2 (three Wall cards and one Gate card), not for the Town Army of scenario 1.",
+        "Tiles are requested by faction and ID: Rampart S4, F10-F12, N7, N8; Necropolis S1, F1/F4/F7, N1, N4; Dungeon S2, F2/F5/F8, N2, N5; Center C1/C3 with the Dragon Utopia.",
+        "The campaign pages print no player count, no difficulty selection and no carry-over rule; every scenario starts from its own complete Player Setup."
+      ],
+      "modifies_core_rules": "Builds on rules printed elsewhere and not cited here: the solo/AI rules of the Core Rulebook (p. 33) and the Campaign and Campaign Rules chapters of the Core Game Mission Book (pp. 18-19: base income of 10 Gold / 0 / 0 per campaign scenario, the AI card types Magic, Might and Skill, the deck carried over between scenarios). The only citation in this book is the Field Difficulty Level Table of the Core Rulebook (p. 35). Scenario instructions also override the note on p. 33 of the Core Rulebook that Enemy Heroes are always placed on their faction's Town: here they enter the map on fields named by timed or story events, or are met only in scripted fights."
+    }
+  ],
+  "map_locations": [
+    {
+      "name": "Town",
+      "category": "Flaggable",
+      "effect": "A player's starting field. A player who captures a town gains a bonus that depends on the scenario. Core location repeated here with Rampart town artwork.",
+      "pdf_page": 25,
+      "printed_page": 25,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Settlement",
+      "category": "Flaggable",
+      "effect": "When Flagged, the player picks one reward from a set of bonuses; capturing a Settlement that nobody owned before gives an extra bonus. For details the entry refers to Core Rulebook p. 25 ('Settlements'). Core location repeated here with Rampart artwork.",
+      "pdf_page": 25,
+      "printed_page": 25,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Mine: Sawmill",
+      "category": "Flaggable",
+      "effect": "Behaves like any other mine: captured for the first time (never owned before) it pays its income at once, and from then on it produces whenever a Resource round starts. A Sawmill yields 2 Building Materials. Not among the mine types of the Core Rulebook, therefore marked as new.",
+      "pdf_page": 25,
+      "printed_page": 25,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Trading Post",
+      "category": "Revisitable",
+      "effect": "The visiting Hero may exchange resources, Remove a card, or buy a War Machine. Core location; the War Machine purchase is the addition of this book (p. 3: costs 3 Gold more than at a War Machine Factory and excludes other Trading Post actions during that visit).",
+      "pdf_page": 26,
+      "printed_page": 26,
+      "new_in_this_book": false
+    },
+    {
+      "name": "War Machine Factory",
+      "category": "Revisitable",
+      "effect": "A Hero can buy a War Machine here; the price is the War Machine Factory cost printed on the card. New location of this expansion.",
+      "pdf_page": 26,
+      "printed_page": 26,
+      "new_in_this_book": true
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "mb-rampart/the-challenge",
+      "title": "The Challenge",
+      "mode": "alliance",
+      "mode_as_printed": "ALLIANCE MODE",
+      "campaign": null,
+      "players": {
+        "min": 4,
+        "max": 4,
+        "as_printed": "A scenario for 4 players (2 vs. 2)."
+      },
+      "teams": "Two Alliances of 2 players each (2 vs. 2). Per the Alliance rules on p. 4 the teams are fixed at the start for the whole scenario and every player chooses their own faction. The scenario does not say which Starting tile belongs to which team; in the printed layout the four Starting tiles sit at four separate points and no two of them touch.",
+      "length_rounds": {
+        "min": 11,
+        "max": 14,
+        "note": "11 rounds as the basic limit; play goes on to round 14 only if some Hero has picked up the Grail token before round 11 is over."
+      },
+      "length_as_printed": "This scenario plays out over 11–14 rounds.",
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "printed_pages": [
+        5,
+        6
+      ],
+      "factions_and_heroes": {
+        "restriction": "No fixed factions or heroes. By the Alliance rule on p. 4 every player picks a faction when the scenario starts.",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 4,
+            "ids": [],
+            "note": "One per player; in the layout at the top, left, right and bottom points."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 8,
+            "ids": [],
+            "note": "4 of the 8 must contain an Obelisk. Before placing, sort them into a pile with and a pile without Obelisk and lay them out alternately so that Obelisk tiles are never adjacent."
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": null,
+            "count": 2,
+            "ids": [],
+            "note": "1 of the 2 must contain a Grail."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 8,
+            "ids": [],
+            "note": "Not part of the printed layout; each player gets 2 of these tiles."
+          }
+        ],
+        "per_player_tile_pool": "Each of the 4 players receives 2 Far (II-III) tiles (8 in total). This page gives no further instruction on how they are kept or used. The general rule is in the Core Rulebook (p. 19, Scenario Map Tiles): the personal pool is shuffled face down and a player who explores adds its top tile to the map face up.",
+        "layout_pdf_page": 6,
+        "layout_description": "14 tiles, all shown face-down (backs with Roman numerals). The two Center tiles lie next to each other in the middle. The 8 Near tiles form a closed ring around that pair: each Center tile touches 5 Near tiles and the other Center tile, and two of the Near tiles touch both Center tiles. The 4 Starting tiles sit outside the ring at the top, the left, the right and the bottom; each touches two neighbouring Near tiles and no other Starting tile. The Far tiles are not shown.",
+        "layout_grid": "Ring of Near tiles, clockwise from the top: N1-N2-N3-N4-N5-N6-N7-N8-(N1). Upper Center touches N1, N2, N3, N7, N8 and the lower Center. Lower Center touches N3, N4, N5, N6, N7 and the upper Center. Starting tiles: top touches N1+N2; right touches N3+N4; bottom touches N5+N6; left touches N7+N8."
+      },
+      "starting_resources": {
+        "gold": 16,
+        "building_materials": 4,
+        "valuables": 1,
+        "note": "Per player."
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": "Set on each player's income tracker."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling"
+      ],
+      "starting_units": [
+        "2 × Pack of the Bronze unit with the lowest Recruitment cost"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "General Alliance rules of p. 4 apply: fixed teams of 2, artifacts may be exchanged between allies whose Heroes are adjacent, resources may be exchanged freely during either teammate's turn, a teammate's Flagged location cannot be Flagged, victory and defeat are shared.",
+          "timing": "other",
+          "spoiler": false
+        },
+        {
+          "text": "Near tiles are split into a pile with and a pile without Obelisk and placed alternately, so that tiles with an Obelisk are not adjacent to each other.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "A player who visits an Obelisk rolls 2 Treasure dice and resolves one of them, their choice.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player who pays gold to defend the Faction Town may use the deck of Might and Magic in that defence.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Grail field is closed to an Alliance until it has visited 4 or more different Obelisks, or until some Hero has picked up the Grail token for the first time.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Picking up the Grail token costs the Hero 2 Movement Points, paid on the Grail field.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A Hero who defeats the Hero carrying the Grail token takes the token.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A carrier who surrenders in Combat leaves the Grail token on the hex of the surrender.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A carrier beaten by a Neutral Army leaves the Grail token on the hex of the defeat.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Grail token is worth +5 Gold income.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "A Hero obtains the Grail token and brings it to their Faction Town. By the Alliance rules the victory is shared by both players of that team."
+      ],
+      "loss_conditions": [
+        "If no Hero has picked up the Grail by the time round 11 is over, play stops and everybody loses.",
+        "If the Grail has been obtained but has not been brought to a Faction Town by the end of round 14, all players lose."
+      ],
+      "round_limit_rule": "Two-stage limit. End of round 11: if no Hero has obtained the Grail at least once, the game ends and everybody loses. If the Grail has been obtained, the players get extra time until the end of round 14 to bring it to their Faction Town; if that fails, everybody loses.",
+      "timed_events": [
+        {
+          "trigger": "start of round 4 and start of round 9",
+          "effect": "Remove all Black cubes from all locations on the map.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "Grail token",
+        "Near tiles with an Obelisk (4)",
+        "Center tile with a Grail field (at least 1)"
+      ],
+      "required_products_as_stated": "Only the Alliance Mode header on p. 4 states a requirement: at least one expansion and 4 players. The scenario page itself names no product; its tile list (4 Starting, 8 Near of which 4 with an Obelisk, 2 Center of which 1 with a Grail, 8 Far) is not tied to specific boxes.",
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "The book does not say which tile IDs carry an Obelisk or the Grail field.",
+        "The page does not repeat how the 2 personal Far tiles per player are used (general rule: Core Rulebook p. 19, Scenario Map Tiles).",
+        "Which Starting tile belongs to which Alliance, the seating and the turn order of the four players are not given.",
+        "The page mentions no difficulty level or starting bonus; by the Core Rulebook (p. 35) the difficulty and its starting bonus are selected during setup.",
+        "It is not stated whether the 4 different Obelisks are counted for the Alliance as a whole or per player, nor when exactly the +5 Gold income of the Grail token starts and ends."
+      ],
+      "issues": [
+        {
+          "kind": "typo",
+          "pdf_page": 5,
+          "description": "Wrong article in the Center tile line of the map setup.",
+          "quote": "1 of which must contain an Grail"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 6,
+          "description": "The victory condition speaks of the Hero's own Faction Town; it is not said whether delivering the Grail to the teammate's Town also wins (the Fortress book's Alliance scenario Arrogance explicitly allows any Town of the alliance).",
+          "quote": "bring it to their Faction Town"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 5,
+          "description": "The Obelisk requirement for entering the Grail field is addressed to the Alliance, but it is not stated whether visits of both teammates are pooled. The map setup demands exactly 4 Near tiles with an Obelisk, so the requirement equals all of them if each tile holds one Obelisk.",
+          "quote": "they have already visited at least 4 different Obelisks"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 5,
+          "description": "The Far tile line only says that each player gets 2 tiles; unlike the otherwise parallel scenario Arrogance in the Fortress book it does not say that they are kept face down next to the Hero card for use during the scenario. The general handling of such personal Far tiles is in the Core Rulebook (p. 19).",
+          "quote": "Each player gets 2 of these tiles"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 6,
+          "description": "The layout shows four Starting tiles that do not touch each other, and neither the scenario nor the Alliance chapter says how the two teams are distributed over them or in which order the four players act."
+        },
+        {
+          "kind": "other",
+          "pdf_page": 5,
+          "description": "This scenario has no rule restricting the Grail to a Main Hero, whereas the three other Grail scenarios of the Rampart and Fortress books (Dwarven Gold, Arrogance, Search for the Grail) all have one. As printed, any Hero may pick the token up here."
+        }
+      ]
+    },
+    {
+      "id": "mb-rampart/dwarven-gold",
+      "title": "Dwarven Gold",
+      "mode": "clash",
+      "mode_as_printed": "CLASH MODE",
+      "campaign": null,
+      "players": {
+        "min": 2,
+        "max": 3,
+        "as_printed": "A scenario for 2–3 players."
+      },
+      "teams": null,
+      "length_rounds": 10,
+      "length_as_printed": "This scenario plays out over 10 rounds.",
+      "pdf_pages": [
+        7,
+        8,
+        9
+      ],
+      "printed_pages": [
+        7,
+        8,
+        9
+      ],
+      "factions_and_heroes": {
+        "restriction": null,
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": {
+              "2_players": 2,
+              "3_players": 3
+            },
+            "ids": [],
+            "note": "One per player."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": {
+              "2_players": 4,
+              "3_players": 6
+            },
+            "ids": [],
+            "note": "2 players: all 4 must contain an Obelisk. 3 players: 3 of the 6 must contain an Obelisk. Sort into piles with / without Obelisk and place alternately so Obelisk tiles are not adjacent."
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": null,
+            "count": {
+              "2_players": 1,
+              "3_players": 1
+            },
+            "ids": [],
+            "note": "The tile with the Grail field."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": {
+              "2_players": 4,
+              "3_players": 6
+            },
+            "ids": [],
+            "note": "Not part of the printed layouts; each player gets 2 of these tiles."
+          }
+        ],
+        "per_player_tile_pool": "Each player receives 2 Far (II-III) tiles (4 in total with 2 players, 6 with 3 players). The page gives no further instruction on their use. The general rule is in the Core Rulebook (p. 19, Scenario Map Tiles): the personal pool is shuffled face down and a player who explores adds its top tile to the map face up.",
+        "layout_pdf_page": 9,
+        "layout_description": "Two layouts on one page, all tiles face-down. 2-PLAYER SCENARIO (7 tiles): the Center tile in the middle with the 4 Near tiles at its four diagonal positions, each touching the Center; one Starting tile at the top touching the two upper Near tiles and one at the bottom touching the two lower Near tiles. The Starting tiles do not touch the Center (a one-hex hole lies between them) and no Near tile touches another Near tile. 3-PLAYER SCENARIO (10 tiles): a three-armed pinwheel. Three Near tiles touch the Center; each of them continues outwards with a second Near tile and then a Starting tile, so every arm reads Starting - Near - Near - Center. Tiles of different arms do not touch.",
+        "layout_grid": "2 players: S(top) - N(upper-left), N(upper-right) - C - N(lower-left), N(lower-right) - S(bottom); C touches all four N. 3 players: three arms S - N(outer) - N(inner) - C, the three inner N tiles around C at alternating positions."
+      },
+      "starting_resources": {
+        "gold": 15,
+        "building_materials": 3,
+        "valuables": 1,
+        "note": "Per player."
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 2,
+        "valuables": 0,
+        "note": "Set on each player's income tracker."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling"
+      ],
+      "starting_units": [
+        "1 × Pack of the Bronze unit with the highest Recruitment cost"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "Cards that provide resources are banned for the whole scenario. A player who draws such a card during a Search (X) action shows it to the other players, discards it and takes another card instead.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Near tiles are split into a pile with and a pile without Obelisk and placed alternately, so that tiles with an Obelisk are not adjacent to each other.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "The Grail token can be picked up by a Main Hero only.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Picking up the Grail token pays 15 Gold at once; the +5 Gold income is added only when the Main Hero has carried the token back to the player's own Town.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player who visits an Obelisk rolls 2 Treasure dice and resolves one of them, their choice.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player who pays gold to defend the Faction Town may use the deck of Might and Magic in that defence.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Grail field is closed to a player until that player has visited 2 or more different Obelisks, or until some Hero has picked up the Grail token for the first time.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Picking up the Grail token costs the Hero 2 Movement Points, paid on the Grail field.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A Hero who defeats the Hero carrying the Grail token takes the token.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A carrier who surrenders in Combat leaves the Grail token on the hex of the surrender.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A carrier beaten by a Neutral Army leaves the Grail token on the hex of the defeat.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "If the Resource Pool runs out of Gold tokens, a Black cube placed on a '1' Gold token makes it count as a '10' Gold token.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Hold 75 Gold when a round ends. If several players manage this in the same round, the richest of them wins."
+      ],
+      "loss_conditions": [
+        "If no player meets the victory condition by the end of round 10, play stops and everybody loses."
+      ],
+      "round_limit_rule": "10 rounds. If no player has reached the 75 Gold target by the time round 10 is over, play stops and everybody loses.",
+      "timed_events": [
+        {
+          "trigger": "start of rounds 2, 4, 6, 8 and 10",
+          "effect": "All Black cubes are taken off the Windmill and Water Wheel locations.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "Grail token",
+        "Near tiles with an Obelisk (4 with 2 players, 3 with 3 players)",
+        "Center tile with the Grail field"
+      ],
+      "required_products_as_stated": null,
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "The book does not say which tile IDs carry an Obelisk or the Grail field.",
+        "The page does not repeat how the 2 personal Far tiles per player are used (general rule: Core Rulebook p. 19, Scenario Map Tiles).",
+        "The page mentions no difficulty level or starting bonus; by the Core Rulebook (p. 35) the difficulty and its starting bonus are selected during setup.",
+        "The scenario does not define which cards count as cards that provide resources.",
+        "No tie-break is given for players who hold the same highest amount of Gold.",
+        "The page does not state which products supply the required tiles (for example 4 Near tiles that all contain an Obelisk in the 2-player setup)."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 7,
+          "description": "The note about sorting Near tiles into piles with and without an Obelisk and alternating them is printed once below both tile lists, but in the 2-player setup all 4 Near tiles must contain an Obelisk, so there is no second pile; in that layout no two Near tiles touch anyway.",
+          "quote": "4 × Near (IV–V) Map tile, all must contain an Obelisk"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 7,
+          "description": "The Grail sentence is hard to parse: 15 Gold are paid immediately, the +5 income only after the Main Hero has returned to their Town. It is not said whether the 15 Gold are paid again each time the token changes hands.",
+          "quote": "The Grail token gives a player’s Main Hero 15 Gold immediately"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 8,
+          "description": "Only a Main Hero may obtain the Grail token (p. 7), yet the transfer rule lets any other Hero who defeats the carrier take it; whether a Secondary Hero may take it this way is open.",
+          "quote": "If another Hero defeats the Hero with the Grail token, they also take the Grail token."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 8,
+          "description": "The win is checked at the end of a round and goes to the richest player among those with 75 Gold, but an exact tie is not resolved.",
+          "quote": "the player with the most Gold wins"
+        },
+        {
+          "kind": "other",
+          "pdf_page": 7,
+          "description": "The flavour text speaks of a vein worth 75,000 gold pieces, mirrored by the 75 Gold victory target; the Grail here is only a money source (15 Gold plus income), not a victory item as in the other Grail scenarios."
+        }
+      ]
+    },
+    {
+      "id": "mb-rampart/search-for-a-killer",
+      "title": "Search for a Killer",
+      "mode": "campaign",
+      "mode_as_printed": "RAMPART CAMPAIGN—DEAD-COLD REVENGE",
+      "campaign": {
+        "name": "Dead-Cold Revenge",
+        "faction": "Rampart",
+        "index": 1,
+        "of": 3
+      },
+      "players": {
+        "min": 1,
+        "max": 1,
+        "as_printed": null
+      },
+      "teams": null,
+      "length_rounds": 11,
+      "length_as_printed": "This scenario plays out over 11 rounds.",
+      "pdf_pages": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "printed_pages": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "factions_and_heroes": {
+        "restriction": "Player: faction Rampart with the Faction Hero Gelu (both fixed). Opponent: AI-controlled Necropolis with the Enemy Heroes Galthran and Aislinn and a Town Army.",
+        "fixed_heroes": [
+          "Gelu"
+        ]
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "S1"
+            ],
+            "note": "Necropolis Starting tile."
+          },
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "S4"
+            ],
+            "note": "Rampart Starting tile; the player's Hero starts on its center field."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "F10",
+              "F11",
+              "F12"
+            ],
+            "note": "Rampart Far tiles: choose 2 of the 3 listed IDs."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "N1",
+              "N4"
+            ],
+            "note": "Necropolis Near tile: choose 1 of the 2 listed IDs."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "N7",
+              "N8"
+            ],
+            "note": "Rampart Near tiles (both)."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "F2",
+              "F5",
+              "F8"
+            ],
+            "note": "Dungeon Far tile, 1 at random from the 3 listed IDs. Set aside 'for the timed event'; not part of the starting map (not counted in the printed '2 × Far Map tile')."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "N2",
+              "N5"
+            ],
+            "note": "Dungeon Near tile, 1 at random from the 2 listed IDs. Set aside 'for the timed event'; not part of the starting map (not counted in the printed '3 × Near Map tile')."
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 11,
+        "layout_description": "Seven face-down tiles in two groups that do not touch, plus two ghosted tiles. Rampart group (green outline, left, 5 tiles): the Starting tile S4 at the lower left, marked with the hero portrait and an 'S4' label; one Far tile directly above it and one Far tile to its right, these three touching one another; the two Near tiles on the right side, one above the other, both touching the right-hand Far tile and each other. Necropolis group (dark outline, upper right, 2 tiles): the Near tile with the Starting tile directly to its right. A gap of about one hex separates the Necropolis Near tile from the upper Rampart Near tile. Two ghosted purple tiles labelled 'Dungeon Map Tiles' mark where the set-aside tiles are added later: the Dungeon Near tile directly below the Necropolis Near tile and the Dungeon Far tile to its lower left, touching the lower Rampart Near tile.",
+        "layout_grid": "Rampart: Far(A) above S4; Far(C) right of S4; S4-A, S4-C, A-C touch; Near(B, upper) and Near(E, lower) both touch C and each other. Necropolis: Near(F) - Starting S1(G) side by side; no contact with the Rampart group. Ghosted bridge: Rampart Near E - Dungeon Far - Dungeon Near - Necropolis Near F."
+      },
+      "starting_resources": {
+        "gold": 14,
+        "building_materials": 4,
+        "valuables": null,
+        "note": "Only Gold and Building Materials are listed; no Valuables are mentioned in the Player Setup."
+      },
+      "starting_income": {
+        "gold": null,
+        "building_materials": null,
+        "valuables": null,
+        "note": "No starting income values are printed. The Player Setup only grants 'additional +5 Gold production'; the base production it is added to is not given anywhere in this book. External check (not from this book): the campaign rules of the Core Game Mission Book (p. 18) set the income at the start of each campaign scenario to 10 Gold, 0 Building Materials and 0 Valuables."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Silver Dwelling",
+        "Citadel"
+      ],
+      "starting_units": [
+        "a Few Centaurs",
+        "a Few Dwarves",
+        "a Few Elves"
+      ],
+      "starting_bonus_or_difficulty": "Bonus - choose one: +2 Valuables; +4 Building Materials; the Ammo Cart War Machine card. No difficulty level is chosen in the setup; from round 7 all Combat encounters on the map are one difficulty level higher for the rest of the scenario.",
+      "ai_setup": "AI faction: Necropolis. Listed as Enemy Heroes: Galthran, Aislinn and the Town army. Aislinn's Army: a Pack of Skeletons, a Pack of Zombies, a Few Liches and the Bronze neutral unit Rogues. Galthran's Army: a Pack of Vampires, a Pack of Zombies, a Pack of Liches and the Silver neutral unit Mummies. Town Army: a Pack of Zombies, a Pack of Vampires, a Pack of Dread Knights, a Pack of Liches, a Few Black Dragons, plus Wall and Gate cards (no quantity printed). AI decks: Galthran 4 Might cards; Aislinn 1 Might and 3 Magic cards; Town Army 3 Might and 2 Skill cards. Aislinn's Spell deck: 2 × Haste, 1 × Magic arrow (capitalisation as printed). Town Army's skill: the Ballista War Machine card, kept beside the army; its effect fires when a Skill card calls for it, not at the start of the Combat. The two neutral unit cards are taken from the matching Neutral Unit decks before the game. Neither Enemy Hero starts on the map: the two Necropolis Faction Hero models stand in for them (assigned freely) and appear through events.",
+      "additional_rules": [
+        {
+          "text": "Start position of the player's Hero: Rampart Starting tile, center field. No Enemy Hero model is on the map at the start.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Find the Rogues and Mummies cards in the matching Neutral Unit decks before the scenario begins.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "The player moves first; Enemy Heroes take their movement afterwards.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A blocked field can be entered if an Enemy Hero stands on it.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Each time an Enemy Hero's Army is defeated, the player gains 2 Valuables.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The first Obelisk field a Hero enters triggers a story event. Afterwards, every other Obelisk field entered for the first time gives a roll of 2 Treasure dice, of which the player applies one.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Ballista of the Town Army is used when the AI's Skill card calls for it instead of at the beginning of the Combat.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Opening story section (round 1): one Rampart Near tile on the map is flipped and counts as already discovered; the player is told to reach an Obelisk by the end of round 4 in order to unlock a further story section.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "If an Obelisk is reached by the end of round 4 ('Saving Soledare'): entering the Obelisk field starts a fight against Aislinn's Army. After winning, choose one reward: +4 Building Materials and Building Material production +2, or +15 Gold and Gold production +5. Then the section 'A Way Forward' is read.",
+          "timing": "during",
+          "spoiler": true
+        },
+        {
+          "text": "'A Way Forward': the two set-aside Dungeon tiles are added between the two halves of the map so that they connect the Necropolis Near tile with a Rampart Near tile; the player arranges them freely and both count as already discovered.",
+          "timing": "during",
+          "spoiler": true
+        },
+        {
+          "text": "Instruction at the end of the round-7 story section: entering the Necropolis Starting tile triggers the section 'Herding' and the fight against the Town Army; once the Town Army is beaten, the closing section is read.",
+          "timing": "during",
+          "spoiler": true
+        }
+      ],
+      "victory_conditions": [
+        "Defeat all Enemy Armies."
+      ],
+      "loss_conditions": [
+        "The player loses control of their Faction Town.",
+        "The player loses a fight against an Enemy Army.",
+        "Not all Enemy Armies are defeated before the end of round 11."
+      ],
+      "round_limit_rule": "11 rounds. If victory is not secured by the end of round 11, the scenario is lost.",
+      "timed_events": [
+        {
+          "trigger": "round 1",
+          "effect": "Read the story section 'Mysterious Death' (it contains the opening instructions listed under additional_rules).",
+          "spoiler": false
+        },
+        {
+          "trigger": "round 5",
+          "effect": "Only if the section 'Saving Soledare' has not been read: read 'The Ruins of Soledare'. The player gains 8 Building Materials and 2 extra Movement Points for this round; the Aislinn model is placed on the Obelisk field of the Rampart Near tile (all Rampart Near tiles are flipped first if it is still undiscovered) and a Few Vampires are added to her army; then 'A Way Forward' is read (the Dungeon tiles are added to the map).",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 7",
+          "effect": "From this turn on, all Combat encounters on the map are one difficulty level higher until the scenario ends (Field Difficulty Level Table, Core Rulebook p. 35). Read the story section 'The Path One Chooses'.",
+          "spoiler": false
+        },
+        {
+          "trigger": "round 7",
+          "effect": "Galthran is placed on the blocked field of the Necropolis Near tile; the tile is flipped if it was still undiscovered.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 11",
+          "effect": "If the player has not won by the end of this round, the scenario is lost.",
+          "spoiler": false
+        },
+        {
+          "trigger": "scenario completed",
+          "effect": "Read the story section 'Answers That Breed More Questions'.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "Ammo Cart War Machine card (starting-bonus option)",
+        "Ballista War Machine card (skill of the AI Town Army)",
+        "Neutral Unit cards: Rogues (Bronze), Mummies (Silver)",
+        "Necropolis unit cards: Skeletons, Zombies, Vampires, Liches, Dread Knights; Black Dragons unit card",
+        "Wall and Gate cards",
+        "AI cards (Might, Magic, Skill); Spell cards Haste (2) and Magic arrow (1)",
+        "Two Necropolis Faction Hero models",
+        "Necropolis tiles S1 and N1 or N4; Dungeon tiles (one of F2/F5/F8, one of N2/N5)",
+        "Treasure dice"
+      ],
+      "required_products_as_stated": null,
+      "campaign_carry_over": "Nothing is printed. The scenario has no carry-over instruction, and scenario 2 starts from its own complete Player Setup with a different hero (Gem). External check (not from this book): the Core Game Mission Book (p. 19, 'Finishing the Mission After Each Scenario') describes how a deck is carried into the next campaign scenario and resets the Hero to level 1; this book neither repeats nor cites that procedure, so whether it applies here is not stated.",
+      "extraction_confidence": "high",
+      "gaps": [
+        "No PLAYER COUNT line is printed for the campaign scenarios. The player count of 1 is inferred from the wording of the scenario (one 'player' with one army against AI-controlled Enemy Heroes); it agrees with the Core Rulebook (p. 6), which describes Campaign as a single-player mode, but this book never states it.",
+        "No starting income values are printed. The Player Setup only grants 'additional +5 Gold production'; the base production it is added to is not given anywhere in this book. External check (not from this book): the campaign rules of the Core Game Mission Book (p. 18) set the income at the start of each campaign scenario to 10 Gold, 0 Building Materials and 0 Valuables.",
+        "Starting Valuables are not listed (null).",
+        "The number of Wall and Gate cards of the Town Army is not printed.",
+        "The Rogues and Mummies cards are listed without a Few/Pack size.",
+        "What the AI Might, Magic and Skill cards do, and how the AI moves its Heroes, is not explained in this book. External check (not from this book): AI decks and AI Hero movement are described in the Core Rulebook (p. 33) and the three AI card types in the Core Game Mission Book (pp. 18-19); this book cites neither.",
+        "The book prints no rule on what is kept between campaign scenarios (cards, level, units, resources). External check (not from this book): the Core Game Mission Book (p. 19) has a general procedure for the deck taken into the next campaign scenario; this book neither repeats nor cites it.",
+        "Required products are not stated. Beyond this box (component list p. 2: 7 map tiles, 7 unit cards, 2 hero models; no AI, Wall or Gate cards and no dice) the setup needs Necropolis and Dungeon map tiles, Necropolis unit cards and a Black Dragons unit card, two Necropolis Faction Hero models, AI cards, Wall and Gate cards and Treasure dice. Whether the Rogues and Mummies cards and the Spell cards Haste and Magic arrow are in this box is not stated (its 2 Neutral Unit cards and 20 Spell cards are not named).",
+        "The book does not show the tile faces, so the positions of Obelisks and blocked fields on the named tiles cannot be checked against the text."
+      ],
+      "issues": [
+        {
+          "kind": "typo",
+          "pdf_page": 12,
+          "description": "Wrong ordinal suffix in the deadline of the opening story section.",
+          "quote": "You have time till the end of the 4rd round to arrive at an Obelisk."
+        },
+        {
+          "kind": "wrong-cross-reference",
+          "pdf_page": 13,
+          "description": "The round-5 story section sends the reader to a section called 'Way Forward'; the section is titled 'A Way Forward' (p. 13) and is cited with the article on p. 12.",
+          "quote": "Read the “Way Forward” section below."
+        },
+        {
+          "kind": "typo",
+          "pdf_page": 10,
+          "description": "Several slips in the AI Hero Setup: a missing 'of' in Galthran's army, plural 'cards' after '1 ×' in Aislinn's deck, and 'Town army' in lower case in the Enemy Heroes line while the same force is 'Town Army' everywhere else. The Town Army is also listed under Enemy Heroes although it is not a Hero.",
+          "quote": "a Pack Liches"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 10,
+          "description": "The Town Army list contains Wall and Gate cards without quantities; scenario 2 of the same campaign specifies three Wall cards and one Gate card for its town fights.",
+          "quote": "Wall and Gate cards, a Few Black Dragons"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 10,
+          "description": "The footnote for the Ballista addresses the player ('your army') although the card is the skill of the AI Town Army, and the book never explains when a Skill card 'calls for' it.",
+          "quote": "Keep this card near your army."
+        },
+        {
+          "kind": "other",
+          "pdf_page": 10,
+          "description": "The Necropolis Town Army contains a Few Black Dragons. The Core Rulebook (p. 28, unit table) lists Black Dragons as a Dungeon unit, while the Necropolis Gold units there are Dread Knights and Ghost Dragons. The book does not comment on the mixed army.",
+          "quote": "a Few Black Dragons"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 10,
+          "description": "Starting Resources list Gold and Building Materials only, and the '+5 Gold production' is called additional without a base value. The general campaign rules that would supply the base income are not in this book and are not referenced.",
+          "quote": "additional +5"
+        },
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 11,
+          "description": "Scenarios 2 and 3 state that the Rampart Starting tile is already discovered; this scenario does not, although the Hero starts on it. The layout shows every tile face-down, S4 only carrying the hero marker."
+        },
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 10,
+          "description": "Map Setup says the Dungeon tiles are prepared for 'the timed event', and Heroes Placement says both Enemy Heroes appear through timed events. In fact the Dungeon tiles are placed by a story section that can also be reached from an Obelisk visit, and on that path Aislinn's model is never put on the map - her army is fought directly at the Obelisk.",
+          "quote": "appear on the map as a result of timed events",
+          "spoiler": true
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 12,
+          "description": "The Obelisk rules do not fit together cleanly. The deadline speaks of arriving at 'an Obelisk' while the following section starts the fight on entering 'the Obelisk field'; the round-5 event speaks of the Obelisk field of 'the Rampart Near tile' although two Rampart Near tiles (N7, N8) are in play; and it is not said what the first-Obelisk 'story event' of the Additional Rules is when the first Obelisk is entered after round 4.",
+          "quote": "Place the Aislinn model on the Obelisk field of the Rampart Near tile.",
+          "spoiler": true
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 14,
+          "description": "The fight with the Town Army is triggered by entering the Necropolis Starting tile (not specifically its Town field, as in scenario 2), and the instruction is only given at the end of the round-7 story section, so a player arriving earlier has not yet been told what happens.",
+          "quote": "When you enter the Necropolis Starting tile, read the “Herding” section below. Fight the Town Army.",
+          "spoiler": true
+        },
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 14,
+          "description": "The 'Herding' section sends the reader to the closing section as soon as the Town Army is beaten, but the win condition (p. 11) requires all Enemy Armies to be defeated; what happens if Galthran's or Aislinn's army is still undefeated at that moment is not said.",
+          "quote": "When you vanquish the Town Army, read the “Answers That Breed More Questions” section below.",
+          "spoiler": true
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 13,
+          "description": "The Dungeon tiles must connect the Necropolis Near tile with 'the' Rampart Near tile, but there are two Rampart Near tiles and the player may arrange the tiles freely; only the layout picture (p. 11) suggests the lower Rampart Near tile.",
+          "quote": "You can arrange them however you like.",
+          "spoiler": true
+        }
+      ]
+    },
+    {
+      "id": "mb-rampart/final-peace",
+      "title": "Final Peace",
+      "mode": "campaign",
+      "mode_as_printed": "RAMPART CAMPAIGN—DEAD-COLD REVENGE",
+      "campaign": {
+        "name": "Dead-Cold Revenge",
+        "faction": "Rampart",
+        "index": 2,
+        "of": 3
+      },
+      "players": {
+        "min": 1,
+        "max": 1,
+        "as_printed": null
+      },
+      "teams": null,
+      "length_rounds": 13,
+      "length_as_printed": "This scenario plays out over 13 rounds.",
+      "pdf_pages": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "printed_pages": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "factions_and_heroes": {
+        "restriction": "Player: faction Rampart with the Faction Hero Gem (both fixed). Opponent: AI-controlled Necropolis with two forces listed as Enemy Heroes - Lord Fayette's Guards and Lord Fayette.",
+        "fixed_heroes": [
+          "Gem"
+        ]
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "S1"
+            ],
+            "note": "Necropolis Starting tile."
+          },
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "S2"
+            ],
+            "note": "Dungeon Starting tile."
+          },
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "S4"
+            ],
+            "note": "Rampart Starting tile; already discovered; the player's Hero starts on its center field."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "F10",
+              "F11",
+              "F12"
+            ],
+            "note": "Rampart Far tiles: choose 2 of the 3 listed IDs."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "N2",
+              "N5"
+            ],
+            "note": "Dungeon Near tiles (both)."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "N1",
+              "N4"
+            ],
+            "note": "Necropolis Near tiles (both)."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "N7",
+              "N8"
+            ],
+            "note": "Rampart Near tiles (both)."
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 16,
+        "layout_description": "Eleven face-down tiles in three colour-outlined groups. Rampart group (green, top, 5 tiles): the Starting tile S4 (hero portrait and 'S4' label) with one Far tile at its upper left and one at its upper right - both touch S4 but not each other; one Near tile at the lower right of S4, touching S4 and the right-hand Far tile; the second Near tile further to the right, touching the right-hand Far tile and the first Near tile. Necropolis group (dark outline, middle right, 3 tiles): one Near tile directly below the lower Rampart Near tile and touching it - the only contact between these two groups; the second Necropolis Near tile at its upper right; the Necropolis Starting tile at its lower left. Dungeon group (purple outline, bottom left, 3 tiles): the Dungeon Starting tile above two Near tiles lying side by side, the three enclosing a one-hex hole. The Dungeon group touches no other tile.",
+        "layout_grid": "Rampart: Far(a) - S4 - Far(b) with a and b above S4; Near(d) touches S4, b and Near(c); Near(c) touches b and d. Necropolis: Starting S1 - Near(f) - Near(e) in a rising diagonal; f touches Rampart Near d. Dungeon: Starting S2 over Near + Near, a detached island."
+      },
+      "starting_resources": {
+        "gold": 12,
+        "building_materials": 4,
+        "valuables": 2,
+        "note": null
+      },
+      "starting_income": {
+        "gold": null,
+        "building_materials": null,
+        "valuables": null,
+        "note": "No starting income values are printed. The Player Setup only grants 'additional +5 Gold production'; the base production it is added to is not given anywhere in this book. External check (not from this book): the campaign rules of the Core Game Mission Book (p. 18) set the income at the start of each campaign scenario to 10 Gold, 0 Building Materials and 0 Valuables."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Silver Dwelling",
+        "Citadel"
+      ],
+      "starting_units": [
+        "a Few Centaurs",
+        "a Few Dwarves",
+        "a Few Elves"
+      ],
+      "starting_bonus_or_difficulty": "Bonus - choose one: +8 Gold; +4 Building Materials; Search (2) the Spell deck, twice. No difficulty level is chosen in the setup; a story section later raises the difficulty level of every Combat encounter by one for the rest of the scenario.",
+      "ai_setup": "AI faction: Necropolis. Listed as Enemy Heroes: Lord Fayette's Guards and Lord Fayette. Lord Fayette's Guards Army: a Pack of Skeletons, a Pack of Vampires, a Pack of Zombies, a Few Liches. Lord Fayette's Army: a Pack of Zombies, a Pack of Vampires, a Pack of Liches, a Pack of Dread Knights. AI decks: Lord Fayette's Guards 5 Might cards; Lord Fayette 3 Might and 2 Magic cards. Lord Fayette's Spell deck: 2 × Stone skin (capitalisation as printed). No skill card. The Guards are represented by one Necropolis Faction Hero model and are not on the map at the start; no model or placement is given for Lord Fayette.",
+      "additional_rules": [
+        {
+          "text": "The Rampart Starting tile is already discovered; the player's Hero starts on its center field.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "The player moves first; Enemy Heroes take their movement afterwards.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A blocked field can be entered if an Enemy Hero stands on it.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Each time an Enemy Hero's Army is defeated, the player gains 2 Valuables.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A story event fires when a Hero steps onto an Obelisk field for the first time.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Opening story section (round 1): stepping onto an Obelisk of the Rampart Near tile leads to the section 'One Scheme After Another'.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Opening story section (round 1): entering the Town field of the Necropolis Starting tile starts a Combat against Lord Fayette's Guards Army, whose side gets three Wall cards and one Gate card; after winning it, the section 'Old Friends' is read.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "'One Scheme After Another': one Necropolis Near tile is discovered, followed by the two Dungeon Near tiles.",
+          "timing": "during",
+          "spoiler": true
+        },
+        {
+          "text": "'Old Friends': from now on the Obelisks work as a two-way teleport - stepping onto one on a Necropolis Near tile moves the Hero to the Obelisk of the Dungeon Near tile, and the other way round.",
+          "timing": "during",
+          "spoiler": true
+        },
+        {
+          "text": "'Old Friends': from that turn all Combat encounters on the map are one difficulty level higher until the scenario ends (Field Difficulty Level Table, Core Rulebook p. 35).",
+          "timing": "during",
+          "spoiler": true
+        },
+        {
+          "text": "'Old Friends': entering the Town field of the Dungeon Starting tile starts the Combat against Lord Fayette's Army, whose side gets three Wall cards, one Gate card and one Arrow Tower; after winning it, the closing section 'Last Duty' is read.",
+          "timing": "during",
+          "spoiler": true
+        }
+      ],
+      "victory_conditions": [
+        "Defeat all Enemy Armies."
+      ],
+      "loss_conditions": [
+        "The player loses control of their Faction Town.",
+        "The player loses a fight against an Enemy Army.",
+        "Not all Enemy Armies are defeated before the end of round 13."
+      ],
+      "round_limit_rule": "13 rounds. The Win/Lose box requires all Enemy Armies to be defeated before the end of round 13; the round-13 timed event words the deadline as Lord Fayette having to be vanquished by the end of that round.",
+      "timed_events": [
+        {
+          "trigger": "round 1",
+          "effect": "Read the story section 'One Last Service' (it contains the opening instructions listed under additional_rules).",
+          "spoiler": false
+        },
+        {
+          "trigger": "round 4",
+          "effect": "Read the story section 'Fond Memories' (narrative only, no instructions).",
+          "spoiler": false
+        },
+        {
+          "trigger": "round 7",
+          "effect": "Only if the section 'Old Friends' has not been read: Lord Fayette's Guards Army is placed in the center of the Necropolis Starting tile and a Few Dread Knights are added to it.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 13",
+          "effect": "If Lord Fayette has not been vanquished by the end of this round, the scenario is lost.",
+          "spoiler": false
+        },
+        {
+          "trigger": "scenario completed",
+          "effect": "Read the story section 'Last Duty'.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "Necropolis unit cards: Skeletons, Zombies, Vampires, Liches, Dread Knights",
+        "Wall cards (3), Gate card (1), Arrow Tower card (1)",
+        "AI cards (Might, Magic); Spell card Stone skin (2)",
+        "One Necropolis Faction Hero model (Lord Fayette's Guards)",
+        "Necropolis tiles S1, N1, N4; Dungeon tiles S2, N2, N5"
+      ],
+      "required_products_as_stated": null,
+      "campaign_carry_over": "Nothing is printed. The scenario neither refers to results of scenario 1 nor says what is taken on to scenario 3; it starts from its own complete Player Setup. External check (not from this book): the Core Game Mission Book (p. 19, 'Finishing the Mission After Each Scenario') describes how a deck is carried into the next campaign scenario and resets the Hero to level 1; this book neither repeats nor cites that procedure, so whether it applies here is not stated.",
+      "extraction_confidence": "high",
+      "gaps": [
+        "No PLAYER COUNT line is printed for the campaign scenarios. The player count of 1 is inferred from the wording of the scenario (one 'player' with one army against AI-controlled Enemy Heroes); it agrees with the Core Rulebook (p. 6), which describes Campaign as a single-player mode, but this book never states it.",
+        "No starting income values are printed. The Player Setup only grants 'additional +5 Gold production'; the base production it is added to is not given anywhere in this book. External check (not from this book): the campaign rules of the Core Game Mission Book (p. 18) set the income at the start of each campaign scenario to 10 Gold, 0 Building Materials and 0 Valuables.",
+        "What the AI Might and Magic cards do, and how the AI moves its Heroes, is not explained in this book. External check (not from this book): AI decks and AI Hero movement are described in the Core Rulebook (p. 33) and the three AI card types in the Core Game Mission Book (pp. 18-19); this book cites neither.",
+        "No placement, model or movement rule is printed for Lord Fayette in the setup.",
+        "The book prints no rule on what is kept between campaign scenarios (cards, level, units, resources). External check (not from this book): the Core Game Mission Book (p. 19) has a general procedure for the deck taken into the next campaign scenario; this book neither repeats nor cites it.",
+        "Required products are not stated. Beyond this box (component list p. 2: 7 map tiles, 7 unit cards, 2 hero models; no AI, Wall, Gate or Arrow Tower cards) the setup needs Necropolis and Dungeon map tiles, Necropolis unit cards, a Necropolis Faction Hero model, AI cards and Wall, Gate and Arrow Tower cards. Whether the Spell card Stone skin is in this box is not stated (its 20 Spell cards are not named).",
+        "The book does not show the tile faces, so the positions of Obelisks and Town fields on the named tiles cannot be checked against the text."
+      ],
+      "issues": [
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 16,
+          "description": "The Win/Lose box asks for all Enemy Armies to be defeated before the end of round 13, while the round-13 timed event names only Lord Fayette.",
+          "quote": "If Lord Fayette is not vanquished by the end of this round, you suffer defeat."
+        },
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 15,
+          "description": "Heroes Placement says the Guards appear through 'a special story event', but the only instruction that puts them on the map is the conditional round-7 timed event (p. 16); if the player attacks the Necropolis Town earlier, the Guards are fought there without ever being placed.",
+          "quote": "appear on the map as a result of a special story event",
+          "spoiler": true
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 16,
+          "description": "After the round-7 event the Guards Army stands on the map as a moving Enemy Hero. It is not said whether the three Wall cards and the Gate card still apply when it is fought away from the Town field, nor whether beating it elsewhere also triggers the section that the round-1 instruction ties to the Town-field fight.",
+          "quote": "place Lord Fayette’s Guards Army in the center of the Necropolis Starting tile",
+          "spoiler": true
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 18,
+          "description": "The teleport links 'an Obelisk field on a Necropolis Near tile' with 'the Obelisk on the Dungeon Near tile' and back, although two Near tiles of each faction are in play; which Obelisk leads to which is not defined.",
+          "quote": "you are teleported to the Obelisk on the Dungeon Near tile",
+          "spoiler": true
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 16,
+          "description": "The layout shows the three Dungeon tiles as an island that touches no other tile. The setup text does not mention this; the only way to reach them is given later in a story section.",
+          "spoiler": true
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 17,
+          "description": "The Additional Rules tie the story event to the first Obelisk field entered anywhere, the round-1 instruction to an Obelisk field 'on the Rampart Near tile' - in the singular, although two Rampart Near tiles (N7, N8) are on the map.",
+          "quote": "When you enter an Obelisk field on the Rampart Near tile"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 15,
+          "description": "Lord Fayette is listed as an Enemy Hero, and Enemy Heroes are said to move after the player, but he gets no model and no placement; he is only met in a fixed fight defined by a later story section.",
+          "spoiler": true
+        },
+        {
+          "kind": "typo",
+          "pdf_page": 15,
+          "description": "Small inconsistencies in the setup text: a capitalised article in the middle of Lord Fayette's army list ('A Pack of Liches'), 'guards' in lower case in Heroes Placement against 'Guards' elsewhere, and the spell name printed as 'Stone skin'.",
+          "quote": "a Pack of Vampires, A Pack of Liches"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 15,
+          "description": "'additional +5 Gold production' is given without a base income; the general campaign rules that would supply it are not in this book and are not referenced.",
+          "quote": "additional +5"
+        }
+      ]
+    },
+    {
+      "id": "mb-rampart/agents-of-vengeance",
+      "title": "Agents of Vengeance",
+      "mode": "campaign",
+      "mode_as_printed": "RAMPART CAMPAIGN—DEAD-COLD REVENGE",
+      "campaign": {
+        "name": "Dead-Cold Revenge",
+        "faction": "Rampart",
+        "index": 3,
+        "of": 3
+      },
+      "players": {
+        "min": 1,
+        "max": 1,
+        "as_printed": null
+      },
+      "teams": null,
+      "length_rounds": 12,
+      "length_as_printed": "This scenario plays out over 12 rounds.",
+      "pdf_pages": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "printed_pages": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "factions_and_heroes": {
+        "restriction": "Player: faction Rampart; the Faction Hero line names both Gem and Gelu. Opponent: AI-controlled Necropolis with the Enemy Heroes Charna, Galthran and Vidomina.",
+        "fixed_heroes": [
+          "Gem",
+          "Gelu"
+        ]
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "S1"
+            ],
+            "note": "Necropolis Starting tile."
+          },
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "S4"
+            ],
+            "note": "Rampart Starting tile; already discovered; the player's Hero starts on its center field."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "F10",
+              "F11",
+              "F12"
+            ],
+            "note": "Rampart Far tiles: choose 2 of the 3 listed IDs."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "F1",
+              "F4",
+              "F7"
+            ],
+            "note": "Necropolis Far tiles: choose 2 of the 3 listed IDs."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "N1",
+              "N4"
+            ],
+            "note": "Necropolis Near tiles (both)."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "N7",
+              "N8"
+            ],
+            "note": "Rampart Near tiles (both)."
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "C1",
+              "C3"
+            ],
+            "note": "Printed as 'Central Map tile' with the Dragon Utopia: choose 1 of the 2 listed IDs. Set aside 'for the timed event'; not part of the starting map."
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 21,
+        "layout_description": "Ten face-down tiles in two colour-outlined groups that interlock. Rampart group (green, upper half, 5 tiles): the Starting tile S4 at the top centre (hero portrait, 'S4' label beneath it); one Far tile at its lower left and one at its lower right, each touching S4; below each Far tile one Rampart Near tile that touches this Far tile but neither S4 nor the other Near tile. The space directly below S4 is empty. Necropolis group (dark outline, lower half, 5 tiles): the Starting tile in the centre, touching both Rampart Near tiles above it; one Necropolis Far tile at the far left and one at the far right, each touching the Rampart Near tile on its side; two Necropolis Near tiles at the bottom, each touching the Necropolis Starting tile and the Far tile on its side. A one-hex hole remains on each side between these tiles. The set-aside Center tile is not shown.",
+        "layout_grid": "Row 1: S4. Row 2: Rampart Far (left), Rampart Far (right) - both touch S4. Row 3: Rampart Near (left), Rampart Near (right) - each under its Far tile. Row 4: Necropolis Far (far left) - Necropolis Starting S1 (centre) - Necropolis Far (far right); S1 touches both Rampart Near tiles, each Necropolis Far touches the Rampart Near on its side. Row 5: Necropolis Near (left), Necropolis Near (right) - each touches S1 and the Necropolis Far on its side."
+      },
+      "starting_resources": {
+        "gold": 14,
+        "building_materials": 8,
+        "valuables": 3,
+        "note": null
+      },
+      "starting_income": {
+        "gold": null,
+        "building_materials": null,
+        "valuables": null,
+        "note": "No starting income values are printed. The Player Setup only grants 'additional +5 Gold production'; the base production it is added to is not given anywhere in this book. External check (not from this book): the campaign rules of the Core Game Mission Book (p. 18) set the income at the start of each campaign scenario to 10 Gold, 0 Building Materials and 0 Valuables."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Silver Dwelling",
+        "Citadel"
+      ],
+      "starting_units": [
+        "a Few Centaurs",
+        "a Few Dwarves",
+        "a Few Elves"
+      ],
+      "starting_bonus_or_difficulty": "Bonus - choose one: +2 Valuables; Search (4) the Artifact deck; Reinforce two of your units. No difficulty level is chosen in the setup; for the whole scenario all Combat encounters on Necropolis Map tiles are one difficulty level higher (Field Difficulty Level Table, Core Rulebook p. 35).",
+      "ai_setup": "AI faction: Necropolis. Enemy Heroes: Charna, Galthran, Vidomina. Charna's Army: a Pack of Zombies, a Pack of Wraiths, a Pack of Liches, a Few Vampires. Galthran's Army: a Pack of Vampires, a Pack of Liches, a Pack of Zombies, a Few Dread Knights. Vidomina's Army: a Pack of Skeletons, a Pack of Dread Knights, a Pack of Ghost Dragons, a Pack of Liches. AI decks: Charna 4 Might cards; Galthran 4 Might cards; Vidomina 4 Magic and 3 Skill cards. Vidomina's Spell deck: 2 × Haste, 2 × Cure. Vidomina's skill: the Sorcery Ability card - if Skill cards are drawn twice in a row, or the AI Hero's Spell deck has run out of spells, the player's unit with the lowest HP takes Damage equal to the Spell Power. Also to be prepared: Sandro's Specialty cards I and VI. The two Necropolis Faction Hero models stand in for Charna and Galthran (assigned freely); neither is on the map at the start. Vidomina does not move on the map.",
+      "additional_rules": [
+        {
+          "text": "The Rampart Starting tile is already discovered; the player's Hero starts on its center field.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Each visit of a Hero to an Obelisk field is said to set off a story event.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The player moves first and Enemy Heroes afterwards; Vidomina stays where she is and never moves across the map.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Each time an Enemy Hero's Army is defeated, the player gains 2 Valuables.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "All Combat encounters on Necropolis Map tiles are one difficulty level higher (Field Difficulty Level Table, Core Rulebook p. 35).",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Opening story section (round 1): entering the Town field of the Necropolis Starting tile leads to the section 'Is That All?'.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "'Wraiths Over the Horizon' (round 3): the player chooses between losing one Movement Point and gaining Positive Morale, or gaining Negative Morale. The Necropolis Starting tile is flipped and counts as discovered. In the fight against Charna's Army her Wraiths have +1 Attack.",
+          "timing": "during",
+          "spoiler": true
+        },
+        {
+          "text": "'Necromancer Reinforcements' (round 7): choose one - a reinforced Silver unit is flipped back to its Few side, or a Bronze unit is discarded; if the player has neither, nothing happens. Then both Necropolis Far tiles are discovered.",
+          "timing": "during",
+          "spoiler": true
+        },
+        {
+          "text": "'Is That All?': the prepared Center tile is added to the map so that it touches at least one Necropolis Near tile; entering its Dragon Utopia field leads to the section 'Castle Crypthome'. The player also chooses one reward: +3 Valuables, +10 Gold, or Search (4) the Artifact deck.",
+          "timing": "during",
+          "spoiler": true
+        },
+        {
+          "text": "'Castle Crypthome': the fight against Vidomina's Army begins. Both Sandro's Specialty cards are placed on her Pack of Skeletons, which at once makes a free attack and still attacks normally on its initiative. With Gelu as Main Hero every enemy on the Combat board takes 1 Damage; with Gem as Main Hero one chosen enemy unit takes 3 Damage. After that the battle follows the standard rules.",
+          "timing": "during",
+          "spoiler": true
+        }
+      ],
+      "victory_conditions": [
+        "Beat the Enemy Army stationed at the Dragon Utopia."
+      ],
+      "loss_conditions": [
+        "The player loses control of their Faction Town.",
+        "By the end of round 12 the Enemy Army at the Dragon Utopia is still undefeated."
+      ],
+      "round_limit_rule": "12 rounds. If victory is not secured by the end of round 12, the scenario is lost.",
+      "timed_events": [
+        {
+          "trigger": "round 1",
+          "effect": "Read the story section 'Deyjan Lords Must Be Stopped' (it contains the opening instruction listed under additional_rules).",
+          "spoiler": false
+        },
+        {
+          "trigger": "round 3",
+          "effect": "Read the story section 'Wraiths Over the Horizon'.",
+          "spoiler": false
+        },
+        {
+          "trigger": "round 3",
+          "effect": "Charna appears in the middle of the Necropolis Starting tile (its center field).",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 7",
+          "effect": "Read the story section 'Necromancer Reinforcements'.",
+          "spoiler": false
+        },
+        {
+          "trigger": "round 7",
+          "effect": "Galthran is placed on the center field of the Necropolis Far tile that is further away from the player's model; if both are equally far, the player picks one.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 12",
+          "effect": "If the player has not won by the end of this round, the scenario is lost.",
+          "spoiler": false
+        },
+        {
+          "trigger": "scenario completed",
+          "effect": "Read the story section 'Far From Over'.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "Sandro's Specialty cards I and VI",
+        "Sorcery Ability card (skill of the AI Hero Vidomina)",
+        "Center tile with the Dragon Utopia (C1 or C3)",
+        "Necropolis unit cards: Skeletons, Zombies, Wraiths, Vampires, Liches, Dread Knights, Ghost Dragons",
+        "AI cards (Might, Magic, Skill); Spell cards Haste (2) and Cure (2)",
+        "Two Necropolis Faction Hero models",
+        "Necropolis tiles S1, N1, N4 and two of F1/F4/F7"
+      ],
+      "required_products_as_stated": null,
+      "campaign_carry_over": "Nothing is printed. This is the last scenario of the campaign; it starts from its own complete Player Setup and gives no instruction about anything kept from scenarios 1 and 2 or about what follows the campaign. External check (not from this book): the Core Game Mission Book (p. 19, 'Finishing the Mission After Each Scenario') describes how a deck is carried into the next campaign scenario and resets the Hero to level 1; this book neither repeats nor cites that procedure, so whether it applies here is not stated.",
+      "extraction_confidence": "high",
+      "gaps": [
+        "No PLAYER COUNT line is printed for the campaign scenarios. The player count of 1 is inferred from the wording of the scenario (one 'player' with one army against AI-controlled Enemy Heroes); it agrees with the Core Rulebook (p. 6), which describes Campaign as a single-player mode, but this book never states it.",
+        "No starting income values are printed. The Player Setup only grants 'additional +5 Gold production'; the base production it is added to is not given anywhere in this book. External check (not from this book): the campaign rules of the Core Game Mission Book (p. 18) set the income at the start of each campaign scenario to 10 Gold, 0 Building Materials and 0 Valuables.",
+        "The setup lists two Faction Heroes but does not say which one is the Main Hero or how the second Hero enters play.",
+        "No story section of this scenario is tied to an Obelisk, so the story event promised by the Obelisk rule cannot be identified.",
+        "The book does not explain which of Sandro's Specialty cards carry the numerals I and VI or what they do on an AI unit.",
+        "What the AI Might, Magic and Skill cards do, and how the AI moves its Heroes, is not explained in this book. External check (not from this book): AI decks and AI Hero movement are described in the Core Rulebook (p. 33) and the three AI card types in the Core Game Mission Book (pp. 18-19); this book cites neither.",
+        "The book prints no rule on what is kept between campaign scenarios (cards, level, units, resources). External check (not from this book): the Core Game Mission Book (p. 19) has a general procedure for the deck taken into the next campaign scenario; this book neither repeats nor cites it.",
+        "Required products are not stated. Beyond this box (component list p. 2: 7 map tiles, 7 unit cards, 2 hero models; no AI cards) the setup needs Necropolis map tiles, Necropolis unit cards, two Necropolis Faction Hero models and AI cards. Whether the Center tile (C1 or C3), Sandro's Specialty cards, the Sorcery Ability card and the Spell cards Haste and Cure are in this box is not stated (its Center tile and its Spell, Ability and Specialty cards are not named).",
+        "The book does not show the tile faces, so the Dragon Utopia on the tiles C1 and C3 cannot be checked against the text."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 20,
+          "description": "The Obelisk rule promises a story event on every visit, but none of the six story sections of this scenario is linked to an Obelisk and no instruction says what to read. The line looks carried over from scenarios 1 and 2.",
+          "quote": "Every time a Hero enters an Obelisk field, they trigger a story event."
+        },
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 23,
+          "description": "The round-3 story section introduces its choice with a victory condition although no fight comes before it; the text describes a decision, not a battle.",
+          "quote": "If you are victorious, choose:",
+          "spoiler": true
+        },
+        {
+          "kind": "typo",
+          "pdf_page": 19,
+          "description": "The set-aside tile is called 'Central Map tile' in the Map Setup, while the story section (p. 24) and the component list (p. 2) say 'Center'. Charna's army also has 'a Few of Vampires' with a superfluous 'of'.",
+          "quote": "1 × Central Map tile (VI–VII) with the Dragon Utopia"
+        },
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 19,
+          "description": "The Center tile and Sandro's Specialty cards are prepared 'for the timed event(s)', but both are used by story sections that are triggered by the player's movement, not by a round number.",
+          "quote": "Additionally, prepare for timed events: Sandro’s Specialty cards: I and VI",
+          "spoiler": true
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 19,
+          "description": "The numerals I and VI of Sandro's Specialty cards are not explained, Sandro is not among the Enemy Heroes of the scenario, and the later instruction that puts both cards on an AI unit does not say what they do there. In the Core Rulebook (p. 12) a Hero adds Specialty cards at levels 1, 4 and 6, so the numerals presumably identify the level-1 and level-6 cards of the hero Sandro.",
+          "quote": "Sandro’s Specialty cards: I and VI"
+        },
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 19,
+          "description": "Heroes Placement says Charna and Galthran appear through 'special story events', but both placements are items of the Timed Events list (rounds 3 and 7, p. 20). Charna's placement is printed twice, in that list and again in the story section on p. 23.",
+          "quote": "They appear on the map as a result of special story events",
+          "spoiler": true
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 19,
+          "description": "Two Faction Heroes are named, yet the placement instruction and the layout picture deal with a single Hero, and nothing says which is the Main Hero. Only a later story section distinguishes the two cases.",
+          "quote": "Place your Hero on the center field of the Rampart Starting Map tile."
+        },
+        {
+          "kind": "other",
+          "pdf_page": 20,
+          "description": "Compared with scenarios 1 and 2, the Lose list has no entry for losing a fight against an Enemy Army, and the rule about entering a blocked field occupied by an Enemy Hero is missing. Whether this is intended is not said."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 23,
+          "description": "The round-7 penalty is headed 'Choose one' but consists of two conditional bullets; it is unclear whether a player who fulfils both must pick one, and which unit is meant if several qualify.",
+          "quote": "If none of the conditions above apply, ignore this effect.",
+          "spoiler": true
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 20,
+          "description": "Galthran's placement depends on which Necropolis Far tile is 'further from your model'; how the distance is measured is not defined, and the text speaks of 'a center field' although a tile has one.",
+          "quote": "Place Galthran on a center field of one of the Necropolis Far Map tiles",
+          "spoiler": true
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 24,
+          "description": "In the final fight the free attack of the enemy Skeletons has no stated target, and it is not said whether the hero-dependent Damage of the player (1 to every enemy with one hero, 3 to one chosen unit with the other) is dealt before or after that attack.",
+          "quote": "Then perform a free attack with this unit",
+          "spoiler": true
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 19,
+          "description": "'additional +5 Gold production' is given without a base income; the general campaign rules that would supply it are not in this book and are not referenced.",
+          "quote": "additional +5"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "War Machine Card - callout legend of the sample card",
+      "pdf_pages": [
+        3
+      ],
+      "data": {
+        "callouts": [
+          {
+            "number": 1,
+            "label": "Name"
+          },
+          {
+            "number": 2,
+            "label": "Effect"
+          },
+          {
+            "number": 3,
+            "label": "War Machine Factory cost"
+          },
+          {
+            "number": 4,
+            "label": "Trading Post cost"
+          }
+        ],
+        "sample_card": {
+          "name": "Ballista",
+          "war_machine_factory_cost_gold": 7,
+          "trading_post_cost_gold": 10,
+          "effect_as_legible": "Starts with the Permanent (infinity) icon and 'At the beginning of each Combat round, deal 1 ...'; the middle of the sentence is hidden behind callout marker 2, the end refers to an enemy unit selected by a statistic shown as an icon."
+        }
+      },
+      "note": "The only printed diagram with a legend in the book. The card picture is embedded at low resolution (about 72 ppi), so the two prices were read from a blurry image; they agree with the rule that the Trading Post price is the Factory price plus 3 Gold. The full effect text cannot be read reliably and is therefore not transcribed."
+    },
+    {
+      "title": "Rampart campaign - player setup per scenario (compiled)",
+      "pdf_pages": [
+        10,
+        15,
+        19
+      ],
+      "data": [
+        {
+          "scenario": "1. Search for a Killer",
+          "rounds": 11,
+          "faction_hero": "Gelu",
+          "army": [
+            "a Few Centaurs",
+            "a Few Dwarves",
+            "a Few Elves"
+          ],
+          "gold": 14,
+          "building_materials": 4,
+          "valuables": null,
+          "production_bonus": "+5 Gold",
+          "town_buildings": [
+            "Bronze Dwelling",
+            "Silver Dwelling",
+            "Citadel"
+          ],
+          "bonus_options": [
+            "+2 Valuables",
+            "+4 Building Materials",
+            "Ammo Cart War Machine card"
+          ]
+        },
+        {
+          "scenario": "2. Final Peace",
+          "rounds": 13,
+          "faction_hero": "Gem",
+          "army": [
+            "a Few Centaurs",
+            "a Few Dwarves",
+            "a Few Elves"
+          ],
+          "gold": 12,
+          "building_materials": 4,
+          "valuables": 2,
+          "production_bonus": "+5 Gold",
+          "town_buildings": [
+            "Bronze Dwelling",
+            "Silver Dwelling",
+            "Citadel"
+          ],
+          "bonus_options": [
+            "+8 Gold",
+            "+4 Building Materials",
+            "Search (2) the Spell deck, twice"
+          ]
+        },
+        {
+          "scenario": "3. Agents of Vengeance",
+          "rounds": 12,
+          "faction_hero": "Gem, Gelu",
+          "army": [
+            "a Few Centaurs",
+            "a Few Dwarves",
+            "a Few Elves"
+          ],
+          "gold": 14,
+          "building_materials": 8,
+          "valuables": 3,
+          "production_bonus": "+5 Gold",
+          "town_buildings": [
+            "Bronze Dwelling",
+            "Silver Dwelling",
+            "Citadel"
+          ],
+          "bonus_options": [
+            "+2 Valuables",
+            "Search (4) the Artifact deck",
+            "Reinforce two of your units"
+          ]
+        }
+      ],
+      "note": "Compiled by the extractor from the three Player Setup boxes, which are printed as lists, not as a table. A null under valuables means the resource is not listed for that scenario. The production bonus is printed as 'additional +5 Gold production' without a base value."
+    },
+    {
+      "title": "Rampart campaign - AI forces per scenario (compiled)",
+      "pdf_pages": [
+        10,
+        15,
+        19
+      ],
+      "data": [
+        {
+          "scenario": "1. Search for a Killer",
+          "force": "Aislinn",
+          "army": [
+            "a Pack of Skeletons",
+            "a Pack of Zombies",
+            "a Few Liches",
+            "Rogues (Bronze neutral unit card)"
+          ],
+          "ai_deck": {
+            "might": 1,
+            "magic": 3,
+            "skill": 0
+          },
+          "spell_deck": [
+            "Haste",
+            "Haste",
+            "Magic arrow"
+          ],
+          "skill_card": null,
+          "extras": null
+        },
+        {
+          "scenario": "1. Search for a Killer",
+          "force": "Galthran",
+          "army": [
+            "a Pack of Vampires",
+            "a Pack of Zombies",
+            "a Pack of Liches",
+            "Mummies (Silver neutral unit card)"
+          ],
+          "ai_deck": {
+            "might": 4,
+            "magic": 0,
+            "skill": 0
+          },
+          "spell_deck": [],
+          "skill_card": null,
+          "extras": null
+        },
+        {
+          "scenario": "1. Search for a Killer",
+          "force": "Town Army",
+          "army": [
+            "a Pack of Zombies",
+            "a Pack of Vampires",
+            "a Pack of Dread Knights",
+            "a Pack of Liches",
+            "a Few Black Dragons"
+          ],
+          "ai_deck": {
+            "might": 3,
+            "magic": 0,
+            "skill": 2
+          },
+          "spell_deck": [],
+          "skill_card": "Ballista War Machine card (used when a Skill card calls for it)",
+          "extras": "Wall and Gate cards, quantity not printed"
+        },
+        {
+          "scenario": "2. Final Peace",
+          "force": "Lord Fayette's Guards",
+          "army": [
+            "a Pack of Skeletons",
+            "a Pack of Vampires",
+            "a Pack of Zombies",
+            "a Few Liches"
+          ],
+          "ai_deck": {
+            "might": 5,
+            "magic": 0,
+            "skill": 0
+          },
+          "spell_deck": [],
+          "skill_card": null,
+          "extras": null
+        },
+        {
+          "scenario": "2. Final Peace",
+          "force": "Lord Fayette",
+          "army": [
+            "a Pack of Zombies",
+            "a Pack of Vampires",
+            "a Pack of Liches",
+            "a Pack of Dread Knights"
+          ],
+          "ai_deck": {
+            "might": 3,
+            "magic": 2,
+            "skill": 0
+          },
+          "spell_deck": [
+            "Stone skin",
+            "Stone skin"
+          ],
+          "skill_card": null,
+          "extras": null
+        },
+        {
+          "scenario": "3. Agents of Vengeance",
+          "force": "Charna",
+          "army": [
+            "a Pack of Zombies",
+            "a Pack of Wraiths",
+            "a Pack of Liches",
+            "a Few Vampires"
+          ],
+          "ai_deck": {
+            "might": 4,
+            "magic": 0,
+            "skill": 0
+          },
+          "spell_deck": [],
+          "skill_card": null,
+          "extras": null
+        },
+        {
+          "scenario": "3. Agents of Vengeance",
+          "force": "Galthran",
+          "army": [
+            "a Pack of Vampires",
+            "a Pack of Liches",
+            "a Pack of Zombies",
+            "a Few Dread Knights"
+          ],
+          "ai_deck": {
+            "might": 4,
+            "magic": 0,
+            "skill": 0
+          },
+          "spell_deck": [],
+          "skill_card": null,
+          "extras": null
+        },
+        {
+          "scenario": "3. Agents of Vengeance",
+          "force": "Vidomina",
+          "army": [
+            "a Pack of Skeletons",
+            "a Pack of Dread Knights",
+            "a Pack of Ghost Dragons",
+            "a Pack of Liches"
+          ],
+          "ai_deck": {
+            "might": 0,
+            "magic": 4,
+            "skill": 3
+          },
+          "spell_deck": [
+            "Haste",
+            "Haste",
+            "Cure",
+            "Cure"
+          ],
+          "skill_card": "Sorcery Ability card (two Skill cards in a row, or an empty AI Spell deck: the player's lowest-HP unit takes Damage equal to Spell Power)",
+          "extras": "Sandro's Specialty cards I and VI are prepared with the setup"
+        }
+      ],
+      "note": "Compiled by the extractor from the AI Hero Setup boxes (printed as lists). A 0 in ai_deck means that card type is not listed for the force. Units, deck sizes and card names are as printed; reinforcements and fortification cards added later by story or timed events are in the spoiler table and in the scenario entries."
+    },
+    {
+      "title": "Rampart campaign - map tiles named in the setups (compiled)",
+      "pdf_pages": [
+        10,
+        15,
+        19
+      ],
+      "data": [
+        {
+          "scenario": "1. Search for a Killer",
+          "starting": [
+            "S1 (Necropolis)",
+            "S4 (Rampart)"
+          ],
+          "far": [
+            "2 Rampart from F10-F12"
+          ],
+          "near": [
+            "1 Necropolis from N1, N4",
+            "N7, N8 (Rampart)"
+          ],
+          "center": [],
+          "set_aside": [
+            "1 random Dungeon Far from F2, F5, F8",
+            "1 random Dungeon Near from N2, N5"
+          ],
+          "tiles_on_map_at_start": 7
+        },
+        {
+          "scenario": "2. Final Peace",
+          "starting": [
+            "S1 (Necropolis)",
+            "S2 (Dungeon)",
+            "S4 (Rampart)"
+          ],
+          "far": [
+            "2 Rampart from F10-F12"
+          ],
+          "near": [
+            "N2, N5 (Dungeon)",
+            "N1, N4 (Necropolis)",
+            "N7, N8 (Rampart)"
+          ],
+          "center": [],
+          "set_aside": [],
+          "tiles_on_map_at_start": 11
+        },
+        {
+          "scenario": "3. Agents of Vengeance",
+          "starting": [
+            "S1 (Necropolis)",
+            "S4 (Rampart)"
+          ],
+          "far": [
+            "2 Rampart from F10-F12",
+            "2 Necropolis from F1, F4, F7"
+          ],
+          "near": [
+            "N1, N4 (Necropolis)",
+            "N7, N8 (Rampart)"
+          ],
+          "center": [],
+          "set_aside": [
+            "1 Center tile with the Dragon Utopia from C1, C3"
+          ],
+          "tiles_on_map_at_start": 10
+        }
+      ],
+      "note": "Compiled by the extractor from the three Map Setup lists. The tile counts agree with the layout pictures on pp. 11, 16 and 21. The standalone scenarios (pp. 5-9) name no tile IDs at all."
+    },
+    {
+      "title": "Rampart campaign - scripted rewards, penalties and enemy changes (compiled, spoilers)",
+      "pdf_pages": [
+        12,
+        13,
+        16,
+        18,
+        20,
+        23,
+        24
+      ],
+      "spoiler": true,
+      "data": [
+        {
+          "scenario": "1. Search for a Killer",
+          "pdf_page": 12,
+          "trigger": "Obelisk reached by the end of round 4, fight against Aislinn's Army won",
+          "effect": "Choose: +4 Building Materials and Building Material production +2, or +15 Gold and Gold production +5."
+        },
+        {
+          "scenario": "1. Search for a Killer",
+          "pdf_page": 13,
+          "trigger": "Round 5, if the Obelisk section was not read",
+          "effect": "+8 Building Materials and +2 Movement Points this round; Aislinn appears on the Obelisk field of the Rampart Near tile with a Few Vampires added to her army."
+        },
+        {
+          "scenario": "1. Search for a Killer",
+          "pdf_page": 11,
+          "trigger": "Round 7",
+          "effect": "Difficulty of every Combat encounter +1 until the end; Galthran appears on the blocked field of the Necropolis Near tile."
+        },
+        {
+          "scenario": "2. Final Peace",
+          "pdf_page": 17,
+          "trigger": "Town field of the Necropolis Starting tile entered",
+          "effect": "Fight against Lord Fayette's Guards Army with 3 Wall cards and 1 Gate card."
+        },
+        {
+          "scenario": "2. Final Peace",
+          "pdf_page": 16,
+          "trigger": "Round 7, if the section 'Old Friends' was not read",
+          "effect": "The Guards Army appears in the center of the Necropolis Starting tile with a Few Dread Knights added."
+        },
+        {
+          "scenario": "2. Final Peace",
+          "pdf_page": 18,
+          "trigger": "Section 'Old Friends' (Guards defeated at the Town)",
+          "effect": "Obelisk teleport between Necropolis Near and Dungeon Near tiles; difficulty of every Combat encounter +1 until the end; final fight against Lord Fayette's Army at the Town field of the Dungeon Starting tile with 3 Wall cards, 1 Gate card and 1 Arrow Tower."
+        },
+        {
+          "scenario": "3. Agents of Vengeance",
+          "pdf_page": 23,
+          "trigger": "Round 3",
+          "effect": "Choose: lose 1 Movement Point and gain Positive Morale, or gain Negative Morale. Charna appears in the middle of the Necropolis Starting tile; her Wraiths have +1 Attack."
+        },
+        {
+          "scenario": "3. Agents of Vengeance",
+          "pdf_page": 23,
+          "trigger": "Round 7",
+          "effect": "Choose one: flip a reinforced Silver unit to its Few side, or discard a Bronze unit (ignored if neither applies). Both Necropolis Far tiles are discovered; Galthran appears on the more distant Necropolis Far tile."
+        },
+        {
+          "scenario": "3. Agents of Vengeance",
+          "pdf_page": 24,
+          "trigger": "Town field of the Necropolis Starting tile entered",
+          "effect": "The Center tile is added next to a Necropolis Near tile. Choose one: +3 Valuables, +10 Gold, or Search (4) the Artifact deck."
+        },
+        {
+          "scenario": "3. Agents of Vengeance",
+          "pdf_page": 24,
+          "trigger": "Dragon Utopia field entered",
+          "effect": "Fight against Vidomina's Army: her Pack of Skeletons receives both Sandro's Specialty cards and makes a free attack; Gelu as Main Hero deals 1 Damage to every enemy, Gem as Main Hero deals 3 Damage to one chosen enemy unit."
+        }
+      ],
+      "note": "SPOILERS. Compiled by the extractor from the red instruction paragraphs of the story sections and from the Timed Events lists; every row reveals scripted content of the campaign. Not printed as a table in the book."
+    }
+  ],
+  "book_issues": [
+    {
+      "kind": "other",
+      "pdf_page": 2,
+      "description": "The introduction advertises 'a new scenario' in the singular, while the book contains two standalone scenarios (The Challenge, Dwarven Gold) besides the three-scenario campaign. It also promises 'a few optional rules for the Core Game', but nothing in the book is labelled as an optional rule.",
+      "quote": "a new faction, a new scenario, a few optional rules for the Core Game"
+    },
+    {
+      "kind": "other",
+      "pdf_page": 2,
+      "description": "Table of contents checked entry by entry against the book: all page numbers are correct and all five scenario titles match their headings. Only imprecision: Map Locations is given as pp. 3 and 25 (and the pointer on p. 3 says p. 25), while the location list runs over pp. 25-26."
+    },
+    {
+      "kind": "other",
+      "pdf_page": 2,
+      "description": "The book never states which other products are required. The only requirement sentence is in the Alliance chapter (p. 4: at least one expansion and 4 players). By its component list (p. 2) this box holds 7 map tiles, 7 unit cards and 2 hero models and no AI cards, fortification cards or dice, yet the campaign calls for Necropolis and Dungeon map tiles (S1, S2, N1, N2, N4, N5, F1/F4/F7, F2/F5/F8), Necropolis unit cards and a Black Dragons unit, two Necropolis Faction Hero models, Wall, Gate and Arrow Tower cards, AI cards and Treasure dice. For other items the book does not say which box holds them: the neutral units Rogues and Mummies, the Spell cards Haste, Magic arrow, Stone skin and Cure, the Sorcery Ability card, Sandro's Specialty cards and the Center tile (C1 or C3). External check (not from this book): the official Core Game Content Guide lists all of these as Core Game components (tiles S1-S3, N1-N6, F1-F9, C1 and C2; Rogues and Mummies; Haste, Stone Skin, Cure and Magic Arrow; Sorcery; Sandro's three Specialty cards; the Necropolis and Dungeon unit cards; two Necropolis Hero miniatures; 20 AI cards; a Gate, three Walls and an Arrow Tower; Treasure dice), and the Rampart Content Guide lists S4, N7, N8, F10-F12 and C3 for this box - so the campaign appears to need the Core Game and nothing else."
+    },
+    {
+      "kind": "other",
+      "pdf_page": 4,
+      "description": "Comparison requested by the lead analyst: the Alliance Mode rules text of this book (p. 4: requirement sentence, five Additional Rules, Finishing Scenario) was compared word by word with the Fortress Mission Book (its p. 5). The texts are identical except for one capital letter in the artifact-exchange rule - 'heroes' here, 'Heroes' in the Fortress book. There is no difference in rules content; the two books differ only in their Alliance scenarios (The Challenge here, Arrogance there).",
+      "quote": "they need their heroes to occupy adjacent fields"
+    },
+    {
+      "kind": "other",
+      "pdf_page": 5,
+      "description": "Differences between the Alliance scenarios of the two books, for orientation: The Challenge (Rampart) runs 11-14 rounds with 16 Gold / 4 Building Materials / 1 Valuable, 2 Packs of the cheapest Bronze unit, Obelisk Treasure-dice and town-defence deck rules, Black cubes removed in rounds 4 and 9, victory by bringing the Grail to 'their Faction Town', and four separate Starting tiles. Arrogance (Fortress, pp. 6-7) runs 12 rounds with 13 / 4 / 1, 2 × a Few of the most expensive Bronze unit, Main-Hero-only and one-Grail-only rules, Positive Morale in rounds 3, 6 and 9, victory by delivering the Grail to one of the alliance's Towns, and Starting tiles placed in two adjacent pairs."
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 4,
+      "description": "The Alliance chapter leaves basic procedure open: turn order and seating of the four players, how the teams are assigned to starting positions, whether teammates can pass units, Spell cards or other cards, whether allied Heroes and Towns can be attacked or entered, and what happens to a team when one member is eliminated. The scenario The Challenge adds none of this."
+    },
+    {
+      "kind": "possible-conflict-with-core-rules",
+      "pdf_page": 4,
+      "description": "Ally trading is worded differently from the Core Rulebook. The Core Rulebook (p. 36) lets allied players exchange Artifact or Spell cards, one card for another, from hand, with adjacent Heroes. This book mentions only artifacts, with adjacency but without the one-for-one and from-hand limits and without Spell cards, and adds a free exchange of resources. It is not said whether the book replaces or supplements the core paragraph.",
+      "quote": "Allied players can exchange artifacts."
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 3,
+      "description": "The War Machine section only covers buying the cards. It does not say how many War Machines a Hero may own, where a bought card is kept (hand, deck or table), whether a War Machine with the Permanent icon counts against the one-Permanent-card limit, whether Secondary Heroes may buy or use them, or how a War Machine is lost. No scenario setup mentions preparing the War Machine deck; only the general sentence on p. 3 does.",
+      "quote": "Place the War Machine deck within the reach of all players."
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 3,
+      "description": "Permanent cards: the limit is worded per Hero while the card is placed in front of the player, and the book does not list which cards are Permanent. The note about Basic and Expert effects not stacking does not explain how a Permanent card is switched from one to the other.",
+      "quote": "A Hero may only have one card of this type at a time."
+    },
+    {
+      "kind": "other",
+      "pdf_page": 3,
+      "description": "The 12 War Machine cards are not listed or described anywhere in the book. Only two are named: Ballista (sample card on p. 3; skill of an AI army on p. 10) and Ammo Cart (bonus option on p. 10). The sample card is a low-resolution illustration: its prices read 7 Gold (Factory) and 10 Gold (Trading Post), and part of its effect text is hidden behind a callout marker. External check (not from this book): the official Rampart Content Guide (p. 9) lists the 12 cards as 4 × Ballista, 4 × First Aid Tent and 4 × Ammo Cart."
+    },
+    {
+      "kind": "other",
+      "pdf_page": 3,
+      "description": "Extraction note: the text layer of the PDF renders the Permanent icon at the start of the Permanent Cards paragraph as the placeholder <Perm>, which is not in the icon legend of the extraction brief. On the page image it is an infinity symbol."
+    },
+    {
+      "kind": "other",
+      "pdf_page": 26,
+      "description": "The location list (pp. 25-26) does not mark which entries are new. Compared with the Core Rulebook (pp. 20-25), Town and Settlement are reprints with Rampart artwork, the Trading Post entry adds the purchase of a War Machine to the two core actions, and Mine: Sawmill and War Machine Factory are new. The Sawmill entry repeats the general mine text and then gives a single income line.",
+      "quote": "Sawmill: 2 × Building Materials"
+    },
+    {
+      "kind": "other",
+      "pdf_page": 25,
+      "description": "Cross-references to the Core Rulebook were checked and are correct: p. 25 'Settlements' (cited on p. 25 of this book) and p. 35 'Field Difficulty Level Table' (cited on pp. 11, 18 and 20)."
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 10,
+      "description": "The campaign has no general rules section. Not printed anywhere in the book: the number of players, a difficulty selection, the base income (each scenario only grants 'additional +5 Gold production'), what is kept between scenarios, how AI Might, Magic and Skill cards work and how Enemy Heroes move. The book cites the Core Rulebook only for the difficulty table (p. 35). External check (not from this book): these points are covered by the solo rules of the Core Rulebook (p. 33: AI decks and AI Hero movement; p. 35: difficulty chosen during setup) and by the Campaign and Campaign Rules chapters of the Core Game Mission Book (pp. 18-19: solo play, income of 10 Gold / 0 / 0 at the start of each campaign scenario, the three AI card types, the handling of AI skill cards, the deck carried into the next scenario); the Rampart book refers to neither."
+    },
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 10,
+      "description": "The three campaign scenarios handle the same things differently without explanation: only scenarios 2 and 3 declare the Rampart Starting tile already discovered; only scenarios 1 and 2 allow entering a blocked field occupied by an Enemy Hero and list losing a fight against an Enemy Army as a defeat; Wall and Gate cards have quantities in scenario 2 but not in scenario 1."
+    },
+    {
+      "kind": "typo",
+      "pdf_page": 5,
+      "description": "Recurring small errors, listed in detail under the scenarios: 'an Grail' (p. 5), 'a Pack Liches' (p. 10), '4rd round' (p. 12), a section cited as 'Way Forward' instead of 'A Way Forward' (p. 13), 'Central Map tile' for the Center tile and 'a Few of Vampires' (p. 19).",
+      "quote": "1 of which must contain an Grail"
+    }
+  ],
+  "coverage": {
+    "pages_read": "1-28",
+    "pages_viewed_as_images": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "not_covered": [
+      "p. 27 (credits): read, intentionally not transcribed.",
+      "Narrative story text on pp. 12-14, 17-18 and 22-24: read, deliberately not reproduced; only the mechanical instructions were extracted.",
+      "Text of the War Machine cards: not printed in the book; the single sample card on p. 3 is a low-resolution illustration and only partly legible.",
+      "pp. 1 and 28 (covers): title, logos and copyright line only."
+    ]
+  }
+}

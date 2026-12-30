@@ -1,0 +1,1201 @@
+{
+  "_about": {
+    "doc": "battlefield-rulebook",
+    "title_printed": "BATTLEFIELD RULEBOOK",
+    "game_title_printed": "Heroes of Might and Magic III: The Board Game (cover logo)",
+    "version_printed": "Version: 1.0 ENG",
+    "version_source": {"doc": "battlefield-rulebook", "page": 2},
+    "copyright_printed": "© 2022 Archon / © 2022 Ubisoft Entertainment.",
+    "pages": 16,
+    "printed_page_numbers": "Pages 2-15 carry a printed page number equal to the PDF page. Page 1 (front cover) and page 16 (back cover) are unnumbered.",
+    "extraction": "Read from the page-marked and the layout-preserving text layers and checked against the page pictures (all 16 pages viewed at 110 dpi; pages 3, 5, 7, 8 and 13 re-rendered at 220-300 dpi for the component picture, the setup photo, the sample cards, the placement diagram and the siege diagram). Rule text is paraphrased; the few verbatim quotes are marked as quotes. Numbers, card names and defined game terms are kept exactly. Values that exist only in pictures (hex counts of the board, token footprints, text on sample cards) are marked as picture-derived, because the pictures embedded in this PDF are low resolution (about 72 ppi).",
+    "conventions": {
+      "first_player": "In Adventure and Skirmish the booklet says 'first player' (winner of the setup roll); in regular games it says 'attacking player'.",
+      "resource_names": "Gold, Building Materials, Valuables (names from Core Rulebook p.16; the booklet prints icons).",
+      "core_reference": "Entries with source doc 'rulebook' quote facts of the Core Rulebook used only for comparison."
+    },
+    "page_coverage": [
+      {"page": 1, "content": "Front cover: game logo and the title 'BATTLEFIELD RULEBOOK'. No rules.", "sections": ["bf-covers"]},
+      {"page": 2, "content": "Introduction, the two new modes in one line each, table of contents, version line.", "sections": ["bf-intro"]},
+      {"page": 3, "content": "Component List (pictures with counts).", "sections": ["bf-component-list", "bf-players-aid"]},
+      {"page": 4, "content": "Battlefield Setup: Adventure Mode (13 steps) and Skirmish Mode (10 steps) side by side.", "sections": ["bf-setup-adventure", "bf-setup-skirmish"]},
+      {"page": 5, "content": "Morale Deck rules (Positive and Negative decks, card anatomy) and the numbered setup photo.", "sections": ["bf-morale-deck", "bf-setup-photo"]},
+      {"page": 6, "content": "Adventure Mode: overview, game length, Round Structure, saved card, last round, Astrologers Rounds.", "sections": ["bf-adventure-mode", "bf-adventure-round-structure", "bf-adventure-astrologers-rounds"]},
+      {"page": 7, "content": "Resolving Adventure Cards (card anatomy, Combat during Adventure, Event during Adventure) and the Adventure Victory Condition.", "sections": ["bf-adventure-resolving-cards", "bf-adventure-victory"]},
+      {"page": 8, "content": "Battlefield Combat: trigger, Draw Cards, Place Obstacles, placement diagram.", "sections": ["bf-battlefield-combat"]},
+      {"page": 9, "content": "Place Units; Changes to Combat Rules (Unit Movement, Ranged Units, The Deck of Might and Magic, Initiative Token).", "sections": ["bf-battlefield-combat", "bf-combat-changes"]},
+      {"page": 10, "content": "Skirmish Mode: Large, Medium and Short templates; Victory Condition.", "sections": ["bf-skirmish-mode"]},
+      {"page": 11, "content": "Battlefield in Regular Games: recommendation, Neutral Units, Place Obstacles, Place Units, placement diagram (same picture as page 8).", "sections": ["bf-regular-games-rules"], "modes": ["bf-regular-games"]},
+      {"page": 12, "content": "Regular games: Changes to Combat Rules (Unit Movement, Ranged Units, Initiative Token), Siege, Morale Decks in Regular Games.", "sections": ["bf-regular-combat-changes", "bf-siege", "bf-morale-decks-regular"]},
+      {"page": 13, "content": "Full-page Siege diagram with five numbered wall/gate pieces.", "sections": ["bf-siege"]},
+      {"page": 14, "content": "Index.", "sections": ["bf-index"]},
+      {"page": 15, "content": "Credits and legal lines. No rules.", "sections": ["bf-credits"]},
+      {"page": 16, "content": "Back cover: game logo only. The Player's aid is NOT printed here (unlike the Core Rulebook, whose page 40 is a Player's Aid).", "sections": ["bf-covers", "bf-players-aid"]}
+    ]
+  },
+
+  "components": [
+    {"name": "Rulebook", "count": 1, "source": {"doc": "battlefield-rulebook", "page": 3}},
+    {"name": "Player's aid", "count": 2, "source": {"doc": "battlefield-rulebook", "page": 3}},
+    {"name": "Battlefield board", "count": 1, "source": {"doc": "battlefield-rulebook", "page": 3}},
+    {"name": "Initiative token", "count": 1, "source": {"doc": "battlefield-rulebook", "page": 3}},
+    {"name": "Obstacle token (double-sided)", "count": 10, "source": {"doc": "battlefield-rulebook", "page": 3}},
+    {"name": "Adventure card", "count": 50, "source": {"doc": "battlefield-rulebook", "page": 3}},
+    {"name": "Positive Morale card", "count": 10, "source": {"doc": "battlefield-rulebook", "page": 3}},
+    {"name": "Negative Morale card", "count": 10, "source": {"doc": "battlefield-rulebook", "page": 3}}
+  ],
+
+  "sections": [
+    {
+      "id": "bf-covers",
+      "title_printed": "BATTLEFIELD RULEBOOK (front cover) / back cover",
+      "pages": [1, 16],
+      "summary": "The front cover shows the game logo and the booklet title; the back cover shows only the logo. Neither page contains rules.",
+      "facts": [
+        {"key": "Booklet title", "value": "BATTLEFIELD RULEBOOK", "source": {"doc": "battlefield-rulebook", "page": 1}, "extraction": "fact"},
+        {"key": "Copyright line", "value": "© 2022 Archon / © 2022 Ubisoft Entertainment.", "source": {"doc": "battlefield-rulebook", "page": 1}, "extraction": "fact"},
+        {"key": "Back cover content", "value": "Logo only; no text, no Player's aid", "source": {"doc": "battlefield-rulebook", "page": 16}, "extraction": "fact"}
+      ],
+      "differences_from_core_rules": []
+    },
+    {
+      "id": "bf-intro",
+      "title_printed": "(untitled introduction) / TABLE OF CONTENTS",
+      "pages": [2, 2],
+      "summary": "The expansion moves battles onto a hex board where miniatures and obstacles matter. It adds two modes for two players, Adventure and Skirmish, and a rule set for using the board in ordinary games. Both new modes run on the Core rules except where this booklet lists a change.",
+      "facts": [
+        {"key": "New game modes", "value": ["Adventure", "Skirmish"], "source": {"doc": "battlefield-rulebook", "page": 2}, "extraction": "fact"},
+        {"key": "Player count of the new modes", "value": "1 vs. 1", "source": {"doc": "battlefield-rulebook", "page": 2}, "extraction": "fact"},
+        {"key": "Adventure Mode in one line", "value": "The map is swapped for a deck of cards.", "source": {"doc": "battlefield-rulebook", "page": 2}, "extraction": "paraphrase"},
+        {"key": "Skirmish Mode in one line", "value": "A short rule set that leads straight into a battle.", "source": {"doc": "battlefield-rulebook", "page": 2}, "extraction": "paraphrase"},
+        {"key": "Rule basis", "value": "Core Game Rulebook rules apply to both modes, with the changes listed in this booklet.", "source": {"doc": "battlefield-rulebook", "page": 2}, "extraction": "paraphrase"},
+        {"key": "Combat surface", "value": "hex Combat board", "source": {"doc": "battlefield-rulebook", "page": 2}, "extraction": "fact"},
+        {"key": "Version", "value": "1.0 ENG", "source": {"doc": "battlefield-rulebook", "page": 2}, "extraction": "fact"}
+      ],
+      "differences_from_core_rules": [
+        "Battles are fought on a hex board instead of the 4 x 5 Combat board with a Backline and a Frontline (Core Rulebook p.29).",
+        "Adventure Mode has no map tiles at all; exploration is replaced by Adventure cards (the map rules are in Core Rulebook p.18-19)."
+      ]
+    },
+    {
+      "id": "bf-component-list",
+      "title_printed": "COMPONENT LIST",
+      "pages": [3, 3],
+      "summary": "A picture list of the eight component types in the box with their counts. The counts are printed; the details of the Player's aid and of each token are only shown as small pictures.",
+      "facts": [
+        {"key": "Component types", "value": 8, "source": {"doc": "battlefield-rulebook", "page": 3}, "extraction": "fact"},
+        {"key": "Cards in total", "value": "70 (50 Adventure + 10 Positive Morale + 10 Negative Morale)", "source": {"doc": "battlefield-rulebook", "page": 3}, "extraction": "fact", "note": "The sum is ours; the three counts are printed."},
+        {"key": "Obstacle token footprints (picture-derived)", "value": "The picture shows eight hex-shaped tokens covering about 5, 4, 3, 3, 2, 2, 1 and 1 hexes, plus two round 'Fire Wall' tokens (10 tokens in total). Some are shown on their obstacle side (lake, rocks with skull, log, skeleton, skull), some on their wall/gate side.", "source": {"doc": "battlefield-rulebook", "page": 3}, "extraction": "fact", "confidence": "picture-derived, low resolution; the footprints are not printed as text", "cross_check": "Outside the sources of this job: the Battlefield Content Guide PDF (p.10-11) lists the same set - one 5-hex, one 4-hex, two 3-hex, two 2-hex and two 1-hex obstacles plus 2 Fire Wall tokens."},
+        {"key": "Battlefield board in the picture", "value": "A rectangular grass board with a darker band of hexes (deployment zone) along each short edge.", "source": {"doc": "battlefield-rulebook", "page": 3}, "extraction": "paraphrase"},
+        {"key": "Initiative token in the picture", "value": "Round dark token with a golden running figure.", "source": {"doc": "battlefield-rulebook", "page": 3}, "extraction": "paraphrase"}
+      ],
+      "differences_from_core_rules": [
+        "The Core box contains 3 Wall cards, 1 Gate card and 1 Arrow Tower card for sieges (Core Rulebook p.4); here walls and gates are sides of the Obstacle tokens.",
+        "The Core box contains 2 Morale tokens (Core Rulebook p.5); this box adds two 10-card Morale decks."
+      ]
+    },
+    {
+      "id": "bf-players-aid",
+      "title_printed": "2 × Player's aid (component only)",
+      "pages": [3, 3],
+      "summary": "Two Player's aid sheets are listed among the components, but their text is not reproduced anywhere in this booklet. The thumbnail on page 3 is far too small to read and the back cover (page 16) carries only the logo.",
+      "facts": [
+        {"key": "Count", "value": 2, "source": {"doc": "battlefield-rulebook", "page": 3}, "extraction": "fact"},
+        {"key": "Content available in this booklet", "value": "none (illegible thumbnail only)", "source": {"doc": "battlefield-rulebook", "page": 3}, "extraction": "fact"},
+        {"key": "What the thumbnail shows", "value": "Two overlapping dark sheets with a golden border and about twenty lines of text, none of it readable even at 300 dpi.", "source": {"doc": "battlefield-rulebook", "page": 3}, "extraction": "paraphrase", "confidence": "picture-derived"}
+      ],
+      "note": "Pointer only (outside the sources of this job): the Battlefield Content Guide PDF (page 12) also shows the two Player's aid sheets only as small thumbnails, so none of the supplied PDFs contains their text.",
+      "differences_from_core_rules": [
+        "The Core Rulebook prints its Player's Aid in full on its last page (Core Rulebook p.40); this booklet does not print the Battlefield Player's aid."
+      ]
+    },
+    {
+      "id": "bf-setup-adventure",
+      "title_printed": "BATTLEFIELD SETUP - ADVENTURE MODE",
+      "pages": [4, 4],
+      "summary": "Thirteen numbered steps. Steps 1-9 prepare Core Game material (faction pieces, decks, tokens, dice, Round tracker, Hero level, starting resources and income, starting deck); steps 10-13 add the Battlefield material and decide the first player.",
+      "steps": [
+        {"n": 1, "text": "Each of the two players picks one of the available factions and takes: 1 Hero card, 1 Town board, 7 Unit cards (double-sided), 7 Unit models, 3 Hero-specific Specialty cards, 1 Hero-specific Ability card and 20 Faction cubes.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 2, "text": "Prepare the Artifact, Spell and Ability decks in the usual way, but take the Ability cards 'Diplomacy' and 'Logistics' out of play.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 3, "text": "Sort the resource tokens, Damage tokens and Paralysis/Defense tokens into piles.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 4, "text": "Get all Attack dice, Resource dice and Treasure dice ready.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 5, "text": "Mark round 1 on the Round tracker with a Black cube (the tracker's first space, printed '1').", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 6, "text": "Put one of your faction cubes on the level 1 space of your Hero card.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 7, "text": "Each player receives the starting resources: 15 Gold, 3 Building Materials and 1 Valuable.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 8, "text": "Each player sets their income to 10 Gold, 0 Building Materials and 0 Valuables.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 9, "text": "Build the starting deck of Might and Magic as described on page 9 of the Core Game Rulebook.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 10, "text": "Put the Battlefield board between the two players.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 11, "text": "Prepare the Adventure deck and the Positive and Negative Morale decks.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 12, "text": "Prepare the Obstacle tokens and the Initiative token.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 13, "text": "Both players roll 2 Resource dice; the player with the higher result is the first player.", "source": {"doc": "battlefield-rulebook", "page": 4}}
+      ],
+      "facts": [
+        {"key": "Number of setup steps", "value": 13, "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Steps labelled as Core Game material", "value": "1-9", "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Steps labelled as Battlefield expansion material", "value": "10-13", "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Faction material per player", "value": ["1 Hero card", "1 Town board", "7 Unit cards (double-sided)", "7 Unit models", "3 Hero-specific Specialty cards", "1 Hero-specific Ability card", "20 Faction cubes"], "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Ability cards removed from play", "value": ["Diplomacy", "Logistics"], "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Dice prepared", "value": ["Attack dice", "Resource dice", "Treasure dice"], "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Starting Hero level", "value": 1, "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Starting resources per player", "value": {"gold": 15, "building_materials": 3, "valuables": 1}, "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Starting income per player", "value": {"gold": 10, "building_materials": 0, "valuables": 0}, "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "First player roll", "value": "2 Resource dice each; highest result is the first player", "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Not listed in the setup", "value": "Town Building tiles, Build / Population / Spell Book tokens, starting buildings and starting units are not mentioned in the 13 steps.", "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact", "note": "See issues: the mode uses Town actions (p.6) but the setup list omits these parts."}
+      ],
+      "differences_from_core_rules": [
+        "The first player is found by each player rolling 2 Resource dice; the Core setup uses a naming contest or an Attack die roll (Core Rulebook p.9, step 22).",
+        "Starting resources and income are fixed by the mode (15 / 3 / 1 and 10 / 0 / 0) instead of being read from a scenario (Core Rulebook p.8, steps 8-9).",
+        "The Ability cards 'Diplomacy' and 'Logistics' are removed before play; the Core setup uses the whole Ability deck (Core Rulebook p.9, step 15).",
+        "No map tiles are laid out and no Neutral Unit decks or Astrologers Proclaim cards are listed (compare Core Rulebook p.8-9, steps 6, 17 and 20).",
+        "The faction material list has no Town Building tiles and no Build, Population or Spell Book token, which the Core setup lists (Core Rulebook p.8, step 4)."
+      ]
+    },
+    {
+      "id": "bf-setup-skirmish",
+      "title_printed": "BATTLEFIELD SETUP - SKIRMISH MODE",
+      "pages": [4, 4],
+      "summary": "Ten numbered steps. Steps 1-6 prepare Core Game material without a Town board, Round tracker, resources or Treasure dice; steps 7-10 add the Battlefield material and decide the first player. The deck itself is then built from one of the templates on page 10.",
+      "steps": [
+        {"n": 1, "text": "Each of the two players picks one of the available factions and takes: 1 Hero card, 7 Unit cards (double-sided), 7 Unit models, 3 Hero-specific Specialty cards, 1 Hero-specific Ability card and 20 Faction cubes.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 2, "text": "Prepare the Artifact, Spell and Ability decks in the usual way, but take the Ability cards 'Diplomacy' and 'Logistics' out of play.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 3, "text": "Sort the Damage tokens and Paralysis/Defense tokens into piles that both players can reach.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 4, "text": "Get all Attack dice and Resource dice ready.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 5, "text": "Put one of your faction cubes on the level 1 space of your Hero card.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 6, "text": "Build the starting deck of Might and Magic as described on page 9 of the Core Game Rulebook.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 7, "text": "Put the Battlefield board between the two players.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 8, "text": "Prepare the Positive and Negative Morale decks.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 9, "text": "Prepare the Obstacle tokens and the Initiative token.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"n": 10, "text": "Both players roll 2 Resource dice; the player with the higher result is the first player.", "source": {"doc": "battlefield-rulebook", "page": 4}}
+      ],
+      "facts": [
+        {"key": "Number of setup steps", "value": 10, "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Steps labelled as Core Game material", "value": "1-6", "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Steps labelled as Battlefield expansion material", "value": "7-10", "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Faction material per player", "value": ["1 Hero card", "7 Unit cards (double-sided)", "7 Unit models", "3 Hero-specific Specialty cards", "1 Hero-specific Ability card", "20 Faction cubes"], "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Ability cards removed from play", "value": ["Diplomacy", "Logistics"], "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Dice prepared", "value": ["Attack dice", "Resource dice"], "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact"},
+        {"key": "Left out compared with the Adventure setup", "value": ["Town board", "resource tokens", "Treasure dice", "Round tracker with Black cube", "starting resources", "income", "Adventure deck"], "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "fact", "note": "Derived by comparing the two printed lists."},
+        {"key": "Hero level after setup", "value": "Step 5 marks level 1; the chosen template then sets the level to 7, 5 or 3 (p.10).", "source": {"doc": "battlefield-rulebook", "page": 4}, "extraction": "paraphrase"}
+      ],
+      "differences_from_core_rules": [
+        "There is no Town, no map, no resources and no round track in this mode; only the Hero, the deck, the units and the battle material are set up (compare the 22 setup steps in Core Rulebook p.8-9).",
+        "The first player is found by each player rolling 2 Resource dice (Core Rulebook p.9, step 22 uses a naming contest or an Attack die).",
+        "The Ability cards 'Diplomacy' and 'Logistics' are removed before play."
+      ]
+    },
+    {
+      "id": "bf-setup-photo",
+      "title_printed": "(untitled setup photo with numbered markers)",
+      "pages": [5, 5],
+      "summary": "A photo of a two-player table with numbered round markers. Red numbers match the Adventure Mode step numbers and blue numbers the Skirmish Mode step numbers (the same colours as the 'A' and 'S' badges beside the headings on page 4); the booklet does not explain the colours in words. The photo shows a battle in progress rather than the untouched setup: obstacles and models are already on the board.",
+      "facts": [
+        {"key": "Markers present", "value": "Red 1-12 and blue 1-9. There is no marker for the last step of either list (rolling for the first player).", "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "fact"},
+        {"key": "What the photo shows", "value": "Battlefield board in the middle; seven Unit cards laid out along each short edge of the board; each player's Hero card, Town board and card deck on their own long side; Round tracker, token piles, dice, Adventure deck, two Morale decks and three shared decks around the board.", "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "paraphrase", "confidence": "picture-derived"},
+        {"key": "Marker pairs (red Adventure step | blue Skirmish step) and what they point at", "value": [
+          "1 | 1 - each player's side of the table (faction material)",
+          "2 | 2 - three shared decks (Artifact, Spell, Ability)",
+          "3 | 3 - token piles",
+          "4 | 4 - dice",
+          "5 | none - Round tracker",
+          "6 | 5 - Hero card (both players)",
+          "7 | none - resource tokens (both players)",
+          "8 | none - Town board (both players)",
+          "9 | 6 - deck of Might and Magic (both players)",
+          "10 | 7 - Battlefield board",
+          "11 | none - Adventure deck",
+          "11 | 8 - the two Morale decks",
+          "12 | 9 - obstacle on the board (Obstacle and Initiative tokens)"
+        ], "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "fact", "confidence": "picture-derived; numbers are clearly legible, the objects are identified by matching them to the step text on p.4"}
+      ],
+      "differences_from_core_rules": []
+    },
+    {
+      "id": "bf-morale-deck",
+      "title_printed": "MORALE DECK / POSITIVE MORALE DECK / NEGATIVE MORALE DECK",
+      "pages": [5, 5],
+      "summary": "In Adventure and Skirmish the Morale tokens are replaced by two separately shuffled decks kept near the Round tracker. Gaining Positive Morale first cancels a Negative Morale card you hold; otherwise you look at two Positive cards and keep one, up to two at a time, and may spend a kept card whenever you like. Negative Morale is cancelled card for card by Positive cards you hold; otherwise you draw Negative cards face up and each takes effect when the situation printed on it comes up. Used cards go to the bottom of their deck.",
+      "steps": [
+        {"n": 1, "text": "Gaining Positive Morale: if you hold a Negative Morale card, discard 1 of them and gain nothing else.", "source": {"doc": "battlefield-rulebook", "page": 5}},
+        {"n": 2, "text": "Otherwise Search (2) the Positive Morale deck: the card you keep lies face up by your Hero, the other one goes under that deck.", "source": {"doc": "battlefield-rulebook", "page": 5}},
+        {"n": 3, "text": "A Positive Morale card may be used at any moment; once its effect is resolved it goes to the bottom of the Positive Morale deck.", "source": {"doc": "battlefield-rulebook", "page": 5}},
+        {"n": 4, "text": "Gaining Negative Morale: for every Negative Morale card you would have to take, first discard one Positive Morale card instead.", "source": {"doc": "battlefield-rulebook", "page": 5}},
+        {"n": 5, "text": "If you have no Positive Morale card to discard, draw the Negative Morale cards and lay them face up beside your Hero.", "source": {"doc": "battlefield-rulebook", "page": 5}},
+        {"n": 6, "text": "Resolve a Negative Morale card when the situation named on it occurs, then put it on the bottom of the Negative Morale deck.", "source": {"doc": "battlefield-rulebook", "page": 5}}
+      ],
+      "facts": [
+        {"key": "Where the decks are used", "value": "Adventure and Skirmish modes, replacing the Core Game Morale tokens (optional in regular games, see bf-morale-decks-regular)", "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "paraphrase"},
+        {"key": "Deck preparation", "value": "Each deck is shuffled on its own and both are set beside the Round tracker.", "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "paraphrase"},
+        {"key": "Positive Morale gain", "value": "Search (2) from the Positive Morale deck (only if no Negative Morale card is held)", "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "fact"},
+        {"key": "Maximum Positive Morale cards held at once (Adventure or Skirmish)", "value": 2, "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "fact"},
+        {"key": "Maximum Negative Morale cards held at once", "value": "no limit", "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "fact"},
+        {"key": "When a Positive Morale card can be used", "value": "at any moment", "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "fact"},
+        {"key": "Where used Morale cards go", "value": "bottom of the deck they came from", "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "fact"},
+        {"key": "Morale card anatomy (numbered picture)", "value": ["1. Name", "2. Effect", "3. Battlefield Symbol"], "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "fact"},
+        {"key": "Effect (legend)", "value": "Resolved when the condition shown on the card is met.", "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "paraphrase"},
+        {"key": "Battlefield Symbol (legend)", "value": "A card carrying this symbol is removed or ignored when the decks are used in a regular game.", "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "paraphrase"},
+        {"key": "Sample cards in the picture", "value": "One 'Positive Morale' card (golden eagle) whose effect text appears to let you discard 1 Adventure card and draw another in its place, and one 'Negative Morale' card (grey eagle) whose effect text appears to put 1 Paralysis token on one of your units immediately. Both sample cards show the Battlefield Symbol.", "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "paraphrase", "confidence": "picture-derived; the card text is blurred and only partly legible"}
+      ],
+      "differences_from_core_rules": [
+        "Morale is tracked with cards drawn from two decks instead of Morale tokens (replaces the Morale Actions rules in Core Rulebook p.10).",
+        "Up to 2 Positive Morale cards can be held at once in Adventure or Skirmish; the Core game allows only 1 Positive Morale token (Core Rulebook p.10).",
+        "Every Positive Morale card has its own printed effect; the Core token always offers the same three uses - draw a card, discard and redraw, or reroll a die (Core Rulebook p.10).",
+        "Negative Morale cards are unlimited and each one resolves when its own printed situation occurs; in the Core game a player holds at most 1 Negative Morale token and a second one makes them discard all their cards at the end of the turn (Core Rulebook p.10).",
+        "Search (2) is applied to a Morale deck; the Core Search rule is written for the Ability, Artifact and Spell decks and includes a discard-pile option that Morale decks do not have (Core Rulebook p.13)."
+      ]
+    },
+    {
+      "id": "bf-adventure-mode",
+      "title_printed": "ADVENTURE MODE",
+      "pages": [6, 6],
+      "summary": "A competitive game for two players. Instead of moving Heroes on a map, the players spend a fixed number of rounds picking Adventure cards that improve their decks, resources and armies, and then fight a single battle on the Battlefield board. Cards that give resources or movement or reduce costs are not shuffled into the deck but kept beside the Hero card for one use. Expert uses are gained as in the Core game but are called single-use during the Adventure; the Expert limit is renewed when the Combat on the board starts.",
+      "facts": [
+        {"key": "Players", "value": "2 (1 vs. 1), competitive", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "Units a player can control", "value": "up to 7", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "What Adventure cards are for", "value": "Upgrading the deck, gaining resources, upgrading the army and more.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "paraphrase"},
+        {"key": "Cards that give resources or movement, or reduce costs", "value": "Whether already owned or newly drawn (a Hero's Specialty card included), such a card is not put into the deck: it is placed near the Hero card, can be used a single time and is then removed from play.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "paraphrase"},
+        {"key": "Expert uses during the Adventure", "value": "Gained as in the Core Game, but single-use.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "paraphrase"},
+        {"key": "Expert limit at the start of Combat on the board", "value": "renewed", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "Game length - Small", "value": "The Adventure ends with the 9th round.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "Game length - Medium", "value": "The Adventure ends with the 13th round.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "Game length - Large", "value": "The Adventure ends with the 16th round.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "Heading of the length choice", "value": "'Choose the map size and game length' - the three options differ only in the number of the final round.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "paraphrase"},
+        {"key": "What follows the last round", "value": "Battlefield Combat", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"}
+      ],
+      "differences_from_core_rules": [
+        "A player may control up to 7 units; the Core rule caps an army on the Combat board at 5 units (Core Rulebook p.26).",
+        "There is no map and no Hero movement; Movement effects on cards are only used to redraw Adventure cards (replaces the Movement Actions of Core Rulebook p.10).",
+        "Cards that give resources or movement or reduce costs become one-shot cards kept beside the Hero and are removed after use; in the Core game a used card goes to the discard pile and returns to the deck (Core Rulebook p.13).",
+        "Expert uses are called 'single-use' during the Adventure part and are only renewed when the board Combat starts; in the Core game the allowance of Expert effects is per round (Core Rulebook p.12). The booklet does not explain 'single-use' further.",
+        "The game length is one of three fixed round counts (9, 13 or 16) instead of a scenario's own round rules."
+      ]
+    },
+    {
+      "id": "bf-adventure-round-structure",
+      "title_printed": "ROUND STRUCTURE",
+      "pages": [6, 6],
+      "summary": "Each round one player draws three Adventure cards, keeps one and hands two to the opponent, who keeps one and discards the last. Each player then resolves the kept card or stores it face down on the Hero card. The first player opens the odd-numbered rounds, the second player the even-numbered ones. Town actions stay available every round. In the final round no cards are drawn.",
+      "steps": [
+        {"n": 1, "text": "The round's starting player draws 3 Adventure cards (odd rounds: the first player; even rounds: the second player).", "source": {"doc": "battlefield-rulebook", "page": 6}},
+        {"n": 2, "text": "Optional, after drawing and before choosing: use the Movement effect of one previously set-aside card to shuffle any number of the cards just drawn back into the Adventure deck and draw the same number again.", "source": {"doc": "battlefield-rulebook", "page": 6}},
+        {"n": 3, "text": "The starting player keeps 1 of the cards and passes the other 2 to the opponent.", "source": {"doc": "battlefield-rulebook", "page": 6}},
+        {"n": 4, "text": "The opponent keeps 1 of those 2 cards and discards the other.", "source": {"doc": "battlefield-rulebook", "page": 6}},
+        {"n": 5, "text": "Each player now carries out the card they kept or stores it on the Hero card for a later round.", "source": {"doc": "battlefield-rulebook", "page": 6}},
+        {"n": 6, "text": "If both players resolve a card, the player who started the round resolves first. Resolved cards are placed near the Hero card.", "source": {"doc": "battlefield-rulebook", "page": 6}},
+        {"n": 7, "text": "The round ends.", "source": {"doc": "battlefield-rulebook", "page": 6}}
+      ],
+      "facts": [
+        {"key": "Adventure cards drawn per round", "value": 3, "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "Cards kept by the starting player", "value": 1, "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "Cards passed to the opponent", "value": 2, "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "Cards the opponent keeps / discards", "value": "keeps 1, discards 1", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "Who starts which round", "value": "Odd rounds: first player. Even rounds: second player.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "Town actions", "value": "Usable during every Adventure round exactly as in a regular game.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "paraphrase"},
+        {"key": "Movement effect in this mode", "value": "The Hero has no Movement as such; the Movement effect of a set-aside card can only be spent to reshuffle and redraw just-drawn Adventure cards.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "paraphrase"},
+        {"key": "Saved card limit", "value": "1 per player, kept face-down on the Hero card", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "What can happen to a saved card", "value": "Three things: swap it for a different Adventure card, throw it away, or play it.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "paraphrase"},
+        {"key": "Last round", "value": "Nobody draws Adventure cards. A saved card can still be played and resources can still go into buildings or armies. Battlefield Combat follows.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "paraphrase"}
+      ],
+      "differences_from_core_rules": [
+        "A round is a shared card draft instead of each player taking a full turn with a Hero on the map (replaces Player Turns in Core Rulebook p.10).",
+        "The player who starts the round alternates every round; the Core game has one starting player for the whole game (Core Rulebook p.9, step 22)."
+      ]
+    },
+    {
+      "id": "bf-adventure-astrologers-rounds",
+      "title_printed": "ASTROLOGERS ROUNDS",
+      "pages": [6, 6],
+      "summary": "Astrologers rounds still occur, but no Astrologers Proclaim card is drawn. Instead the players pick one of two income boosts: a sure one-step raise of the income they prefer, or a Resource die roll that raises the rolled resource's income by one step and also pays out that resource's basic income at once.",
+      "facts": [
+        {"key": "Astrologers Proclaim card", "value": "not drawn in Adventure Mode", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "Option 1", "value": "Increase the income of your choice by 1 tier.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "paraphrase"},
+        {"key": "Option 2", "value": "Roll 1 Resource die; increase the income of the resource rolled by 1 tier, then gain that resource's basic income.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "paraphrase"},
+        {"key": "Basic income - Gold", "value": 5, "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "Basic income - Building Materials", "value": 2, "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "Basic income - Valuables", "value": 1, "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "fact"},
+        {"key": "Meaning of 'increase by 1 tier'", "value": "Move the cube that marks that income to the next slot, the same as when a new Mine is obtained.", "source": {"doc": "battlefield-rulebook", "page": 6}, "extraction": "paraphrase"}
+      ],
+      "differences_from_core_rules": [
+        "No Astrologers Proclaim card is drawn at the start of an Astrologers round; the players take an income upgrade instead (replaces the Astrologers' Round rule in Core Rulebook p.9)."
+      ]
+    },
+    {
+      "id": "bf-adventure-resolving-cards",
+      "title_printed": "RESOLVING ADVENTURE CARDS / COMBAT DURING ADVENTURE / EVENT DURING ADVENTURE",
+      "pages": [7, 7],
+      "summary": "Every Adventure card is either a Combat or an Event. A Combat is a single power check: the player picks one of the card's Combat Power values, totals the Attack values of two of their units, rolls two Attack dice and compares the resulting power total with the chosen value. The Basic Reward is always earned; the Battle Reward only when the total reaches the chosen value. A failed check stuns one of the two units. An Event is simply carried out as printed.",
+      "steps": [
+        {"n": 1, "text": "Combat: choose one of the Combat Power values offered on the card.", "source": {"doc": "battlefield-rulebook", "page": 7}},
+        {"n": 2, "text": "Pick 2 of your units, total their Attack values and throw 2 Attack dice; this gives your power total.", "source": {"doc": "battlefield-rulebook", "page": 7}},
+        {"n": 3, "text": "If the total is equal to or higher than the chosen power value, take both the Basic Reward and the Battle Reward.", "source": {"doc": "battlefield-rulebook", "page": 7}},
+        {"n": 4, "text": "If the total is lower, take only the Basic Reward and put a Paralysis token on one of the units that took part; that unit is stunned.", "source": {"doc": "battlefield-rulebook", "page": 7}},
+        {"n": 5, "text": "When a stunned unit is picked for a later Adventure Combat, its Attack value is not counted; afterwards its Paralysis token is removed.", "source": {"doc": "battlefield-rulebook", "page": 7}}
+      ],
+      "facts": [
+        {"key": "Adventure card types", "value": ["Combat", "Event"], "source": {"doc": "battlefield-rulebook", "page": 7}, "extraction": "fact"},
+        {"key": "Adventure-Event card anatomy (numbered picture)", "value": ["1. Name", "2. Type", "3. Effect"], "source": {"doc": "battlefield-rulebook", "page": 7}, "extraction": "fact"},
+        {"key": "Adventure-Combat card anatomy (numbered picture)", "value": ["1. Name", "2. Type (marker shown on the card, not repeated in the legend column)", "4. Combat Power", "5. Battle Reward", "6. Basic Reward"], "source": {"doc": "battlefield-rulebook", "page": 7}, "extraction": "fact"},
+        {"key": "Units used in an Adventure Combat", "value": 2, "source": {"doc": "battlefield-rulebook", "page": 7}, "extraction": "fact"},
+        {"key": "Attack dice rolled in an Adventure Combat", "value": 2, "source": {"doc": "battlefield-rulebook", "page": 7}, "extraction": "fact"},
+        {"key": "Success condition", "value": "power total equal to or greater than the chosen power value", "source": {"doc": "battlefield-rulebook", "page": 7}, "extraction": "fact"},
+        {"key": "Reward on success", "value": "Basic Reward + Battle Reward", "source": {"doc": "battlefield-rulebook", "page": 7}, "extraction": "fact"},
+        {"key": "Reward on failure", "value": "Basic Reward only; one participating unit gets a Paralysis token (stunned)", "source": {"doc": "battlefield-rulebook", "page": 7}, "extraction": "fact"},
+        {"key": "Event", "value": "Carry out the effect of the chosen card.", "source": {"doc": "battlefield-rulebook", "page": 7}, "extraction": "paraphrase"},
+        {"key": "Obelisk Event cards", "value": "Their effect becomes stronger with every Obelisk card that has been played.", "source": {"doc": "battlefield-rulebook", "page": 7}, "extraction": "paraphrase"},
+        {"key": "Sample cards in the picture", "value": "Event card 'Tree of Knowledge' with two alternative pay-to-gain lines, and Combat card 'Cyclops Stockpile' with three Combat Power values that read as 6, 8 and 10, each with its own reward line, and a single reward icon at the bottom (Basic Reward).", "source": {"doc": "battlefield-rulebook", "page": 7}, "extraction": "paraphrase", "confidence": "picture-derived; names are legible, the reward amounts are too blurred to copy"}
+      ],
+      "differences_from_core_rules": [
+        "An Adventure Combat is a one-roll comparison of a power total against a number; no units are placed, activated or damaged (replaces the Combat procedure of Core Rulebook p.29-31 for these cards).",
+        "The Paralysis token is reused as a 'stunned' marker that cancels a unit's Attack value in its next Adventure Combat; in Core combat it makes a unit skip its next activation (Core Rulebook p.30)."
+      ]
+    },
+    {
+      "id": "bf-adventure-victory",
+      "title_printed": "VICTORY CONDITION",
+      "pages": [7, 7],
+      "summary": "The Adventure game is decided only by the final battle: the winner is the player who defeats every unit the opponent deployed in the Battlefield Combat.",
+      "facts": [
+        {"key": "Victory", "value": "Wipe out every unit the opponent put on the board in the Battlefield Combat.", "source": {"doc": "battlefield-rulebook", "page": 7}, "extraction": "paraphrase"}
+      ],
+      "differences_from_core_rules": [
+        "Victory comes from one battle; capturing Towns and Settlements or collecting faction cubes plays no part (compare Victory Conditions in Core Rulebook p.35)."
+      ]
+    },
+    {
+      "id": "bf-battlefield-combat",
+      "title_printed": "BATTLEFIELD COMBAT (DRAW CARDS / PLACE OBSTACLES / PLACE UNITS)",
+      "pages": [8, 9],
+      "summary": "The battle that ends an Adventure game or makes up a Skirmish game. Paralysis tokens left from the Adventure rounds come off first. The players draw up to their hand limit, take turns placing obstacles, then take turns placing units inside their deployment zones; the battle starts when the last unit is down. The first player starts both placement phases and picks a side with their first unit.",
+      "steps": [
+        {"n": 1, "text": "Start: in Adventure Mode when the last round ends; in Skirmish Mode as soon as the deck is ready. Remove every Paralysis token put on your units during the Adventure rounds.", "source": {"doc": "battlefield-rulebook", "page": 8}},
+        {"n": 2, "text": "Draw Cards (Adventure and Skirmish only): fill your hand from your deck to its limit (Core Rulebook p.12).", "source": {"doc": "battlefield-rulebook", "page": 8}},
+        {"n": 3, "text": "Place Obstacles: starting with the first player, the players take turns putting Obstacle tokens of their choice on the board. An Obstacle may not be adjacent to another Obstacle or to either deployment zone.", "source": {"doc": "battlefield-rulebook", "page": 8}},
+        {"n": 4, "text": "Place Units: the players alternate putting units on the board, the first player going first. The first player's first unit fixes their deployment zone; the opponent uses the zone on the opposite side.", "source": {"doc": "battlefield-rulebook", "page": 9}},
+        {"n": 5, "text": "When the last unit has been placed, the Combat begins and follows the Core combat rules with the changes listed under 'Changes to Combat Rules'.", "source": {"doc": "battlefield-rulebook", "page": 9}}
+      ],
+      "facts": [
+        {"key": "Trigger in Adventure Mode", "value": "end of the last round", "source": {"doc": "battlefield-rulebook", "page": 8}, "extraction": "fact"},
+        {"key": "Trigger in Skirmish Mode", "value": "when the deck is ready", "source": {"doc": "battlefield-rulebook", "page": 8}, "extraction": "fact"},
+        {"key": "Draw Cards step applies to", "value": "Adventure or Skirmish modes only", "source": {"doc": "battlefield-rulebook", "page": 8}, "extraction": "fact"},
+        {"key": "Cards drawn before the battle", "value": "up to the hand limit", "source": {"doc": "battlefield-rulebook", "page": 8}, "extraction": "fact"},
+        {"key": "Obstacle token types", "value": ["Effect", "Obstacle", "Wall/Gate"], "source": {"doc": "battlefield-rulebook", "page": 8}, "extraction": "fact"},
+        {"key": "Obstacle tokens", "value": "Double-sided; they replace the Combat Obstacles of the Core Game and work like them (Core Game Rulebook p.30).", "source": {"doc": "battlefield-rulebook", "page": 8}, "extraction": "paraphrase"},
+        {"key": "Unit models", "value": "All unit models also count as obstacles.", "source": {"doc": "battlefield-rulebook", "page": 8}, "extraction": "fact"},
+        {"key": "'Fire Wall' spell marker", "value": "Put the 'Fire Wall' Effect Obstacle on an empty hex and lay the 'Fire Wall' Spell card beside the board as a reminder.", "source": {"doc": "battlefield-rulebook", "page": 8}, "extraction": "paraphrase"},
+        {"key": "Who places obstacles first", "value": "first player", "source": {"doc": "battlefield-rulebook", "page": 8}, "extraction": "fact"},
+        {"key": "Obstacle placement restriction", "value": "Not adjacent to another Obstacle and not adjacent to any player's deployment zone.", "source": {"doc": "battlefield-rulebook", "page": 8}, "extraction": "fact"},
+        {"key": "Deployment zone (definition)", "value": "The gray area in which a player places their units.", "source": {"doc": "battlefield-rulebook", "page": 8}, "extraction": "paraphrase"},
+        {"key": "Who places units first", "value": "first player", "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "fact"},
+        {"key": "Choosing a side", "value": "By putting down their first unit the first player picks a zone; the opponent deploys in the zone across the board.", "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "paraphrase"},
+        {"key": "Start of Combat", "value": "when the last unit is placed", "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "fact"},
+        {"key": "Placement diagram (pages 8 and 11, same picture)", "value": "Part of the board next to one deployment zone, outlined with a white dashed line. Marked correct (green border, tick): a 2-hex log obstacle, a round Fire Wall token on the hex right below that log, and three unit models standing inside the zone. Marked incorrect (red border, cross): a 1-hex rock obstacle touching a 2-hex log obstacle (both red), a 1-hex skull obstacle on a hex bordering the zone, a multi-hex lake obstacle that lies partly inside the zone, and a unit model standing on a hex just outside the zone.", "source": {"doc": "battlefield-rulebook", "page": 8}, "extraction": "paraphrase", "confidence": "picture-derived"},
+        {"key": "Diagram caption", "value": "Correctly placed obstacles and models have a green border, incorrectly placed ones a red border.", "source": {"doc": "battlefield-rulebook", "page": 8}, "extraction": "paraphrase"},
+        {"key": "Board grid (picture-derived, not printed anywhere as numbers)", "value": "Pointy-top hexes in 9 horizontal rows of 13 hexes (117 hexes); every second row is shifted by half a hex.", "source": {"doc": "battlefield-rulebook", "page": 3}, "extraction": "fact", "confidence": "counted on the low-resolution board picture (p.3) and the setup photo (p.5); the 9 rows are confirmed by the siege diagram (p.13); the 13 hexes per row are our best count and should be verified on the physical board", "cross_check": "Outside the sources of this job: the Battlefield Content Guide PDF (p.9-11) gives the board as 762 × 508 mm and a 1-hex obstacle token as 53,7 × 62 mm. Rows of 13 hexes with a half-hex stagger need 13.5 × 53.7 = 725 mm, rows of 14 would need 779 mm, so the printed sizes fit 13 and exclude 14. The arithmetic is ours."},
+        {"key": "Deployment zone size (picture-derived, not printed anywhere as numbers)", "value": "The two outermost hexes of every row at each short edge: 9 rows × 2 hexes = 18 hexes per zone.", "source": {"doc": "battlefield-rulebook", "page": 13}, "extraction": "fact", "confidence": "counted on the siege diagram (p.13), where the whole zone is outlined, and consistent with the board picture on p.3"}
+      ],
+      "differences_from_core_rules": [
+        "The battle is fought on a hex board that, by our count of the pictures, has 117 hexes; the Core Combat board is a 4 x 5 grid with a Backline and a Frontline per side (Core Rulebook p.29).",
+        "Players take turns placing units; in the Core game the attacker places all of their units (up to 5) first and the defender follows (Core Rulebook p.30, Hero vs Hero Setup).",
+        "Units are deployed in a deployment zone instead of on the Backline and Frontline of a chosen side (Core Rulebook p.29).",
+        "Obstacle tokens are placed before every battle; in the Core game the only obstacles are Unit cards and, in a siege, Wall and Gate cards (Core Rulebook p.30).",
+        "Both players draw up to their hand limit right before the battle; in the Core game a player draws only at the start of their own turn (Core Rulebook p.10)."
+      ]
+    },
+    {
+      "id": "bf-combat-changes",
+      "title_printed": "CHANGES TO COMBAT RULES (Adventure and Skirmish) - UNIT MOVEMENT / RANGED UNITS / THE DECK OF MIGHT AND MAGIC / INITIATIVE TOKEN",
+      "pages": [9, 9],
+      "summary": "Four changes for battles in Adventure and Skirmish. A unit moves as many hexes as its initiative. A Ranged unit either moves or attacks and is penalised against adjacent targets and targets 8 or more hexes away. The Expert limit is said to count per Combat round; after every Combat round each player draws 2 cards and gets 1 Expert use back, up to the Hero's limit. Initiative ties between the two sides are broken by the Initiative token, which changes hands after each tied initiative value has been played out. Everything else follows the Core combat rules.",
+      "steps": [
+        {"n": 1, "text": "The Initiative token begins the Combat in the first player's hands.", "source": {"doc": "battlefield-rulebook", "page": 9}},
+        {"n": 2, "text": "Units activate in initiative order as in the Core game; when opposing units share an initiative value, the player holding the Initiative token acts first, and once all units with that value have activated the token passes to the other player.", "source": {"doc": "battlefield-rulebook", "page": 9}},
+        {"n": 3, "text": "An activated unit may move up to as many hexes as its initiative value; a Ranged unit may either move or attack.", "source": {"doc": "battlefield-rulebook", "page": 9}},
+        {"n": 4, "text": "When a unit's activation is over, mark it with one of your faction cubes.", "source": {"doc": "battlefield-rulebook", "page": 9}},
+        {"n": 5, "text": "When a Combat round is over, both players take 2 cards from their decks and get 1 Expert use back, never going above the Hero's limit.", "source": {"doc": "battlefield-rulebook", "page": 9}},
+        {"n": 6, "text": "At the start of the next round the activation cubes are removed.", "source": {"doc": "battlefield-rulebook", "page": 9}}
+      ],
+      "facts": [
+        {"key": "Unit movement", "value": "equal to the unit's initiative, in hexes (printed example: initiative 8 moves up to 8 hexes)", "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "fact"},
+        {"key": "Activation marker", "value": "A faction cube is put on a unit when its activation ends; the cubes come off at the start of the next round.", "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "paraphrase"},
+        {"key": "Ranged units - action", "value": "either move or attack", "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "fact", "quote": "These units can either move or attack"},
+        {"key": "Ranged units - combat penalty applies when", "value": ["attacking an adjacent unit", "attacking a target 8 or more hexes distant"], "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "fact"},
+        {"key": "Expert limit - scope", "value": "counts for a single Combat round rather than for the entire Combat", "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "fact", "quote": "The limit of Expert level cards you can play is per one Combat round, not for the whole Combat."},
+        {"key": "Cards drawn at the end of each Combat round", "value": "2 per player", "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "fact"},
+        {"key": "Expert uses recovered at the end of each Combat round", "value": "1, up to the Hero limit", "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "fact", "quote": "Additionally, recover 1 <Expert> up to the Hero limit."},
+        {"key": "Initiative token - first holder", "value": "first player", "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "fact"},
+        {"key": "Initiative token - use", "value": "Breaks initiative ties between opposing units: the holder acts first.", "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "paraphrase"},
+        {"key": "Initiative token - passing", "value": "After all units with the tied initiative value have activated, it goes to the other player.", "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "paraphrase"},
+        {"key": "Everything else", "value": "The remaining Core Game combat rules are unchanged.", "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "paraphrase"},
+        {"key": "Block that exists only on this page", "value": "'The Deck of Might and Magic' (Expert limit, 2-card draw, Expert recovery) is printed for Adventure/Skirmish on p.9 and is absent from the regular-games list on p.12.", "source": {"doc": "battlefield-rulebook", "page": 9}, "extraction": "fact"}
+      ],
+      "differences_from_core_rules": [
+        "Movement equals the unit's initiative in hexes; the Core values are up to 3 spaces for Ground and Flying units and up to 1 space for Ranged units (Core Rulebook p.27).",
+        "A Ranged unit either moves or attacks; in the Core game it may attack and then still move up to 1 space, it only may not attack after moving (Core Rulebook p.27 and p.31, step 2).",
+        "The Ranged combat penalty applies against adjacent targets and targets 8 or more hexes away; the Core penalty applies against adjacent targets and, from one's own backline, against targets in the enemy backline (Core Rulebook p.27).",
+        "The Expert limit is described as counting per Combat round, with 1 use recovered after each Combat round; the Core text gives a number of Expert effects 'per round' (Core Rulebook p.12 and p.13), which reads as the round of the game because 'Combat round' is a separately defined term there (Core Rulebook p.30).",
+        "Each player draws 2 cards after every Combat round; the Core game has no card draw during Combat apart from the Morale token action (Core Rulebook p.10).",
+        "Initiative ties are broken by a token that alternates between the players; in the Core game the attacking player always activates first on a tie (Core Rulebook p.31, step 1 and Note).",
+        "Activation cubes come off when the next round begins; the Core text takes them off when the Combat round ends (Core Rulebook p.30)."
+      ]
+    },
+    {
+      "id": "bf-skirmish-mode",
+      "title_printed": "SKIRMISH MODE (LARGE / MEDIUM / SHORT) / VICTORY CONDITION",
+      "pages": [10, 10],
+      "summary": "Skirmish drops the Adventure part. Each player sets the Hero to a fixed level, builds the starter deck, adds Specialty cards and randomly drawn Ability, Artifact and Spell cards according to one of three templates (Large, Medium, Short), flips Unit cards to the stated side and goes straight to Battlefield Combat. The player who defeats all units the opponent deployed wins.",
+      "steps": [
+        {"n": 1, "text": "Choose one of the three templates (the booklet also calls them scenarios).", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"n": 2, "text": "Set your Hero to the template's level and build your starter deck.", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"n": 3, "text": "Add the Hero Specialty cards named by the template.", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"n": 4, "text": "Draw the stated number of random Ability cards, Remove the stated number and add the rest to the deck; do the same with random Artifact cards.", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"n": 5, "text": "Draw the stated number of random Spell cards (one number for a Might Hero, a higher one for a Magic Hero) and add them all to the deck.", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"n": 6, "text": "Shuffle the deck, flip the Unit cards to the side the template states and continue with the Battlefield Combat section.", "source": {"doc": "battlefield-rulebook", "page": 10}}
+      ],
+      "facts": [
+        {"key": "Templates", "value": ["LARGE", "MEDIUM", "SHORT"], "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "LARGE - Hero level", "value": 7, "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "LARGE - Specialty cards", "value": "all Hero Specialty cards", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "LARGE - Ability cards", "value": "draw 6 random, Remove 2, add the remaining", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "LARGE - Artifact cards", "value": "draw 4 random, Remove 1, add the remaining", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "LARGE - Spell cards", "value": "3 random for a Might Hero or 5 for a Magic Hero, all added", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "LARGE - Unit cards", "value": "all 7 Unit cards flipped to the 'Pack' side", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "MEDIUM - Hero level", "value": 5, "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "MEDIUM - Specialty cards", "value": "level I and level IV Hero Specialty cards", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "MEDIUM - Ability cards", "value": "draw 4 random, Remove 1, add the remaining", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "MEDIUM - Artifact cards", "value": "draw 3 random, Remove 1, add the remaining", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "MEDIUM - Spell cards", "value": "2 random for a Might Hero or 4 for a Magic Hero, all added", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "MEDIUM - Unit cards", "value": "all Bronze and Silver Unit cards flipped to the 'Pack' side", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "SHORT - Hero level", "value": 3, "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "SHORT - Specialty cards", "value": "the level I Hero Specialty card", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "SHORT - Ability cards", "value": "draw 3 random, Remove 1, add the remaining", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "SHORT - Artifact cards", "value": "draw 2 random, Remove 1, add the remaining card", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "SHORT - Spell cards", "value": "1 random for a Might Hero or 2 for a Magic Hero, all added", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "SHORT - Unit cards", "value": "all Bronze and Silver Unit cards flipped to the 'Few' side", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "fact"},
+        {"key": "Victory", "value": "Wipe out every unit the opponent put on the board in the Battlefield Combat.", "source": {"doc": "battlefield-rulebook", "page": 10}, "extraction": "paraphrase"},
+        {"key": "Consistency check against the Core level effects", "value": "The templates match what a Hero of that level would have gained in a regular game: Specialty cards come at levels 1, 4 and 6 (LARGE all three, MEDIUM I and IV, SHORT I), and the Ability deck is Searched at levels 2, 3, 5 and 7, i.e. 4 / 3 / 2 times by level 7 / 5 / 3 - the same as the 4 / 3 / 2 Ability cards kept in LARGE / MEDIUM / SHORT.", "source": {"doc": "rulebook", "page": 12}, "extraction": "paraphrase", "note": "Comparison made by us; the Battlefield booklet does not state it."},
+        {"key": "Core values that follow from the Hero level (for reference)", "value": "Level 7: hand limit 7, 3 Expert effects. Level 5: hand limit 6, 2 Expert effects. Level 3: hand limit 5, 1 Expert effect.", "source": {"doc": "rulebook", "page": 12}, "extraction": "fact", "note": "Read from the Core Level Effects list; the Battlefield booklet does not repeat these numbers."}
+      ],
+      "differences_from_core_rules": [
+        "The Hero starts at level 7, 5 or 3 instead of level 1 (Core Rulebook p.8, step 5 and p.11).",
+        "The deck is filled by random draws with a forced Remove instead of by Search (2) picks earned during play (Core Rulebook p.12-13).",
+        "In the Large template all 7 units fight, which is more than the Core limit of 5 units on the Combat board (Core Rulebook p.26).",
+        "Units start on the 'Pack' side in Large and Medium without paying a Reinforcement cost or owning a Citadel (Core Rulebook p.26-27)."
+      ]
+    },
+    {
+      "id": "bf-regular-games-rules",
+      "title_printed": "BATTLEFIELD IN REGULAR GAMES (PLACE OBSTACLES / PLACE UNITS)",
+      "pages": [11, 11],
+      "summary": "How to use the board in an ordinary scenario. The booklet recommends it only for battles between players. If it is also used against Neutral Units, the Core round limit for those fights is dropped and no Movement Points are paid for extra rounds, which the booklet warns can lengthen the game a lot. Obstacles and units are placed as in Adventure/Skirmish, except that the attacking player goes first.",
+      "steps": [
+        {"n": 1, "text": "Place Obstacles: starting with the attacking player, the players take turns putting Obstacle tokens of their choice on the board; none may be adjacent to another Obstacle or to either deployment zone.", "source": {"doc": "battlefield-rulebook", "page": 11}},
+        {"n": 2, "text": "Place Units: the players alternate putting units on the board, the attacker going first.", "source": {"doc": "battlefield-rulebook", "page": 11}},
+        {"n": 3, "text": "When the last unit has been placed, the Combat begins.", "source": {"doc": "battlefield-rulebook", "page": 11}}
+      ],
+      "facts": [
+        {"key": "Recommended use", "value": "player vs. player Combat only", "source": {"doc": "battlefield-rulebook", "page": 11}, "extraction": "fact"},
+        {"key": "Combat with Neutral Units on the board (optional)", "value": "The round limit is ignored and no Movement Points are paid for further Combat rounds.", "source": {"doc": "battlefield-rulebook", "page": 11}, "extraction": "paraphrase"},
+        {"key": "Warning", "value": "Using the board against Neutral Units may make the game considerably longer.", "source": {"doc": "battlefield-rulebook", "page": 11}, "extraction": "paraphrase"},
+        {"key": "Who places obstacles first", "value": "attacking player", "source": {"doc": "battlefield-rulebook", "page": 11}, "extraction": "fact"},
+        {"key": "Who places units first", "value": "attacking player", "source": {"doc": "battlefield-rulebook", "page": 11}, "extraction": "fact"},
+        {"key": "Obstacle rules repeated from page 8", "value": "Three token types (Effect, Obstacle, Wall/Gate); tokens replace Core Combat Obstacles; unit models count as obstacles; 'Fire Wall' marker; no Obstacle adjacent to another Obstacle or to a deployment zone; deployment zone = gray area.", "source": {"doc": "battlefield-rulebook", "page": 11}, "extraction": "paraphrase"},
+        {"key": "Not repeated from pages 8-9", "value": "The Draw Cards step (p.8 limits it to Adventure and Skirmish) and the note about the first player choosing a deployment zone by placing a unit (p.9).", "source": {"doc": "battlefield-rulebook", "page": 11}, "extraction": "fact"},
+        {"key": "Optional parts for regular games", "value": ["the Battlefield board for player vs. player Combat (recommended use)", "the Battlefield board for Combat with Neutral Units (allowed, not recommended)", "the Morale decks instead of Morale tokens (p.12)"], "source": {"doc": "battlefield-rulebook", "page": 11}, "extraction": "paraphrase"}
+      ],
+      "differences_from_core_rules": [
+        "Against Neutral Units on the Battlefield board there is no round limit and no Movement Point cost for more rounds; in the Core game a fight against Bronze to Gold tier Neutral Units lasts 1 round and each extra round costs 1 MP (Core Rulebook p.29 and p.10).",
+        "Players take turns placing obstacles and then units, the attacker first; in the Core game the attacker places all units, then the defender (Core Rulebook p.30).",
+        "Obstacle tokens are placed before the battle; the Core Combat board has no terrain obstacles (Core Rulebook p.30)."
+      ]
+    },
+    {
+      "id": "bf-regular-combat-changes",
+      "title_printed": "CHANGES TO COMBAT RULES (regular games) - UNIT MOVEMENT / RANGED UNITS / INITIATIVE TOKEN",
+      "pages": [12, 12],
+      "summary": "The regular-game list repeats three of the four Adventure/Skirmish changes word for word: movement equal to initiative, Ranged units that either move or attack with the adjacent / 8-or-more-hexes penalty, and the Initiative token, which here starts with the attacking player. The block about the deck of Might and Magic (Expert limit per Combat round, drawing 2 cards, recovering 1 Expert) is not part of this list.",
+      "facts": [
+        {"key": "Unit movement", "value": "equal to the unit's initiative, in hexes (printed example: initiative 8 moves up to 8 hexes)", "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "fact"},
+        {"key": "Activation marker", "value": "A faction cube is put on a unit when its activation ends; the cubes come off at the start of the next round.", "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "paraphrase"},
+        {"key": "Ranged units - action", "value": "either move or attack", "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "fact"},
+        {"key": "Ranged units - combat penalty applies when", "value": ["attacking an adjacent unit", "attacking a target 8 or more hexes distant"], "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "fact"},
+        {"key": "Initiative token - first holder", "value": "attacking player", "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "fact"},
+        {"key": "Initiative token - use and passing", "value": "Same as on page 9: the holder acts first on an initiative tie between opposing units, and the token passes to the other player once all units with that initiative have activated.", "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "paraphrase"},
+        {"key": "Everything else", "value": "The remaining Core Game combat rules are unchanged.", "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "paraphrase"},
+        {"key": "Comparison with the page 9 list", "value": "Unit Movement and Ranged Units are worded identically on p.9 and p.12. Initiative Token differs only in 'first player' (p.9) versus 'attacking player' (p.12). 'The Deck of Might and Magic' appears only on p.9.", "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "fact"}
+      ],
+      "differences_from_core_rules": [
+        "Movement equals the unit's initiative in hexes instead of 3 spaces (Ground, Flying) or 1 space (Ranged) (Core Rulebook p.27).",
+        "A Ranged unit either moves or attacks instead of being allowed to attack and then move 1 space (Core Rulebook p.27 and p.31).",
+        "The Ranged combat penalty depends on distance (adjacent, or 8 or more hexes) instead of on backline positions (Core Rulebook p.27).",
+        "An initiative tie is won by the holder of the Initiative token, which changes hands after each tie; the Core rule always lets the attacker activate first (Core Rulebook p.31)."
+      ]
+    },
+    {
+      "id": "bf-siege",
+      "title_printed": "SIEGE (with the full-page diagram on page 13)",
+      "pages": [12, 13],
+      "summary": "In a siege the usual obstacles are not used; only the Wall and Gate sides of the Obstacle tokens are laid out, in the pattern of the page 13 diagram. The defender's units may pass through the Gate as if the hex were empty. A Wall or Gate is destroyed by attacking it from an adjacent hex and is then taken off the board.",
+      "facts": [
+        {"key": "Tokens placed in a Siege setup", "value": "only Walls and Gate Obstacle tokens", "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "fact"},
+        {"key": "Numbered pieces in the diagram", "value": ["1. Wall", "2. Wall", "3. Gate", "4. Wall", "5. Wall"], "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "fact"},
+        {"key": "Gate", "value": "For the defender's units the Gate counts as an empty hex when moving.", "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "paraphrase"},
+        {"key": "Destroying a Wall or Gate", "value": "It has to be attacked by a unit standing on a hex next to it (the booklet says this is as in the Core Game).", "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "paraphrase"},
+        {"key": "Destroyed pieces", "value": "removed from the Battlefield board", "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "fact"},
+        {"key": "Diagram layout (picture-derived)", "value": "The five pieces form one unbroken line down all 9 rows of the board, on the hexes directly in front of one deployment zone (the third hex from the short edge in every row). From top to bottom: piece 1 (Wall) covers 2 hexes in rows 1-2, piece 2 (Wall) 1 hex in row 3, piece 3 (Gate) 4 hexes in rows 4-6 in a diamond shape that bulges one hex away from the zone in row 5, piece 4 (Wall) 1 hex in row 7 and piece 5 (Wall) 2 hexes in rows 8-9. All five carry green ticks.", "source": {"doc": "battlefield-rulebook", "page": 13}, "extraction": "paraphrase", "confidence": "picture-derived; the hex outlines are sharp vector lines, so the footprints are reliable"},
+        {"key": "Other obstacles in the diagram", "value": "A skeleton obstacle and a lake obstacle further out on the board are outlined in red with crosses.", "source": {"doc": "battlefield-rulebook", "page": 13}, "extraction": "paraphrase", "confidence": "picture-derived"},
+        {"key": "Diagram caption", "value": "Incorrectly placed Obstacles are the ones with the red border.", "source": {"doc": "battlefield-rulebook", "page": 13}, "extraction": "paraphrase"},
+        {"key": "Deployment zone in the diagram (picture-derived)", "value": "9 rows of 2 hexes = 18 hexes, outlined with a white dashed line and labelled 'DEPLOYMENT ZONE'.", "source": {"doc": "battlefield-rulebook", "page": 13}, "extraction": "fact", "confidence": "picture-derived"}
+      ],
+      "differences_from_core_rules": [
+        "The siege line consists of 4 Wall pieces and 1 Gate piece on Obstacle tokens; the Core game uses 3 Wall cards and 1 Gate card (Core Rulebook p.4).",
+        "A destroyed Wall or Gate is removed from the board; in the Core game the card is flipped to its other side and no longer counts as an obstacle (Core Rulebook p.30).",
+        "The Arrow Tower card of the Core game (Core Rulebook p.4 and p.17) is not mentioned in this booklet.",
+        "The wall pieces touch each other and the defender's deployment zone, so the rule that obstacles may not be adjacent to each other or to a zone (p.8, p.11) evidently does not apply to them; this follows from the diagram only."
+      ]
+    },
+    {
+      "id": "bf-morale-decks-regular",
+      "title_printed": "MORALE DECKS IN REGULAR GAMES",
+      "pages": [12, 12],
+      "summary": "The two Morale decks may replace the Morale tokens in an ordinary game. The Morale Deck rules of page 5 apply with one change: each time Positive or Negative Morale is gained, exactly one card is drawn from the matching deck. If a deck is empty when a card should be drawn, the Core Morale rules are used for that case. Cards marked with the Battlefield Symbol are taken out or ignored in regular games.",
+      "facts": [
+        {"key": "Status", "value": "optional replacement for Morale tokens in regular games", "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "paraphrase"},
+        {"key": "The one exception to the Morale Deck rules", "value": "Every time Positive or Negative Morale is gained, draw 1 card from the corresponding deck.", "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "paraphrase"},
+        {"key": "Empty deck", "value": "When a card should be drawn from a Morale deck that has run out, the Core Game's Morale rules are used instead.", "source": {"doc": "battlefield-rulebook", "page": 12}, "extraction": "paraphrase"},
+        {"key": "Cards with the Battlefield Symbol", "value": "removed or ignored during the regular game", "source": {"doc": "battlefield-rulebook", "page": 5}, "extraction": "fact"}
+      ],
+      "differences_from_core_rules": [
+        "Morale cards with printed effects are drawn instead of taking a Morale token (optional replacement for the Morale Actions rules in Core Rulebook p.10).",
+        "Compared with Adventure/Skirmish, Positive Morale is a plain draw of 1 card instead of Search (2) (p.5)."
+      ]
+    },
+    {
+      "id": "bf-index",
+      "title_printed": "INDEX",
+      "pages": [14, 14],
+      "summary": "An alphabetical index of 18 headings with page numbers. It adds no rules. See the table 'bf-table-index'.",
+      "facts": [
+        {"key": "Number of index entries", "value": 18, "source": {"doc": "battlefield-rulebook", "page": 14}, "extraction": "fact"}
+      ],
+      "differences_from_core_rules": []
+    },
+    {
+      "id": "bf-credits",
+      "title_printed": "CREDITS",
+      "pages": [15, 15],
+      "summary": "Design, art, testing and legal credits. No rules. The credited roles include rules design, solo mode rules design and tournament rules design, i.e. the page credits the whole game line rather than this expansion alone.",
+      "facts": [
+        {"key": "Publisher address printed", "value": "Archon Studio, Warsztatowa 8 Street, Piła 64-920, Poland", "source": {"doc": "battlefield-rulebook", "page": 15}, "extraction": "fact"},
+        {"key": "Disclaimer", "value": "The actual components may differ from the ones pictured.", "source": {"doc": "battlefield-rulebook", "page": 15}, "extraction": "paraphrase"}
+      ],
+      "differences_from_core_rules": []
+    }
+  ],
+
+  "modes": [
+    {
+      "id": "bf-adventure-small",
+      "name_printed": "Adventure Mode - Small",
+      "players": "2 (1 vs. 1)",
+      "length": "The Adventure ends with the 9th round (rounds 1-8 with an Adventure card draw, round 9 without a draw), then one Battlefield Combat.",
+      "setup_facts": [
+        {"key": "Last round", "value": 9, "source": {"doc": "battlefield-rulebook", "page": 6}},
+        {"key": "Starting resources", "value": "15 Gold, 3 Building Materials, 1 Valuable", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Starting income", "value": "10 Gold, 0 Building Materials, 0 Valuables", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Starting Hero level", "value": 1, "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Ability cards removed", "value": "Diplomacy, Logistics", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Unit limit", "value": "up to 7 units", "source": {"doc": "battlefield-rulebook", "page": 6}},
+        {"key": "Setup steps", "value": 13, "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Draw in the last round", "value": "none", "source": {"doc": "battlefield-rulebook", "page": 6}}
+      ],
+      "victory": "Win the closing Battlefield Combat by defeating every unit the opponent deployed.",
+      "source": {"doc": "battlefield-rulebook", "page": 6}
+    },
+    {
+      "id": "bf-adventure-medium",
+      "name_printed": "Adventure Mode - Medium",
+      "players": "2 (1 vs. 1)",
+      "length": "The Adventure ends with the 13th round (rounds 1-12 with an Adventure card draw, round 13 without a draw), then one Battlefield Combat.",
+      "setup_facts": [
+        {"key": "Last round", "value": 13, "source": {"doc": "battlefield-rulebook", "page": 6}},
+        {"key": "Starting resources", "value": "15 Gold, 3 Building Materials, 1 Valuable", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Starting income", "value": "10 Gold, 0 Building Materials, 0 Valuables", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Starting Hero level", "value": 1, "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Ability cards removed", "value": "Diplomacy, Logistics", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Unit limit", "value": "up to 7 units", "source": {"doc": "battlefield-rulebook", "page": 6}},
+        {"key": "Setup steps", "value": 13, "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Draw in the last round", "value": "none", "source": {"doc": "battlefield-rulebook", "page": 6}}
+      ],
+      "victory": "Win the closing Battlefield Combat by defeating every unit the opponent deployed.",
+      "source": {"doc": "battlefield-rulebook", "page": 6}
+    },
+    {
+      "id": "bf-adventure-large",
+      "name_printed": "Adventure Mode - Large",
+      "players": "2 (1 vs. 1)",
+      "length": "The Adventure ends with the 16th round (rounds 1-15 with an Adventure card draw, round 16 without a draw), then one Battlefield Combat.",
+      "setup_facts": [
+        {"key": "Last round", "value": 16, "source": {"doc": "battlefield-rulebook", "page": 6}},
+        {"key": "Starting resources", "value": "15 Gold, 3 Building Materials, 1 Valuable", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Starting income", "value": "10 Gold, 0 Building Materials, 0 Valuables", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Starting Hero level", "value": 1, "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Ability cards removed", "value": "Diplomacy, Logistics", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Unit limit", "value": "up to 7 units", "source": {"doc": "battlefield-rulebook", "page": 6}},
+        {"key": "Setup steps", "value": 13, "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Draw in the last round", "value": "none", "source": {"doc": "battlefield-rulebook", "page": 6}},
+        {"key": "Round tracker capacity (for reference)", "value": "16 rounds - the Large game uses the whole tracker", "source": {"doc": "tournament-book", "page": 9}}
+      ],
+      "victory": "Win the closing Battlefield Combat by defeating every unit the opponent deployed.",
+      "source": {"doc": "battlefield-rulebook", "page": 6}
+    },
+    {
+      "id": "bf-skirmish-large",
+      "name_printed": "Skirmish Mode - LARGE",
+      "players": "2 (1 vs. 1)",
+      "length": "One Battlefield Combat; no round limit is printed.",
+      "setup_facts": [
+        {"key": "Hero level", "value": 7, "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Specialty cards added", "value": "all Hero Specialty cards", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Ability cards", "value": "draw 6 random, Remove 2, keep 4", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Artifact cards", "value": "draw 4 random, Remove 1, keep 3", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Spell cards", "value": "3 (Might Hero) or 5 (Magic Hero), random, all kept", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Unit cards", "value": "all 7 on the 'Pack' side", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Ability cards removed from the deck beforehand", "value": "Diplomacy, Logistics", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Setup steps", "value": 10, "source": {"doc": "battlefield-rulebook", "page": 4}}
+      ],
+      "victory": "Defeat every unit the opponent deployed in the Battlefield Combat.",
+      "source": {"doc": "battlefield-rulebook", "page": 10}
+    },
+    {
+      "id": "bf-skirmish-medium",
+      "name_printed": "Skirmish Mode - MEDIUM",
+      "players": "2 (1 vs. 1)",
+      "length": "One Battlefield Combat; no round limit is printed.",
+      "setup_facts": [
+        {"key": "Hero level", "value": 5, "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Specialty cards added", "value": "level I and level IV Hero Specialty cards", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Ability cards", "value": "draw 4 random, Remove 1, keep 3", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Artifact cards", "value": "draw 3 random, Remove 1, keep 2", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Spell cards", "value": "2 (Might Hero) or 4 (Magic Hero), random, all kept", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Unit cards", "value": "all Bronze and Silver Unit cards on the 'Pack' side (Gold Unit cards are not mentioned)", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Ability cards removed from the deck beforehand", "value": "Diplomacy, Logistics", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Setup steps", "value": 10, "source": {"doc": "battlefield-rulebook", "page": 4}}
+      ],
+      "victory": "Defeat every unit the opponent deployed in the Battlefield Combat.",
+      "source": {"doc": "battlefield-rulebook", "page": 10}
+    },
+    {
+      "id": "bf-skirmish-short",
+      "name_printed": "Skirmish Mode - SHORT",
+      "players": "2 (1 vs. 1)",
+      "length": "One Battlefield Combat; no round limit is printed.",
+      "setup_facts": [
+        {"key": "Hero level", "value": 3, "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Specialty cards added", "value": "the level I Hero Specialty card", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Ability cards", "value": "draw 3 random, Remove 1, keep 2", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Artifact cards", "value": "draw 2 random, Remove 1, keep 1", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Spell cards", "value": "1 (Might Hero) or 2 (Magic Hero), random, all kept", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Unit cards", "value": "all Bronze and Silver Unit cards on the 'Few' side (Gold Unit cards are not mentioned)", "source": {"doc": "battlefield-rulebook", "page": 10}},
+        {"key": "Ability cards removed from the deck beforehand", "value": "Diplomacy, Logistics", "source": {"doc": "battlefield-rulebook", "page": 4}},
+        {"key": "Setup steps", "value": 10, "source": {"doc": "battlefield-rulebook", "page": 4}}
+      ],
+      "victory": "Defeat every unit the opponent deployed in the Battlefield Combat.",
+      "source": {"doc": "battlefield-rulebook", "page": 10}
+    },
+    {
+      "id": "bf-regular-games",
+      "name_printed": "Battlefield in Regular Games",
+      "players": "As in the scenario being played; recommended only for player vs. player Combat.",
+      "length": "Set by the scenario. A fight against Neutral Units on the Battlefield board has no round limit.",
+      "setup_facts": [
+        {"key": "Recommended use", "value": "player vs. player Combat", "source": {"doc": "battlefield-rulebook", "page": 11}},
+        {"key": "Neutral Units on the board", "value": "ignore the round limit; no Movement Points for additional Combat rounds", "source": {"doc": "battlefield-rulebook", "page": 11}},
+        {"key": "Obstacle and unit placement", "value": "players take turns, attacking player first", "source": {"doc": "battlefield-rulebook", "page": 11}},
+        {"key": "Initiative token", "value": "starts with the attacking player", "source": {"doc": "battlefield-rulebook", "page": 12}},
+        {"key": "Combat changes", "value": "Unit Movement, Ranged Units, Initiative Token (no change to the deck of Might and Magic is printed)", "source": {"doc": "battlefield-rulebook", "page": 12}},
+        {"key": "Siege", "value": "only Wall and Gate tokens are placed, as in the page 13 diagram", "source": {"doc": "battlefield-rulebook", "page": 12}},
+        {"key": "Morale decks", "value": "optional; draw 1 card per Morale gained; cards with the Battlefield Symbol are removed or ignored", "source": {"doc": "battlefield-rulebook", "page": 12}}
+      ],
+      "victory": "Unchanged: the victory conditions of the scenario being played apply; the board only changes how Combat is fought.",
+      "source": {"doc": "battlefield-rulebook", "page": 11}
+    }
+  ],
+
+  "tables": [
+    {
+      "id": "bf-table-toc",
+      "title": "Table of contents as printed",
+      "columns": ["No.", "Heading", "Page"],
+      "rows": [
+        ["1", "Component List", 3],
+        ["2", "Battlefield Setup", 4],
+        ["2a", "Adventure Mode", 4],
+        ["2b", "Skirmish Mode", 4],
+        ["2c", "Morale Deck", 5],
+        ["3", "Adventure Mode", 6],
+        ["3a", "Round Structure", 6],
+        ["3b", "Resolving Adventure Cards", 7],
+        ["3c", "Victory Condition", 7],
+        ["4", "Battlefield Combat", 8],
+        ["4a", "Changes to Combat Rules", 9],
+        ["5", "Skirmish Mode", 10],
+        ["5a", "Victory Condition", 10],
+        ["6", "Battlefield in Regular Games", 11],
+        ["6a", "Changes to Combat Rules", 12],
+        ["7", "Index", 14],
+        ["8", "Credits", 15]
+      ],
+      "source": {"doc": "battlefield-rulebook", "page": 2}
+    },
+    {
+      "id": "bf-table-components",
+      "title": "Component list",
+      "columns": ["Component", "Count"],
+      "rows": [
+        ["Rulebook", 1],
+        ["Player's aid", 2],
+        ["Battlefield board", 1],
+        ["Initiative token", 1],
+        ["Obstacle token (double-sided)", 10],
+        ["Adventure card", 50],
+        ["Positive Morale card", 10],
+        ["Negative Morale card", 10]
+      ],
+      "source": {"doc": "battlefield-rulebook", "page": 3}
+    },
+    {
+      "id": "bf-table-setup-steps",
+      "title": "Setup steps of the two modes side by side, with the marker numbers of the page 5 photo",
+      "columns": ["Topic", "Adventure step", "Skirmish step", "Difference"],
+      "rows": [
+        ["Choose a faction and take its material", 1, 1, "Adventure also takes 1 Town board"],
+        ["Artifact, Spell and Ability decks; remove 'Diplomacy' and 'Logistics'", 2, 2, "none"],
+        ["Token piles", 3, 3, "Adventure also sorts resource tokens; Skirmish adds 'within reach of both players'"],
+        ["Dice", 4, 4, "Adventure: Attack, Resource and Treasure dice; Skirmish: Attack and Resource dice"],
+        ["Black cube on space '1' of the Round tracker", 5, null, "Adventure only"],
+        ["Faction cube on the level 1 space of the Hero card", 6, 5, "none"],
+        ["Starting resources 15 Gold, 3 Building Materials, 1 Valuable", 7, null, "Adventure only"],
+        ["Income 10 Gold, 0 Building Materials, 0 Valuables", 8, null, "Adventure only"],
+        ["Starting deck of Might and Magic (Core Game Rulebook p.9)", 9, 6, "none"],
+        ["Battlefield board between the players", 10, 7, "none"],
+        ["Adventure deck and Morale decks", 11, 8, "Skirmish prepares only the two Morale decks"],
+        ["Obstacle and Initiative tokens", 12, 9, "none"],
+        ["Both players roll 2 Resource dice; highest result is the first player", 13, 10, "none; no marker in the photo"]
+      ],
+      "source": {"doc": "battlefield-rulebook", "page": 4}
+    },
+    {
+      "id": "bf-table-adventure-length",
+      "title": "Adventure Mode game length",
+      "columns": ["Size", "The Adventure ends with round", "Rounds with a card draw (derived: the last round has no draw)"],
+      "rows": [
+        ["Small", 9, 8],
+        ["Medium", 13, 12],
+        ["Large", 16, 15]
+      ],
+      "source": {"doc": "battlefield-rulebook", "page": 6}
+    },
+    {
+      "id": "bf-table-astrologers-basic-income",
+      "title": "Basic income gained with the Resource die option of an Astrologers round",
+      "columns": ["Resource", "Basic income"],
+      "rows": [
+        ["Gold", 5],
+        ["Building Materials", 2],
+        ["Valuables", 1]
+      ],
+      "source": {"doc": "battlefield-rulebook", "page": 6}
+    },
+    {
+      "id": "bf-table-card-anatomy",
+      "title": "Numbered parts of the new card types",
+      "columns": ["Card", "No.", "Part", "Page"],
+      "rows": [
+        ["Positive / Negative Morale card", 1, "Name", 5],
+        ["Positive / Negative Morale card", 2, "Effect", 5],
+        ["Positive / Negative Morale card", 3, "Battlefield Symbol", 5],
+        ["Adventure-Event card", 1, "Name", 7],
+        ["Adventure-Event card", 2, "Type", 7],
+        ["Adventure-Event card", 3, "Effect", 7],
+        ["Adventure-Combat card", 1, "Name", 7],
+        ["Adventure-Combat card", 2, "Type", 7],
+        ["Adventure-Combat card", 4, "Combat Power", 7],
+        ["Adventure-Combat card", 5, "Battle Reward", 7],
+        ["Adventure-Combat card", 6, "Basic Reward", 7]
+      ],
+      "source": {"doc": "battlefield-rulebook", "page": 7}
+    },
+    {
+      "id": "bf-table-skirmish-templates",
+      "title": "Skirmish templates",
+      "columns": ["Template", "Hero level", "Specialty cards added", "Ability cards (draw / Remove / keep)", "Artifact cards (draw / Remove / keep)", "Spell cards Might Hero", "Spell cards Magic Hero", "Unit cards"],
+      "rows": [
+        ["LARGE", 7, "all Hero Specialty cards", "6 / 2 / 4", "4 / 1 / 3", 3, 5, "all 7 Unit cards on the 'Pack' side"],
+        ["MEDIUM", 5, "level I and level IV", "4 / 1 / 3", "3 / 1 / 2", 2, 4, "Bronze and Silver Unit cards on the 'Pack' side"],
+        ["SHORT", 3, "level I", "3 / 1 / 2", "2 / 1 / 1", 1, 2, "Bronze and Silver Unit cards on the 'Few' side"]
+      ],
+      "note": "The 'keep' numbers are derived (draw minus Remove); the booklet says to add 'the remaining' cards.",
+      "source": {"doc": "battlefield-rulebook", "page": 10}
+    },
+    {
+      "id": "bf-table-obstacle-types",
+      "title": "Obstacle token types",
+      "columns": ["Type", "Shown in the legend picture as", "Used for"],
+      "rows": [
+        ["Effect", "round token with flames", "marking the 'Fire Wall' spell on an empty hex"],
+        ["Obstacle", "hex token with a skull", "terrain obstacles placed alternately before a battle"],
+        ["Wall/Gate", "hex token with a piece of wall", "Siege setup only"]
+      ],
+      "source": {"doc": "battlefield-rulebook", "page": 8}
+    },
+    {
+      "id": "bf-table-siege-pieces",
+      "title": "Siege diagram pieces, top to bottom",
+      "columns": ["No.", "Piece", "Hexes covered (picture-derived)", "Board rows (picture-derived)"],
+      "rows": [
+        [1, "Wall", 2, "1-2"],
+        [2, "Wall", 1, "3"],
+        [3, "Gate", 4, "4-6"],
+        [4, "Wall", 1, "7"],
+        [5, "Wall", 2, "8-9"]
+      ],
+      "note": "Names and numbers are printed on p.12; hex footprints and rows are read from the p.13 diagram.",
+      "source": {"doc": "battlefield-rulebook", "page": 13}
+    },
+    {
+      "id": "bf-table-combat-changes-by-context",
+      "title": "Which combat change is printed for which kind of game",
+      "columns": ["Change", "Adventure / Skirmish (p.9)", "Regular games (p.12)"],
+      "rows": [
+        ["Unit Movement: movement = initiative in hexes", "yes", "yes (same wording)"],
+        ["Ranged Units: move or attack; penalty when adjacent or 8+ hexes away", "yes", "yes (same wording)"],
+        ["The Deck of Might and Magic: Expert limit per Combat round; draw 2 cards and recover 1 Expert at the end of each Combat round", "yes", "not printed"],
+        ["Initiative Token", "yes - starts with the first player", "yes - starts with the attacking player"],
+        ["Draw up to the hand limit before the battle (p.8)", "yes", "no (p.8 limits the step to Adventure and Skirmish)"],
+        ["First to place obstacles and units", "first player (p.8, p.9)", "attacking player (p.11)"],
+        ["Siege with Wall and Gate tokens", "not printed", "yes (p.12-13)"],
+        ["Morale decks", "mandatory, Search (2) for Positive Morale (p.5)", "optional, draw 1 card (p.12)"]
+      ],
+      "source": {"doc": "battlefield-rulebook", "page": 12}
+    },
+    {
+      "id": "bf-table-core-vs-battlefield",
+      "title": "Core game versus Battlefield: board size, unit limit, round limits and other changed values",
+      "columns": ["Topic", "Core Rulebook", "Battlefield Rulebook", "Applies to"],
+      "rows": [
+        ["Combat surface", "4 x 5 Combat board with a Backline and a Frontline per side (p.29)", "hex Battlefield board; by our count of the pictures 9 rows x 13 hexes = 117 hexes with an 18-hex deployment zone at each short edge (p.3, p.5, p.13; the numbers are not printed)", "all Battlefield battles"],
+        ["Units in a battle", "an army on the Combat board is capped at 5 units (p.26)", "Adventure: control up to 7 units (p.6); Skirmish LARGE: all 7 Unit cards (p.10); Skirmish MEDIUM / SHORT: Bronze and Silver Unit cards named, Gold not mentioned (p.10); regular games: nothing printed (p.11)", "per mode"],
+        ["Deployment", "attacker places up to 5 units, then the defender places up to 5 on the opposite side (p.30)", "players take turns placing units inside deployment zones (p.9, p.11)", "all Battlefield battles"],
+        ["Movement", "Ground and Flying up to 3 spaces, Ranged up to 1 space (p.27)", "every unit: as many hexes as its initiative (p.9, p.12)", "all Battlefield battles"],
+        ["Ranged unit activation", "may attack and then move up to 1 space; may not attack after moving (p.27, p.31)", "either move or attack (p.9, p.12)", "all Battlefield battles"],
+        ["Ranged combat penalty", "attacking an adjacent unit, or attacking a unit in the enemy backline from one's own backline; further -1 Attack against a unit behind enemy walls or gates (p.27)", "attacking an adjacent unit or a unit 8 or more hexes away (p.9, p.12)", "all Battlefield battles"],
+        ["Initiative ties", "the attacking player's unit activates first, then the defender's (p.31)", "the holder of the Initiative token acts first; the token passes after each tied value (p.9, p.12)", "all Battlefield battles"],
+        ["Expert limit", "Expert effects per round by Hero level: 1 from level 2, 2 from level 4, 3 from level 6 (p.12)", "Adventure rounds: single-use, renewed when the board Combat starts (p.6); Battlefield Combat: 'per one Combat round', 1 recovered after each Combat round up to the Hero limit (p.9)", "Adventure and Skirmish only"],
+        ["Card draw around a battle", "draw up to the hand limit at the start of your own turn (p.10)", "draw up to the hand limit before the battle (p.8) and 2 cards after every Combat round (p.9)", "Adventure and Skirmish only"],
+        ["Round limit against Neutral Units", "Bronze to Gold tier: 1 round, each further round costs 1 MP; Azure tier and Enemy Heroes: until one side wins or surrenders (p.29)", "no round limit and no MP payment (p.11)", "regular games, if the board is used against Neutral Units"],
+        ["Game length", "set by each scenario", "Adventure ends with round 9, 13 or 16 (p.6)", "Adventure"],
+        ["Astrologers round", "draw and resolve an Astrologers Proclaim card (p.9)", "choose an income upgrade instead (p.6)", "Adventure"],
+        ["Obstacles", "every card on the Combat board: Unit cards, walls and gates (p.30)", "Obstacle tokens placed in turns before deployment; unit models also count (p.8, p.11)", "all Battlefield battles"],
+        ["Siege defences", "3 Wall cards, 1 Gate card, 1 Arrow Tower card (p.4); a destroyed wall or gate is flipped (p.30)", "4 Wall and 1 Gate token pieces in the diagram (p.12-13); destroyed pieces are removed (p.12); no Arrow Tower mentioned", "regular games"],
+        ["Morale", "tokens: at most 1 Positive and 1 Negative (p.10)", "card decks: up to 2 Positive cards, unlimited Negative cards (p.5)", "Adventure and Skirmish; optional in regular games"],
+        ["Activation cubes", "removed at the end of the Combat round (p.30)", "taken off when the next round begins (p.9, p.12)", "all Battlefield battles"]
+      ],
+      "source": {"doc": "battlefield-rulebook", "page": 9}
+    },
+    {
+      "id": "bf-table-index",
+      "title": "Index as printed",
+      "columns": ["Entry", "Pages"],
+      "rows": [
+        ["Adventure Cards", "7"],
+        ["Adventure Mode", "6"],
+        ["Astrologers Rounds", "6"],
+        ["Battlefield Combat", "8"],
+        ["Combat during Adventure", "7"],
+        ["Event during Adventure", "7"],
+        ["Initiative Token", "9"],
+        ["Morale Deck", "5"],
+        ["Negative Morale", "5"],
+        ["Obstacles", "8, 11"],
+        ["Positive Morale", "5"],
+        ["Ranged Units", "9, 12"],
+        ["Resolving Adventure Cards", "7"],
+        ["Round Structure", "6"],
+        ["Siege", "12"],
+        ["Skirmish Mode", "10"],
+        ["Unit Movement", "9, 12"],
+        ["Victory Conditions", "7, 10"]
+      ],
+      "source": {"doc": "battlefield-rulebook", "page": 14}
+    }
+  ],
+
+  "glossary": [
+    {"term": "Adventure Mode", "meaning": "Two-player competitive mode in which the map is replaced by a deck of Adventure cards; after a fixed number of rounds the game is decided by one battle on the Battlefield board.", "source": {"doc": "battlefield-rulebook", "page": 6}},
+    {"term": "Skirmish Mode", "meaning": "Two-player mode without the Adventure part: build a Hero and deck from a template and fight one battle on the Battlefield board.", "source": {"doc": "battlefield-rulebook", "page": 10}},
+    {"term": "Battlefield board", "meaning": "The hex-grid combat board of this expansion, with a deployment zone along each short edge.", "source": {"doc": "battlefield-rulebook", "page": 3}},
+    {"term": "Battlefield Combat", "meaning": "A battle on the Battlefield board; in Adventure and Skirmish it is the deciding fight and consists of drawing cards, placing obstacles, placing units and fighting.", "source": {"doc": "battlefield-rulebook", "page": 8}},
+    {"term": "Adventure card", "meaning": "A card of the 50-card Adventure deck; each one is either a Combat or an Event.", "source": {"doc": "battlefield-rulebook", "page": 7}},
+    {"term": "Combat (Adventure card type)", "meaning": "An Adventure card resolved by comparing a power total (two units' Attack plus two Attack dice) with a chosen Combat Power.", "source": {"doc": "battlefield-rulebook", "page": 7}},
+    {"term": "Event (Adventure card type)", "meaning": "An Adventure card whose printed effect is simply carried out.", "source": {"doc": "battlefield-rulebook", "page": 7}},
+    {"term": "Combat Power", "meaning": "A target number on an Adventure-Combat card; a card can offer several and the player chooses which one to attempt.", "source": {"doc": "battlefield-rulebook", "page": 7}},
+    {"term": "Basic Reward", "meaning": "The reward of an Adventure-Combat card that is received whether the power check succeeds or fails.", "source": {"doc": "battlefield-rulebook", "page": 7}},
+    {"term": "Battle Reward", "meaning": "The reward attached to the chosen Combat Power; received only when the power total reaches that value.", "source": {"doc": "battlefield-rulebook", "page": 7}},
+    {"term": "Stunned", "meaning": "State of a unit that received a Paralysis token after a failed Adventure Combat: the next time it is chosen for an Adventure Combat its Attack value is not counted, and the token is then removed. All such tokens are removed before the Battlefield Combat.", "source": {"doc": "battlefield-rulebook", "page": 7}},
+    {"term": "Saved card", "meaning": "The single Adventure card a player may keep face-down on the Hero card to replace, discard or play later.", "source": {"doc": "battlefield-rulebook", "page": 6}},
+    {"term": "Starting player (of a round)", "meaning": "The player who draws the three Adventure cards that round: the first player in odd rounds, the second player in even rounds.", "source": {"doc": "battlefield-rulebook", "page": 6}},
+    {"term": "First player", "meaning": "The player with the highest result when both roll 2 Resource dice during setup. Starts odd Adventure rounds, places the first obstacle and the first unit, and receives the Initiative token.", "source": {"doc": "battlefield-rulebook", "page": 4}},
+    {"term": "Attacking player", "meaning": "In regular games, the player who places the first obstacle and the first unit and who receives the Initiative token.", "source": {"doc": "battlefield-rulebook", "page": 11}},
+    {"term": "Astrologers round (Adventure Mode)", "meaning": "A round in which, instead of an Astrologers Proclaim card, the players pick one of two income upgrades.", "source": {"doc": "battlefield-rulebook", "page": 6}},
+    {"term": "Tier (of income)", "meaning": "One slot of the income track; raising an income by 1 tier means moving its cube to the next slot, as when a Mine is gained.", "source": {"doc": "battlefield-rulebook", "page": 6}},
+    {"term": "Basic income", "meaning": "The amount gained at once with the Resource die option of an Astrologers round: 5 Gold, 2 Building Materials or 1 Valuable.", "source": {"doc": "battlefield-rulebook", "page": 6}},
+    {"term": "Positive Morale card", "meaning": "Card from the Positive Morale deck, kept face up (at most two in Adventure or Skirmish) and spent at any moment for its printed effect.", "source": {"doc": "battlefield-rulebook", "page": 5}},
+    {"term": "Negative Morale card", "meaning": "Card from the Negative Morale deck, kept face up without limit until the situation printed on it occurs and its effect is resolved.", "source": {"doc": "battlefield-rulebook", "page": 5}},
+    {"term": "Battlefield Symbol", "meaning": "Symbol on some Morale cards; a card that carries it is removed or ignored when the Morale decks are used in a regular game.", "source": {"doc": "battlefield-rulebook", "page": 5}},
+    {"term": "Obstacle token", "meaning": "Double-sided token that takes the place of the Core game's Combat Obstacles on the Battlefield board; the three types are Effect, Obstacle and Wall/Gate.", "source": {"doc": "battlefield-rulebook", "page": 8}},
+    {"term": "Effect (Obstacle type)", "meaning": "The round 'Fire Wall' token, put on an empty hex to mark where the 'Fire Wall' spell is in effect.", "source": {"doc": "battlefield-rulebook", "page": 8}},
+    {"term": "Wall/Gate (Obstacle type)", "meaning": "Token sides showing wall segments and a gate; the only obstacles laid out in a Siege.", "source": {"doc": "battlefield-rulebook", "page": 12}},
+    {"term": "Deployment zone", "meaning": "The shaded ('gray') area at a short edge of the board in which a player places units; obstacles may not be adjacent to it.", "source": {"doc": "battlefield-rulebook", "page": 8}},
+    {"term": "Initiative token", "meaning": "Token that decides which player acts first when opposing units have the same initiative; it passes to the other player after each such tie has been played out.", "source": {"doc": "battlefield-rulebook", "page": 9}},
+    {"term": "Siege (on the Battlefield board)", "meaning": "A battle for a Town in which only Wall and Gate tokens are placed, in a line in front of one deployment zone.", "source": {"doc": "battlefield-rulebook", "page": 12}},
+    {"term": "LARGE / MEDIUM / SHORT", "meaning": "The three Skirmish templates (Hero level 7, 5 and 3).", "source": {"doc": "battlefield-rulebook", "page": 10}},
+    {"term": "Small / Medium / Large", "meaning": "The three Adventure Mode lengths (final round 9, 13 and 16).", "source": {"doc": "battlefield-rulebook", "page": 6}},
+    {"term": "Player's aid", "meaning": "Reference sheet included twice in the box; its text is not reproduced in the rulebook.", "source": {"doc": "battlefield-rulebook", "page": 3}}
+  ],
+
+  "issues": [
+    {
+      "kind": "contradiction",
+      "page": 9,
+      "topic": "Expert limit and Expert recovery per Combat round",
+      "description": "The three sentences under 'The Deck of Might and Magic' do not fit together. Sentence 1 says the Expert limit counts per Combat round and not per whole Combat, which means the full limit is available again in every Combat round. Sentence 3 says that at the end of a Combat round a player recovers only 1 Expert use, capped at the Hero limit, which only makes sense if used Expert uses stay spent from one Combat round to the next. Example with a Hero limit of 3 (Core Rulebook p.12, level 6-7) who plays 3 Expert cards in Combat round 1: by sentence 1 they may play 3 again in round 2; by sentence 3 they may play only 1. The booklet gives no example and does not say which reading is meant.",
+      "quote": "The limit of Expert level cards you can play is per one Combat round, not for the whole Combat.",
+      "quote_2": "Additionally, recover 1 <Expert> up to the Hero limit.",
+      "related": [{"doc": "battlefield-rulebook", "page": 6}, {"doc": "rulebook", "page": 12}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 6,
+      "topic": "Expert uses during the Adventure rounds",
+      "description": "Page 6 says Expert uses are gained as in the Core Game but are single-use during the Adventure and that the Expert limit is renewed when the Combat on the board starts. It is not said what they can be spent on during Adventure rounds (the booklet never says that players hold a hand of cards before the battle), nor whether 'single-use' means once in the whole Adventure part. Together with page 9 this suggests Expert uses are a pool that is spent and refilled, which is the reading that clashes with the 'per one Combat round' sentence on page 9.",
+      "quote": "During Adventure, you gain <Expert> like in the Core Game but they are single-use.",
+      "related": [{"doc": "battlefield-rulebook", "page": 9}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 12,
+      "topic": "Expert limit and card draw in regular games on the Battlefield board",
+      "description": "The regular-games list of combat changes on page 12 has no 'The Deck of Might and Magic' block. Read literally, the per-Combat-round Expert limit, the 2-card draw and the Expert recovery of page 9 apply only to Adventure and Skirmish, and a regular game keeps the Core limit, which the Core text words as 'per round' (Core Rulebook p.12). The booklet does not state this explicitly.",
+      "quote": null,
+      "related": [{"doc": "battlefield-rulebook", "page": 9}, {"doc": "rulebook", "page": 12}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 9,
+      "topic": "Ranged units (move or attack): no internal inconsistency, but a silent break with the Core rule",
+      "description": "Checked for internal consistency: the Ranged Units paragraph is word-for-word the same on page 9 (Adventure and Skirmish) and page 12 (regular games), and it does not clash with any other sentence of this booklet. It deliberately replaces the Core rule, under which a Ranged unit may attack and afterwards move up to 1 space and only may not attack after moving (Core Rulebook p.27; p.31 step 2). Two consequences are left for the reader to work out: (1) because the Unit Movement paragraph gives every unit a movement equal to its initiative, with no exception, a Ranged unit that chooses to move apparently moves its full initiative in hexes instead of the Core 1 space; (2) a Ranged unit that attacks no longer gets the 1-space move after shooting. The closing note that the remaining Core combat rules stay unchanged does not name the Core sentences about Ranged units that are thereby replaced.",
+      "quote": "These units can either move or attack",
+      "related": [{"doc": "battlefield-rulebook", "page": 12}, {"doc": "rulebook", "page": 27}, {"doc": "rulebook", "page": 31}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 9,
+      "topic": "Ranged combat penalty",
+      "description": "The penalty now applies against an adjacent unit or a unit 8 or more hexes away. The Core conditions it replaces are different (adjacent unit, or backline-to-backline shot) and the Core text also has an extra -1 Attack against units behind enemy walls or gates (Core Rulebook p.27). The booklet does not say whether that extra siege penalty still applies on the Battlefield board, and it does not say how distance is counted (for example around obstacles or in a straight line). The same wording is on page 12.",
+      "quote": "a unit that is 8 or more hexes away from them",
+      "related": [{"doc": "battlefield-rulebook", "page": 12}, {"doc": "rulebook", "page": 27}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 6,
+      "topic": "Unit limit differs from the Core game and is not stated for every mode",
+      "description": "Adventure Mode lets a player control up to 7 units and Skirmish LARGE uses all 7 Unit cards, while the Core rule is a maximum of 5 units on the Combat board (Core Rulebook p.26). For regular games on the Battlefield board (pages 11-12) no unit limit is printed; because the note says the remaining Core rules are unchanged, the Core limit of 5 presumably still applies, but the Core sentence speaks of 'the Combat board' and the booklet does not confirm it for the Battlefield board.",
+      "quote": "You can also control up to 7 units.",
+      "related": [{"doc": "battlefield-rulebook", "page": 10}, {"doc": "battlefield-rulebook", "page": 11}, {"doc": "rulebook", "page": 26}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 10,
+      "topic": "Gold units in the MEDIUM and SHORT Skirmish templates",
+      "description": "LARGE says to flip all 7 Unit cards to the 'Pack' side. MEDIUM and SHORT only say to flip all Bronze and Silver Unit cards (to 'Pack' and to 'Few' respectively). Nothing is said about the Gold Unit cards: whether they take part on their 'Few' side or are left out. The SHORT instruction to flip Bronze and Silver cards to 'Few' (the side cards normally start on, Core Rulebook p.26) hints that only Bronze and Silver units fight, but this is not stated.",
+      "quote": null,
+      "related": [{"doc": "battlefield-rulebook", "page": 4}]
+    },
+    {
+      "kind": "missing",
+      "page": 8,
+      "topic": "Size of the Battlefield board and of the deployment zones",
+      "description": "The booklet never states how many hexes the board has or how large a deployment zone is, although a rule depends on distances ('8 or more hexes'). Counting the pictures gives 9 rows of 13 hexes (117 hexes) and deployment zones of 18 hexes (the 2 outermost hexes of each row). The row count and zone size are clear on the page 13 diagram; the 13 hexes per row come from the small board picture on page 3 and the photo on page 5 and should be checked against the physical board. Cross-check outside this job's sources: the Battlefield Content Guide PDF gives the board as 762 × 508 mm and a 1-hex token as 53,7 × 62 mm, which fits 13 hexes per row and excludes 14 (our arithmetic). For comparison the Core Combat board is 4 x 5 (Core Rulebook p.29).",
+      "quote": null,
+      "related": [{"doc": "battlefield-rulebook", "page": 3}, {"doc": "battlefield-rulebook", "page": 13}, {"doc": "rulebook", "page": 29}]
+    },
+    {
+      "kind": "missing",
+      "page": 8,
+      "topic": "Adjacency on the hex board is not defined",
+      "description": "The rules use 'adjacent' for obstacles, deployment zones, Ranged penalties and attacks on walls, but the booklet does not define adjacency on a hex grid. The Core definition is written for the square board (one space away in a cardinal direction, not diagonal; Core Rulebook p.30). Pointer only: the Designer's Commentary booklet (doc 'astrologers-answer', p.6) contains an answer about adjacency on the Battlefield board; it was not extracted in this job.",
+      "quote": null,
+      "related": [{"doc": "rulebook", "page": 30}]
+    },
+    {
+      "kind": "missing",
+      "page": 8,
+      "topic": "How many obstacles are placed",
+      "description": "Players 'take turns placing their chosen Obstacles', but the booklet does not say how many tokens each player places, whether placing is compulsory, when the placement phase ends, or which side of a double-sided token to use outside a Siege. The same gap exists in the regular-games text on page 11.",
+      "quote": null,
+      "related": [{"doc": "battlefield-rulebook", "page": 11}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 8,
+      "topic": "Fire Wall token next to an obstacle is shown as correct",
+      "description": "The text says no Obstacle can be adjacent to another Obstacle, and the Fire Wall marker is called an 'Effect Obstacle'. In the placement diagram (pages 8 and 11) the round Fire Wall token sits on the hex directly below a 2-hex log obstacle, touching it, and both carry green ticks. The picture therefore implies that the non-adjacency rule does not bind the Fire Wall marker (which is placed by a spell during the battle, not in the placement phase), but the text does not say so. Pointer only (not extracted in this job): the Designer's Commentary booklet (doc 'astrologers-answer', p.6) has a question on whether units can enter a field with an Effect Obstacle.",
+      "quote": "No Obstacle can be adjacent to another Obstacle or to any player's deployment zone.",
+      "related": [{"doc": "battlefield-rulebook", "page": 11}]
+    },
+    {
+      "kind": "missing",
+      "page": 4,
+      "topic": "Adventure Mode: starting army, starting buildings and Town parts",
+      "description": "The Adventure setup gives each player a Town board, 7 Unit cards and 7 Unit models, and page 6 says Town actions are used as in a regular game and that resources can be spent on buildings and armies. But the booklet never says which units a player owns at the start, which Town buildings (if any) start built, or that Town Building tiles and the Build, Population and Spell Book tokens are needed - these are missing from the step 1 list, while the Core setup lists them (Core Rulebook p.8, step 4). 'Combat during Adventure' (page 7) needs 2 units from the first Combat card on.",
+      "quote": null,
+      "related": [{"doc": "battlefield-rulebook", "page": 6}, {"doc": "battlefield-rulebook", "page": 7}, {"doc": "rulebook", "page": 8}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 4,
+      "topic": "Rolling for the first player",
+      "description": "Both setups end with each player rolling 2 Resource dice and 'the highest result' becoming the first player. Resource dice show different resources in different amounts (Core Rulebook p.16), so 'highest result' is not defined (number of resources shown? value?), and nothing is said about ties. The Tournament Book uses a clearer wording for the same roll ('highest raw amount of resources', Tournament Book p.3).",
+      "quote": "Both players roll 2 <ReDie>. The one with the highest result is the first player.",
+      "related": [{"doc": "rulebook", "page": 16}, {"doc": "tournament-book", "page": 3}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 6,
+      "topic": "Hand of cards during the Adventure rounds",
+      "description": "The booklet does not say whether players draw and hold a hand during the Adventure rounds. Page 6 implies that gained cards normally go into the deck (only resource, movement and cost-reduction cards are kept beside the Hero instead), and the only 'Draw Cards' step is the one right before the Battlefield Combat (page 8). In the Core game gained cards go to the hand and a hand is drawn every turn (Core Rulebook p.10 and p.13). It is therefore unclear whether cards from hand may be used with Adventure cards, for example to raise the power total of a 'Combat during Adventure'.",
+      "quote": null,
+      "related": [{"doc": "battlefield-rulebook", "page": 7}, {"doc": "battlefield-rulebook", "page": 8}, {"doc": "rulebook", "page": 13}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 6,
+      "topic": "Saved card and the Movement redraw",
+      "description": "A saved Adventure card 'can be replaced with another Adventure card, discarded, or played', but the booklet does not say when it may be played (in addition to the card kept that round, or instead of it) except that it can still be played in the last round. The Movement redraw is described from the point of view of the player who has 'just drawn' the cards, so it seems to be available only to the round's starting player and not to the opponent who receives two cards; this is not stated.",
+      "quote": "This card can be replaced with another Adventure card, discarded, or played.",
+      "related": []
+    },
+    {
+      "kind": "ambiguity",
+      "page": 6,
+      "topic": "Astrologers rounds and Resource rounds in Adventure Mode",
+      "description": "The booklet changes what happens in an Astrologers round but does not say which rounds those are, and it never mentions Resource rounds. Both follow only from the general statement on page 2 that the Core rules apply, i.e. Resource and Astrologers rounds alternate and income is paid at the start of a Resource round (Core Rulebook p.9). The text also says 'the players choose one of the following' without saying whether each player chooses separately; the wording of the options ('your preferred income') points to a separate choice per player.",
+      "quote": null,
+      "related": [{"doc": "battlefield-rulebook", "page": 2}, {"doc": "rulebook", "page": 9}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 6,
+      "topic": "'Map size' in a mode without a map",
+      "description": "The length choice is introduced as choosing 'the map size and game length', although Adventure Mode has no map (page 2: the map is swapped for a card deck). The three options differ only in the number of the final round.",
+      "quote": "Choose the map size and game length:",
+      "related": [{"doc": "battlefield-rulebook", "page": 2}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 7,
+      "topic": "Combat during Adventure: details left open",
+      "description": "The text says to add the two units' Attack values 'and roll 2 Attack dice' but does not literally say that the dice results are added to the power total (it is implied). It does not say who picks the unit that receives the Paralysis token after a failure, what happens if a player has fewer than 2 units, or whether a stunned unit still counts as one of the 2 selected units. It also does not say whether Ability, Spell or Artifact cards can modify the total. Pointer only (not extracted in this job): the Designer's Commentary booklet (doc 'astrologers-answer', p.4) discusses a Morale card with a bonus to Combat power in the adventure mode.",
+      "quote": "Select 2 of your units, add their Attack Values, and roll 2 Attack dice.",
+      "related": []
+    },
+    {
+      "kind": "ambiguity",
+      "page": 9,
+      "topic": "Initiative token: order inside a tie",
+      "description": "The holder of the token 'acts first' on an initiative tie and passes the token once all units with that initiative have activated. If each side has several units with the same initiative, the booklet does not say whether the holder activates all of theirs first or whether the players alternate one unit at a time (the Core note on p.31 alternates attacker and defender). Same wording on page 12. Pointer only (not extracted in this job): the Designer's Commentary booklet (doc 'astrologers-answer', p.7) answers the tie question for the Core board and adds that those rules apply only without the Battlefield expansion.",
+      "quote": "Once all units with that initiative activate, pass the Initiative token to the other player.",
+      "related": [{"doc": "battlefield-rulebook", "page": 12}, {"doc": "rulebook", "page": 31}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 9,
+      "topic": "Drawing 2 cards after each Combat round",
+      "description": "Each player draws 2 cards at the end of every Combat round. The booklet does not say whether the hand limit caps this draw or forces a discard afterwards (in the Core game the hand limit is checked at the start of a player's turn, Core Rulebook p.10).",
+      "quote": "At the end of the Combat round, each player draws 2 cards from their deck.",
+      "related": [{"doc": "rulebook", "page": 10}]
+    },
+    {
+      "kind": "missing",
+      "page": 11,
+      "topic": "Neutral Units on the Battlefield board",
+      "description": "The booklet allows the board to be used against Neutral Units and removes the round limit, but gives no further rules: who places and controls the Neutral Units on a hex board in solo or co-op play (the Core placement rules use the Backline and Frontline, Core Rulebook p.29), whether the player may still retreat and when (in the Core game the Hero retreats when no MP is paid for another round, p.29), and whether the fight simply runs until one side is defeated.",
+      "quote": "ignore the round limit",
+      "related": [{"doc": "rulebook", "page": 29}]
+    },
+    {
+      "kind": "missing",
+      "page": 12,
+      "topic": "Siege: Arrow Tower, number of walls, placement exception",
+      "description": "The Siege section shows 4 Wall pieces and 1 Gate piece, whereas the Core game has 3 Wall cards, 1 Gate card and 1 Arrow Tower card (Core Rulebook p.4) that a Citadel adds to a besieged Town (Core Rulebook p.17). The booklet does not mention the Arrow Tower or the Citadel requirement at all. It also does not say in words where the wall line goes or that walls may touch each other and the deployment zone; both follow only from the page 13 diagram. Nor does it say which deployment zone is the defender's when the attacker places first (page 11) - the walls must already stand in front of one zone.",
+      "quote": "During Siege setup only Walls and Gate Obstacle tokens are placed on the Battlefield board",
+      "related": [{"doc": "battlefield-rulebook", "page": 13}, {"doc": "rulebook", "page": 4}, {"doc": "rulebook", "page": 17}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 12,
+      "topic": "Which units can destroy a Wall or Gate",
+      "description": "The note says that 'just as in the Core Game' one of your units must attack a Wall or Gate from an adjacent hex. The Core text limits this to an adjacent Ground or Flying unit (Core Rulebook p.30); the Battlefield note says 'one of your units' without that limit. It is unclear whether an adjacent Ranged unit can destroy a wall on the Battlefield board.",
+      "quote": "to destroy a Wall or a Gate, one of your units must attack it from an adjacent hex",
+      "related": [{"doc": "rulebook", "page": 30}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 5,
+      "quote_page": 5,
+      "topic": "Morale decks: limits and discards",
+      "description": "Page 5 sets the limit of 2 Positive Morale cards 'during an Adventure or Skirmish'; for regular games (page 12) no limit is given, while the Core limit is 1 Positive token (Core Rulebook p.10). The booklet also does not say what happens when Positive Morale is gained while already holding the maximum, where a card goes that is discarded to cancel the opposite kind (only resolved cards are sent to the bottom of their deck), or how the Core rule that Necropolis ignores Morale (Core Rulebook p.10) interacts with the decks.",
+      "quote": "During an Adventure or Skirmish, you can have up to 2 Positive Morale cards simultaneously.",
+      "related": [{"doc": "battlefield-rulebook", "page": 12}, {"doc": "rulebook", "page": 10}]
+    },
+    {
+      "kind": "ambiguity",
+      "page": 10,
+      "topic": "Skirmish templates: Specialty cards and naming",
+      "description": "Each template says to create the starter deck and then 'add' Specialty cards, starting with the level I card. The Core starting deck already contains the Hero's Level 1 Specialty card (Core Rulebook p.9, step 13), so it is unclear whether the instruction just restates this. Naming is also uneven: the section calls the options both 'templates' and 'scenarios', and the smallest Skirmish is 'SHORT' while the Adventure lengths are Small / Medium / Large.",
+      "quote": "Add the level I Hero Specialty card.",
+      "related": [{"doc": "rulebook", "page": 9}]
+    },
+    {
+      "kind": "missing",
+      "page": 3,
+      "topic": "Player's aid content",
+      "description": "Two Player's aid sheets are listed as components, but their content is not printed in this booklet: the thumbnail on page 3 is illegible and the back cover (page 16) shows only the logo. The sheet could therefore not be extracted or checked against the rules.",
+      "quote": null,
+      "related": [{"doc": "battlefield-rulebook", "page": 16}]
+    },
+    {
+      "kind": "layout",
+      "page": 5,
+      "topic": "Round tracker mentioned for Skirmish; setup photo",
+      "description": "The Morale Deck rules tell players of both modes to place the decks near the Round tracker, but the Skirmish setup on page 4 has no Round tracker. The numbered photo on the same page does not explain its red and blue markers (they match the Adventure and Skirmish step numbers by colour), has no marker for the last step of either list, and shows a battle in progress rather than a fresh setup.",
+      "quote": null,
+      "related": [{"doc": "battlefield-rulebook", "page": 4}]
+    },
+    {
+      "kind": "layout",
+      "page": 14,
+      "topic": "Index entry for Initiative Token",
+      "description": "The Index lists 'Initiative Token' for page 9 only, although the same heading also appears on page 12 (the neighbouring entries 'Ranged Units' and 'Unit Movement' list both 9 and 12).",
+      "quote": null,
+      "related": [{"doc": "battlefield-rulebook", "page": 12}]
+    },
+    {
+      "kind": "typo",
+      "page": 6,
+      "topic": "Missing comma in Round Structure",
+      "description": "The first sentence of Round Structure lacks a comma or 'and' between 'draws 3 Adventure cards' and 'keeps one of them'. The meaning is not affected.",
+      "quote": "the starting player draws 3 Adventure cards keeps one of them",
+      "related": []
+    }
+  ]
+}

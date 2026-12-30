@@ -1,0 +1,29 @@
+# Local tooling and phase-1 working files (official PDFs, page images, card thumbnails live in work/)
+.venv/
+work/
+analysis-run.*
+phase2-run.*
+run-*.sh
+*.log
+
+# Gradle / Android build output
+build/
+.gradle/
+local.properties
+dist/
+*.apk
+*.aab
+
+# Signing material - never commit
+keystore*
+*.jks
+*.keystore
+signing.properties
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.kotlin/
+.DS_Store
+Thumbs.db

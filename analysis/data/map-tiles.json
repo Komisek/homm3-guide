@@ -1,0 +1,1732 @@
+{
+ "_about": {
+  "what": "Registry of the large map tiles by the ID printed on the tile face. Scenario setups refer to these IDs.",
+  "status": "directly extracted from the content-guide captions (via components.json); 'kind', 'back', 'faction_or_group_as_captioned' and 'element' are normalised by us from the caption text and the REVERSE pictures; where a caption and the tile picture disagree the picture wins and 'caption_note' says so (REVIEW.md D-01, D-02, D-04, D-05).",
+  "back_values": {
+   "I": "Starting",
+   "II-III": "Far",
+   "IV-V": "Near",
+   "VI-VII": "Center",
+   "sea": "own Sea back",
+   "subterranean": "own Subterranean back"
+  },
+  "hash_prefix": "IDs beginning with '#' belong to the two Stretch Goals sets and are a separate series ('#F11' is not 'F11').",
+  "not_included": "what is printed on each tile (locations per field): not legible / not transcribed - gap. Naval Battles Creature Bank location tiles are small tiles without IDs and are listed in components.json only.",
+  "count": 107,
+  "generated_by": "tools/build_indexes.py"
+ },
+ "tiles": [
+  {
+   "id": "S3",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "starting",
+   "back": "I",
+   "faction_or_group_as_captioned": "Castle",
+   "element": null,
+   "caption": "Castle Starting Tile (S3)",
+   "id_as_captioned": "S3",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 30
+   }
+  },
+  {
+   "id": "S2",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "starting",
+   "back": "I",
+   "faction_or_group_as_captioned": "Dungeon",
+   "element": null,
+   "caption": "Dungeon Starting Tile (S2)",
+   "id_as_captioned": "S2",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 30
+   }
+  },
+  {
+   "id": "S1",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "starting",
+   "back": "I",
+   "faction_or_group_as_captioned": "Necropolis",
+   "element": null,
+   "caption": "Necropolis Starting Tile (S1)",
+   "id_as_captioned": "S1",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 31
+   }
+  },
+  {
+   "id": "N3",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Castle",
+   "element": null,
+   "caption": "Castle Near Tile (N3)",
+   "id_as_captioned": "N3",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 31
+   }
+  },
+  {
+   "id": "N6",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Castle",
+   "element": null,
+   "caption": "Castle Near Tile (N6)",
+   "id_as_captioned": "N6",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 31
+   }
+  },
+  {
+   "id": "N2",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Dungeon",
+   "element": null,
+   "caption": "Dungeon Near Tile (N2)",
+   "id_as_captioned": "N2",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 31
+   }
+  },
+  {
+   "id": "N5",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Dungeon",
+   "element": null,
+   "caption": "Dungeon Near Tile (N5)",
+   "id_as_captioned": "N5",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 31
+   }
+  },
+  {
+   "id": "N1",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Necropolis",
+   "element": null,
+   "caption": "Necropolis Near Tile (N1)",
+   "id_as_captioned": "N1",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 31
+   }
+  },
+  {
+   "id": "N4",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Necropolis",
+   "element": null,
+   "caption": "Necropolis Near Tile (N4)",
+   "id_as_captioned": "N4",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 31
+   }
+  },
+  {
+   "id": "F9",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Castle",
+   "element": null,
+   "caption": "Castle Far Tile (F9)",
+   "id_as_captioned": "F9",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 31
+   }
+  },
+  {
+   "id": "F6",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Castle",
+   "element": null,
+   "caption": "Castle Far Tile (F6)",
+   "id_as_captioned": "F6",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 31
+   }
+  },
+  {
+   "id": "F3",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Castle",
+   "element": null,
+   "caption": "Castle Far Tile (F3)",
+   "id_as_captioned": "F3",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 31
+   }
+  },
+  {
+   "id": "F2",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Dungeon",
+   "element": null,
+   "caption": "Dungeon Far Tile (F2)",
+   "id_as_captioned": "F2",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 32
+   }
+  },
+  {
+   "id": "F8",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Dungeon",
+   "element": null,
+   "caption": "Dungeon Far Tile (F8)",
+   "id_as_captioned": "F8",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 32
+   }
+  },
+  {
+   "id": "F5",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Dungeon",
+   "element": null,
+   "caption": "Dungeon Far Tile (F5)",
+   "id_as_captioned": "F5",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 32
+   }
+  },
+  {
+   "id": "F1",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Necropolis",
+   "element": null,
+   "caption": "Necropolis Far Tile (F1)",
+   "id_as_captioned": "F1",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 32
+   }
+  },
+  {
+   "id": "F4",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Necropolis",
+   "element": null,
+   "caption": "Necropolis Far Tile (F4)",
+   "id_as_captioned": "F4",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 32
+   }
+  },
+  {
+   "id": "F7",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Necropolis",
+   "element": null,
+   "caption": "Necropolis Far Tile (F7)",
+   "id_as_captioned": "F7",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 32
+   }
+  },
+  {
+   "id": "C1",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "center",
+   "back": "VI-VII",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Center Tile (C1)",
+   "id_as_captioned": "C1",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 32
+   }
+  },
+  {
+   "id": "C2",
+   "product": "core",
+   "pavel_box": "B1",
+   "kind": "center",
+   "back": "VI-VII",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Center Tile (C2)",
+   "id_as_captioned": "C2",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-core",
+    "page": 32
+   }
+  },
+  {
+   "id": "#S1",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "starting",
+   "back": "I",
+   "faction_or_group_as_captioned": "Tower",
+   "element": null,
+   "caption": "Tower Starting Tile (#S1)",
+   "id_as_captioned": "#S1",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 22
+   }
+  },
+  {
+   "id": "#N1",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Tower",
+   "element": null,
+   "caption": "Tower Near Tile (#N1)",
+   "id_as_captioned": "#N1",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 22
+   }
+  },
+  {
+   "id": "#N2",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Tower",
+   "element": null,
+   "caption": "Tower Near Tile (#N2)",
+   "id_as_captioned": "#N2",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 22
+   }
+  },
+  {
+   "id": "#N3",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Stretch Goals",
+   "element": null,
+   "caption": "Stretch Goals Near Tile (#N3)",
+   "id_as_captioned": "#N3",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 22
+   }
+  },
+  {
+   "id": "#F1",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Tower",
+   "element": null,
+   "caption": "Tower Far Tile (#F1)",
+   "id_as_captioned": "#F1",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 22
+   }
+  },
+  {
+   "id": "#F2",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Tower",
+   "element": null,
+   "caption": "Tower Far Tile (#F2)",
+   "id_as_captioned": "#F2",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 22
+   }
+  },
+  {
+   "id": "#F3",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Tower",
+   "element": null,
+   "caption": "Tower Far Tile (#F3)",
+   "id_as_captioned": "#F3",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 23
+   }
+  },
+  {
+   "id": "#F4",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Stretch Goals",
+   "element": null,
+   "caption": "Stretch Goals Far Tile (#F4)",
+   "id_as_captioned": "#F4",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 23
+   }
+  },
+  {
+   "id": "#F5",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Stretch Goals",
+   "element": null,
+   "caption": "Stretch Goals Far Tile (#F5)",
+   "id_as_captioned": "#F5",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 23
+   }
+  },
+  {
+   "id": "#F6",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Stretch Goals",
+   "element": null,
+   "caption": "Stretch Goals Far Tile (#F6)",
+   "id_as_captioned": "#F6",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 23
+   }
+  },
+  {
+   "id": "#F8",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Stretch Goals",
+   "element": null,
+   "caption": "Stretch Goals Far Tile (#F8)",
+   "id_as_captioned": "#F8",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 23
+   }
+  },
+  {
+   "id": "#F9",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Stretch Goals",
+   "element": null,
+   "caption": "Stretch Goals Far Tile (#F9)",
+   "id_as_captioned": "#F9",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 23
+   }
+  },
+  {
+   "id": "#F7",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Stretch Goals",
+   "element": null,
+   "caption": "Stretch Goals Far Tile (#F7)",
+   "id_as_captioned": "#F7",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 23
+   }
+  },
+  {
+   "id": "#F10",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Stretch Goals",
+   "element": null,
+   "caption": "Stretch Goals Far Tile (#F10)",
+   "id_as_captioned": "#F10",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 23
+   }
+  },
+  {
+   "id": "#C1",
+   "product": "tower-sg",
+   "pavel_box": "B1",
+   "kind": "center",
+   "back": "VI-VII",
+   "faction_or_group_as_captioned": "Tower",
+   "element": null,
+   "caption": "Tower Center Tile (#C1)",
+   "id_as_captioned": "#C1",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-tower-sg",
+    "page": 23
+   }
+  },
+  {
+   "id": "S4",
+   "product": "rampart",
+   "pavel_box": "B1",
+   "kind": "starting",
+   "back": "I",
+   "faction_or_group_as_captioned": "Rampart",
+   "element": null,
+   "caption": "Rampart Starting Tile (S4)",
+   "id_as_captioned": "S4",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-rampart",
+    "page": 16
+   }
+  },
+  {
+   "id": "N7",
+   "product": "rampart",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Rampart",
+   "element": null,
+   "caption": "Rampart Near Tile (N7)",
+   "id_as_captioned": "N7",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-rampart",
+    "page": 16
+   }
+  },
+  {
+   "id": "N8",
+   "product": "rampart",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Rampart",
+   "element": null,
+   "caption": "Rampart Near Tile (N8)",
+   "id_as_captioned": "N8",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-rampart",
+    "page": 16
+   }
+  },
+  {
+   "id": "F10",
+   "product": "rampart",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Rampart",
+   "element": null,
+   "caption": "Rampart Far Tile (F10)",
+   "id_as_captioned": "F10",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-rampart",
+    "page": 16
+   }
+  },
+  {
+   "id": "F11",
+   "product": "rampart",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Rampart",
+   "element": null,
+   "caption": "Rampart Far Tile (F11)",
+   "id_as_captioned": "F11",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-rampart",
+    "page": 16
+   }
+  },
+  {
+   "id": "F12",
+   "product": "rampart",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Rampart",
+   "element": null,
+   "caption": "Rampart Far Tile (F12)",
+   "id_as_captioned": "F12",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-rampart",
+    "page": 16
+   }
+  },
+  {
+   "id": "C3",
+   "product": "rampart",
+   "pavel_box": "B1",
+   "kind": "center",
+   "back": "VI-VII",
+   "faction_or_group_as_captioned": "Rampart",
+   "element": null,
+   "caption": "Rampart Center Tile (C3)",
+   "id_as_captioned": "C3",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-rampart",
+    "page": 17
+   }
+  },
+  {
+   "id": "S5",
+   "product": "fortress",
+   "pavel_box": "B1",
+   "kind": "starting",
+   "back": "I",
+   "faction_or_group_as_captioned": "Fortress",
+   "element": null,
+   "caption": "Fortress Starting Tile (S5)",
+   "id_as_captioned": "S5",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-fortress",
+    "page": 17
+   }
+  },
+  {
+   "id": "N9",
+   "product": "fortress",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Fortress",
+   "element": null,
+   "caption": "Fortress Near Tile (N9)",
+   "id_as_captioned": "N9",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-fortress",
+    "page": 17
+   }
+  },
+  {
+   "id": "N10",
+   "product": "fortress",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Fortress",
+   "element": null,
+   "caption": "Fortress Near Tile (N10)",
+   "id_as_captioned": "N10",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-fortress",
+    "page": 17
+   }
+  },
+  {
+   "id": "F13",
+   "product": "fortress",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Fortress",
+   "element": null,
+   "caption": "Fortress Far Tile (F13)",
+   "id_as_captioned": "F13",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-fortress",
+    "page": 17
+   }
+  },
+  {
+   "id": "F14",
+   "product": "fortress",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Fortress",
+   "element": null,
+   "caption": "Fortress Far Tile (F14)",
+   "id_as_captioned": "F14",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-fortress",
+    "page": 17
+   }
+  },
+  {
+   "id": "F15",
+   "product": "fortress",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Fortress",
+   "element": null,
+   "caption": "Fortress Far Tile (F15)",
+   "id_as_captioned": "F15",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-fortress",
+    "page": 17
+   }
+  },
+  {
+   "id": "C4",
+   "product": "fortress",
+   "pavel_box": "B1",
+   "kind": "center",
+   "back": "VI-VII",
+   "faction_or_group_as_captioned": "Fortress",
+   "element": null,
+   "caption": "Fortress Center Tile (C4)",
+   "id_as_captioned": "C4",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-fortress",
+    "page": 18
+   }
+  },
+  {
+   "id": "S6",
+   "product": "inferno",
+   "pavel_box": "B1",
+   "kind": "starting",
+   "back": "I",
+   "faction_or_group_as_captioned": "Inferno",
+   "element": null,
+   "caption": "Inferno Starting Tile (S6)",
+   "id_as_captioned": "S6",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-inferno",
+    "page": 17
+   }
+  },
+  {
+   "id": "N11",
+   "product": "inferno",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Inferno",
+   "element": null,
+   "caption": "Inferno Near Tile (N11)",
+   "id_as_captioned": "N11",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-inferno",
+    "page": 17
+   }
+  },
+  {
+   "id": "N12",
+   "product": "inferno",
+   "pavel_box": "B1",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Inferno",
+   "element": null,
+   "caption": "Inferno Near Tile (N12)",
+   "id_as_captioned": "N12",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-inferno",
+    "page": 17
+   }
+  },
+  {
+   "id": "F16",
+   "product": "inferno",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Inferno",
+   "element": null,
+   "caption": "Inferno Far Tile (F13)",
+   "id_as_captioned": "F13",
+   "caption_note": "caption prints F13; the tile picture shows F16",
+   "source": {
+    "doc": "cg-inferno",
+    "page": 17
+   }
+  },
+  {
+   "id": "F17",
+   "product": "inferno",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Inferno",
+   "element": null,
+   "caption": "Inferno Far Tile (F14)",
+   "id_as_captioned": "F14",
+   "caption_note": "caption prints F14; the tile picture shows F17",
+   "source": {
+    "doc": "cg-inferno",
+    "page": 17
+   }
+  },
+  {
+   "id": "F18",
+   "product": "inferno",
+   "pavel_box": "B1",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Inferno",
+   "element": null,
+   "caption": "Inferno Far Tile (F15)",
+   "id_as_captioned": "F15",
+   "caption_note": "caption prints F15; the tile picture shows F18",
+   "source": {
+    "doc": "cg-inferno",
+    "page": 17
+   }
+  },
+  {
+   "id": "C5",
+   "product": "inferno",
+   "pavel_box": "B1",
+   "kind": "center",
+   "back": "VI-VII",
+   "faction_or_group_as_captioned": "Inferno",
+   "element": null,
+   "caption": "Inferno Center Tile (C5)",
+   "id_as_captioned": "C5",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-inferno",
+    "page": 18
+   }
+  },
+  {
+   "id": "S7",
+   "product": "stronghold",
+   "pavel_box": "B2",
+   "kind": "starting",
+   "back": "I",
+   "faction_or_group_as_captioned": "Stronghold",
+   "element": null,
+   "caption": "Stronghold Starting Tile (S7)",
+   "id_as_captioned": "S7",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-stronghold",
+    "page": 20
+   }
+  },
+  {
+   "id": "F19",
+   "product": "stronghold",
+   "pavel_box": "B2",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Stronghold",
+   "element": null,
+   "caption": "Stronghold Far Tile (F19)",
+   "id_as_captioned": "F19",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-stronghold",
+    "page": 20
+   }
+  },
+  {
+   "id": "F20",
+   "product": "stronghold",
+   "pavel_box": "B2",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Stronghold",
+   "element": null,
+   "caption": "Stronghold Far Tile (F20)",
+   "id_as_captioned": "F20",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-stronghold",
+    "page": 20
+   }
+  },
+  {
+   "id": "F21",
+   "product": "stronghold",
+   "pavel_box": "B2",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Stronghold",
+   "element": null,
+   "caption": "Stronghold Far Tile (F21)",
+   "id_as_captioned": "F21",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-stronghold",
+    "page": 20
+   }
+  },
+  {
+   "id": "N13",
+   "product": "stronghold",
+   "pavel_box": "B2",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Stronghold",
+   "element": null,
+   "caption": "Stronghold Near Tile (N13)",
+   "id_as_captioned": "N13",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-stronghold",
+    "page": 20
+   }
+  },
+  {
+   "id": "U1",
+   "product": "stronghold",
+   "pavel_box": "B2",
+   "kind": "subterranean-near",
+   "back": "subterranean",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Subterranean Near (U1)",
+   "id_as_captioned": "U1",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-stronghold",
+    "page": 21
+   }
+  },
+  {
+   "id": "U2",
+   "product": "stronghold",
+   "pavel_box": "B2",
+   "kind": "subterranean-near",
+   "back": "subterranean",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Subterranean Near (U2)",
+   "id_as_captioned": "U2",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-stronghold",
+    "page": 21
+   }
+  },
+  {
+   "id": "U3",
+   "product": "stronghold",
+   "pavel_box": "B2",
+   "kind": "subterranean-near",
+   "back": "subterranean",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Subterranean Near (U3)",
+   "id_as_captioned": "U3",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-stronghold",
+    "page": 21
+   }
+  },
+  {
+   "id": "U4",
+   "product": "stronghold",
+   "pavel_box": "B2",
+   "kind": "subterranean-near",
+   "back": "subterranean",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Subterranean Near (U4)",
+   "id_as_captioned": "U4",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-stronghold",
+    "page": 21
+   }
+  },
+  {
+   "id": "U5",
+   "product": "stronghold",
+   "pavel_box": "B2",
+   "kind": "subterranean-near",
+   "back": "subterranean",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Subterranean Near (U5)",
+   "id_as_captioned": "U5",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-stronghold",
+    "page": 21
+   }
+  },
+  {
+   "id": "U6",
+   "product": "stronghold",
+   "pavel_box": "B2",
+   "kind": "subterranean-near",
+   "back": "subterranean",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Subterranean Near (U6)",
+   "id_as_captioned": "U6",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-stronghold",
+    "page": 21
+   }
+  },
+  {
+   "id": "U7",
+   "product": "stronghold",
+   "pavel_box": "B2",
+   "kind": "subterranean-center",
+   "back": "subterranean",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Subterranean Center (U7)",
+   "id_as_captioned": "U7",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-stronghold",
+    "page": 21
+   }
+  },
+  {
+   "id": "S8",
+   "product": "conflux",
+   "pavel_box": "B2",
+   "kind": "starting",
+   "back": "I",
+   "faction_or_group_as_captioned": "Conflux",
+   "element": null,
+   "caption": "Conflux Starting Tile (S5)",
+   "id_as_captioned": "S5",
+   "caption_note": "caption prints S5; the tile picture shows S8",
+   "source": {
+    "doc": "cg-conflux",
+    "page": 20
+   }
+  },
+  {
+   "id": "F22",
+   "product": "conflux",
+   "pavel_box": "B2",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Conflux",
+   "element": null,
+   "caption": "Conflux Far Tile (F22)",
+   "id_as_captioned": "F22",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-conflux",
+    "page": 20
+   }
+  },
+  {
+   "id": "F23",
+   "product": "conflux",
+   "pavel_box": "B2",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Conflux",
+   "element": null,
+   "caption": "Conflux Far Tile (F23)",
+   "id_as_captioned": "F23",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-conflux",
+    "page": 20
+   }
+  },
+  {
+   "id": "F24",
+   "product": "conflux",
+   "pavel_box": "B2",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Conflux",
+   "element": null,
+   "caption": "Conflux Far Tile (F24)",
+   "id_as_captioned": "F24",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-conflux",
+    "page": 20
+   }
+  },
+  {
+   "id": "N14",
+   "product": "conflux",
+   "pavel_box": "B2",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Conflux (Elemental)",
+   "element": "fire",
+   "caption": "Elemental Near Fire (N14)",
+   "id_as_captioned": "N14",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-conflux",
+    "page": 20
+   }
+  },
+  {
+   "id": "N15",
+   "product": "conflux",
+   "pavel_box": "B2",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Conflux (Elemental)",
+   "element": "fire",
+   "caption": "Elemental Near Fire (N15)",
+   "id_as_captioned": "N15",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-conflux",
+    "page": 20
+   }
+  },
+  {
+   "id": "N16",
+   "product": "conflux",
+   "pavel_box": "B2",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Conflux (Elemental)",
+   "element": "water",
+   "caption": "Elemental Near Water (N16)",
+   "id_as_captioned": "N16",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-conflux",
+    "page": 21
+   }
+  },
+  {
+   "id": "N17",
+   "product": "conflux",
+   "pavel_box": "B2",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Conflux (Elemental)",
+   "element": "water",
+   "caption": "Elemental Near Water (N17)",
+   "id_as_captioned": "N17",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-conflux",
+    "page": 21
+   }
+  },
+  {
+   "id": "N18",
+   "product": "conflux",
+   "pavel_box": "B2",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Conflux (Elemental)",
+   "element": "air",
+   "caption": "Elemental Near Air (N18)",
+   "id_as_captioned": "N18",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-conflux",
+    "page": 21
+   }
+  },
+  {
+   "id": "N19",
+   "product": "conflux",
+   "pavel_box": "B2",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Conflux (Elemental)",
+   "element": "air",
+   "caption": "Elemental Near Air (N19)",
+   "id_as_captioned": "N19",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-conflux",
+    "page": 21
+   }
+  },
+  {
+   "id": "N20",
+   "product": "conflux",
+   "pavel_box": "B2",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Conflux (Elemental)",
+   "element": "earth",
+   "caption": "Elemental Near Earth (N20)",
+   "id_as_captioned": "N20",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-conflux",
+    "page": 21
+   }
+  },
+  {
+   "id": "N21",
+   "product": "conflux",
+   "pavel_box": "B2",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Conflux (Elemental)",
+   "element": "earth",
+   "caption": "Elemental Near Earth (N21)",
+   "id_as_captioned": "N21",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-conflux",
+    "page": 21
+   }
+  },
+  {
+   "id": "S9",
+   "product": "cove",
+   "pavel_box": "B2",
+   "kind": "starting",
+   "back": "I",
+   "faction_or_group_as_captioned": "Cove",
+   "element": null,
+   "caption": "Cove Starting Tile (S9)",
+   "id_as_captioned": "S9",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-cove",
+    "page": 19
+   }
+  },
+  {
+   "id": "F25",
+   "product": "cove",
+   "pavel_box": "B2",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Cove",
+   "element": null,
+   "caption": "Cove Far Tile (F25)",
+   "id_as_captioned": "F25",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-cove",
+    "page": 19
+   }
+  },
+  {
+   "id": "F26",
+   "product": "cove",
+   "pavel_box": "B2",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Cove",
+   "element": null,
+   "caption": "Cove Far Tile (F26)",
+   "id_as_captioned": "F26",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-cove",
+    "page": 19
+   }
+  },
+  {
+   "id": "F27",
+   "product": "cove",
+   "pavel_box": "B2",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Cove",
+   "element": null,
+   "caption": "Cove Far Tile (F27)",
+   "id_as_captioned": "F27",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-cove",
+    "page": 19
+   }
+  },
+  {
+   "id": "N22",
+   "product": "cove",
+   "pavel_box": "B2",
+   "kind": "near",
+   "back": "IV-V",
+   "faction_or_group_as_captioned": "Cove",
+   "element": null,
+   "caption": "Elemental Near Fire (N22)",
+   "id_as_captioned": "N22",
+   "caption_note": "captioned 'Elemental Near Fire'; the picture shows an ordinary Cove Near tile",
+   "source": {
+    "doc": "cg-cove",
+    "page": 19
+   }
+  },
+  {
+   "id": "W1",
+   "product": "cove",
+   "pavel_box": "B2",
+   "kind": "sea-near",
+   "back": "sea",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Sea Near (W1)",
+   "id_as_captioned": "W1",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-cove",
+    "page": 20
+   }
+  },
+  {
+   "id": "W2",
+   "product": "cove",
+   "pavel_box": "B2",
+   "kind": "sea-near",
+   "back": "sea",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Sea Near (W2)",
+   "id_as_captioned": "W2",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-cove",
+    "page": 20
+   }
+  },
+  {
+   "id": "W3",
+   "product": "cove",
+   "pavel_box": "B2",
+   "kind": "sea-near",
+   "back": "sea",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Sea Near (W3)",
+   "id_as_captioned": "W3",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-cove",
+    "page": 20
+   }
+  },
+  {
+   "id": "W4",
+   "product": "cove",
+   "pavel_box": "B2",
+   "kind": "sea-near",
+   "back": "sea",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Sea Near (W4)",
+   "id_as_captioned": "W4",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-cove",
+    "page": 20
+   }
+  },
+  {
+   "id": "W5",
+   "product": "cove",
+   "pavel_box": "B2",
+   "kind": "sea-near",
+   "back": "sea",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Sea Near (W5)",
+   "id_as_captioned": "W5",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-cove",
+    "page": 20
+   }
+  },
+  {
+   "id": "W6",
+   "product": "cove",
+   "pavel_box": "B2",
+   "kind": "sea-near",
+   "back": "sea",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Sea Near (W6)",
+   "id_as_captioned": "W6",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-cove",
+    "page": 20
+   }
+  },
+  {
+   "id": "W7",
+   "product": "cove",
+   "pavel_box": "B2",
+   "kind": "sea-center",
+   "back": "sea",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Sea Center (W7)",
+   "id_as_captioned": "W7",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-cove",
+    "page": 20
+   }
+  },
+  {
+   "id": "#F11",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Stretch Goals",
+   "element": null,
+   "caption": "Stretch Goals Near Tile (#F11)",
+   "id_as_captioned": "#F11",
+   "caption_note": "captioned 'Near'; back picture and ID say Far",
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 24
+   }
+  },
+  {
+   "id": "#F12",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Stretch Goals",
+   "element": null,
+   "caption": "Stretch Goals Near Tile (#F12)",
+   "id_as_captioned": "#F12",
+   "caption_note": "captioned 'Near'; back picture and ID say Far",
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 24
+   }
+  },
+  {
+   "id": "#F13",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "far",
+   "back": "II-III",
+   "faction_or_group_as_captioned": "Stretch Goals",
+   "element": null,
+   "caption": "Stretch Goals Near Tile (#F13)",
+   "id_as_captioned": "#F13",
+   "caption_note": "captioned 'Near'; back picture and ID say Far",
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 24
+   }
+  },
+  {
+   "id": "#N8",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "sea-near",
+   "back": "sea",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Sea Near Tile (#N8)",
+   "id_as_captioned": "#N8",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 24
+   }
+  },
+  {
+   "id": "#N9",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "sea-near",
+   "back": "sea",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Sea Near Tile (#N9)",
+   "id_as_captioned": "#N9",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 25
+   }
+  },
+  {
+   "id": "#N10",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "sea-near",
+   "back": "sea",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Sea Near Tile (#N10)",
+   "id_as_captioned": "#N10",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 25
+   }
+  },
+  {
+   "id": "#N11",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "sea-near",
+   "back": "sea",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Sea Near Tile (#N11)",
+   "id_as_captioned": "#N11",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 25
+   }
+  },
+  {
+   "id": "#C4",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "sea-center",
+   "back": "sea",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Sea Center Tile (#C4)",
+   "id_as_captioned": "#C4",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 25
+   }
+  },
+  {
+   "id": "#C5",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "sea-center",
+   "back": "sea",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Sea Center Tile (#C5)",
+   "id_as_captioned": "#C5",
+   "caption_note": null,
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 25
+   }
+  },
+  {
+   "id": "#N4",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "subterranean-near",
+   "back": "subterranean",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Subterrain Near (#N4)",
+   "id_as_captioned": "#N4",
+   "caption_note": "captioned 'Subterrain'",
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 25
+   }
+  },
+  {
+   "id": "#N5",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "subterranean-near",
+   "back": "subterranean",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Subterrain Near (#N5)",
+   "id_as_captioned": "#N5",
+   "caption_note": "captioned 'Subterrain'",
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 25
+   }
+  },
+  {
+   "id": "#N6",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "subterranean-near",
+   "back": "subterranean",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Subterrain Near (#N6)",
+   "id_as_captioned": "#N6",
+   "caption_note": "captioned 'Subterrain'",
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 25
+   }
+  },
+  {
+   "id": "#N7",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "subterranean-near",
+   "back": "subterranean",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Subterrain Near (#N7)",
+   "id_as_captioned": "#N7",
+   "caption_note": "captioned 'Subterrain'",
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 25
+   }
+  },
+  {
+   "id": "#C2",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "subterranean-center",
+   "back": "subterranean",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Subterrain Center (#C2)",
+   "id_as_captioned": "#C2",
+   "caption_note": "captioned 'Subterrain'",
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 26
+   }
+  },
+  {
+   "id": "#C3",
+   "product": "sg-regular",
+   "pavel_box": "B2",
+   "kind": "subterranean-center",
+   "back": "subterranean",
+   "faction_or_group_as_captioned": null,
+   "element": null,
+   "caption": "Subterrain Center (#C3)",
+   "id_as_captioned": "#C3",
+   "caption_note": "captioned 'Subterrain'",
+   "source": {
+    "doc": "cg-sg-regular",
+    "page": 26
+   }
+  }
+ ]
+}

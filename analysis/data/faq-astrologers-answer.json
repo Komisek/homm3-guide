@@ -1,0 +1,4614 @@
+{
+  "_about": {
+    "doc": "astrologers-answer",
+    "title_printed": "ASTROLOGERS ANSWER",
+    "version_printed": "Version: 1.0 ENG",
+    "pages": 12,
+    "extraction": "question_summary/answer_summary are paraphrases; numbers and names are facts",
+    "source_file": "homm-designers-commentary_EN.pdf",
+    "copyright_printed": "2023 Archon / 2023 Ubisoft Entertainment",
+    "also_called": "Designer's Commentary (name used for this booklet in the Core Game Content Guide, p33)",
+    "page_map": "p1 cover; p2 letter from the designers, table of contents, imprint and version; p3-p11 questions and answers; p12 back cover without text",
+    "sections_printed": [
+      {
+        "no": 1,
+        "title": "GAME MECHANICS",
+        "starts_on_page": 3
+      },
+      {
+        "no": 2,
+        "title": "HEROES",
+        "starts_on_page": 4
+      },
+      {
+        "no": 3,
+        "title": "TOWN",
+        "starts_on_page": 5
+      },
+      {
+        "no": 4,
+        "title": "COMBAT",
+        "starts_on_page": 5
+      },
+      {
+        "no": 5,
+        "title": "UNITS",
+        "starts_on_page": 7
+      },
+      {
+        "no": 6,
+        "title": "CARDS",
+        "starts_on_page": 8
+      },
+      {
+        "no": 7,
+        "title": "SOLO MODE",
+        "starts_on_page": 10
+      },
+      {
+        "no": 8,
+        "title": "DIFFERENCES BETWEEN THE PC AND THE BOARD GAMES",
+        "starts_on_page": 11
+      }
+    ],
+    "status_stated_by_publisher": {
+      "summary": "The designers' letter presents the booklet as a list of the questions raised most often during development and playtesting. It says the rules printed in the rulebooks are accurate, that reading the booklet is not mandatory, and that its purpose is to clear up ambiguities.",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 2
+      },
+      "extraction": "paraphrase"
+    },
+    "relation_labels": {
+      "restates": "same rule as the Core Rulebook, at most with different wording",
+      "clarifies": "makes explicit something the Core Rulebook implies or leaves open, without changing the result of the printed rule",
+      "adds": "a general rule, procedure or restriction the Core Rulebook does not state (core_rulebook_ref points to the nearest related passage, or is null when there is none)",
+      "changes": "gives a different result than the Core Rulebook text, but as an explicit or clearly scoped exception (e.g. solo campaign only, or 'card rules supersede the Rulebook')",
+      "conflicts": "disagrees with an explicit Core Rulebook sentence about the same situation without acknowledging it",
+      "not-covered-in-rulebook": "concerns a specific card, unit ability, expansion component or mode whose text is not in the Core Rulebook, so there is nothing to compare (a core_rulebook_ref is given only when a general rule is closely related)"
+    },
+    "fields_added_to_requested_shape": {
+      "printed_reference": "the cross-reference printed under the answer in the booklet (fact, verbatim) or null",
+      "see_also": "passages in other official booklets that were read and bear on the ruling: {doc, page, note}; doc ids as in sources.json (intro-scenario, battlefield-rulebook, mb-fortress, mb-rampart, mb-core, tournament-book, cg-core, cg-rampart)",
+      "continues_on_page": "set when the answer runs over to the next page, else null",
+      "core_rulebook_ref.also_pages": "further Core Rulebook pages mentioned in the note",
+      "issues[].entry_ids": "entries the issue concerns",
+      "gaps": "things that could not be read or checked: {id, what, detail, entry_ids}",
+      "issues[].id": "running number of the issue (ISS-01 ...), issues are listed in page order",
+      "issues[].also_pages": "further booklet pages the issue touches",
+      "issues[].compared_with": "passages of the Core Rulebook or other official booklets the issue was checked against: {doc, page}; empty when the issue is internal to the booklet"
+    },
+    "tag_notes": "abilities = Ability cards; special-ability = abilities printed on unit cards; unit:<name>, card:<name>, hero:<name>, location:<name>, faction:<name> use lower-case hyphenated names as printed in the booklet",
+    "quote_convention": "Quotes are verbatim from the booklet page given. A bracketed word such as [damage icon] stands for a symbol printed in the booklet.",
+    "printed_copyright_years_of_compared_texts": {
+      "rulebook": 2022,
+      "battlefield-rulebook": 2022,
+      "astrologers-answer": 2023,
+      "intro-scenario": 2024
+    },
+    "entry_count": 104,
+    "counts_by_relation": {
+      "adds": 22,
+      "not-covered-in-rulebook": 34,
+      "restates": 22,
+      "clarifies": 21,
+      "conflicts": 2,
+      "changes": 3
+    },
+    "counts_by_page": {
+      "3": 10,
+      "4": 11,
+      "5": 13,
+      "6": 14,
+      "7": 11,
+      "8": 11,
+      "9": 12,
+      "10": 12,
+      "11": 10
+    },
+    "counts_by_issue_kind": {
+      "ambiguity": 22,
+      "typo": 2,
+      "missing": 3,
+      "layout": 1,
+      "contradiction": 7
+    },
+    "departures_from_core_rulebook": {
+      "conflicts": [
+        "AA-p06-02",
+        "AA-p07-02"
+      ],
+      "changes": [
+        "AA-p06-09",
+        "AA-p10-09",
+        "AA-p10-12"
+      ],
+      "note": "Each of these was compared with the cited Core Rulebook page; core_rulebook_ref.note states the difference. Entries labelled 'adds' go beyond the rulebook without contradicting a printed sentence."
+    },
+    "verification": "Every question and answer on p3-p11 has one entry (104). All quotes and printed references were checked character by character against the text layer of the booklet; page order, ids and labels were machine-checked; summaries were screened for long word runs copied from the booklet."
+  },
+  "priority_rule": {
+    "summary": "When game texts disagree, the booklet ranks them from the most important to the least important: cards in play, unit cards, town boards, Mission books, Rulebook. It adds a practical check: before playing a card, look at the effects that are already in play (unit special abilities included) to see whether they interfere with the effect you intend to play.",
+    "order": [
+      "cards in play",
+      "unit cards",
+      "town boards",
+      "Mission books",
+      "Rulebook"
+    ],
+    "source": {
+      "doc": "astrologers-answer",
+      "page": 3
+    },
+    "entry_id": "AA-p03-01",
+    "note": "The list does not say where this booklet itself ranks; see issues."
+  },
+  "entries": [
+    {
+      "id": "AA-p03-01",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 3
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "rules-priority",
+        "cards",
+        "units",
+        "town",
+        "special-ability"
+      ],
+      "question_summary": "Which text wins when different game components or books disagree?",
+      "answer_summary": "The booklet ranks the sources from strongest to weakest: cards in play, unit cards, town boards, Mission books, Rulebook. As a habit, before you play a card look at everything already in effect - units' special abilities included - to see whether it gets in the way of the effect you are about to play.",
+      "key_facts": [
+        "Priority, highest first: cards in play > unit cards > town boards > Mission books > Rulebook",
+        "Before playing a card, check effects already in play, including unit special abilities"
+      ],
+      "quote": {
+        "text": "cards in play, unit cards, town boards, Mission books, Rulebook",
+        "page": 3
+      },
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p03-02",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 3
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "income",
+        "round-1",
+        "resources",
+        "town",
+        "setup"
+      ],
+      "question_summary": "Do Towns produce resources in the very first round?",
+      "answer_summary": "No. In round 1 there is no production income; players have only the starting resources listed by the scenario.",
+      "key_facts": [
+        "Round 1: no resources from town production",
+        "Round 1 resources = the scenario's \"starting resources\""
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 9,
+        "also_pages": [
+          8,
+          40
+        ],
+        "note": "Round Order: income from Town buildings, Settlements and Mines is gained at the start of every Resource round, and Resource and Astrologers' rounds alternate. The rulebook text prints no first-round exception and does not say which type round 1 is. Setup step 9 (p8) hands out the scenario's starting resources. The Player's Aid page of the rulebook (p40) does not mention the first round either."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Player’s Aid",
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 19,
+          "note": "Round 2 is an Astrologers' round (lower row of the Round tracker), round 3 a Resource round (upper row) in which each player gains resources; the types then alternate. In the tracker pictures on that page space 1 also sits in the upper row, but is drawn as a red square unlike the other spaces."
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 11,
+          "note": "The tutorial gives out starting resources during setup (p9) and begins round 1 directly with the first player's turn; no income step is described for that round."
+        },
+        {
+          "doc": "mb-fortress",
+          "page": 3,
+          "note": "Event cards are drawn at the start of each Resource round 'except for the first one' - the first Resource round is treated as a special case there too."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p03-03",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 3
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "alliance",
+        "turn-order"
+      ],
+      "question_summary": "How is the turn order arranged in an Alliance (team) game?",
+      "answer_summary": "Teams take turns alternately until every player has had a turn in the round. When your team's slot comes up and neither teammate has acted yet in that round, the team decides which of the two goes first, so the order inside a team is not fixed.",
+      "key_facts": [
+        "Teams activate alternately",
+        "A team whose members have both not yet acted this round chooses which of them takes the turn"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": {
+        "page": 6,
+        "note": "Alliance is only introduced as a 2 vs. 2 mode that needs an expansion; its rules are said to be in the expansion books, so the Core Rulebook has no Alliance turn-order rule."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p03-04",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 3
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "setup",
+        "map",
+        "town",
+        "heroes",
+        "ai-solo"
+      ],
+      "question_summary": "Where do Hero models start - mine and the enemy's - when the scenario does not say?",
+      "answer_summary": "Unless the scenario says something else, each model starts in the Town on its Starting Tile.",
+      "key_facts": [
+        "Default starting position: the Town on the Starting Tile"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 9,
+        "also_pages": [
+          33
+        ],
+        "note": "Setup step 21: rotate your Starting tile freely and put your Hero model on the field with the Town. The NOTE on p33 places Enemy (AI) Heroes on their faction's Town."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 9, 33",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p03-05",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 3
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "locations",
+        "map",
+        "movement",
+        "combat"
+      ],
+      "question_summary": "Is resolving a location optional once my Hero has entered it?",
+      "answer_summary": "No. Entering a field means resolving it, and if the field involves Combat, the Combat is dealt with first.",
+      "key_facts": [
+        "A field must be resolved when entered",
+        "Combat (if applicable) comes before the field's effect"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 19,
+        "also_pages": [
+          21,
+          22,
+          23
+        ],
+        "note": "Location Categories: to visit a location you move onto its field, and a Combat triggered by entering has to be resolved before the field's effects. The rulebook does not say in so many words that resolving is compulsory, and several location texts (p21-23) are worded as options ('You may ...')."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 19",
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 27,
+          "note": "A Visitable field is marked with a Black cube even if the player chooses not to use its effect."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p03-06",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 3
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "movement",
+        "locations",
+        "map",
+        "location:trading-post"
+      ],
+      "question_summary": "My Hero is still standing on a field whose resources were renewed by an event, or has stayed on a Trading Post. Does using the field again cost a Movement Point?",
+      "answer_summary": "Yes. Using the field your Hero already occupies a second time costs 1 Movement Point, even though the Hero does not actually move.",
+      "key_facts": [
+        "Re-using the field your Hero stands on costs 1 Movement Point"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 10,
+        "also_pages": [
+          19,
+          23
+        ],
+        "note": "Movement Actions lists what 1 MP buys: move a Hero up to 1 field, continue Combat against Neutral Units for 1 more round, discover a covered tile, place a new Far tile. Re-using the field the Hero stands on is not on that list; p19 only says a Revisitable field (such as the Trading Post, p23) can be visited multiple times."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 10",
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 27,
+          "note": "Revisitable fields can be visited again by moving back onto them or by spending 1 MP while the Hero is already on them."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p03-07",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 3
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "spells",
+        "cards",
+        "town",
+        "mage-guild",
+        "schools-of-magic",
+        "spell-power",
+        "abilities",
+        "card:wisdom"
+      ],
+      "question_summary": "How do I obtain a spell of one specific type, such as one belonging to the School of Air Magic?",
+      "answer_summary": "The answer offers no way of choosing a school. It points to the Mage Guild as the main source of spells and recalls how Search (X) works: take a card from the discard pile or draw X cards off the top of the Spell deck. Spells you do not want still have a use - they can be spent to raise another spell's power. Some abilities, Wisdom being the example, give extra card draws or make Spell cards cheaper to buy.",
+      "key_facts": [
+        "Mage Guild = main source of spells",
+        "Search (X): either the discard pile or the top X cards of the Spell deck",
+        "Unwanted spells can fuel the power of another spell",
+        "Wisdom is named as an ability that gives extra card draws or cheaper Spell card purchases"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 13,
+        "also_pages": [
+          14,
+          15
+        ],
+        "note": "General Card Rules 1: Search (X) means looking at the top X cards of the deck, keeping one and discarding the others, or instead taking the top card of that deck's discard pile. The booklet's shorter wording leaves out 'top card' and 'keep one'. Strengthening a spell by discarding other Spell cards is on p14, buying spells at the Mage Guild on p15."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p03-08",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 3
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "cards",
+        "combat",
+        "timing",
+        "secondary-hero",
+        "heroes"
+      ],
+      "question_summary": "May I play cards while it is another player's turn?",
+      "answer_summary": "Only during a Combat in which your Main Hero takes part. If a scenario lets you use cards while your Secondary Hero fights, you may then also play them in an opponent's turn - again only during that Combat.",
+      "key_facts": [
+        "Outside your own turn: cards only during your Main Hero's Combat",
+        "During a Secondary Hero's Combat: only if the scenario allows cards"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 11,
+        "note": "Secondary Heroes: no cards from the hand or the deck may be used in a Secondary Hero's Combat, and only the Main Hero uses the deck of Might & Magic. The Core Rulebook has no general sentence about playing cards during other players' turns."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 11",
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 23,
+          "note": "Cards can be played only on your own turn or during Combat that was started against your Hero."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p03-09",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 3
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "cards",
+        "hand",
+        "deck"
+      ],
+      "question_summary": "Does a card I have just gained go to my discard pile?",
+      "answer_summary": "No. Any card you gain goes straight into your hand.",
+      "key_facts": [
+        "Gained cards are put into the hand"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 13,
+        "also_pages": [
+          15,
+          34
+        ],
+        "note": "Deckbuilding: a gained card is added directly to the hand 'unless stated otherwise' - a qualifier the booklet's answer drops. One printed exception: a Mage Guild that is already built at the start puts its cards into the deck (p15). An optional variant (p34) sends new cards to the discard pile instead."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 13",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p03-10",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 3
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "locations",
+        "flagging",
+        "location:settlement",
+        "income",
+        "alliance"
+      ],
+      "question_summary": "What do I get for Flagging a Settlement that somebody has already Flagged?",
+      "answer_summary": "You pick one of the listed Settlement bonuses, but the reward for a first-ever Flagging is not given. A Settlement that you or your ally already control cannot be Flagged.",
+      "key_facts": [
+        "Re-flagged Settlement: one of the listed bonuses, no first-flagging bonus",
+        "You cannot Flag a Settlement controlled by yourself or by your ally"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 25,
+        "also_pages": [
+          19,
+          24
+        ],
+        "note": "Settlements: on Flagging you may choose one bonus (+5 Gold income, +2 Building Materials income, +1 Valuables income, or Reinforce one Bronze or Silver unit at half cost); only the first player ever to Flag the Settlement also gets the one-time extra. The rulebook words the choice as 'may', the booklet as 'have to'. Own or allied Settlements are not mentioned on p24-25; p19 says an Allied Hero treats a field with your faction cube as an empty field."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 19",
+      "see_also": [
+        {
+          "doc": "mb-fortress",
+          "page": 5,
+          "note": "Alliance rules: players cannot Flag locations already Flagged by another player of the same Alliance (same text in mb-rampart p4)."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p04-01",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 4
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "map",
+        "movement"
+      ],
+      "question_summary": "What do the thin and the thick lines on a Map tile mean?",
+      "answer_summary": "Thin lines only mark where one field ends and the next begins, and a Hero may step across them. A thick line is a barrier: it blocks the path and stops movement. It can be crossed only if a card you play allows it or a scenario rule says so.",
+      "key_facts": [
+        "Thin line = boundary between fields, can be crossed",
+        "Thick line = blocks the path and movement",
+        "Exception: a played card or a scenario rule that allows crossing"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 18,
+        "also_pages": [
+          24
+        ],
+        "note": "Map Tile Anatomy: a solid yellow line along a field's edges marks a Blocked field that cannot be entered (p24: 'thick yellow border'); 'Border line' appears only as a label in the tile diagram. The rulebook does not describe a thick line as a barrier between two enterable fields and mentions no card or scenario exception."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 18",
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 11,
+          "note": "Heroes can neither cross the yellow lines found on the starting tiles nor enter fields with a bold yellow border."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p04-02",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 4
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "locations",
+        "location:grail",
+        "map",
+        "combat",
+        "neutral-units"
+      ],
+      "question_summary": "Is a Grail field renewable - what if the map has two of them?",
+      "answer_summary": "A scenario with the Grail has a single Grail token. If there are 2 Grail fields, the token can be collected at either one, as the scenario rules direct. Once it has been taken, the other Grail field counts as an empty field - except that entering it still means resolving its Combat.",
+      "key_facts": [
+        "Only 1 Grail token in a scenario",
+        "2 Grail fields: the token may be picked up at either",
+        "After pickup the remaining Grail field is treated as empty, but Combat is still resolved on entering"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 23,
+        "also_pages": [
+          5,
+          19
+        ],
+        "note": "Grail: Category Visitable, 'Gain a Grail token'; the component list (p5) has 1 Grail token. Two Grail fields are not discussed. Note that p19 says entering an empty field triggers no Combat, so 'Combat must still be resolved' is a special case."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 23",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p04-03",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 4
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "morale",
+        "faction:necropolis",
+        "artifacts",
+        "abilities",
+        "locations"
+      ],
+      "question_summary": "How do I get rid of Negative Morale?",
+      "answer_summary": "Most easily by gaining Positive Morale - from an Artifact, an Ability or a map location. If you gain Positive Morale while under Negative Morale, you take no Positive token and simply discard the Negative one. You can never hold more than one Positive Morale token. The Necropolis faction is not affected by morale effects at all.",
+      "key_facts": [
+        "Positive Morale gained while under Negative Morale: discard the Negative Morale token instead of taking a Positive one",
+        "Only 1 Positive Morale token at a time",
+        "Necropolis is unaffected by any morale effects"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 10,
+        "note": "Morale Actions: the same swap rule, the one-token limit and the Necropolis note are printed there."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 10",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p04-04",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 4
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "heroes",
+        "spells",
+        "cards",
+        "spell-power",
+        "hand"
+      ],
+      "question_summary": "Are Magic Heroes stronger than Might Heroes at the start of the game?",
+      "answer_summary": "According to the designers the difference is small. A Magic Hero starts with more Spell cards, but in exchange has fewer of the cards that, unlike spells, can be played without a limit (Attack and Defense are the examples). Spells also tend to need extra cards to raise their Spell Power, which drains a Magic Hero's hand so less is left over for the fight on the Combat board.",
+      "key_facts": [
+        "Design comment, not a new rule",
+        "Magic Heroes: more Spell cards, fewer cards without play limits such as Attack or Defense",
+        "Raising Spell Power usually costs additional cards"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 14,
+        "also_pages": [
+          9,
+          12,
+          13
+        ],
+        "note": "Spell Cards: one spell per Combat round, strengthened by discarding other Spell cards or using an Artifact, Ability or Power card. Setup step 12 (p9) gives a Might Hero 1 Magic Arrow and a Magic Hero 2. 'Without any limits' is loose: Expert effects of Statistic cards are capped per round by the Hero's level (p12-13)."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p04-05",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 4
+      },
+      "section_printed": "GAME MECHANICS",
+      "topic_tags": [
+        "morale",
+        "cards",
+        "combat",
+        "battlefield-expansion",
+        "timing"
+      ],
+      "question_summary": "A Morale card offers a +1 bonus in the next Combat - to Attack, to Defense or to Combat power. How is it used?",
+      "answer_summary": "Play it before the Combat begins. Its +1 is applied once, to whichever comes first - your first Attack or your first Defense - and then the card is discarded: if your units attack first they get +1 attack, if the enemy attacks your units first you get +1 defense. The third option, Combat power, concerns the adventure mode.",
+      "key_facts": [
+        "Timing: play the card ahead of the Combat",
+        "+1 applies to the first Attack or Defense resolved, then the card is discarded",
+        "The \"Combat power\" option refers to the adventure mode"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": {
+        "page": 10,
+        "note": "The Core Rulebook knows only Morale tokens (spent to draw a card, to discard and redraw, or to reroll a die). Morale cards, 'adventure mode' and 'Combat power' do not appear in it."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [
+        {
+          "doc": "battlefield-rulebook",
+          "page": 5,
+          "note": "Positive and Negative Morale card decks belong to the Battlefield expansion; a Positive Morale card may be used 'at any moment' to resolve its effect."
+        },
+        {
+          "doc": "battlefield-rulebook",
+          "page": 7,
+          "note": "Combat Power is the value on Adventure-Combat cards used in the expansion's Adventure Mode."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p04-06",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 4
+      },
+      "section_printed": "HEROES",
+      "topic_tags": [
+        "heroes",
+        "hero-card",
+        "setup",
+        "deck",
+        "specialty",
+        "levels"
+      ],
+      "question_summary": "When do the statistics printed on my Hero card apply?",
+      "answer_summary": "Only when you build your starting deck: the Statistics and the Starting Ability tell you which cards go into it and are not used in any other situation. The Specialty works in steps - find the Hero's 3 Specialty cards, put the one marked \"I\" into the deck, and add the other two when the Hero gains level \"IV\" and level \"VI\".",
+      "key_facts": [
+        "Hero card Statistics and Starting Ability are used only to create the starting deck",
+        "3 Specialty cards per Hero: \"I\" at the start, the other two at levels \"IV\" and \"VI\""
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 9,
+        "also_pages": [
+          11,
+          12
+        ],
+        "note": "Setup steps 11-13: take Statistic cards as shown on the Hero card, then add the Hero's Ability card and Level 1 Specialty card. Level Effects (p12) add the second Specialty card at level 4 and the third at level 6."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 9",
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 22,
+          "note": "On reaching a gold level the Specialty card of that level is added 'to your hand' (the booklet and Core Rulebook p12 say 'to your deck')."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p04-07",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 4
+      },
+      "section_printed": "HEROES",
+      "topic_tags": [
+        "movement",
+        "map",
+        "heroes",
+        "secondary-hero",
+        "alliance",
+        "combat"
+      ],
+      "question_summary": "Can two Heroes be on the same Map tile?",
+      "answer_summary": "Yes, on the same tile but not on the same field: a tile has 7 fields and each field holds only 1 Hero. Your Hero may pass through a field occupied by another of your Heroes or by an allied Hero, but may not end its movement there. Entering a field with an enemy Hero starts Combat.",
+      "key_facts": [
+        "7 fields per tile",
+        "Only 1 Hero may stay on 1 field",
+        "Moving through a field with your own or an allied Hero is allowed; ending movement there is not",
+        "Entering a field with an enemy Hero starts Combat"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 18,
+        "also_pages": [
+          23,
+          29
+        ],
+        "note": "Map Tile Anatomy gives the 7 fields per tile. The rulebook has no general statement about sharing a field or passing through friendly Heroes (only the Sanctuary on p23 has its own pass-through rule); Combat on engaging another player's Hero is on p29."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p04-08",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 4
+      },
+      "section_printed": "HEROES",
+      "topic_tags": [
+        "secondary-hero",
+        "experience",
+        "treasure-die",
+        "resources",
+        "cards",
+        "locations"
+      ],
+      "question_summary": "My Secondary Hero earns a Treasure die roll and it shows experience. What happens?",
+      "answer_summary": "Nothing: a Secondary Hero cannot gain experience, so that result is ignored. Only the experience result is ignored - cards or resources won by the Secondary Hero are taken as if the Main Hero had gained them.",
+      "key_facts": [
+        "Secondary Hero + experience result on the Treasure die = ignored",
+        "Cards and resources gained by a Secondary Hero are taken as if gained by the Main Hero"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 11,
+        "also_pages": [
+          18
+        ],
+        "note": "Secondary Heroes cannot gain Experience, and cards they obtain go to the player's hand. The Treasure die legend (p18) words the result as 'The player's Main Hero gains half an Experience Level', which could be read as handing the reward to the Main Hero; the booklet rules that out."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 11",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p04-09",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 4
+      },
+      "section_printed": "HEROES",
+      "topic_tags": [
+        "experience",
+        "levels",
+        "heroes",
+        "hero-card"
+      ],
+      "question_summary": "How exactly is Experience tracked?",
+      "answer_summary": "Each time your Main Hero gains an Experience symbol, the cube on the Hero card's level tracker advances one slot along the marked path. Two Experience symbols make one level.",
+      "key_facts": [
+        "1 Experience symbol = 1 slot on the level tracker",
+        "Every 2 Experience symbols = 1 level"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 32,
+        "also_pages": [
+          18,
+          40
+        ],
+        "note": "Combat Experience awards 1 or 2 Experience symbols (Azure encounters grant level 7 outright); the Treasure die legend (p18) and the Player's Aid page (p40) define one symbol as half an Experience Level. The booklet spells out the cube movement."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 32",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p04-10",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 4
+      },
+      "section_printed": "HEROES",
+      "topic_tags": [
+        "specialty",
+        "cards",
+        "units",
+        "neutral-units",
+        "hero:josephine",
+        "hero:mutare"
+      ],
+      "question_summary": "Do Specialty cards that are not tied to one specific unit - Josephine's or Mutare's, for example - also work on neutral units?",
+      "answer_summary": "The answer explains that some Specialty cards name a group instead of a single unit: Mutare's cards say \"Dragons\", so the doubled effect goes to any unit whose name contains \"Dragons\". Neutral units and Josephine's cards are not mentioned explicitly in the answer.",
+      "key_facts": [
+        "Mutare's Specialty cards refer to \"Dragons\"",
+        "Any unit whose name contains \"Dragons\" gets the doubled effect"
+      ],
+      "quote": {
+        "text": "every unit with “Dragons” in its name qualifies for the doubled effect",
+        "page": 4
+      },
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p04-11",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 4
+      },
+      "section_printed": "HEROES",
+      "topic_tags": [
+        "movement",
+        "secondary-hero",
+        "heroes"
+      ],
+      "question_summary": "Must my Main Hero use up all its movement before I move my Secondary Hero?",
+      "answer_summary": "No. The actions of the two Heroes can be split and ordered freely. Just count their Movement Points separately: the Main Hero has 3 MP, the Secondary Hero only 2.",
+      "key_facts": [
+        "Main Hero: 3 MP",
+        "Secondary Hero: 2 MP",
+        "Actions of both Heroes may be split freely"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 11,
+        "also_pages": [
+          10
+        ],
+        "note": "Main Hero: 3 Movement Points; Secondary Hero: 2 MP. Movement Actions (p10) let 'your heroes' move any number of times in your turn while MP last; alternating between the two Heroes is not spelled out."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 11",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p05-01",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 5
+      },
+      "section_printed": "HEROES",
+      "topic_tags": [
+        "expert-effects",
+        "levels",
+        "heroes",
+        "cards",
+        "artifacts"
+      ],
+      "question_summary": "Can I have more than 3 Expert uses (crown symbols)?",
+      "answer_summary": "Yes. Effects of some cards - Artifacts are the example given - can give you additional Expert uses.",
+      "key_facts": [
+        "More than 3 Expert (crown) symbols is possible",
+        "Source of the extra ones: card effects, e.g. Artifacts"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 12,
+        "also_pages": [
+          13
+        ],
+        "note": "Level Effects: the tracker allows 1 Expert effect per round from level 2, 2 from level 4 and 3 from level 6; p13 says the maximum number of Expert cards per round is determined by the Main Hero's level. Extra Expert uses from cards are not mentioned."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p05-02",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 5
+      },
+      "section_printed": "TOWN",
+      "topic_tags": [
+        "town",
+        "buildings",
+        "mage-guild",
+        "spells",
+        "timing",
+        "combat"
+      ],
+      "question_summary": "An enemy is about to attack me during their turn. May I build a Mage Guild and also spend my Spell Book token to get more spells?",
+      "answer_summary": "You may build the Mage Guild at that moment, and you receive the spell(s) the building gives when it is built. You may not also buy spells with the Spell Book token right afterwards: both things count as using the Mage Guild, and only one of them is possible per round.",
+      "key_facts": [
+        "Building a Mage Guild in an enemy's turn, just before being attacked, is allowed",
+        "No spell purchase with the Spell Book token right after building it",
+        "The spell(s) granted on building the Mage Guild are still received"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 15,
+        "also_pages": [
+          10
+        ],
+        "note": "Building a Mage Guild: on building, Search (2) the Spell deck twice; a Mage Guild can be used only once per round and cannot be used to purchase spells in the round it was built. Town actions may be taken in another player's turn, even just before (but not during) Combat (p10)."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 15",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p05-03",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 5
+      },
+      "section_printed": "TOWN",
+      "topic_tags": [
+        "town",
+        "buildings",
+        "flagging"
+      ],
+      "question_summary": "Do the buildings of an enemy Faction Town become usable for me once I hold that Town?",
+      "answer_summary": "No. The buildings of a captured Faction Town cannot be used by the captor, unless the scenario says otherwise.",
+      "key_facts": [
+        "Captured Faction Town: its buildings cannot be used",
+        "Exception: the scenario says otherwise"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 17,
+        "also_pages": [
+          34
+        ],
+        "note": "A captured Town's buildings and abilities may not be used, including recruiting the other faction's units; the original owner can still use them. The Optional Rules Table (p34) has a difficulty-increasing option under which Towns produce no resources when Flagged but players may use the buildings of a captured Town."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 17",
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 26,
+          "note": "Owning an enemy Town does not affect its owner's Town actions or unit availability and gives no access to that Town's or faction's assets."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p05-04",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 5
+      },
+      "section_printed": "TOWN",
+      "topic_tags": [
+        "town",
+        "units",
+        "recruitment",
+        "population-token",
+        "secondary-hero"
+      ],
+      "question_summary": "How many units may I Recruit or Reinforce?",
+      "answer_summary": "The Population token is used once per round, either to Recruit a Secondary Hero or to Recruit and Reinforce units. If you choose units, there is no fixed number: you may perform both actions (the booklet's words are 'any time you want') as long as you can pay the cost of each unit.",
+      "key_facts": [
+        "Population token: once per round",
+        "Use it to Recruit a Secondary Hero or to Recruit and Reinforce units",
+        "No unit limit other than paying the respective cost of each unit"
+      ],
+      "quote": {
+        "text": "you can perform both those actions any time you want, so long as you can pay the respective cost for each of the units",
+        "page": 5
+      },
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 26,
+        "also_pages": [
+          10,
+          11
+        ],
+        "note": "Units: using the Population token lets you Recruit and Reinforce 'any number of times' while resources last; the token is flipped back at the start of the next round. p10 lists the token's uses as 'Recruit and Reinforce units or Recruit a Secondary Hero'; p11 has the Secondary Hero cost 10 gold 'while expanding your army using the Population token'."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 26",
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 21,
+          "note": "Hiring a Secondary Hero is described as a use of the Population token 'instead of' Recruiting or Reinforcing units."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p05-05",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 5
+      },
+      "section_printed": "TOWN",
+      "topic_tags": [
+        "town",
+        "buildings",
+        "city-hall",
+        "movement",
+        "heroes",
+        "secondary-hero"
+      ],
+      "question_summary": "City Hall can give additional movement. Which Hero may use it?",
+      "answer_summary": "Any of them: if you choose the extra Movement Point, you name the Hero - any that you have available - who receives the additional 1 MP.",
+      "key_facts": [
+        "City Hall movement option = 1 additional MP",
+        "The player chooses which of their available Heroes gets it"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": {
+        "page": 17,
+        "note": "City Hall is described only in general terms: additional income or a faction-specific ability during a Resource round. A Movement Point option is not mentioned in the rulebook."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p05-06",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 5
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "cards",
+        "targeting"
+      ],
+      "question_summary": "When a card needs several targets, which player decides what it hits?",
+      "answer_summary": "The player who uses the card. That player may shape the effect so that the outcome suits them best, as long as the card's description is not violated.",
+      "key_facts": [
+        "The player using the card chooses the targets",
+        "Any choice allowed by the card's description is fine"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p05-07",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 5
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "cards",
+        "card-wording",
+        "targeting",
+        "units",
+        "unit:hydras",
+        "special-ability"
+      ],
+      "question_summary": "Does the phrase \"up to\" in a card description change anything?",
+      "answer_summary": "Yes. \"Up to\" makes the larger number an option, not a duty: the user may select more targets but does not have to. The example is the Pack of Hydras - without that phrase in their ability they would be obliged to attack 2 targets.",
+      "key_facts": [
+        "\"up to\" allows - does not force - selecting more targets",
+        "Pack of Hydras' ability is the example: without \"up to\" they would have to attack 2 targets"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p05-08",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 5
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "spells",
+        "units",
+        "friendly-fire",
+        "targeting",
+        "special-ability",
+        "card:frost-ring",
+        "card:inferno",
+        "card:fireball",
+        "unit:liches",
+        "unit:gold-dragons"
+      ],
+      "question_summary": "Is there such a thing as friendly fire - for instance when a spell (Frost Ring, Inferno, Fireball) or a unit ability (Liches, Gold Dragons) hits more than one target and only my own units stand next to the target?",
+      "answer_summary": "Yes, friendly fire exists. Such spells and abilities can hurt your own units, so use them with great care - or knowingly, as a gamble, when you accept losses among your own troops as the cost.",
+      "key_facts": [
+        "Friendly fire exists",
+        "Examples named: spells Frost Ring, Inferno, Fireball; unit abilities of Liches and Gold Dragons"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p05-09",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 5
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "cards",
+        "instant",
+        "retaliation",
+        "timing"
+      ],
+      "question_summary": "Is there a moment to play cards between a unit's attack and the Retaliation Attack that answers it?",
+      "answer_summary": "Yes, provided the cards carry the Instant icon.",
+      "key_facts": [
+        "Window between an attack and the Retaliation Attack: Instant cards only"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 30,
+        "note": "Card Use During Combat: Instant cards may be played at any time except, unless otherwise stated, between an attack roll and that attack's resolution; Ongoing and Activation cards only during the activation of your own units, before an attack is made. Retaliation Attacks work like normal attacks and cards may be played when they are performed."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 30",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p05-10",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 5
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "town",
+        "units",
+        "recruitment",
+        "population-token",
+        "combat",
+        "timing"
+      ],
+      "question_summary": "May I Recruit units right before a Combat against another player?",
+      "answer_summary": "Yes, provided the Population token is still unused this round; the only limit on Recruiting and Reinforcing is what you can afford.",
+      "key_facts": [
+        "Recruiting and Reinforcing right before Combat is allowed if the Population token is still unused",
+        "Limit: what you can pay for"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 10,
+        "also_pages": [
+          26,
+          28
+        ],
+        "note": "Town Actions: each once per round, on your own or another player's turn, even just before - but not during - Combat. p26: any number of units while resources last. The example on p28 has a player recruiting before Combat happens."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 10",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p05-11",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 5
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "siege",
+        "town",
+        "obstacles",
+        "buildings"
+      ],
+      "question_summary": "Where do the Wall and Gate cards go during a siege?",
+      "answer_summary": "On the centerline of the Combat Board, where a printed shadow shows the places for these cards. The defending (besieged) player is free to decide which of these 4 spaces gets the Gate card.",
+      "key_facts": [
+        "Wall and Gate cards are placed on the centerline of the Combat Board (marked by a shadow)",
+        "4 spaces",
+        "The defending player chooses the space of the Gate card"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 17,
+        "also_pages": [
+          4,
+          30
+        ],
+        "note": "The Citadel adds walls, a gate and an arrow tower to a besieged Town; p30 treats walls and gates as Combat Obstacles. Where the cards are placed is not stated in the Core Rulebook. Component list (p4): 3 Wall cards, 1 Gate card, 1 Arrow Tower card."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 25,
+          "note": "The defender places the Wall and Gate cards on the centerline in any order; the Arrow Tower is placed outside the board."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p05-12",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 5
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "secondary-hero",
+        "combat",
+        "quick-combat",
+        "neutral-units",
+        "levels"
+      ],
+      "question_summary": "Does Quick Combat work for a Secondary Hero the way it does for the Main Hero?",
+      "answer_summary": "Yes. Quick Combat depends on Hero level, and because a Secondary Hero gains neither experience nor levels, the Main Hero's level is used for it.",
+      "key_facts": [
+        "A Secondary Hero's Quick Combat is judged by the Main Hero's level"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 32,
+        "note": "Quick Combat: if 'your Hero's level' is at least 1 higher than the Field Difficulty, the Neutral Units flee and the encounter is won without Combat. Which level applies to a Secondary Hero is not stated."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 32",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p05-13",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 5
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "spells",
+        "retaliation",
+        "timing",
+        "units",
+        "card:resurrection"
+      ],
+      "question_summary": "Does a unit perform its Retaliation Attack after the Resurrection spell has been used on it?",
+      "answer_summary": "No. Resurrection has to be cast at the very moment the unit's HP fall to zero. If that is when a unit would flip from Pack to Few, the spell takes effect before the unit retaliates; it negates the original attack, and with the attack negated the unit makes no Retaliation Attack.",
+      "key_facts": [
+        "Resurrection: cast exactly when a unit's HP reach zero",
+        "The original attack is negated, so the attacked unit does not retaliate"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": {
+        "page": 30,
+        "note": "Only the general rule is in the rulebook: a unit that survives an attack by an adjacent unit performs a Retaliation Attack (once per Combat round). The Resurrection card itself is not described."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p06-01",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 6
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "spells",
+        "attack-die",
+        "defense"
+      ],
+      "question_summary": "Is spell damage reduced by Defense, and is an Attack die rolled for a spell?",
+      "answer_summary": "No to both. A spell's effect is a fixed count of Damage tokens for its target(s), not an attack strength, so Defense is ignored. Attack dice do not modify it either: they come into play only for attacks made by units.",
+      "key_facts": [
+        "Spells ignore Defense",
+        "A spell's effect is the exact number of Damage tokens placed",
+        "No Attack die for spells - the die belongs to unit attacks only"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 26,
+        "also_pages": [
+          27,
+          30
+        ],
+        "note": "Defense reduces attack damage only and 'does not apply to damage from spells or other effects' (worked example on p27); the Attack die is rolled 'whenever a unit attacks' (p30)."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 26",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p06-02",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 6
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "units",
+        "retaliation",
+        "special-ability"
+      ],
+      "question_summary": "Some units have an ability to ignore the Retaliation Attack. Does it apply to all of their attacks or only to the first attack in a round?",
+      "answer_summary": "To all attacks the unit makes.",
+      "key_facts": [
+        "\"Ignore Retaliation Attack\" applies to every attack of the unit, not just the first"
+      ],
+      "quote": {
+        "text": "All attacks the unit is about to perform.",
+        "page": 6
+      },
+      "relation_to_core_rulebook": "conflicts",
+      "core_rulebook_ref": {
+        "page": 27,
+        "note": "Special Ability types: an Attack Action effect is resolved when the unit attacks, and 'If the unit performs more than 1 attack, resolve the effect only on the first attack.' For an ignore-retaliation ability that is printed with the Attack Action symbol, that sentence limits it to the first attack, whereas the booklet extends it to all attacks. The booklet does not say which symbol the abilities it has in mind carry, so the conflict concerns Attack Action abilities only."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 13,
+          "note": "The neutral Harpies' ignore-retaliation ability is introduced as being preceded by the Attack Action symbol and resolved on the unit's first attack."
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 25,
+          "note": "Attack Action abilities: resolved when the unit attacks as part of its activation, not during a retaliation attack; with additional attacks only on the first one."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p06-03",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 6
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "cards",
+        "war-machines",
+        "card:first-aid-tent",
+        "retaliation",
+        "timing"
+      ],
+      "question_summary": "Is the moment before an enemy unit's retaliation a legal time for the First Aid Tent?",
+      "answer_summary": "Yes. It may be used one time in each Combat round. Watch the timing: use the effect before an attack of any kind takes place - otherwise your unit first has to live through that attack before it can be healed.",
+      "key_facts": [
+        "First Aid Tent: once per Combat round",
+        "Use it before the attack is performed; afterwards the unit must have survived to be healed"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [
+        {
+          "doc": "cg-rampart",
+          "page": 9,
+          "note": "First Aid Tent (x4) is listed among the 12 War Machine cards of the Rampart expansion."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p06-04",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 6
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "spells",
+        "paralysis"
+      ],
+      "question_summary": "Is a Paralysis token taken off when the unit is damaged by a Spell card?",
+      "answer_summary": "Yes. A paralyzed unit loses its token as soon as it takes any damage, meaning 1 or more damage actually dealt. The same goes for your own units, so a spell aimed at your own paralyzed unit frees it.",
+      "key_facts": [
+        "Paralysis token is removed when the unit takes at least 1 damage",
+        "A spell on your own paralyzed unit removes the token in the same way"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 30,
+        "note": "Paralysis: the token is removed if the unit 'is attacked or takes any damage' before its skipped activation. Spell damage falls under 'takes any damage'; using it on your own unit is not mentioned. For the 'is attacked' half of that sentence see AA-p07-02."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 30",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p06-05",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 6
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "units",
+        "unit:liches",
+        "special-ability"
+      ],
+      "question_summary": "Does the Liches' special ability work against adjacent units?",
+      "answer_summary": "Yes. The ability takes effect every time the Liches attack.",
+      "key_facts": [
+        "Liches' special ability works on every attack they make"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p06-06",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 6
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "cards",
+        "instant",
+        "timing",
+        "attack-die"
+      ],
+      "question_summary": "May I use cards with the Instant symbol during an enemy unit's activation?",
+      "answer_summary": "Yes. Instant cards can be played at any time, but they have to be played before the attack roll, and their effect lasts only for that attack.",
+      "key_facts": [
+        "Instant cards: any time, but before the attack roll",
+        "The Instant effect works only during that attack"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 30,
+        "also_pages": [
+          31
+        ],
+        "note": "Card Use During Combat: Instant cards may be played any time but, unless otherwise stated, not between an attack roll and the attack's resolution; Instant bonuses to a unit's statistics end before that unit's next action in the round. Combat Round Order step 4 (p31): both players may play Instant cards before the attack roll."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 31",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p06-07",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 6
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "neutral-units",
+        "movement",
+        "defense-token",
+        "targeting"
+      ],
+      "question_summary": "When I control the Neutral Units, may I have them defend or move as I please?",
+      "answer_summary": "No. A Neutral Unit must attack if a unit is within its range; with several valid targets, both the target and the route are your choice. If it cannot attack any unit, it must move toward the closest unit and get as close as possible.",
+      "key_facts": [
+        "Neutral Units must attack when a unit is in range",
+        "With more than one valid target the controller freely chooses target and path",
+        "If no attack is possible: move toward the closest unit, as close as possible"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 30,
+        "also_pages": [
+          33
+        ],
+        "note": "Neutral Unit activation: the controlling player must always attack the Hero's units; if that is not possible, all of the Neutral Unit's movement is spent moving toward them. The free choice among several targets and 'the closest unit' are the booklet's wording. In solo play the rulebook gives enemy units fixed target priorities instead (p33, AI Combat)."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 30",
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 25,
+          "note": "Neutral Units can never defend, even when controlled by an opposing player."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p06-08",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 6
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "spells",
+        "obstacles",
+        "siege",
+        "card:remove-obstacle",
+        "card:fire-wall"
+      ],
+      "question_summary": "Can the Remove Obstacle spell remove any type of obstacle?",
+      "answer_summary": "Every type except units: Gates, Walls and Fire Walls can be removed with it, units cannot.",
+      "key_facts": [
+        "Remove Obstacle does not remove units",
+        "It removes all other Obstacles, including Gates, Walls and Fire Walls"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": {
+        "page": 30,
+        "note": "Combat Obstacles: every card placed on the Combat board counts as an obstacle - other Unit cards, walls and gates are named. The Remove Obstacle spell itself is not described in the rulebook."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p06-09",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 6
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "spells",
+        "obstacles",
+        "movement",
+        "units",
+        "card:fire-wall",
+        "battlefield-expansion",
+        "rules-priority"
+      ],
+      "question_summary": "May a unit enter a space with an Effect Obstacle, such as the one a Fire Wall spell creates?",
+      "answer_summary": "Yes. Effect Obstacles - the kind created by the Fire Wall spell - differ from all other Obstacles in that they do not stop a unit from entering their space. The reason given is that card rules take precedence over the Rulebook.",
+      "key_facts": [
+        "Effect Obstacle (Fire Wall): any unit can enter its space",
+        "All other Obstacles prevent entry",
+        "Reason given: card rules supersede the Rulebook"
+      ],
+      "quote": {
+        "text": "do not prevent a unit from entering the field, as the card rules supersede the Rulebook",
+        "page": 6
+      },
+      "relation_to_core_rulebook": "changes",
+      "core_rulebook_ref": {
+        "page": 30,
+        "note": "Combat Obstacles: every card placed on the Combat board counts as a combat obstacle, and these objects block movement for non-flying units. Read literally, that would also cover a Fire Wall; the booklet exempts it and says so openly (card over Rulebook). The term 'Effect Obstacle' does not occur in the Core Rulebook."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [
+        {
+          "doc": "battlefield-rulebook",
+          "page": 8,
+          "note": "Obstacle tokens come in three types - Effect, Obstacle and Wall/Gate - and are said to replace and work as the Core Game's Combat Obstacles; the 'Fire Wall' Effect Obstacle token marks the spell on an empty hex (same text on p11)."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p06-10",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 6
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "spells",
+        "obstacles",
+        "siege",
+        "card:earthquake"
+      ],
+      "question_summary": "Does Earthquake work on all Obstacles?",
+      "answer_summary": "No. It works on Gate and Wall Obstacles only; other Obstacles are not affected.",
+      "key_facts": [
+        "Earthquake affects only Gate and Wall Obstacles"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p06-11",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 6
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "units",
+        "adjacency",
+        "battlefield-expansion"
+      ],
+      "question_summary": "Does \"adjacent\" include units positioned diagonally?",
+      "answer_summary": "Not on the Combat board: there only units in a \"+\" arrangement (the four orthogonal neighbours) are adjacent. On the Battlefield board, any two spaces that share a border - and the units on them - are adjacent.",
+      "key_facts": [
+        "Combat board: adjacency only in the \"+\" layout, no diagonals",
+        "Battlefield board: spaces that share a border are adjacent"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 30,
+        "note": "Combat Terminology, Adjacent unit: one space away in a cardinal (non-diagonal) direction. The sentence about the Battlefield board concerns the Battlefield expansion, which the Core Rulebook does not cover."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 30",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p06-12",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 6
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "spells",
+        "targeting",
+        "friendly-fire",
+        "card:berserk"
+      ],
+      "question_summary": "An enemy plays Berserk on my unit. Who chooses the target of its attack?",
+      "answer_summary": "You do, but within what the card demands. If the Berserk effect tells the unit to attack the nearest unit and more than one target qualifies, you pick among them. Remember that the unit is forced to attack the closest unit even if that is one of your own.",
+      "key_facts": [
+        "The owner of the affected unit chooses its target",
+        "The card's instruction (\"attack the nearest unit\") must be followed",
+        "The closest unit may be one of your own units"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p06-13",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 6
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "neutral-units",
+        "defeat",
+        "units",
+        "heroes"
+      ],
+      "question_summary": "What are the consequences of being beaten by Neutral Units?",
+      "answer_summary": "When the defeat costs you every unit, the beaten Hero is relocated to a Town or Settlement field that you control, and you receive the current scenario's starting units.",
+      "key_facts": [
+        "Defeat with all units lost: the Hero goes to a Town or Settlement you control",
+        "You take the starting units for the current scenario"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 26,
+        "also_pages": [
+          32
+        ],
+        "note": "Units: whenever you lose all your units, you replace them with the scenario's starting units. Moving the Hero to a Town or Settlement is printed only for a Main Hero defeated by another player (p32, together with paying 5 gold and gaining Negative Morale); for a defeat by Neutral Units the rulebook names no destination. The booklet mentions no gold payment or Morale loss here."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 26",
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 24,
+          "note": "Says something different: a player who runs out of units while fighting Neutral Units must retreat (the Hero goes back to the field it entered from), and a unit deck that runs out completely is reset to the scenario's starting units."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p06-14",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 6
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "neutral-units",
+        "retreat",
+        "movement"
+      ],
+      "question_summary": "My Combat with Neutral Units ends undecided - neither side has lost all its units. Does my Hero stay on that field?",
+      "answer_summary": "No. If every unit has activated, neither army is wiped out and you decline to pay a Movement Point for another round, your Hero retreats: the model goes back to the field it visited last and your units leave the Combat board. A new attempt means paying MP to enter the field once more, and a fresh set of Neutral Units is drawn for it.",
+      "key_facts": [
+        "Undecided Combat and no MP spent to extend it = the Hero retreats to the field visited last",
+        "Re-entering the field costs MP and new Neutral Army units are drawn"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 29,
+        "also_pages": [
+          32
+        ],
+        "note": "Combat Rounds: if Bronze, Silver or Gold Neutral Units are not beaten within 1 Combat round, you may pay 1 MP per extra round; otherwise the Hero retreats to the field it was on before, the Combat field does not count as visited, the Neutral Units are discarded and new ones are drawn when a Hero enters. p32 repeats the retreat step."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 32",
+      "see_also": [],
+      "continues_on_page": 7
+    },
+    {
+      "id": "AA-p07-01",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 7
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "units",
+        "cards",
+        "card-wording",
+        "special-ability"
+      ],
+      "question_summary": "When a unit's own effect mentions a \"friendly unit\", does the unit itself count?",
+      "answer_summary": "No. \"Friendly unit\" means any other unit you control in the Combat, not the unit whose effect is being resolved.",
+      "key_facts": [
+        "\"Friendly unit\" = any other unit you control during Combat; the unit itself is excluded"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p07-02",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 7
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "paralysis",
+        "retaliation",
+        "ranged",
+        "spells"
+      ],
+      "question_summary": "Does a paralyzed unit strike back when it is attacked?",
+      "answer_summary": "Yes, but only when three conditions are met: the attack deals it 1 or more damage, it still has its retaliation for the round, and the attacking unit stands next to it. Damage from a Ranged unit's attack, a spell effect or something similar brings no retaliation - the Paralysis token is merely removed, and even that requires 1 or more damage to be taken.",
+      "key_facts": [
+        "Conditions for a paralyzed unit's retaliation: 1 or more damage taken, no retaliation yet this round, attacker adjacent",
+        "Damage from a Ranged attack or a spell effect: only the Paralysis token is removed",
+        "Removing the token also requires at least 1 damage taken"
+      ],
+      "quote": {
+        "text": "only if it takes at least 1 [damage icon], has not performed a Retaliation attack this round, and the attacker is adjacent to this unit",
+        "page": 7
+      },
+      "relation_to_core_rulebook": "conflicts",
+      "core_rulebook_ref": {
+        "page": 30,
+        "also_pages": [
+          31
+        ],
+        "note": "Paralysis (p30): the Rulebook takes the token off as soon as the unit 'is attacked or takes any damage' before its next activation, and lets the unit retaliate if it has not yet done so in this Combat round. So in the Rulebook being attacked is enough to remove the token - no damage is needed - and the retaliation carries no damage condition. The booklet requires at least 1 damage both for removing the token and for retaliating, so an attack that deals 0 damage is treated differently. The adjacency condition matches the general Retaliation rule (p30, p31 step 6)."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 30",
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 25,
+          "note": "Worded like the booklet: the token is removed when the paralyzed unit receives at least 1 damage from any source, and when the damage was dealt by an attack, the unit may retaliate as usual if it stands next to the attacker."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p07-03",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 7
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "secondary-hero",
+        "units",
+        "defeat"
+      ],
+      "question_summary": "My Secondary Hero is attacked. Do I have to use all of my units in that Combat?",
+      "answer_summary": "No. Each side may have at most 5 units on the Combat board, and you may deploy as many of your available units as you like up to that number. Alternatively you can always decline the fight: the Secondary Hero is taken off the map (a new one can be recruited in the normal way) and the enemy scores a Combat victory.",
+      "key_facts": [
+        "Combat board limit: 5 units per side",
+        "You need not use all available units",
+        "Giving up: the Secondary Hero leaves the map and the enemy is credited with a Combat victory",
+        "A new Secondary Hero can be recruited normally"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 11,
+        "also_pages": [
+          26
+        ],
+        "note": "Secondary Heroes fight with your units; on meeting an Enemy Hero you may fight or remove the Secondary Hero from the game; a defeated Secondary Hero can be recruited again on your next turn, and whoever defeats one takes a faction cube. p26 caps the Combat board at 5 units per player. That giving up counts as a victory for the enemy is stated only in the booklet."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 11, 26",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p07-04",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 7
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "defense-token",
+        "attack-die",
+        "units"
+      ],
+      "question_summary": "When is a Defense token discarded?",
+      "answer_summary": "A unit keeps its Defense token until its own next activation. A unit that discards the token as its activation starts may not pick up a new one in the same activation. If a unit holding the token is attacked, an Attack die is rolled once the enemy's attack roll has been made, and a \"+1\" adds 1 to the unit's defense.",
+      "key_facts": [
+        "Defense token stays until the unit's next activation",
+        "Token discarded at the start of an activation: no new Defense token in that activation",
+        "Attacked unit with a Defense token: roll an Attack die after the enemy's attack roll; \"+1\" = +1 defense"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 30,
+        "note": "Defense token: after the attack roll, another Attack die is rolled and a '+1' gives the defending unit 1 extra defense; the token is discarded at the start of the unit's activation and the unit cannot take the defense action in that activation."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 30",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p07-05",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 7
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "initiative",
+        "units",
+        "setup",
+        "battlefield-expansion"
+      ],
+      "question_summary": "On an initiative tie, do all of the attacker's units with that initiative act before the defender's?",
+      "answer_summary": "No. Units act in decreasing order of initiative. Among units with the same initiative, a unit of the attacker goes first and the tied units then activate alternately; this applies to every tie, not only the first one. The attacker is also the one who deploys their whole army on the Combat board before the defender does. These rules are for games without the Battlefield expansion, which builds on them.",
+      "key_facts": [
+        "Initiative tie: the attacker's unit first, the remaining tied units alternate",
+        "The attacker goes first in every initiative tie",
+        "Deployment: the attacking player sets up all units before the defender",
+        "Applies to play without the Battlefield expansion"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 31,
+        "also_pages": [
+          30
+        ],
+        "note": "Combat Round Order step 1 and the NOTE: with equal initiative the attacker's unit activates first, then the defender's, repeated as needed. Hero vs Hero Setup (p30) has the attacking player place units first."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 31",
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 12,
+          "note": "Ties between opposing units: the attacker first, then alternate between the players; the order among your own tied units is yours to choose."
+        },
+        {
+          "doc": "battlefield-rulebook",
+          "page": 12,
+          "note": "With the Battlefield board an Initiative token breaks ties between opposing units and passes to the other player once all units of that initiative have activated (p9 for Adventure/Skirmish)."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p07-06",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 7
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "ranged",
+        "units",
+        "card:teleport",
+        "card:tactics"
+      ],
+      "question_summary": "My Ranged unit has an enemy unit adjacent to it. May it still attack any target?",
+      "answer_summary": "No. In that situation a Ranged unit has only two options: attack an adjacent unit or move. Cards such as Teleport or Tactics can help when your units are pinned like this.",
+      "key_facts": [
+        "Ranged unit with an adjacent enemy: attack an adjacent unit or move",
+        "Teleport and Tactics are named as cards that help pinned units"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 27,
+        "also_pages": [
+          31
+        ],
+        "note": "Unit Types, Ranged: it may attack any unit on the Combat board only 'as long as there are no enemy units adjacent to it', and it suffers a combat penalty (2 Attack dice, lower result) when attacking an adjacent unit. It moves at most 1 space, and if it attacks it must do so before moving (also p31 step 2)."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 27",
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 24,
+          "note": "A Ranged unit that starts next to an enemy and wants to attack must target the adjacent enemy; Ranged units attack first and may then move up to 1 space."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p07-07",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 7
+      },
+      "section_printed": "COMBAT",
+      "topic_tags": [
+        "combat",
+        "paralysis",
+        "units"
+      ],
+      "question_summary": "My unit lost its Paralysis token shortly before its turn to activate. Is its activation a normal one?",
+      "answer_summary": "Yes. If the token is removed before the unit's activation, the unit acts as normal.",
+      "key_facts": [
+        "Paralysis token removed before the activation = normal activation"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 30,
+        "note": "Paralysis: a paralyzed unit skips its next activation and removes the token instead; removal before that time is described, and the booklet confirms that the unit then acts normally."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 30",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p07-08",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 7
+      },
+      "section_printed": "UNITS",
+      "topic_tags": [
+        "combat",
+        "units",
+        "attack-die",
+        "cards",
+        "instant",
+        "retaliation"
+      ],
+      "question_summary": "For a unit that has two attacks, is the Attack die rolled for each of them?",
+      "answer_summary": "Yes. Each attack stands on its own and gets its own Attack die roll. When a unit attacks several times in one activation, cards may be used to strengthen any of those attacks, but an Instant effect lasts for a single attack: the next one after the card is played. Retaliation Attacks follow the same pattern, and cards may be played for them too.",
+      "key_facts": [
+        "One Attack die roll for every attack",
+        "An Instant effect works for 1 attack only: the one right after the card is played",
+        "Cards can also be played during Retaliation Attacks"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 30,
+        "also_pages": [
+          27
+        ],
+        "note": "Attack Die: rolled whenever a unit attacks. Retaliation Attacks function like normal attacks, and cards may be played when they are performed. Instant bonuses to statistics end before the unit's next action in the round. Several attacks in one activation are touched on only under Attack Action abilities (p27)."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p07-09",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 7
+      },
+      "section_printed": "UNITS",
+      "topic_tags": [
+        "combat",
+        "units",
+        "cards",
+        "ongoing"
+      ],
+      "question_summary": "My unit is flipped from its Pack side to its Few side. Do I discard the cards that affect it?",
+      "answer_summary": "No. Such cards stay with the unit card while it is still on the board, or until their effects end.",
+      "key_facts": [
+        "Flipping from Pack to Few does not discard cards affecting the unit"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 26,
+        "note": "HP: a Reinforced unit that takes damage equal to or greater than its HP is flipped to the Few side and keeps the leftover damage. Cards affecting the unit are not mentioned."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p07-10",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 7
+      },
+      "section_printed": "UNITS",
+      "topic_tags": [
+        "combat",
+        "units",
+        "unit:crusaders",
+        "special-ability",
+        "attack-die"
+      ],
+      "question_summary": "An ability tells me to reroll a certain die result (the Crusaders' ability, for example). Do I keep rerolling until I get a different result, or does it cover only the first roll?",
+      "answer_summary": "The Crusaders' ability is a 'may', so you are free to accept a \"0\" and resolve it. If you would rather not, each \"0\" that comes up may be rerolled.",
+      "key_facts": [
+        "Crusaders: rerolling is optional (\"may\")",
+        "Every \"0\" result may be rerolled"
+      ],
+      "quote": {
+        "text": "the ability lets you reroll every “0” you get",
+        "page": 7
+      },
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p07-11",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 7
+      },
+      "section_printed": "UNITS",
+      "topic_tags": [
+        "units",
+        "special-ability",
+        "passive",
+        "map",
+        "combat",
+        "spell-power",
+        "unit:pegasi"
+      ],
+      "question_summary": "Do units' Passive effects work on the Map - could the Pegasi, for example, weaken an enemy's spells when no Combat is going on?",
+      "answer_summary": "No. Passive effects on unit cards work only during Combat and never on the Map. In addition, a Passive ability reaches other units only where its text explicitly says so; by default its own unit is the sole beneficiary.",
+      "key_facts": [
+        "Passive effects on unit cards work only in Combat, not on the Map",
+        "By default a Passive ability works only for its own unit; other units only if the ability says so"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 27,
+        "note": "Special Ability types: Passive - 'Resolve the effect every time the conditions are met.' Neither a limit to Combat nor an own-unit default is printed."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": 8
+    },
+    {
+      "id": "AA-p08-01",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 8
+      },
+      "section_printed": "UNITS",
+      "topic_tags": [
+        "combat",
+        "units",
+        "retaliation",
+        "special-ability",
+        "targeting",
+        "dragons"
+      ],
+      "question_summary": "A Dragon attacks 2 units. Does it suffer a Retaliation Attack from both?",
+      "answer_summary": "No, only from the unit adjacent to it. Certain Dragons hit 2 units standing in a line: the two targets have to stand next to one another and form one straight line with the Dragon (all 3 units in a row). After the attack, only the adjacent unit retaliates against the Dragon.",
+      "key_facts": [
+        "Line attack: the Dragon and both targets must form one straight line, the targets adjacent to each other",
+        "Only the unit adjacent to the Dragon retaliates"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 30,
+        "note": "Retaliation Attack: a unit that survives an attack 'by an adjacent unit' attacks back - which leaves out the far target. The two-in-a-line attack itself is printed on unit cards, not in the rulebook."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 30",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p08-02",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 8
+      },
+      "section_printed": "UNITS",
+      "topic_tags": [
+        "combat",
+        "spells",
+        "units",
+        "card:bless",
+        "unit:zombies",
+        "attack-die",
+        "special-ability",
+        "spell-power"
+      ],
+      "question_summary": "I cast Bless with 1 additional Spell Power and my unit attacks Zombies. Do the Zombies gain 1 extra Defense from their special ability?",
+      "answer_summary": "No. Under Bless the roll is disregarded and never resolved, whatever it shows - and the Zombies' ability needs a resolved Attack die to take effect.",
+      "key_facts": [
+        "Bless with 1 additional Spell Power: the die result is ignored, not resolved",
+        "The Zombies' Defense bonus requires a resolved Attack die, so it does not apply"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p08-03",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 8
+      },
+      "section_printed": "UNITS",
+      "topic_tags": [
+        "combat",
+        "units",
+        "unit:dragon-flies",
+        "retaliation",
+        "special-ability"
+      ],
+      "question_summary": "Does the special ability of a Pack of Dragon Flies apply only to the Retaliation Attack that follows, or for the rest of the Combat?",
+      "answer_summary": "Only to that one Retaliation Attack: the Attack penalty applies to the single retaliation made by the attacked unit.",
+      "key_facts": [
+        "Pack of Dragon Flies: the Attack penalty applies to one Retaliation Attack of the attacked unit only"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p08-04",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 8
+      },
+      "section_printed": "UNITS",
+      "topic_tags": [
+        "combat",
+        "units",
+        "unit:mummies",
+        "special-ability",
+        "passive",
+        "attack-die"
+      ],
+      "question_summary": "How does the Mummies' special ability work?",
+      "answer_summary": "It has 2 effects. On the Mummies' own attack the Attack die is still rolled, but its result is left out of the attack value (the roll matters because other die-dependent effects may be triggered by it). The Passive part works in defence: the die of a unit attacking the Mummies is set to the \"-1\" face.",
+      "key_facts": [
+        "Mummies attacking: roll the Attack die but do not add its result",
+        "Mummies attacked (Passive): the attacker's die is turned to the \"-1\" result"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p08-05",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 8
+      },
+      "section_printed": "UNITS",
+      "topic_tags": [
+        "combat",
+        "units",
+        "special-ability",
+        "ongoing",
+        "cards",
+        "unit:titans",
+        "unit:gargoyles"
+      ],
+      "question_summary": "What exactly does a special ability do that says to \"ignore an Ongoing effect\"?",
+      "answer_summary": "Units with such an ability (Titans and Gargoyles are named) cannot be affected by Ongoing effects at all: every effect with the Ongoing symbol is ignored. It makes no difference whether the Ongoing card targets the whole Combat board or that unit alone - the unit stays unaffected.",
+      "key_facts": [
+        "Units named: Titans, Gargoyles",
+        "The unit ignores all effects with the Ongoing symbol, board-wide ones and ones aimed at the unit itself"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": {
+        "page": 13,
+        "also_pages": [
+          30
+        ],
+        "note": "Only the general definition of Ongoing effects is in the rulebook (they last until used up, until the player's next turn or, in Combat, until its end); unit abilities that ignore them are not."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p08-06",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 8
+      },
+      "section_printed": "UNITS",
+      "topic_tags": [
+        "combat",
+        "units",
+        "unit:efreet",
+        "special-ability",
+        "specialty",
+        "spells",
+        "cards"
+      ],
+      "question_summary": "Does the Efreet's special ability also cancel the effects of Specialty cards?",
+      "answer_summary": "No. It is Spell cards that the ability protects against; a Specialty card affects Efreet in the normal way.",
+      "key_facts": [
+        "Efreet's ability: protection against Spell cards only",
+        "Specialty cards work on Efreet normally"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p08-07",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 8
+      },
+      "section_printed": "UNITS",
+      "topic_tags": [
+        "combat",
+        "spells",
+        "specialty",
+        "units",
+        "retaliation",
+        "timing",
+        "card:fire-shield",
+        "hero:rashka"
+      ],
+      "question_summary": "What is the sequence when a unit attacks a target protected by the Fire Shield spell or by one of Rashka's specialty cards?",
+      "answer_summary": "The attacker's attack and its special ability come first. Straight after that, as part of the same step, the attacker suffers the damage from Fire Shield or from Rashka's specialty - also when its target was destroyed by the attack. Only then does the target retaliate, if it can. When Fire Shield and Rashka's specialty are both active on the target, the two are resolved together in that step.",
+      "key_facts": [
+        "Order: attack and special ability, then the Fire Shield / Rashka's specialty damage in the same step, then the Retaliation Attack if applicable",
+        "The damage hits the attacker even when its target was destroyed",
+        "Fire Shield and Rashka's specialty together: both resolve in the same step"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p08-08",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 8
+      },
+      "section_printed": "UNITS",
+      "topic_tags": [
+        "combat",
+        "units",
+        "unit:wyverns",
+        "special-ability",
+        "paralysis",
+        "spells",
+        "card:cure"
+      ],
+      "question_summary": "Does every attack by Wyverns put a cube on the target?",
+      "answer_summary": "Yes: a cube goes on the target with every attack the Wyverns make. Whenever a unit carrying such cubes activates, it loses 1 cube and suffers 1 damage. An activation skipped through a spell or paralysis removes no cube. The cubes are an effect, so something like a Cure spell can lift it - and lifting the effect clears every cube from the unit at once.",
+      "key_facts": [
+        "1 cube on the target for every Wyverns attack",
+        "When the marked unit activates: remove 1 cube and deal 1 damage to it",
+        "Activation skipped (spell or paralysis): the cube is not removed",
+        "The cubes are an effect; removing it (e.g. with Cure) discards all cubes"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": {
+        "page": 27,
+        "note": "The Wyverns' ability is not in the rulebook. Related general rule: an Attack Action ability is resolved only on the first attack when a unit performs more than one; the booklet does not say which ability type this effect is."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p08-09",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 8
+      },
+      "section_printed": "UNITS",
+      "topic_tags": [
+        "combat",
+        "units",
+        "neutral-units",
+        "unit:ghost-dragons",
+        "special-ability",
+        "movement"
+      ],
+      "question_summary": "After an attack by neutral Ghost Dragons the target has to be moved away. Which player does the moving?",
+      "answer_summary": "The owner of the unit that was attacked. If it can be done, the owner shifts it 1 space, to an empty space that does not border the Ghost Dragons. Without such a space the unit simply remains in place.",
+      "key_facts": [
+        "The owner of the targeted unit moves it 1 space away",
+        "Destination must be empty and not adjacent to the Ghost Dragons",
+        "No such space: the unit stays where it was"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p08-10",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 8
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "ongoing",
+        "card:knowledge",
+        "deck"
+      ],
+      "question_summary": "Should a card with an Ongoing effect be kept near the Hero card as a reminder that it is in effect?",
+      "answer_summary": "Yes. Discard only cards that have expired or been used; an active card stays on the table, and one that affects a unit belongs next to that unit. An Ongoing effect works only while its card is in play and is gone once the card is discarded. According to the booklet, a discarded card can be returned to your hand with a Knowledge card.",
+      "key_facts": [
+        "Ongoing cards stay in play - near the Hero card or the affected unit - until expired or used",
+        "The effect ends when the card is discarded",
+        "A Knowledge card can return the discarded card to hand"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 13,
+        "also_pages": [
+          30
+        ],
+        "note": "General Card Rules 4d and 5: an Ongoing effect lasts until it is used up or its owner's next turn begins, and the card is discarded once the effect is used or has expired (p30: in Combat the effect ends with the Combat or when used up). Where to keep the card meanwhile is not stated."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 13",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p08-11",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 8
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "specialty",
+        "spells",
+        "spell-power",
+        "schools-of-magic",
+        "card:power"
+      ],
+      "question_summary": "Certain Specialty cards resemble spells. Do they count as additional copies of that spell, does spell power apply to them, do they use up the spell limit, and do bonuses for spells (Schools of Magic, for instance) work on them?",
+      "answer_summary": "They are not spells, even where they imitate one and can take Power cards for a stronger effect. The spell limit is tied to Spell cards alone, so Specialty cards do not count toward it. Effects - beneficial or negative - that affect only spells do not affect Specialty cards.",
+      "key_facts": [
+        "Specialty cards are not spells",
+        "Power cards may be added to strengthen them",
+        "The spell limit applies only to Spell cards",
+        "Effects that only affect spells (such as Schools of Magic bonuses) do not apply to Specialty cards"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 11,
+        "note": "Hero Card Information, Hero Specialty: 'Specialty cards don't count towards your spell limit.' That they are not spells and are untouched by spell-only effects is the booklet's addition."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 11",
+      "see_also": [],
+      "continues_on_page": 9
+    },
+    {
+      "id": "AA-p09-01",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 9
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "specialty",
+        "units",
+        "map",
+        "combat",
+        "timing",
+        "hero:sandro",
+        "hero:vidomina",
+        "unit:skeletons",
+        "faction:necropolis"
+      ],
+      "question_summary": "At what point may Sandro's Specialty card, or the level IV Specialty card of Vidomina, be played?",
+      "answer_summary": "Both on the Map and during Combat. Playing it leaves effects and wounds already on the unit untouched. In Sandro's case the Skeletons can carry 2 such cards.",
+      "key_facts": [
+        "Playable on the Map and during Combat",
+        "Does not reset effects or wounds placed on the unit",
+        "Sandro: up to 2 of these cards on the Skeletons"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p09-02",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 9
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "specialty",
+        "units",
+        "card-wording",
+        "unit:dread-knights"
+      ],
+      "question_summary": "Must a \"Dread Knights\" specialty card be played on a Dread Knights unit, or can it go on any unit?",
+      "answer_summary": "On any unit you like. The name of a specialty card (\"Dread Knights\" is only an example) just helps you gather the cards that belong to the chosen Hero; it does not oblige you to play the card on that unit. In most cases, though, the effect is stronger on the unit the card is named after.",
+      "key_facts": [
+        "A specialty card can be played on any unit",
+        "The card's name only identifies the Hero's card set",
+        "Effects are usually stronger on the namesake unit"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p09-03",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 9
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "abilities",
+        "units",
+        "neutral-units",
+        "recruitment",
+        "card:necromancy",
+        "card:diplomacy",
+        "faction:necropolis"
+      ],
+      "question_summary": "Does Necromancy also work for units that are not undead?",
+      "answer_summary": "No. By default the Necropolis faction controls only its own units; using units of other factions is possible only in some scenarios or through house rules. Some events and Diplomacy may let you recruit Neutral Units, but their cards have no \"Pack\" side, so those units cannot be Reinforced.",
+      "key_facts": [
+        "Necromancy cannot be used on units other than undead",
+        "By default Necropolis controls only its own units",
+        "Neutral Unit cards have no \"Pack\" side and cannot be Reinforced"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 28,
+        "also_pages": [
+          13
+        ],
+        "note": "Neutral Units: Diplomacy lets you Recruit a Neutral Unit if you have the Dwelling tier for it and pay the Recruitment cost on its card. That such units cannot be Reinforced is not stated in the Core Rulebook. The Necromancy card's own text is not in the rulebook either; p13 only restricts cards with the Necropolis symbol to the Necropolis faction."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 23,
+          "note": "Neutral Units added to your unit deck (e.g. through Diplomacy) cannot be Reinforced, as they are single-sided."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p09-04",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 9
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "abilities",
+        "resources",
+        "recruitment",
+        "card:necromancy",
+        "faction:necropolis"
+      ],
+      "question_summary": "Which resources does the discount of the Necromancy card cover - gold alone, or the others too?",
+      "answer_summary": "Gold alone: the gold part of the cost is cut in half, rounding down.",
+      "key_facts": [
+        "Necromancy halves only the gold amount",
+        "The halved amount is rounded down"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": {
+        "page": 25,
+        "note": "The Necromancy card is not described in the rulebook. For contrast: the half-cost Reinforce offered by a Settlement is rounded up."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p09-05",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 9
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "combat",
+        "spells",
+        "instant",
+        "retaliation",
+        "timing",
+        "card:sorrow"
+      ],
+      "question_summary": "If Sorrow is cast right before an enemy unit retaliates, how long does its effect last?",
+      "answer_summary": "It does not work then. Sorrow's effect is Instant and applies at the moment the card is played; the booklet's reason is that a unit about to retaliate has already begun its activation. The right target is a unit whose activation in the current round is still to come.",
+      "key_facts": [
+        "Sorrow has an Instant effect",
+        "Played before a Retaliation attack it does not work",
+        "Target for Sorrow: a unit still waiting to activate in the current round"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p09-06",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 9
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "combat",
+        "spells",
+        "units",
+        "neutral-units",
+        "special-ability",
+        "card:disrupting-ray",
+        "unit:black-dragons"
+      ],
+      "question_summary": "Can I use Disrupting Ray to disable the Black Dragons' special ability?",
+      "answer_summary": "On the Neutral Unit, yes. For the faction unit it depends on the side: a Pack of Black Dragons ignores all spell effects, so the spell cannot be used on it; a Few of Black Dragons only reduces the damage taken from spells, so the spell can be used on them. An ability that ignores spell effects works for both players - your own spells have no effect on your own Pack of Black Dragons either.",
+      "key_facts": [
+        "Neutral Black Dragons: Disrupting Ray can be used",
+        "Pack of Black Dragons: ignores all spell effects, the spell cannot be used on it",
+        "Few of Black Dragons: the ability only reduces spell damage, the spell can be used",
+        "An 'ignore spell effects' ability also blocks the owner's own spells"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p09-07",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 9
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "combat",
+        "spells",
+        "cards",
+        "targeting",
+        "units",
+        "card:chain-lightning"
+      ],
+      "question_summary": "Cards like Chain Lightning can affect several units. Who chooses the targets when more than one unit could be hit?",
+      "answer_summary": "Whoever plays the card - here and in every comparable case. The booklet extends this to units whose attack can hit several units.",
+      "key_facts": [
+        "Targets are picked by the card's player",
+        "Same principle for units with multi-target attacks",
+        "The booklet prints the card name as \"Chain Lighting\""
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [
+        {
+          "doc": "cg-core",
+          "page": 13,
+          "note": "The spell is listed as 'Chain Lightning (x2)'."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p09-08",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 9
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "spells",
+        "cards",
+        "schools-of-magic",
+        "card:magic-arrow"
+      ],
+      "question_summary": "How many Schools of Magic can a Magic Arrow spell benefit from?",
+      "answer_summary": "Magic Arrow is a member of every School of Magic, yet only 1 school's benefit can be applied to it at any one time. It is also treated as a basic Spell card.",
+      "key_facts": [
+        "Magic Arrow: member of all Schools of Magic",
+        "It benefits from only 1 school at a time",
+        "It is a basic Spell card for rules purposes"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": {
+        "page": 14,
+        "note": "The Core Rulebook only labels a 'Magic School symbol' on its Spell card diagram; bonuses from Schools of Magic come from expansion rules."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Fortress Mission Book, page 4",
+      "see_also": [
+        {
+          "doc": "mb-fortress",
+          "page": 4,
+          "note": "Schools of Magic (Air, Fire, Earth, Water): the NOTE says Magic Arrow belongs to all Schools but can benefit from a bonus from only one School at a time."
+        },
+        {
+          "doc": "tournament-book",
+          "page": 4,
+          "note": "Optional rules: 'Magic Arrow is a Basic Spell.'"
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p09-09",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 9
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "permanent-cards",
+        "heroes",
+        "secondary-hero"
+      ],
+      "question_summary": "What is the limit for Permanent cards - does each Hero get one?",
+      "answer_summary": "No: the limit is a single Permanent card in play. A second one can be played only by discarding the one currently in use.",
+      "key_facts": [
+        "Limit: 1 Permanent card in play",
+        "A new one requires discarding the one in use"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": {
+        "page": 13,
+        "note": "The Core Rulebook lists four effect types - Instant, Activation, Map and Ongoing; Permanent cards are an expansion element."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Rampart Mission Book, page 3",
+      "see_also": [
+        {
+          "doc": "mb-rampart",
+          "page": 3,
+          "note": "A played Permanent card stays in front of you until it is discarded or replaced by another Permanent card; 'A Hero may only have one card of this type at a time.'"
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p09-10",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 9
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "hand",
+        "timing",
+        "card-wording"
+      ],
+      "question_summary": "The effect of a card I play makes me discard several cards. May the played card itself be counted as one of them?",
+      "answer_summary": "No. A played card is discarded only after its effect has been resolved, so the discards it asks for have to be made first, with other cards. Read the card's sequence of steps before you play it - in some cases drawing comes first.",
+      "key_facts": [
+        "The played card does not count toward its own discard requirement",
+        "Resolve the effect first, then discard the played card",
+        "Follow the sequence printed on the card (drawing sometimes precedes discarding)"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 13,
+        "note": "General Card Rules 5: 'After a card is used, discard it.' Cards whose effect requires discarding other cards are not discussed."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p09-11",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 9
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "astrologers-proclaim",
+        "events",
+        "turn-order",
+        "timing"
+      ],
+      "question_summary": "In what order are Astrologers Proclaim cards and Event cards resolved?",
+      "answer_summary": "Both types are meant to be resolved simultaneously. Where that cannot be done, an Astrologers card follows the players' turn order, the first player going first, while an Event card goes clockwise from the player who drew it.",
+      "key_facts": [
+        "Default: resolved simultaneously",
+        "Astrologers cards otherwise: in turn order, first player first",
+        "Event cards otherwise: clockwise from the player who drew the card"
+      ],
+      "quote": {
+        "text": "Both types of cards should be resolved simultaneously.",
+        "page": 9
+      },
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 9,
+        "note": "Round Order: an Astrologers Proclaim card is drawn, read out loud and resolved at the start of each Astrologers' Round; no order among the players is given. Event cards do not exist in the Core Rulebook."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Fortress Mission Book, page 3",
+      "see_also": [
+        {
+          "doc": "mb-fortress",
+          "page": 3,
+          "note": "Event cards are drawn at the start of each Resource round except the first; without a stated order the players act clockwise from the one who drew the card, and unconnected actions may be performed simultaneously."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p09-12",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 9
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "instant",
+        "map",
+        "resources",
+        "recruitment",
+        "movement"
+      ],
+      "question_summary": "Are Instant cards restricted to Combat, or do they also work on the Map?",
+      "answer_summary": "They work on the Map too: any card bearing the Instant symbol may be played there, though not every one gives a benefit - a card that only concerns Combat would be wasted. Worth playing on the Map are cards that bring resources, make Recruiting cheaper or grant your Hero extra movement.",
+      "key_facts": [
+        "Instant-symbol cards are playable on the Map without exception",
+        "Useful on the Map: cards that give resources, reduce the cost of Recruiting, or give additional movement"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 13,
+        "note": "General Card Rules 4: Instant effects resolve immediately; only Map effects are barred from Combat and Activation effects are tied to a unit's activation. Nothing forbids Instant cards outside Combat, which the booklet confirms."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": 10
+    },
+    {
+      "id": "AA-p10-01",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 10
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "spells",
+        "instant",
+        "ongoing",
+        "card:knowledge"
+      ],
+      "question_summary": "After an Instant card has been played, can Knowledge bring it back so that it is played a second time?",
+      "answer_summary": "Yes - returning an Instant spell card and playing it a second time is fine. Ongoing spells are different: such a card leaves play only when its effect runs out or is used, so one card cannot deliver its effect twice. Two separate copies of an Ongoing card may both be played.",
+      "key_facts": [
+        "Instant spell cards can be returned with Knowledge and played again",
+        "The same Ongoing card cannot be played 2 times for the same effect",
+        "Playing 2 copies of one Ongoing card is allowed"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": {
+        "page": 14,
+        "also_pages": [
+          30
+        ],
+        "note": "The Knowledge card's effect is not described in the rulebook. Related general rule: a player may cast only one spell per Combat round (p14, p30); the booklet's p11 answer says a Knowledge card played at Expert level can increase that limit."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p10-02",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 10
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "abilities",
+        "levels",
+        "experience",
+        "timing",
+        "card:learning"
+      ],
+      "question_summary": "When can a Learning Ability card be used?",
+      "answer_summary": "Right when your Hero levels up.",
+      "key_facts": [
+        "Learning: used when the Hero gains a level"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p10-03",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 10
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "abilities",
+        "recruitment",
+        "neutral-units",
+        "buildings",
+        "town",
+        "card:diplomacy"
+      ],
+      "question_summary": "Which units can I Recruit with a Diplomacy card?",
+      "answer_summary": "Only units of a tier for which you have the matching Dwelling, and you still pay the unit's cost. If you have Dwellings for Bronze units only, for example, you cannot Recruit units of any other tier.",
+      "key_facts": [
+        "Recruiting requires paying the unit's cost and having the Dwelling for its tier",
+        "Only Bronze Dwellings: only Bronze-tier units"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 28,
+        "note": "Neutral Units: Diplomacy lets you Recruit a Neutral Unit if you have the Dwelling tier required for units of that tier (e.g. a Tier 3 Dwelling for Azure units) and pay the Recruitment cost on the unit's card."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 28",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p10-04",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 10
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "abilities",
+        "deck",
+        "card:necromancy",
+        "faction:necropolis"
+      ],
+      "question_summary": "What can a faction other than Necropolis do when it draws a Necromancy card?",
+      "answer_summary": "It has two options. Either reveal the card to the other players, discard it to the Ability discard pile and take a replacement Ability card; or keep it in its own deck of Might & Magic. A kept card is dead weight, though: only a Hero of the Necropolis faction may use cards that carry the Necropolis icon.",
+      "key_facts": [
+        "Option 1: reveal it, discard it to the Ability discard pile, draw another Ability card",
+        "Option 2: add it to the Might & Magic deck - but it cannot be used",
+        "Necropolis-icon cards: usable by a Necropolis faction Hero only"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 13,
+        "note": "Note under Ability and Statistic Cards: faction-specific cards may be added to any faction's deck but used only by their faction; when you Search the Ability deck and find one you cannot use, you may reveal it, discard it and draw an additional card; Necropolis-symbol cards are for the Necropolis faction only."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 13",
+      "see_also": [
+        {
+          "doc": "intro-scenario",
+          "page": 23,
+          "note": "Same rule for the Necromancy Ability card: a non-Necropolis player may discard it and draw another, or gain it without being able to play it."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p10-05",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 10
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "specialty",
+        "spells",
+        "card:knowledge"
+      ],
+      "question_summary": "Does a Knowledge card work on a Specialty card, bringing it back to hand?",
+      "answer_summary": "No. Knowledge cards work only for Spell cards, so a Specialty card cannot be returned with them.",
+      "key_facts": [
+        "Knowledge cards return Spell cards only",
+        "Specialty cards cannot be returned with Knowledge"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p10-06",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 10
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "combat",
+        "units",
+        "unit:hydras",
+        "special-ability",
+        "attack-die",
+        "targeting"
+      ],
+      "question_summary": "What is the real number of attacks a Hydras unit gets?",
+      "answer_summary": "When they attack, their special ability is resolved: it allows attacks on as many as 2 units adjacent to them. These are separate attacks, each with an attack roll of its own.",
+      "key_facts": [
+        "Hydras: attack up to 2 adjacent units",
+        "Each attack is separate and has its own attack roll"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p10-07",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 10
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "cards",
+        "artifacts",
+        "spells",
+        "rarity",
+        "schools-of-magic",
+        "card:magic-arrow"
+      ],
+      "question_summary": "How can I tell the rarity of a card?",
+      "answer_summary": "Artifacts: by the border of the card. Spells: count the School of Magic symbols in the card's corners - a Basic spell has 1, an Expert spell 4. Magic Arrow is the exception: its 4 symbols are all different, since the spell is part of four schools.",
+      "key_facts": [
+        "Artifact rarity is shown by the card's border",
+        "Basic spell: 1 School of Magic symbol; Expert spell: 4 symbols",
+        "Magic Arrow: 4 different symbols (it belongs to four schools)"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 14,
+        "note": "Artifact cards come in 3 levels (Minor, Major, Relic), and the diagrams show a Basic and an Expert Spell card with a 'Magic School symbol', but the text does not explain how to read rarity from borders or symbol counts."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 14",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p10-08",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 10
+      },
+      "section_printed": "CARDS",
+      "topic_tags": [
+        "combat",
+        "spells",
+        "attack-die",
+        "spell-power",
+        "card:mirth"
+      ],
+      "question_summary": "What exactly may be rerolled under the Mirth spell?",
+      "answer_summary": "That depends on the spell's power. In every case each Attack die may be rerolled once; what changes is for how long: with 0 Spell Power only during the activation in which the spell is cast, with 2 Spell Power during the Combat round in which it is cast, with 4 Spell Power until the end of the Combat.",
+      "key_facts": [
+        "Mirth with 0 Spell Power: reroll each Attack die once, only during the activation in which it is cast",
+        "With 2 Spell Power: only during the Combat round in which it is cast",
+        "With 4 Spell Power: until the end of the Combat"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p10-09",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 10
+      },
+      "section_printed": "SOLO MODE",
+      "topic_tags": [
+        "ai-solo",
+        "experience",
+        "combat",
+        "heroes"
+      ],
+      "question_summary": "How much experience do I get for defeating an AI hero?",
+      "answer_summary": "Only what the scenario says. Everything gained from fighting an AI hero, experience included, is stated in the scenario; if the scenario says nothing about it, you gain nothing.",
+      "key_facts": [
+        "Rewards for defeating an AI hero (experience included) come from the scenario text only",
+        "Scenario silent: nothing is gained"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "changes",
+      "core_rulebook_ref": {
+        "page": 32,
+        "also_pages": [
+          11,
+          33
+        ],
+        "note": "Combat Experience: defeating 'an Enemy Hero or Neutral Units' gives the Main Hero experience according to the Enemy Hero's level compared with your own (none, 1 or 2 Experience symbols; also p11). The Player vs AI chapter (p33) calls AI opponents Enemy Heroes, is silent on rewards and defines no level for them. The booklet takes AI heroes out of the general rule: no experience unless the scenario grants it."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [
+        {
+          "doc": "mb-core",
+          "page": 18,
+          "note": "Campaign rules: in the Mission Book the AI Hero(es) are referred to as the Enemy Hero(es)."
+        },
+        {
+          "doc": "mb-core",
+          "page": 20,
+          "note": "Example of an AI Hero setup: the Enemy Army is given as 'IV Level Neutral Army, a Few Minotaurs' - a Neutral Army level and a unit list, no Hero level."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p10-10",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 10
+      },
+      "section_printed": "SOLO MODE",
+      "topic_tags": [
+        "ai-solo",
+        "cards",
+        "combat",
+        "paralysis"
+      ],
+      "question_summary": "What does \"special status\" on the AI cards mean?",
+      "answer_summary": "Harmful effects that can be on your unit - paralysis is the example given.",
+      "key_facts": [
+        "\"special status\" = harmful effects affecting a unit, such as paralysis"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": {
+        "page": 33,
+        "note": "AI cards appear only as a labelled diagram (name, description, difficulty modifiers, card type); the words 'special status' do not occur in the Core Rulebook."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p10-11",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 10
+      },
+      "section_printed": "SOLO MODE",
+      "topic_tags": [
+        "ai-solo",
+        "cards",
+        "combat",
+        "ongoing",
+        "units"
+      ],
+      "question_summary": "Where are the Attack and Defense AI cards placed, and how long do their effects last?",
+      "answer_summary": "Always on one of the Unit cards of the AI army, never on a Unit card of the player's army. The card stays on that unit until its effect is used: treat it as an Ongoing card and discard it once the effect has been resolved.",
+      "key_facts": [
+        "Attack and Defense AI cards are placed on a Unit card in the AI army only",
+        "The card stays until its effect is used; treat it as Ongoing and discard it afterwards"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 33,
+        "note": "AI Combat: every time the AI activates a unit, a card is drawn from the AI deck and its effect resolved in the AI's stead. Where a drawn card is put and how long it stays is not described."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [
+        {
+          "doc": "cg-core",
+          "page": 7,
+          "note": "The 20 AI Hero cards are named Attack (A/B), Defense (A/B), Cast a spell (A/B) and Use a skill (A/B)."
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p10-12",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 10
+      },
+      "section_printed": "SOLO MODE",
+      "topic_tags": [
+        "ai-solo",
+        "combat",
+        "retreat",
+        "surrender",
+        "neutral-units",
+        "defeat"
+      ],
+      "question_summary": "A solo scenario forbids losing \"a fight with an Enemy Army\". Is that only the destruction of my army, or do a retreat and a surrender count as well?",
+      "answer_summary": "Surrender does not exist in the solo campaign, because an AI hero is not \"an enemy player\". A retreat from Neutral Units (other than Azure) remains possible, but for scenario conditions in the solo campaign it is a lost fight with an Enemy Army. Where a scenario does not allow any such loss, retreating is therefore ruled out too.",
+      "key_facts": [
+        "Solo campaign: no surrender (AI heroes are not \"an enemy player\")",
+        "Retreat (Neutral Units other than Azure only) = a lost fight with an Enemy Army in the solo campaign",
+        "Scenario forbids losing such fights: retreat is blocked too"
+      ],
+      "quote": {
+        "text": "in the solo campaign, it will qualify as losing a fight with an Enemy Army",
+        "page": 10
+      },
+      "relation_to_core_rulebook": "changes",
+      "core_rulebook_ref": {
+        "page": 32,
+        "note": "End of Combat: surrender is possible only when fighting an enemy player and retreat only against Neutral Units other than Azure tier - both as in the booklet. But the rulebook also states 'Retreating from Combat does not count as a defeat'; the booklet makes a retreat count as a lost fight for scenario conditions in the solo campaign."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [
+        {
+          "doc": "mb-rampart",
+          "page": 11,
+          "note": "'You lose a fight with an Enemy Army' is printed as a loss condition of a campaign scenario (again on p16)."
+        },
+        {
+          "doc": "mb-core",
+          "page": 21,
+          "note": "A comparable loss condition in the first Castle campaign scenario: 'You lose one Combat encounter.'"
+        }
+      ],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p11-01",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 11
+      },
+      "section_printed": "DIFFERENCES BETWEEN THE PC AND THE BOARD GAMES",
+      "topic_tags": [
+        "video-game-difference",
+        "town",
+        "units",
+        "recruitment",
+        "population-token",
+        "timing"
+      ],
+      "question_summary": "Must my Hero be back in the Town before I can recruit more units?",
+      "answer_summary": "No. Recruiting works wherever your Hero is on the Map and even outside your own turn, but only once per round. Populations are not limited: unlike the PC game, there is no waiting a week for dwellings to restock.",
+      "key_facts": [
+        "Recruiting is possible from any place on the Map",
+        "Also when it is not your turn",
+        "Once per round",
+        "Populations are not limited"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 10,
+        "also_pages": [
+          26
+        ],
+        "note": "Town Actions: each once per round, on your turn or another player's; no requirement about where the Hero stands is printed. p26: any number of units while resources last."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p11-02",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 11
+      },
+      "section_printed": "DIFFERENCES BETWEEN THE PC AND THE BOARD GAMES",
+      "topic_tags": [
+        "video-game-difference",
+        "locations",
+        "location:witch-hut",
+        "map"
+      ],
+      "question_summary": "Can a Witch Hut be visited several times, as in the video game?",
+      "answer_summary": "No. On the board a Witch Hut gives a single visit per game.",
+      "key_facts": [
+        "Each Witch Hut: one visit per game"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 21,
+        "also_pages": [
+          19,
+          34
+        ],
+        "note": "Witch Hut is a Visitable location (p21); a Visitable field gets a Black cube once visited and then counts as an empty field (p19). An optional variant (p34) removes the Black cubes from Visitable fields on rounds 4, 8 and 12."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 19, 21",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p11-03",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 11
+      },
+      "section_printed": "DIFFERENCES BETWEEN THE PC AND THE BOARD GAMES",
+      "topic_tags": [
+        "video-game-difference",
+        "secondary-hero",
+        "heroes",
+        "recruitment",
+        "units"
+      ],
+      "question_summary": "Is a third Hero possible, i.e. more than 1 additional Hero?",
+      "answer_summary": "No, only one. On the other hand, nobody has to travel back to the Town to collect troops: a unit can be used by your Heroes from the moment it is Recruited.",
+      "key_facts": [
+        "Only 1 additional Hero can be recruited",
+        "Recruited units are available to your Heroes immediately, without returning to the Town"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 11,
+        "note": "Secondary Heroes: each player can control up to two Heroes at a time (the Main Hero and one Secondary Hero recruited for 10 gold with the Population token); a Secondary Hero in Combat uses your units."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 11",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p11-04",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 11
+      },
+      "section_printed": "DIFFERENCES BETWEEN THE PC AND THE BOARD GAMES",
+      "topic_tags": [
+        "video-game-difference",
+        "morale",
+        "combat",
+        "units"
+      ],
+      "question_summary": "Can I use a Positive Morale token to give one of my units an additional activation?",
+      "answer_summary": "No. Morale works differently in this game: the token pays for one of the Morale actions that the Rulebook lists.",
+      "key_facts": [
+        "A Positive Morale token does not give an additional activation",
+        "It is spent on a Morale action from the Rulebook's list"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 10,
+        "note": "Morale Actions: a Positive Morale token is used to draw a card from your deck, to discard any number of cards and draw that many, or to reroll a die."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 10",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p11-05",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 11
+      },
+      "section_printed": "DIFFERENCES BETWEEN THE PC AND THE BOARD GAMES",
+      "topic_tags": [
+        "video-game-difference",
+        "cards",
+        "abilities",
+        "spells",
+        "combat",
+        "card:resistance"
+      ],
+      "question_summary": "Can the Resistance ability stop a spell that the enemy casts on one of their own units?",
+      "answer_summary": "Yes. In this game Resistance can be used against any spell.",
+      "key_facts": [
+        "Resistance can be used against any spell, including one the enemy casts on their own unit"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p11-06",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 11
+      },
+      "section_printed": "DIFFERENCES BETWEEN THE PC AND THE BOARD GAMES",
+      "topic_tags": [
+        "video-game-difference",
+        "units",
+        "unit:dwarves",
+        "special-ability",
+        "spells",
+        "specialty",
+        "attack-die"
+      ],
+      "question_summary": "When I cast a spell on Dwarves in my own army, is the die roll of their special ability still required?",
+      "answer_summary": "Yes. Their special ability reacts to every spell or specialty that targets them, your own ones too.",
+      "key_facts": [
+        "The Dwarves' ability is checked for every spell or specialty that targets them - the owner's included"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "not-covered-in-rulebook",
+      "core_rulebook_ref": null,
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p11-07",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 11
+      },
+      "section_printed": "DIFFERENCES BETWEEN THE PC AND THE BOARD GAMES",
+      "topic_tags": [
+        "video-game-difference",
+        "spells",
+        "cards",
+        "abilities",
+        "units",
+        "card:necromancy",
+        "card:bless",
+        "faction:necropolis"
+      ],
+      "question_summary": "Are any spells, such as Bless, unavailable to some factions, or can every faction use them on any unit?",
+      "answer_summary": "There are no such spells. The single faction restriction is on the Necromancy ability; every other effect may target units of any type as long as the card's own rules permit it.",
+      "key_facts": [
+        "Faction-restricted: the Necromancy ability only",
+        "Any other effect: usable on every type of unit, subject to the card's own rules"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 13,
+        "note": "Faction-specific cards can be used only by their faction; the only symbol the rulebook names is the Necropolis one. No faction limits are printed for Spell cards."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": null,
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p11-08",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 11
+      },
+      "section_printed": "DIFFERENCES BETWEEN THE PC AND THE BOARD GAMES",
+      "topic_tags": [
+        "video-game-difference",
+        "combat",
+        "ranged",
+        "units"
+      ],
+      "question_summary": "Does having an enemy unit next to it strip a Ranged unit of its Ranged type?",
+      "answer_summary": "No. Everything that modifies Ranged units still applies to it. Its choices are restricted, however: attacking the neighbouring unit or moving are the only ones, and the penalties apply.",
+      "key_facts": [
+        "The unit keeps the Ranged type and its modifiers",
+        "With an adjacent enemy: attack the adjacent unit or move",
+        "Penalties apply"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "clarifies",
+      "core_rulebook_ref": {
+        "page": 27,
+        "note": "Unit Types, Ranged: free choice of target only while no enemy unit is adjacent; attacking an adjacent unit carries the combat penalty (roll 2 Attack dice, resolve the lower). The rulebook never changes the unit's type."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 27",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p11-09",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 11
+      },
+      "section_printed": "DIFFERENCES BETWEEN THE PC AND THE BOARD GAMES",
+      "topic_tags": [
+        "video-game-difference",
+        "spells",
+        "cards",
+        "combat",
+        "expert-effects",
+        "card:knowledge"
+      ],
+      "question_summary": "What is the limit on playing Spell cards?",
+      "answer_summary": "As a rule one spell per Combat round. Unlike in the PC game, the effects of some cards can increase your spell limit - a Knowledge card played at Expert level is the example.",
+      "key_facts": [
+        "Default: 1 spell per Combat round",
+        "Some card effects increase the spell limit, e.g. a Knowledge card played at Expert level"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "adds",
+      "core_rulebook_ref": {
+        "page": 14,
+        "also_pages": [
+          30
+        ],
+        "note": "Spell Cards: a player may cast a spell only once per Combat round (p30: a maximum of one Spell card per Combat round). Raising the limit through card effects is not mentioned."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 14",
+      "see_also": [],
+      "continues_on_page": null
+    },
+    {
+      "id": "AA-p11-10",
+      "source": {
+        "doc": "astrologers-answer",
+        "page": 11
+      },
+      "section_printed": "DIFFERENCES BETWEEN THE PC AND THE BOARD GAMES",
+      "topic_tags": [
+        "video-game-difference",
+        "cards",
+        "artifacts",
+        "deck",
+        "hand"
+      ],
+      "question_summary": "Is there a limit on how many times one artifact - or any card - can be used?",
+      "answer_summary": "Once per pass through your deck: a used card is placed on top of your discard pile. After the whole current deck of Might & Magic has been used or discarded, the discard pile is shuffled to form the next deck, and the card is usable again once drawn. Plenty of effects shorten the wait, e.g. ones that fetch a card straight out of the discard pile.",
+      "key_facts": [
+        "Every card is used once and then goes on top of the discard pile",
+        "When the deck runs out, the discard pile is shuffled into a new deck of Might & Magic",
+        "Some effects let you take a card directly from the discard pile"
+      ],
+      "quote": null,
+      "relation_to_core_rulebook": "restates",
+      "core_rulebook_ref": {
+        "page": 13,
+        "note": "General Card Rules 5-6: a used card goes to your individual discard pile; when the deck of Might and Magic is empty and you need to draw, the discard pile is shuffled to form a new deck."
+      },
+      "extraction": "paraphrase",
+      "printed_reference": "Core Game Rulebook, page 13",
+      "see_also": [],
+      "continues_on_page": null
+    }
+  ],
+  "issues": [
+    {
+      "id": "ISS-01",
+      "kind": "ambiguity",
+      "page": 2,
+      "also_pages": [],
+      "description": "Standing of the booklet. The designers' letter says the rules in the rulebooks are accurate and that reading the booklet is not mandatory, yet several answers differ from the Core Rulebook text (paralysis p7, ignore-retaliation p6, Effect Obstacles p6, solo retreat and AI-hero rewards p10). The priority list on p3 (cards in play, unit cards, town boards, Mission books, Rulebook) does not say where this booklet itself ranks.",
+      "quote": "all the rules presented in the rulebooks are accurate",
+      "entry_ids": [
+        "AA-p03-01"
+      ],
+      "compared_with": []
+    },
+    {
+      "id": "ISS-02",
+      "kind": "typo",
+      "page": 2,
+      "also_pages": [
+        11
+      ],
+      "description": "Naming. The letter calls the game 'Heroes of Might & Magic: The Board Game' (no 'III') but is signed by the 'Heroes of Might and Magic III: The Board Game Designers Team'. The last section is titled with the plural 'Board Games' (table of contents p2, heading p11). The cover says 'ASTROLOGERS ANSWER', while the Core Game Content Guide (p33) lists the same booklet as 'Designer's Commentary'.",
+      "quote": "“Heroes of Might & Magic: The Board Game.”",
+      "entry_ids": [],
+      "compared_with": [
+        {
+          "doc": "cg-core",
+          "page": 33
+        }
+      ]
+    },
+    {
+      "id": "ISS-03",
+      "kind": "missing",
+      "page": 3,
+      "also_pages": [],
+      "description": "First-round income. The answer (no production income in round 1) cites only 'Player's Aid'. The Player's Aid page of the Core Rulebook (p40) says nothing about the first round, and the separate Player's Aid sheet is shown in the Core Game Content Guide (p34) only as a thumbnail too small to read, so the reference could not be verified. The Core Rulebook text (p9) gives income at the start of every Resource round without exception; on the Round tracker pictured in the Rulebook Supplement (p19) space 1 sits in the Resource-round row (in a different colour), so a literal reading of p9 would give income in round 1.",
+      "quote": "No, in the first round, you only get “starting resources” described in each scenario.",
+      "entry_ids": [
+        "AA-p03-02"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 9
+        },
+        {
+          "doc": "rulebook",
+          "page": 40
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 19
+        },
+        {
+          "doc": "cg-core",
+          "page": 34
+        }
+      ]
+    },
+    {
+      "id": "ISS-04",
+      "kind": "ambiguity",
+      "page": 3,
+      "also_pages": [],
+      "description": "Alliance turn order. The closing parenthesis speaks of swapping 'each turn', where each round is presumably meant. The answer does not say which team starts. The Core Rulebook has no Alliance rules to compare with (p6 points to the expansion books).",
+      "quote": "each turn you can swap within a team",
+      "entry_ids": [
+        "AA-p03-03"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "ISS-05",
+      "kind": "ambiguity",
+      "page": 3,
+      "also_pages": [],
+      "description": "'Forced to resolve'. The answer says a field must be resolved on entering, but many location texts in the Core Rulebook are worded as options ('You may ...', p21-23). The booklet does not say whether 'resolve' still leaves those choices open. The Rulebook Supplement (p27) says a Visitable field gets its Black cube even if the player chooses not to use the effect.",
+      "quote": "Yes, you need to resolve the field, starting with the combat (if applicable).",
+      "entry_ids": [
+        "AA-p03-05"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 19
+        },
+        {
+          "doc": "rulebook",
+          "page": 21
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "id": "ISS-06",
+      "kind": "ambiguity",
+      "page": 3,
+      "also_pages": [],
+      "description": "Search (X). The question - how to get a spell of one particular School - is not answered directly. The booklet's summary of Search (X) is looser than Core Rulebook p13: 'pick a card from the discard pile' (rulebook: only the top card of that deck's discard pile) and 'draw random X cards' (rulebook: look at the top X cards, keep one, discard the others).",
+      "quote": "you can either pick a card from the discard pile or draw random X cards from the top of the Spell deck",
+      "entry_ids": [
+        "AA-p03-07"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "ISS-07",
+      "kind": "ambiguity",
+      "page": 3,
+      "also_pages": [],
+      "description": "Re-flagging a Settlement. The booklet says a bonus has to be chosen; the Core Rulebook says 'you may select your reward' (p24) and 'you may choose one of the following bonuses' (p25). The reference printed under the answer is page 19 (Location Categories), while the Settlement bonuses are on pages 24-25.",
+      "quote": "You have to choose one of the listed bonuses",
+      "entry_ids": [
+        "AA-p03-10"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 19
+        },
+        {
+          "doc": "rulebook",
+          "page": 24
+        },
+        {
+          "doc": "rulebook",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "ISS-08",
+      "kind": "layout",
+      "page": 3,
+      "also_pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "description": "Reading order. Four answers run over a page break (p6 to p7, p7 to p8, p8 to p9, p9 to p10), and the rulebook reference of the p6 answer is printed on p7. On p3 a question ends the left column and its answer starts the right column; on p5 an answer is split between the columns. Section headings stand in the middle of pages, so the first five questions on p4 still belong to GAME MECHANICS and the first one on p5 to HEROES. A unit question (how many attacks Hydras have) appears under CARDS on p10.",
+      "quote": null,
+      "entry_ids": [
+        "AA-p03-06",
+        "AA-p05-07",
+        "AA-p06-14",
+        "AA-p07-11",
+        "AA-p08-11",
+        "AA-p09-12",
+        "AA-p10-06"
+      ],
+      "compared_with": []
+    },
+    {
+      "id": "ISS-09",
+      "kind": "ambiguity",
+      "page": 4,
+      "also_pages": [],
+      "description": "Thin and thick lines. The Core Rulebook page cited (p18) knows a 'solid yellow line along a field's edges' that marks a Blocked field which cannot be entered (p24: 'thick yellow border') and labels a 'Border line' in its diagram; it does not speak of thin and thick lines between fields. The booklet treats the thick line as a barrier between fields that a card or a scenario rule can open, which the rulebook does not mention. The Rulebook Supplement (p11) names two things: yellow lines on the starting tiles that cannot be crossed, and fields with a bold yellow border that cannot be entered.",
+      "quote": "The thick line blocks the path and your movement.",
+      "entry_ids": [
+        "AA-p04-01"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 18
+        },
+        {
+          "doc": "rulebook",
+          "page": 24
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "ISS-10",
+      "kind": "ambiguity",
+      "page": 4,
+      "also_pages": [],
+      "description": "Second Grail field. It is 'treated as an empty field' and yet its Combat must be resolved, whereas Core Rulebook p19 defines empty fields as fields whose entering triggers no Combat against Neutral Units. The booklet does not say whether that Combat is fought once or on every entry.",
+      "quote": "treated as an empty field, although Combat must still be resolved upon entering",
+      "entry_ids": [
+        "AA-p04-02"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 19
+        },
+        {
+          "doc": "rulebook",
+          "page": 23
+        }
+      ]
+    },
+    {
+      "id": "ISS-11",
+      "kind": "ambiguity",
+      "page": 4,
+      "also_pages": [],
+      "description": "Morale card. The question concerns a 'Morale card' giving +1 to Attack, Defense or 'Combat power', and the answer mentions 'the adventure mode'. None of this exists in the Core Rulebook (Morale tokens only); it matches the Morale card decks and the Adventure Mode of the Battlefield expansion (Battlefield Rulebook p5, p7), which the booklet does not name. That rulebook lets a Positive Morale card be used 'at any moment', while this answer requires the card to be played before Combat begins - presumably because of the card's own text, which is not available.",
+      "quote": "This card must be played before Combat begins",
+      "entry_ids": [
+        "AA-p04-05"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 10
+        },
+        {
+          "doc": "battlefield-rulebook",
+          "page": 5
+        },
+        {
+          "doc": "battlefield-rulebook",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "ISS-12",
+      "kind": "ambiguity",
+      "page": 4,
+      "also_pages": [
+        3,
+        10
+      ],
+      "description": "Hand or deck. p3 says every gained card goes into the hand; p4 says the level IV and VI Specialty cards are added 'to your deck' (Core Rulebook p12 uses the same words), while the Rulebook Supplement (p22) has such a card added 'to your hand'. The booklet does not say whether 'deck' means the draw pile or just the player's set of cards; p10 uses 'add this card to the faction's Might & Magic deck' in the same loose way.",
+      "quote": "The remaining two cards are added to your deck when your Hero gains levels “IV” or “VI.”",
+      "entry_ids": [
+        "AA-p04-06",
+        "AA-p03-09",
+        "AA-p10-04"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 12
+        },
+        {
+          "doc": "rulebook",
+          "page": 13
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "id": "ISS-13",
+      "kind": "ambiguity",
+      "page": 4,
+      "also_pages": [],
+      "description": "Secondary Hero and the Treasure die. The booklet has the experience result ignored. The Treasure die legend of the Core Rulebook (p18) says 'The player's Main Hero gains half an Experience Level', which read literally hands the result to the Main Hero whoever triggered the roll; p11 (the page the booklet cites) only says that a Secondary Hero cannot gain Experience. The booklet settles the point but does not mention the p18 wording.",
+      "quote": "Secondary Heroes cannot gain experience, so this effect is ignored.",
+      "entry_ids": [
+        "AA-p04-08"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 11
+        },
+        {
+          "doc": "rulebook",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "ISS-14",
+      "kind": "ambiguity",
+      "page": 4,
+      "also_pages": [],
+      "description": "Unanswered part. The question asks whether Specialty cards that name no specific unit (Josephine's, Mutare's) also work on neutral units. The answer only explains that Mutare's 'Dragons' cards apply to every unit with 'Dragons' in its name; it gives no yes or no for neutral units and does not mention Josephine's cards.",
+      "quote": "every unit with “Dragons” in its name qualifies for the doubled effect",
+      "entry_ids": [
+        "AA-p04-10"
+      ],
+      "compared_with": []
+    },
+    {
+      "id": "ISS-15",
+      "kind": "ambiguity",
+      "page": 5,
+      "also_pages": [],
+      "description": "Population token. 'Any time you want' answers a question about how many units and probably stands for 'any number of times' (Core Rulebook p26); read literally it is about timing. The sentence also presents hiring a Secondary Hero and recruiting/reinforcing units as alternatives ('or'): the Rulebook Supplement (p21) says 'instead of', whereas Core Rulebook p11 has the Secondary Hero paid for 'while expanding your army using the Population token'.",
+      "quote": "to Recruit a Secondary Hero or Recruit and Reinforce your units",
+      "entry_ids": [
+        "AA-p05-04"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 26
+        },
+        {
+          "doc": "rulebook",
+          "page": 10
+        },
+        {
+          "doc": "rulebook",
+          "page": 11
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "id": "ISS-16",
+      "kind": "missing",
+      "page": 5,
+      "also_pages": [],
+      "description": "Siege cards. The answer puts the Wall and Gate cards on 4 shadowed spaces of the centerline (the Core Game has 3 Wall cards and 1 Gate card, p4) but does not say where the Arrow Tower card goes; the Core Rulebook has no placement rule at all. The Rulebook Supplement (p25) places the Arrow Tower outside the board.",
+      "quote": "on which of these 4 spaces they place the gate card",
+      "entry_ids": [
+        "AA-p05-11"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 4
+        },
+        {
+          "doc": "rulebook",
+          "page": 17
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "ISS-17",
+      "kind": "contradiction",
+      "page": 6,
+      "also_pages": [],
+      "description": "Ignoring retaliation. The booklet applies a unit's 'Ignore Retaliation Attack' ability to all of its attacks. Core Rulebook p27 (repeated on the Player's Aid page, p40) says an Attack Action ability is resolved only on the first attack when a unit performs more than 1 attack, and the Rulebook Supplement (p13) presents the neutral Harpies' ignore-retaliation ability as an Attack Action resolved on the first attack. For abilities printed with the Attack Action symbol the texts disagree; the booklet does not mention the symbol and prints no rulebook reference under this answer. Which units carry the ability under which symbol could not be checked (unit cards are not in the text sources).",
+      "quote": "All attacks the unit is about to perform.",
+      "entry_ids": [
+        "AA-p06-02"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 27
+        },
+        {
+          "doc": "rulebook",
+          "page": 40
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 13
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "ISS-18",
+      "kind": "ambiguity",
+      "page": 6,
+      "also_pages": [
+        5
+      ],
+      "description": "Instant timing. 'They must be played before the attack roll' reads as an absolute rule. Core Rulebook p30 only bars Instant cards from the window between an attack roll and that attack's resolution ('unless otherwise stated'), and the booklet itself allows Instant cards after an attack and before the retaliation (p5) and has Resurrection cast at the moment a unit's HP drops to zero (p5). The sentence presumably concerns cards meant to affect that attack. The printed reference is page 31 (step 4); the general rule is on page 30.",
+      "quote": "they must be played before the attack roll",
+      "entry_ids": [
+        "AA-p06-06",
+        "AA-p05-09",
+        "AA-p05-13"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 30
+        },
+        {
+          "doc": "rulebook",
+          "page": 31
+        }
+      ]
+    },
+    {
+      "id": "ISS-19",
+      "kind": "contradiction",
+      "page": 6,
+      "also_pages": [],
+      "description": "Effect Obstacles. Core Rulebook p30 counts every card placed on the Combat board as a combat obstacle that blocks the movement of non-flying units. The booklet says the Effect Obstacle made by the Fire Wall spell can be entered by any unit, giving as reason that card rules supersede the Rulebook. 'Effect Obstacle' is a Battlefield-expansion term (Battlefield Rulebook p8 and p11: Effect, Obstacle and Wall/Gate tokens that 'replace and work as' the Core Game's Combat Obstacles); neither rulebook says that Effect tokens can be entered. The sentence is also garbled (stray comma) and can be read as saying that all Effect Obstacles are created by Fire Wall.",
+      "quote": "unlike all other Obstacles, the Effect Obstacles, are created by the Fire Wall spell",
+      "entry_ids": [
+        "AA-p06-09",
+        "AA-p06-08"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 30
+        },
+        {
+          "doc": "battlefield-rulebook",
+          "page": 8
+        },
+        {
+          "doc": "battlefield-rulebook",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "ISS-20",
+      "kind": "contradiction",
+      "page": 6,
+      "also_pages": [],
+      "description": "Losing all units to Neutral Units. The booklet moves the defeated Hero to a Town or Settlement the player controls. The Core Rulebook has that relocation only for a Main Hero defeated by another player (p32) and is silent for Neutral Units; p26, the page the booklet cites, covers only taking the starting units. The Rulebook Supplement (p24) says instead that a player who runs out of units against Neutral Units must retreat, and a retreat returns the Hero to the field it came from. The two booklets send the Hero to different places.",
+      "quote": "move your defeated Hero to a field with a Town or Settlement under your control",
+      "entry_ids": [
+        "AA-p06-13"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 26
+        },
+        {
+          "doc": "rulebook",
+          "page": 32
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 24
+        }
+      ]
+    },
+    {
+      "id": "ISS-21",
+      "kind": "contradiction",
+      "page": 7,
+      "also_pages": [
+        6
+      ],
+      "description": "Paralysis. The booklet lets a paralyzed unit lose its token and retaliate only when 1 or more damage is taken (p7; p6 repeats 'at least 1 damage dealt' for removing the token). Core Rulebook p30 removes the token as soon as the unit 'is attacked or takes any damage' and then gives it a Retaliation Attack if it has not retaliated in that Combat round - no damage needed. An attack that deals 0 damage is therefore handled differently, although the booklet cites that very page. The Rulebook Supplement (p25) words the rule like the booklet.",
+      "quote": "to do so, the unit must still take at least 1 [damage icon]",
+      "entry_ids": [
+        "AA-p07-02",
+        "AA-p06-04",
+        "AA-p07-07"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 30
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "ISS-22",
+      "kind": "ambiguity",
+      "page": 7,
+      "also_pages": [],
+      "description": "Giving up a Secondary Hero. Removing the Secondary Hero instead of fighting hands the enemy a Combat victory, but the consequences are not listed: Core Rulebook p11 gives a faction cube to 'the player who defeats a Secondary Hero', and p32 gives no Experience for fighting a Secondary Hero. Whether the cube changes hands when the Hero is simply removed is left open. The booklet says a new Secondary Hero can be recruited 'normally'; the rulebook says on your next turn.",
+      "quote": "this counts as a Combat victory for the enemy",
+      "entry_ids": [
+        "AA-p07-03"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 11
+        },
+        {
+          "doc": "rulebook",
+          "page": 32
+        }
+      ]
+    },
+    {
+      "id": "ISS-23",
+      "kind": "ambiguity",
+      "page": 7,
+      "also_pages": [
+        11
+      ],
+      "description": "Pinned Ranged unit. Both answers (p7, p11) say the unit may only attack the adjacent unit 'or' move. In the Core Rulebook a Ranged unit can attack and then move up to 1 space (p27; p31 step 2: it may only attack before moving), and the Rulebook Supplement (p24) says the same. Whether the booklet's 'or' forbids attacking the adjacent unit and then moving is not clear; 'either move or attack' is the Battlefield-board rule for Ranged units (Battlefield Rulebook p9, p12).",
+      "quote": "a ranged unit can only either attack an adjacent unit or move",
+      "entry_ids": [
+        "AA-p07-06",
+        "AA-p11-08"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 27
+        },
+        {
+          "doc": "rulebook",
+          "page": 31
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 24
+        },
+        {
+          "doc": "battlefield-rulebook",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "ISS-24",
+      "kind": "ambiguity",
+      "page": 8,
+      "also_pages": [
+        6
+      ],
+      "description": "'Every time' abilities. The Wyverns' cube is placed every time the unit performs an attack (p8) and the Liches' ability 'works every time the Liches attack' (p6). The booklet does not say which ability symbol these effects carry or whether Retaliation Attacks count. For an Attack Action ability the Core Rulebook (p27) limits the effect to the first attack of a unit that attacks more than once, and the Rulebook Supplement (p25) excludes retaliation attacks.",
+      "quote": "every time a Wyverns unit performs an attack",
+      "entry_ids": [
+        "AA-p08-08",
+        "AA-p06-05"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 27
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "ISS-25",
+      "kind": "contradiction",
+      "page": 8,
+      "also_pages": [
+        10
+      ],
+      "description": "Knowledge card (inside the booklet). p8 says of discarded Ongoing cards in general - its example is 'a card that affects a unit' - that a Knowledge card can always bring the discarded card back to hand. p10 says Knowledge cards work only for Spell cards and cannot return a Specialty card. The p8 sentence is therefore too broad for Ongoing cards that are not spells.",
+      "quote": "you can always use a Knowledge card to return the discarded card to your hand",
+      "entry_ids": [
+        "AA-p08-10",
+        "AA-p10-05",
+        "AA-p10-01"
+      ],
+      "compared_with": []
+    },
+    {
+      "id": "ISS-26",
+      "kind": "ambiguity",
+      "page": 9,
+      "also_pages": [
+        8
+      ],
+      "description": "'No and no.' The question (printed on p8) has four parts - extra copies of a spell? affected by spell power? counting toward the spell limit? affected by spell-enhancing effects such as the Schools of Magic? - and the answer opens with two 'no's. The rest of the answer makes clear that Specialty cards are not spells, do not count toward the spell limit and ignore spell-only effects, but it also says they can use Power cards for stronger effects, so the spell-power part is not a plain 'no'.",
+      "quote": "No and no.",
+      "entry_ids": [
+        "AA-p08-11"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "ISS-27",
+      "kind": "ambiguity",
+      "page": 9,
+      "also_pages": [],
+      "description": "Sorrow. The question asks how long the spell works when cast before an enemy unit's Retaliation; the answer gives no duration and says the spell will not work 'because that unit has already started its activation'. A unit about to retaliate is the attacked unit and need not have activated yet, so the reasoning does not fit every case. The card text (not available) would be needed to see what the spell ties its effect to.",
+      "quote": "it will not work because that unit has already started its activation",
+      "entry_ids": [
+        "AA-p09-05"
+      ],
+      "compared_with": []
+    },
+    {
+      "id": "ISS-28",
+      "kind": "typo",
+      "page": 9,
+      "also_pages": [],
+      "description": "Card name printed as 'Chain Lighting'; the Core Game Content Guide (p13) lists the spell as 'Chain Lightning'.",
+      "quote": "Chain Lighting",
+      "entry_ids": [
+        "AA-p09-07"
+      ],
+      "compared_with": [
+        {
+          "doc": "cg-core",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "ISS-29",
+      "kind": "ambiguity",
+      "page": 9,
+      "also_pages": [],
+      "description": "Permanent cards. The booklet limits a player to a single Permanent card in play and explicitly denies 1 per Hero; the passage it cites (Rampart Mission Book p3) says 'A Hero may only have one card of this type at a time.' The wording differs (per player against per Hero); in practice only the Main Hero uses cards (Core Rulebook p11).",
+      "quote": "No, you can have only 1 permanent card at a time.",
+      "entry_ids": [
+        "AA-p09-09"
+      ],
+      "compared_with": [
+        {
+          "doc": "mb-rampart",
+          "page": 3
+        },
+        {
+          "doc": "rulebook",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "ISS-30",
+      "kind": "ambiguity",
+      "page": 9,
+      "also_pages": [],
+      "description": "'Resolved simultaneously'. Astrologers Proclaim cards are drawn at the start of Astrologers' rounds (Core Rulebook p9) and Event cards at the start of Resource rounds (Fortress Mission Book p3), so the two normally do not meet in one round (they would under the optional variant on p34 that also draws an Astrologers Proclaim card in Resource rounds). The answer can be read as 'all players resolve the card at the same time' or as 'both card types are resolved together'; it gives no order between an Astrologers card and an Event card.",
+      "quote": "Both types of cards should be resolved simultaneously.",
+      "entry_ids": [
+        "AA-p09-11"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 9
+        },
+        {
+          "doc": "rulebook",
+          "page": 34
+        },
+        {
+          "doc": "mb-fortress",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "ISS-31",
+      "kind": "ambiguity",
+      "page": 10,
+      "also_pages": [
+        11
+      ],
+      "description": "Replaying a spell with Knowledge. The answer does not say whether a returned Instant spell may be played again in the same Combat round, where the limit is one spell (Core Rulebook p14, p30). p11 only adds that a Knowledge card played at Expert level can increase the spell limit; the Knowledge card text is not available.",
+      "quote": "Instant spell cards can be returned and played again without a problem",
+      "entry_ids": [
+        "AA-p10-01",
+        "AA-p11-09"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 14
+        },
+        {
+          "doc": "rulebook",
+          "page": 30
+        }
+      ]
+    },
+    {
+      "id": "ISS-32",
+      "kind": "contradiction",
+      "page": 10,
+      "also_pages": [],
+      "description": "Experience for beating an AI hero. Core Rulebook p32 (and p11) gives the Main Hero Experience for defeating 'an Enemy Hero', scaled by the Enemy Hero's level; the Player vs AI chapter (p33) and the Mission Book (p18) call AI heroes Enemy Heroes. The booklet says that everything gained from fighting an AI hero, Experience included, comes only from the scenario text, and that nothing is gained if the scenario is silent. The rulebook gives AI heroes no level, so its table could not be applied to them cleanly anyway; the booklet settles the point without referring to the rulebook rule.",
+      "quote": "If the scenario does not say anything about that, you gain nothing.",
+      "entry_ids": [
+        "AA-p10-09"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 32
+        },
+        {
+          "doc": "rulebook",
+          "page": 11
+        },
+        {
+          "doc": "rulebook",
+          "page": 33
+        },
+        {
+          "doc": "mb-core",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "ISS-33",
+      "kind": "missing",
+      "page": 10,
+      "also_pages": [],
+      "description": "AI cards. 'Special status' is explained by a single example (paralysis); no list of the effects meant is given, and the AI card texts are not available to check. For the Attack and Defense AI cards the booklet says the card stays on a unit until its effect is used and is to be treated as Ongoing; it does not say what happens to an unused card when the Combat ends (Core Rulebook p30: Ongoing effects last until the end of Combat or until used up).",
+      "quote": "It refers to harmful effects that can affect your unit",
+      "entry_ids": [
+        "AA-p10-10",
+        "AA-p10-11"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 30
+        },
+        {
+          "doc": "rulebook",
+          "page": 33
+        }
+      ]
+    },
+    {
+      "id": "ISS-34",
+      "kind": "contradiction",
+      "page": 10,
+      "also_pages": [],
+      "description": "Retreat in the solo campaign. Core Rulebook p32 states 'Retreating from Combat does not count as a defeat.' The booklet says that in the solo campaign a retreat from Neutral Units is a lost fight with an Enemy Army for scenario purposes; a scenario that forbids such losses thereby forbids retreating. The exception is openly limited to the solo campaign, but the rulebook sentence is not mentioned. The answer also implies that a fight against Neutral Units falls under the scenario wording 'fight with an Enemy Army' (used e.g. in the Rampart Mission Book, p11 and p16), which the booklet does not explain.",
+      "quote": "it will qualify as losing a fight with an Enemy Army",
+      "entry_ids": [
+        "AA-p10-12"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 32
+        },
+        {
+          "doc": "mb-rampart",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "ISS-35",
+      "kind": "ambiguity",
+      "page": 11,
+      "also_pages": [
+        3
+      ],
+      "description": "Witch Hut 'once per game'. The answer does not say whether this means once per hut for all players (Core Rulebook p19: a visited Visitable field carries a Black cube and is an empty field for everyone) or once per player. It also leaves out effects that make fields available again: the booklet's own p3 question speaks of a field 'renewed as a result of an event', the rulebook has a variant that removes Black cubes on the 4th, 8th and 12th rounds (p34), and the Rulebook Supplement (p27) mentions Astrologers' cards that remove Black cubes.",
+      "quote": "each Witch Hut can be visited only once per game",
+      "entry_ids": [
+        "AA-p11-02",
+        "AA-p03-06"
+      ],
+      "compared_with": [
+        {
+          "doc": "rulebook",
+          "page": 19
+        },
+        {
+          "doc": "rulebook",
+          "page": 34
+        },
+        {
+          "doc": "intro-scenario",
+          "page": 27
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "GAP-01",
+      "what": "Card texts are not available in the text sources.",
+      "detail": "The booklet rules on many named cards - spells (Sorrow, Resurrection, Berserk, Bless, Mirth, Fire Shield, Fire Wall, Remove Obstacle, Earthquake, Disrupting Ray, Chain Lightning, Magic Arrow, Cure), Ability cards (Necromancy, Diplomacy, Knowledge, Learning, Resistance, Wisdom), Specialty cards (Sandro, Vidomina, Rashka, Mutare, Josephine, 'Dread Knights'), the First Aid Tent, Morale cards and AI cards. Their printed wording could not be read, so these rulings are recorded as the booklet gives them and were not compared with the cards.",
+      "entry_ids": [
+        "AA-p04-05",
+        "AA-p04-10",
+        "AA-p05-13",
+        "AA-p06-03",
+        "AA-p06-08",
+        "AA-p06-09",
+        "AA-p06-10",
+        "AA-p06-12",
+        "AA-p08-02",
+        "AA-p08-07",
+        "AA-p09-01",
+        "AA-p09-02",
+        "AA-p09-03",
+        "AA-p09-04",
+        "AA-p09-05",
+        "AA-p09-06",
+        "AA-p09-07",
+        "AA-p09-08",
+        "AA-p10-01",
+        "AA-p10-02",
+        "AA-p10-05",
+        "AA-p10-08",
+        "AA-p10-10",
+        "AA-p10-11",
+        "AA-p11-05"
+      ]
+    },
+    {
+      "id": "GAP-02",
+      "what": "Unit card abilities and their symbols could not be read.",
+      "detail": "Abilities of Hydras, Liches, Gold Dragons, Crusaders, Pegasi, Zombies, Dragon Flies, Mummies, Titans, Gargoyles, Efreet, Wyverns, Ghost Dragons, Black Dragons, Dwarves and Harpies are printed on unit cards that the content guides show only as small pictures. In particular it could not be checked which abilities carry the Attack Action symbol, which decides how far AA-p06-02 (and the 'every time' rulings AA-p06-05, AA-p08-08) depart from Core Rulebook p27.",
+      "entry_ids": [
+        "AA-p05-07",
+        "AA-p05-08",
+        "AA-p06-02",
+        "AA-p06-05",
+        "AA-p07-10",
+        "AA-p07-11",
+        "AA-p08-01",
+        "AA-p08-02",
+        "AA-p08-03",
+        "AA-p08-04",
+        "AA-p08-05",
+        "AA-p08-06",
+        "AA-p08-08",
+        "AA-p08-09",
+        "AA-p09-06",
+        "AA-p10-06",
+        "AA-p11-06"
+      ]
+    },
+    {
+      "id": "GAP-03",
+      "what": "The separate Player's Aid sheet is unreadable.",
+      "detail": "The booklet's only reference for 'no income in the first round' is 'Player's Aid'. The sheet (3 copies in the Core Game) appears in the Core Game Content Guide (p34) only as a thumbnail, and the Player's Aid page inside the Core Rulebook (p40) does not contain the rule. The reference stays unverified.",
+      "entry_ids": [
+        "AA-p03-02"
+      ]
+    },
+    {
+      "id": "GAP-04",
+      "what": "Town board and building texts are not available.",
+      "detail": "The City Hall option that gives a Movement Point (AA-p05-05) is not described in the Core Rulebook, which presents City Hall only in general terms; the component that carries the option (Town board or building tile) is not in the text sources.",
+      "entry_ids": [
+        "AA-p05-05"
+      ]
+    },
+    {
+      "id": "GAP-05",
+      "what": "Pages without rulings.",
+      "detail": "p1 (cover) has only the title and copyright line, p2 the designers' letter, table of contents, imprint and version, p12 (back cover) no text at all. Nothing was extracted from them except the metadata in _about.",
+      "entry_ids": []
+    },
+    {
+      "id": "GAP-06",
+      "what": "Scope of the comparison.",
+      "detail": "Every answer was compared with the Core Rulebook. Other official booklets (Rulebook Supplement, Battlefield Rulebook, Fortress and Rampart Mission Books, core Mission Book campaign rules, Tournament Book, Core and Rampart Content Guides) were read only where the booklet refers to them or where they bear on a ruling; the remaining expansion mission books were not compared.",
+      "entry_ids": []
+    },
+    {
+      "id": "GAP-07",
+      "what": "Only one printing of the booklet was available.",
+      "detail": "The source is 'Version: 1.0 ENG' with a 2023 copyright line. Whether a later revision exists cannot be told from the sources. For orientation, the printed copyright years of the texts it was compared with are 2022 (Core Rulebook, Battlefield Rulebook) and 2024 (Rulebook Supplement).",
+      "entry_ids": []
+    }
+  ]
+}

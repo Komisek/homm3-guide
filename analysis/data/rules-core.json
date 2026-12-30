@@ -1,0 +1,2149 @@
+{
+ "_about": {
+  "doc": "rulebook",
+  "title": "Core Rulebook",
+  "version_printed": "1.0 ENG",
+  "pages": 40,
+  "extraction": "text = our paraphrase; value/table cells = facts copied from the cited page",
+  "see_also": [
+   "faq-astrologers-answer.json (official clarifications)",
+   "rules-intro-scenario.json (tutorial clarifications)",
+   "review findings in ../REVIEW.md for places where later official booklets refine these rules"
+  ]
+ },
+ "modes": [
+  {
+   "id": "clash",
+   "name": "Clash",
+   "players": "2-3",
+   "text": "Fully competitive scenarios from a Mission Book.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "id": "campaign",
+   "name": "Campaign",
+   "players": "1",
+   "text": "Solo play against an AI hero across linked scenarios; solo rules are on p. 33.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 6
+    },
+    {
+     "doc": "rulebook",
+     "page": 33
+    }
+   ]
+  },
+  {
+   "id": "alliance",
+   "name": "Alliance",
+   "players": "4 (2 vs 2)",
+   "text": "Team play; needs an expansion that adds a faction, and its scenarios are printed in the expansion Mission Books.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "id": "coop",
+   "name": "Co-op",
+   "players": "2-3",
+   "text": "All players share one goal.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 6
+    }
+   ]
+  }
+ ],
+ "setup_steps": [
+  {
+   "n": 1,
+   "text": "Pick a scenario from a Mission Book.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Each player picks a free faction; if players cannot agree, roll a Resource die and the highest roll chooses first.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Choose one of the faction's heroes as Main Hero.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Take the faction kit.",
+   "kit": [
+    {
+     "item": "double-sided Hero card",
+     "count": 1
+    },
+    {
+     "item": "Hero model",
+     "count": 2
+    },
+    {
+     "item": "Town Building tile",
+     "count": 7
+    },
+    {
+     "item": "Town board",
+     "count": 1
+    },
+    {
+     "item": "double-sided Unit card",
+     "count": 7
+    },
+    {
+     "item": "hero-specific Specialty card",
+     "count": 3
+    },
+    {
+     "item": "hero-specific Ability card",
+     "count": 1
+    },
+    {
+     "item": "faction cube",
+     "count": 20
+    },
+    {
+     "item": "Build token",
+     "count": 1
+    },
+    {
+     "item": "Population token",
+     "count": 1
+    },
+    {
+     "item": "Spell Book token",
+     "count": 1
+    }
+   ],
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Put a faction cube on space 1 of the level track on the Hero card.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Lay out the map tiles as the scenario shows for the player count.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Put the Town board in front of you, building tiles beside it; place the tiles of buildings the scenario gives you already built.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Mark the scenario's starting income with faction cubes on the Town board income track; put the Build, Population and Spell Book tokens on their spots.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Make shared piles of resource tokens; take the scenario's starting resources as your Resource Pool next to the Hero card.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Sort the remaining tokens into shared piles.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Sort Statistic cards into Attack, Defense, Power and Knowledge piles; take as many of each as the Hero card's four statistics show.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Add Magic Arrow to the deck: 1 copy for a Might hero, 2 copies for a Magic hero.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "Add the hero's Ability card and Level 1 Specialty card.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Shuffle this starting deck (9 cards in total) and place it face down by the Hero card.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 9
+    },
+    {
+     "doc": "rulebook",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "Make three shared face-down decks (Ability, Artifact, Spell); turn the top card of each face up beside it to start its discard pile.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "Choose the difficulty and take the matching starting bonus.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 9
+    },
+    {
+     "doc": "rulebook",
+     "page": 35
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "Sort Neutral Unit cards into four tier decks (Bronze, Silver, Gold, Azure), shuffle each, leave room for discards.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Place the Combat board by the map; set aside the starting units the scenario gives you.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "text": "Place the Round tracker with a black cube on space 1.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "Shuffle the Astrologers Proclaim deck and place it by the Round tracker.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "Turn your Starting tile any way you like and put your Hero model on its Town field.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "Decide the first player (the rulebook's joke method, or highest Attack die roll).",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 9
+    }
+   ]
+  }
+ ],
+ "rounds": {
+  "text": "Rounds alternate between two types. After every player has taken a turn, move the black cube one space on the Round tracker.",
+  "types": [
+   {
+    "id": "resource",
+    "name": "Resource round",
+    "text": "At its start every player collects the income shown on their income track (town buildings, Settlements, Mines).",
+    "source": [
+     {
+      "doc": "rulebook",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "id": "astrologers",
+    "name": "Astrologers' round",
+    "text": "At its start one Astrologers Proclaim card is drawn, read aloud and resolved.",
+    "source": [
+     {
+      "doc": "rulebook",
+      "page": 9
+     }
+    ]
+   }
+  ],
+  "refinements": [
+   {
+    "text": "No income is collected in round 1.",
+    "source": [
+     {
+      "doc": "astrologers-answer",
+      "page": 3
+     }
+    ]
+   },
+   {
+    "text": "In the tutorial, round 2 is an Astrologers' round and round 3 a Resource round.",
+    "source": [
+     {
+      "doc": "intro-scenario",
+      "page": 19
+     }
+    ]
+   }
+  ],
+  "timed_events": {
+   "text": "Scenarios may add events that fire in a given round or on a condition.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 10
+    }
+   ]
+  },
+  "source": [
+   {
+    "doc": "rulebook",
+    "page": 9
+   }
+  ]
+ },
+ "turn": {
+  "start_of_turn": {
+   "text": "You become the active player: discard any cards you want, then draw up to your hand limit; if you hold more than the limit, discard down to it.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 10
+    }
+   ]
+  },
+  "town_actions": {
+   "text": "Each of the three town actions may be used once per round - on your own turn or during another player's turn, even right before a Combat but never during it. Flip the token when used; all tokens flip back at the start of the next round.",
+   "tokens": [
+    {
+     "id": "build",
+     "name": "Build token",
+     "use": "construct one town building",
+     "source": [
+      {
+       "doc": "rulebook",
+       "page": 10
+      },
+      {
+       "doc": "rulebook",
+       "page": 17
+      }
+     ]
+    },
+    {
+     "id": "population",
+     "name": "Population token",
+     "use": "recruit and reinforce units (any number in one use) or recruit the Secondary Hero",
+     "source": [
+      {
+       "doc": "rulebook",
+       "page": 10
+      },
+      {
+       "doc": "rulebook",
+       "page": 26
+      }
+     ]
+    },
+    {
+     "id": "spell_book",
+     "name": "Spell Book token",
+     "use": "buy a spell at the Mage Guild",
+     "source": [
+      {
+       "doc": "rulebook",
+       "page": 10
+      },
+      {
+       "doc": "rulebook",
+       "page": 15
+      }
+     ]
+    }
+   ],
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 10
+    }
+   ]
+  },
+  "movement_actions": {
+   "text": "Heroes act by spending Movement Points (MP). Track spent MP by flipping Movement tokens.",
+   "per_mp_options": [
+    {
+     "text": "move a hero by one field",
+     "source": [
+      {
+       "doc": "rulebook",
+       "page": 10
+      }
+     ]
+    },
+    {
+     "text": "extend a Combat against Neutral Units by one more round",
+     "source": [
+      {
+       "doc": "rulebook",
+       "page": 10
+      },
+      {
+       "doc": "rulebook",
+       "page": 29
+      }
+     ]
+    },
+    {
+     "text": "discover (turn face up) a covered map tile next to the hero's field",
+     "source": [
+      {
+       "doc": "rulebook",
+       "page": 10
+      }
+     ]
+    },
+    {
+     "text": "place a new tile from your pool of Far (II-III) tiles",
+     "source": [
+      {
+       "doc": "rulebook",
+       "page": 10
+      },
+      {
+       "doc": "rulebook",
+       "page": 19
+      }
+     ]
+    }
+   ],
+   "note": "After a Combat you may keep acting with remaining MP.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 10
+    }
+   ]
+  },
+  "morale": {
+   "positive": {
+    "text": "Keep at most one Positive Morale token. Spend it at any time, also in Combat, for one of three effects.",
+    "options": [
+     "draw 1 card from your deck",
+     "discard any number of cards and draw as many",
+     "reroll one die"
+    ],
+    "source": [
+     {
+      "doc": "rulebook",
+      "page": 10
+     },
+     {
+      "doc": "rulebook",
+      "page": 40
+     }
+    ]
+   },
+   "negative": {
+    "text": "Gaining Negative Morale first cancels a Positive token if you hold one; otherwise take a Negative token (max one). Gaining it again while holding one makes you discard your whole hand at the end of your turn. Gaining Positive Morale while holding a Negative token just removes the Negative token.",
+    "source": [
+     {
+      "doc": "rulebook",
+      "page": 10
+     }
+    ]
+   },
+   "necropolis": {
+    "text": "The Necropolis faction ignores Morale effects.",
+    "source": [
+     {
+      "doc": "rulebook",
+      "page": 10
+     }
+    ]
+   }
+  }
+ },
+ "heroes": {
+  "types": {
+   "text": "Every hero is a Might hero or a Magic hero; each faction has at least one of each.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 11
+    }
+   ]
+  },
+  "main_hero": {
+   "mp": 3,
+   "levels": "1-7",
+   "text": "Only the Main Hero uses the player's deck and gains Experience.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 11
+    }
+   ]
+  },
+  "experience_sources": {
+   "text": "Beating Neutral Units or enemy heroes whose difficulty/level is at least your level, some map locations, and the 'experience' result of a Treasure die.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 11
+    },
+    {
+     "doc": "rulebook",
+     "page": 18
+    }
+   ]
+  },
+  "secondary_hero": {
+   "cost_gold": 10,
+   "mp": 2,
+   "text": "Recruited with the Population token while you control a Town or Settlement and placed there. Has no Hero card and gains no Experience; cards it obtains go to your hand; in Combat it uses your units but you may not play cards. Meeting an enemy hero it may fight or be removed. If defeated it leaves the game (the victor takes one of your faction cubes) and may be recruited again from your next turn.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 11
+    }
+   ]
+  },
+  "hero_card_fields": [
+   "name",
+   "class",
+   "type (Might/Magic)",
+   "faction colour",
+   "Attack",
+   "Defense",
+   "Power",
+   "Knowledge",
+   "starting Ability",
+   "Specialty",
+   "level tracker"
+  ],
+  "hero_card_fields_source": [
+   {
+    "doc": "rulebook",
+    "page": 11
+   }
+  ],
+  "statistics": {
+   "text": "Attack, Defense, Power and Knowledge on the Hero card only set how many Statistic cards of each kind go into the starting deck.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 12
+    },
+    {
+     "doc": "astrologers-answer",
+     "page": 4
+    }
+   ]
+  }
+ },
+ "level_effects": {
+  "table": [
+   {
+    "level": 1,
+    "hand_limit": 4,
+    "expert_uses_per_round": 0,
+    "gain": "first Specialty card (in the starting deck)"
+   },
+   {
+    "level": 2,
+    "hand_limit": 4,
+    "expert_uses_per_round": 1,
+    "gain": "Search (2) the Ability deck"
+   },
+   {
+    "level": 3,
+    "hand_limit": 5,
+    "expert_uses_per_round": 1,
+    "gain": "Search (2) the Ability deck"
+   },
+   {
+    "level": 4,
+    "hand_limit": 5,
+    "expert_uses_per_round": 2,
+    "gain": "second Specialty card"
+   },
+   {
+    "level": 5,
+    "hand_limit": 6,
+    "expert_uses_per_round": 2,
+    "gain": "Search (2) the Ability deck"
+   },
+   {
+    "level": 6,
+    "hand_limit": 6,
+    "expert_uses_per_round": 3,
+    "gain": "third Specialty card"
+   },
+   {
+    "level": 7,
+    "hand_limit": 7,
+    "expert_uses_per_round": 3,
+    "gain": "Search (2) the Ability deck"
+   }
+  ],
+  "note": "Hand limit and Expert uses persist between the levels at which they are printed (e.g. hand limit stays 4 at level 2) - this is our reading of the level track; the rulebook lists only the change points. Gold levels (1, 4, 6) give Specialty cards; silver levels give an Ability search.",
+  "extraction": "fact (change points) + inferred (carry-over between levels)",
+  "source": [
+   {
+    "doc": "rulebook",
+    "page": 12
+   }
+  ],
+  "refinement": {
+   "text": "Specialty cards gained at levels 4 and 6 go to the hand, like any gained card.",
+   "source": [
+    {
+     "doc": "intro-scenario",
+     "page": 22
+    },
+    {
+     "doc": "astrologers-answer",
+     "page": 3
+    },
+    {
+     "doc": "rulebook",
+     "page": 13
+    }
+   ]
+  }
+ },
+ "cards": {
+  "starting_deck": {
+   "size": 9,
+   "text": "Statistic cards, the hero's Ability card, Magic Arrow copies and the level 1 Specialty card.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 13
+    }
+   ]
+  },
+  "gained_cards": {
+   "text": "A card you gain goes straight to your hand unless an effect says otherwise.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 13
+    },
+    {
+     "doc": "astrologers-answer",
+     "page": 3
+    }
+   ]
+  },
+  "search": {
+   "text": "Search (X): either look at the top X cards of the named shared deck, keep one and discard the rest, or instead take the top card of that deck's discard pile.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 13
+    }
+   ]
+  },
+  "remove": {
+   "text": "Remove a card: it leaves the game and goes back to the box.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 13
+    }
+   ]
+  },
+  "effect_types": [
+   {
+    "id": "instant",
+    "text": "resolves immediately",
+    "source": [
+     {
+      "doc": "rulebook",
+      "page": 13
+     },
+     {
+      "doc": "rulebook",
+      "page": 40
+     }
+    ]
+   },
+   {
+    "id": "activation",
+    "text": "played during the activation of one of your units",
+    "source": [
+     {
+      "doc": "rulebook",
+      "page": 13
+     },
+     {
+      "doc": "rulebook",
+      "page": 40
+     }
+    ]
+   },
+   {
+    "id": "map",
+    "text": "cannot be used during Combat",
+    "source": [
+     {
+      "doc": "rulebook",
+      "page": 13
+     },
+     {
+      "doc": "rulebook",
+      "page": 40
+     }
+    ]
+   },
+   {
+    "id": "ongoing",
+    "text": "lasts until used up or until its owner's next turn starts, whichever is first",
+    "source": [
+     {
+      "doc": "rulebook",
+      "page": 13
+     },
+     {
+      "doc": "rulebook",
+      "page": 40
+     }
+    ]
+   }
+  ],
+  "discard_and_reshuffle": {
+   "text": "Used cards go to your own discard pile; when your deck is empty and you must draw, shuffle the discard pile into a new deck.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 13
+    }
+   ]
+  },
+  "ability_statistic": {
+   "text": "Ability and Statistic cards have a Basic effect and a stronger Expert effect; Expert plays per round are limited by hero level.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 13
+    }
+   ]
+  },
+  "faction_specific": {
+   "text": "A faction-specific card may sit in any deck but only its faction can use it; when a Search of the Ability deck reveals one you cannot use, you may show it, discard it and draw a replacement.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 13
+    }
+   ]
+  },
+  "artifacts": {
+   "text": "Three levels - Minor, Major, Relic - shuffled into one deck. Gained by exploring or from a Treasure die.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 14
+    }
+   ]
+  },
+  "spells": {
+   "text": "Casting is free. A spell gets stronger with Power added while casting (by discarding other Spell cards or using Artifact, Ability or Power cards); unused Power is lost. One spell per Combat round, empowered by any number of cards.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 14
+    }
+   ]
+  },
+  "mage_guild": {
+   "text": "When built: Search (2) the Spell deck twice (if the scenario starts you with one, those cards go into the deck instead of the hand). Afterwards, once per round, pay the cost on the Town board to Search (2) the Spell deck and flip the Spell Book token. Not usable for buying in the round it was built.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 15
+    }
+   ]
+  }
+ },
+ "resources": {
+  "types": [
+   "Gold",
+   "Building Materials",
+   "Valuables"
+  ],
+  "resource_die_results": [
+   {
+    "result": "2 Building Materials"
+   },
+   {
+    "result": "4 Building Materials"
+   },
+   {
+    "result": "1 Valuables"
+   },
+   {
+    "result": "2 Valuables"
+   },
+   {
+    "result": "3 Gold"
+   },
+   {
+    "result": "6 Gold"
+   }
+  ],
+  "treasure_die_results": [
+   {
+    "result": "Resource die",
+    "text": "roll 1 Resource die"
+   },
+   {
+    "result": "2 x Resource die",
+    "text": "roll 2 Resource dice and keep one"
+   },
+   {
+    "result": "half Experience level",
+    "text": "the Main Hero gains half a level"
+   },
+   {
+    "result": "Artifact",
+    "text": "Search (2) the Artifact deck"
+   }
+  ],
+  "note": "The rulebook lists the possible results; how many faces of the Treasure die show each result is not stated (gap).",
+  "source": [
+   {
+    "doc": "rulebook",
+    "page": 16
+   },
+   {
+    "doc": "rulebook",
+    "page": 18
+   }
+  ]
+ },
+ "town": {
+  "building_kinds": [
+   {
+    "name": "City Hall",
+    "text": "extra income in Resource rounds or a faction ability"
+   },
+   {
+    "name": "Citadel",
+    "text": "lets you Reinforce units from Few to Pack; adds walls, a gate and an arrow tower when the Town is besieged"
+   },
+   {
+    "name": "Unit Dwellings",
+    "text": "let you Recruit units; built in order Bronze, Silver, Gold"
+   },
+   {
+    "name": "Mage Guild",
+    "text": "lets you buy spells"
+   },
+   {
+    "name": "Faction buildings",
+    "text": "unique effects per faction"
+   }
+  ],
+  "build": {
+   "text": "One building per round: pay the cost printed on the Town board, flip the Build token, place the building tile.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 17
+    }
+   ]
+  },
+  "siege_defence": {
+   "cost_gold": 8,
+   "text": "When another player attacks your Town or Settlement and your army is not there, you may pay 8 gold to defend with your army only (no Main Hero, so no cards); afterwards the army returns to the Main Hero.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 17
+    }
+   ]
+  },
+  "capture": {
+   "text": "Capturing an enemy Town: place your cube, take one of the owner's cubes. You cannot use a captured Town's buildings or recruit its units; the original owner may still use the buildings.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 17
+    }
+   ]
+  },
+  "source": [
+   {
+    "doc": "rulebook",
+    "page": 17
+   }
+  ]
+ },
+ "map": {
+  "tile": {
+   "fields": 7,
+   "text": "Each tile has 7 fields. A Roman numeral on a field is its difficulty (I-VII). A solid yellow edge marks a Blocked field.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 18
+    }
+   ]
+  },
+  "tile_types": [
+   {
+    "id": "start",
+    "name": "Starting",
+    "back": "I"
+   },
+   {
+    "id": "far",
+    "name": "Far",
+    "back": "II-III"
+   },
+   {
+    "id": "near",
+    "name": "Near",
+    "back": "IV-V"
+   },
+   {
+    "id": "center",
+    "name": "Center",
+    "back": "VI-VII"
+   }
+  ],
+  "scenario_tiles": {
+   "text": "Near and Center tiles are shuffled and placed face down as the scenario shows; they are revealed when discovered. Some scenarios give each player a face-down pool of Far tiles; a player adds the top tile face up when exploring, until the pool is empty.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 19
+    }
+   ]
+  },
+  "placement_rule": {
+   "text": "A new tile must touch your hero's tile and at least two tiles in total, may be rotated, and must be reachable by a valid path from the rest of the map.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 19
+    }
+   ]
+  },
+  "location_categories": [
+   {
+    "id": "visitable",
+    "text": "After visiting, mark with a black cube; a marked field counts as empty."
+   },
+   {
+    "id": "flaggable",
+    "text": "Owned by placing a faction cube; another player can take it over. An allied hero treats your flagged field as empty."
+   },
+   {
+    "id": "revisitable",
+    "text": "Gives its effect on every visit; never marked."
+   }
+  ],
+  "visiting": {
+   "text": "Move onto the field to visit it. If entering triggers a Combat, resolve the Combat first. Empty fields do nothing and never trigger Neutral Combat.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 19
+    }
+   ]
+  },
+  "source": [
+   {
+    "doc": "rulebook",
+    "page": 18
+   },
+   {
+    "doc": "rulebook",
+    "page": 19
+   }
+  ]
+ },
+ "locations": [
+  {
+   "name": "Town",
+   "category": "flaggable",
+   "text": "A player's starting field. Capturing one gives a scenario-dependent bonus.",
+   "page": 20
+  },
+  {
+   "name": "Water Wheel",
+   "category": "visitable",
+   "text": "Gain 3 Gold.",
+   "page": 20
+  },
+  {
+   "name": "Windmill",
+   "category": "visitable",
+   "text": "Gain 1 Valuables.",
+   "page": 20
+  },
+  {
+   "name": "Mystical Garden",
+   "category": "visitable",
+   "text": "Choose 2 Gold or 1 Valuables.",
+   "page": 20
+  },
+  {
+   "name": "Shrine of Magic Gesture",
+   "category": "visitable",
+   "text": "You may Search (2) the Spell deck.",
+   "page": 21
+  },
+  {
+   "name": "Shrine of Magic Incantation",
+   "category": "visitable",
+   "text": "You may pay 3 Gold to Search (2) the Spell deck.",
+   "page": 21
+  },
+  {
+   "name": "Learning Stone",
+   "category": "visitable",
+   "text": "Main Hero gains 1 Experience step (half level symbol).",
+   "page": 21
+  },
+  {
+   "name": "Tree of Knowledge",
+   "category": "visitable",
+   "text": "You may pay 3 Valuables or 10 Gold for 2 Experience steps.",
+   "page": 21
+  },
+  {
+   "name": "Redwood Observatory",
+   "category": "visitable",
+   "text": "Discover a tile adjacent to this one.",
+   "page": 21
+  },
+  {
+   "name": "Witch Hut",
+   "category": "visitable",
+   "text": "Choose one: Remove an Ability card from your hand, or check the Ability deck's top card and either take it into your hand or discard it.",
+   "page": 21
+  },
+  {
+   "name": "Temple",
+   "category": "visitable",
+   "text": "Gain Positive Morale.",
+   "page": 22
+  },
+  {
+   "name": "Stables",
+   "category": "revisitable",
+   "text": "Gain 1 extra MP.",
+   "page": 22
+  },
+  {
+   "name": "Warrior's Tomb",
+   "category": "visitable",
+   "text": "You may Search (2) the Artifact deck twice; afterwards gain Negative Morale twice.",
+   "page": 22
+  },
+  {
+   "name": "Dragon Utopia",
+   "category": "flaggable",
+   "text": "Effect set by the scenario.",
+   "page": 22
+  },
+  {
+   "name": "Fountain of Youth",
+   "category": "visitable",
+   "text": "The entering hero gains 1 extra MP this turn and you gain Positive Morale.",
+   "page": 22
+  },
+  {
+   "name": "Magic Spring",
+   "category": "visitable",
+   "text": "Look at the top 3 cards of your discard pile, take one, return the rest on top in any order.",
+   "page": 22
+  },
+  {
+   "name": "Trading Post",
+   "category": "revisitable",
+   "text": "Exchange resources by the Trade Table or Remove a card.",
+   "page": 23
+  },
+  {
+   "name": "Grail",
+   "category": "visitable",
+   "text": "Gain the Grail token.",
+   "page": 23
+  },
+  {
+   "name": "Sanctuary",
+   "category": "revisitable",
+   "text": "A hero here cannot be attacked by heroes; others cannot stop on the occupied field but may pass through.",
+   "page": 23
+  },
+  {
+   "name": "Treasure symbol",
+   "category": "visitable",
+   "text": "Roll the shown number of Treasure dice and resolve one.",
+   "page": 23
+  },
+  {
+   "name": "Artifact symbol",
+   "category": "visitable",
+   "text": "You may Search (2) the Artifact deck.",
+   "page": 23
+  },
+  {
+   "name": "Resource symbol",
+   "category": "visitable",
+   "text": "Roll the shown number of Resource dice and resolve one.",
+   "page": 23
+  },
+  {
+   "name": "Blocked field",
+   "category": "none",
+   "text": "Cannot be entered; thick yellow border.",
+   "page": 24
+  },
+  {
+   "name": "Obelisk",
+   "category": "flaggable",
+   "text": "Scenario-dependent. Each faction adds its own cube (others are not removed); afterwards it is an empty field for that faction.",
+   "page": 24
+  },
+  {
+   "name": "Settlement",
+   "category": "flaggable",
+   "text": "Works like a Town without buildings. On flagging choose: +5 Gold income, +2 Building Materials income, +1 Valuables income, or Reinforce one Bronze/Silver unit at half cost (rounded up; single use, no income). First player ever to flag it also gains the chosen income at once, or may instead Reinforce one Bronze/Silver unit for free. Income is lost with control.",
+   "page": 25
+  },
+  {
+   "name": "Mine",
+   "category": "flaggable",
+   "text": "Unclaimed mines are guarded by Neutral Units. First flag pays its income at once; afterwards income each Resource round. Entering another player's unguarded mine flags it immediately.",
+   "page": 25,
+   "income": [
+    {
+     "mine": "Ore Mine",
+     "per_resource_round": "2 Building Materials"
+    },
+    {
+     "mine": "Alchemist's Lab / Crystal Mine / Gem Pond",
+     "per_resource_round": "1 Valuables"
+    },
+    {
+     "mine": "Gold Mine",
+     "per_resource_round": "5 Gold"
+    }
+   ]
+  }
+ ],
+ "locations_note": "Expansion Mission Books add further locations (see scenarios/*.json -> map_locations). 'Experience step' = the half-level Experience symbol; two steps make one level (our wording).",
+ "units": {
+  "basics": {
+   "text": "Seven units per faction. Cards normally start on the Few side; paying the Reinforcement cost flips a card to Pack. Recruited units form your unit deck. At most 5 units on the Combat board. A defeated unit leaves the deck and can be recruited again. If you ever have no units left (defeat or retreat), take the scenario's starting units again.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 26
+    }
+   ]
+  },
+  "card_fields": [
+   "name",
+   "tier",
+   "type",
+   "Attack",
+   "Defense",
+   "HP",
+   "Initiative",
+   "Recruitment cost (Few side)",
+   "Reinforcement cost (Few side)",
+   "Pack symbol (Pack side)",
+   "special ability"
+  ],
+  "damage": {
+   "text": "A Pack that takes damage equal to its HP flips to Few and carries over the excess; a Few unit that takes its HP in damage is removed. Damage is cleared after Combat, but a flipped card stays Few until reinforced again. Defense reduces attack damage only, not spell or effect damage.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 26
+    },
+    {
+     "doc": "rulebook",
+     "page": 27
+    }
+   ]
+  },
+  "ability_types": [
+   "Activation",
+   "Attack Action (first attack only)",
+   "Other Action (instead of regular actions)",
+   "Passive",
+   "Retaliate"
+  ],
+  "types": [
+   {
+    "id": "ground",
+    "text": "moves up to 3 spaces, attacks adjacent units"
+   },
+   {
+    "id": "flying",
+    "text": "moves up to 3 spaces, attacks adjacent units, ignores combat obstacles"
+   },
+   {
+    "id": "ranged",
+    "text": "may attack then move up to 1 space, never attack after moving; with no enemy adjacent it may target any unit; combat penalty when attacking an adjacent unit or when shooting from its own backline at the enemy backline; additional -1 Attack against a unit behind walls or gates"
+   }
+  ],
+  "combat_penalty": {
+   "text": "Roll 2 Attack dice and use the lower.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 27
+    }
+   ]
+  },
+  "costs": {
+   "text": "Recruiting needs the matching Dwelling plus the Recruitment cost; Reinforcing needs the Citadel plus the Reinforcement cost, then flip the card.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 27
+    }
+   ]
+  },
+  "tiers": {
+   "text": "Bronze units need the Tier 1 Dwelling, Silver the Tier 2, Gold the Tier 3. A Tier 3 Dwelling plus the Diplomacy ability allows recruiting Azure Neutral Units - the only way to get them.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 28
+    }
+   ]
+  },
+  "tier_table_core": {
+   "Castle": {
+    "bronze": [
+     "Halberdiers",
+     "Marksmen",
+     "Griffins"
+    ],
+    "silver": [
+     "Crusaders",
+     "Zealots"
+    ],
+    "gold": [
+     "Champions",
+     "Archangels"
+    ]
+   },
+   "Dungeon": {
+    "bronze": [
+     "Troglodytes",
+     "Harpies",
+     "Evil Eyes"
+    ],
+    "silver": [
+     "Medusas",
+     "Minotaurs"
+    ],
+    "gold": [
+     "Manticores",
+     "Black Dragons"
+    ]
+   },
+   "Necropolis": {
+    "bronze": [
+     "Skeletons",
+     "Zombies",
+     "Wraiths"
+    ],
+    "silver": [
+     "Vampires",
+     "Liches"
+    ],
+    "gold": [
+     "Dread Knights",
+     "Ghost Dragons"
+    ]
+   }
+  },
+  "neutral_units": {
+   "text": "Four tier decks (Bronze, Silver, Gold, Azure). A Combat draws from the decks named by the Field Difficulty table.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 28
+    }
+   ]
+  },
+  "source": [
+   {
+    "doc": "rulebook",
+    "page": 26
+   },
+   {
+    "doc": "rulebook",
+    "page": 27
+   },
+   {
+    "doc": "rulebook",
+    "page": 28
+   }
+  ]
+ },
+ "combat": {
+  "trigger": {
+   "text": "A hero enters an unvisited field with Neutral Units, attacks another player's hero, or besieges a Town/Settlement.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 29
+    }
+   ]
+  },
+  "board": {
+   "text": "Printed as a '4 x 5' board with a Backline and a Frontline per side. The tutorial names the five rows backline, frontline, centerline, frontline, backline (4 columns).",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 29
+    },
+    {
+     "doc": "intro-scenario",
+     "page": 12
+    }
+   ]
+  },
+  "length": [
+   {
+    "vs": "Bronze, Silver or Gold Neutral Units",
+    "text": "1 Combat round; each further round costs 1 MP; if you cannot or will not pay, the hero retreats to the field it came from, the field is not visited, and new Neutral Units are drawn next time."
+   },
+   {
+    "vs": "Azure Neutral Units or enemy heroes",
+    "text": "until one side is defeated or surrenders"
+   }
+  ],
+  "neutral_setup": {
+   "steps": [
+    "Place up to 5 of your units on your Backline and Frontline.",
+    "Draw Neutral Unit cards per the Field Difficulty table and place them opposite.",
+    "Solo/co-op: Ranged neutrals on the backline, Flying and Ground on the front row, each from the controller's left in descending Initiative; overflow goes to the backline; ties: higher tier first, then controller's choice.",
+    "Clash/Alliance: the player who just finished their turn controls the neutrals and places them, Ranged in the backline when possible."
+   ],
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 29
+    }
+   ]
+  },
+  "neutral_behaviour": {
+   "text": "An activated Neutral Unit must attack the hero's units; if it cannot, it spends all its movement approaching them.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 30
+    }
+   ]
+  },
+  "hero_vs_hero_setup": {
+   "text": "Attacker deploys up to 5 units first, then the defender on the opposite side.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 30
+    }
+   ]
+  },
+  "terms": [
+   {
+    "term": "Activation",
+    "text": "a unit's time to move and/or attack; mark activated units with a faction cube until the round ends"
+   },
+   {
+    "term": "Adjacent",
+    "text": "one space away orthogonally, never diagonally"
+   },
+   {
+    "term": "Combat round",
+    "text": "every unit of both sides activates once, in descending Initiative"
+   },
+   {
+    "term": "Combat obstacle",
+    "text": "every card on the board (units, walls, gates) blocks non-flying movement; walls and gates can be destroyed by an adjacent Ground or Flying unit and then stop being obstacles; the defender's units pass through their own Gate"
+   },
+   {
+    "term": "Attack die",
+    "text": "red die with results from -1 to +1, added to the attacker's Attack"
+   },
+   {
+    "term": "Retaliation Attack",
+    "text": "a unit that survives an attack from an adjacent unit strikes back once per Combat round; a retaliation never triggers another"
+   },
+   {
+    "term": "Paralysis token",
+    "text": "the unit skips its next activation and removes the token; see review finding on when the token is removed early"
+   },
+   {
+    "term": "Defense token",
+    "text": "when the unit is attacked, a second Attack die roll of +1 gives it +1 Defense; the token is discarded at the start of the unit's next activation, and the unit cannot defend again in that activation"
+   }
+  ],
+  "terms_source": [
+   {
+    "doc": "rulebook",
+    "page": 30
+   }
+  ],
+  "card_use": {
+   "text": "One Spell card per Combat round. Ongoing and Activation cards only during your own unit's activation, before the attack. Instant cards at any time except between an attack roll and its resolution. Instant stat bonuses end before that unit's next action in the round; Ongoing effects last to the end of Combat or until used up.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 30
+    }
+   ]
+  },
+  "round_order": [
+   {
+    "n": 1,
+    "text": "Activate units in descending Initiative; on a tie between players the attacker goes first (ties alternate attacker, defender). Each unit activates once per round."
+   },
+   {
+    "n": 2,
+    "text": "The unit may move according to its type, then attack (Ground/Flying after moving; Ranged only before moving). Instead of attacking it may defend: activation ends and it gets a Defense token."
+   },
+   {
+    "n": 3,
+    "text": "Before attacking, decide on Ongoing or Activation cards."
+   },
+   {
+    "n": 4,
+    "text": "Before the roll both sides may play Instant cards; then roll the Attack die and apply all modifiers."
+   },
+   {
+    "n": 5,
+    "text": "Damage = total Attack minus total Defense (none if Defense is equal or higher). Mark damage; flip or remove the card as needed."
+   },
+   {
+    "n": 6,
+    "text": "A surviving adjacent defender that has not retaliated this round performs a Retaliation Attack."
+   },
+   {
+    "n": 7,
+    "text": "Repeat until all units have activated."
+   },
+   {
+    "n": 8,
+    "text": "End of the Combat round."
+   }
+  ],
+  "round_order_source": [
+   {
+    "doc": "rulebook",
+    "page": 31
+   }
+  ],
+  "experience": {
+   "table": [
+    {
+     "condition": "difficulty / enemy hero level lower than your level",
+     "gain": "none"
+    },
+    {
+     "condition": "equal to your level",
+     "gain": "1 Experience step"
+    },
+    {
+     "condition": "higher than your level",
+     "gain": "2 Experience steps"
+    },
+    {
+     "condition": "Azure tier encounter",
+     "gain": "hero goes straight to level 7"
+    }
+   ],
+   "note": "No Experience for beating an army that was transported to a Town/Settlement, or for beating a Secondary Hero.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 32
+    }
+   ]
+  },
+  "quick_combat": {
+   "text": "If the hero's level is at least 1 higher than the Field Difficulty, the Neutral Units flee: instant win without a Combat.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 32
+    }
+   ],
+   "refinement": {
+    "text": "A Quick Combat gives no Experience.",
+    "source": [
+     {
+      "doc": "intro-scenario",
+      "page": 15
+     }
+    ]
+   }
+  },
+  "end_of_combat": {
+   "ways": [
+    "a player surrenders (only against another player)",
+    "a player retreats (only against non-Azure Neutral Units)",
+    "all units of one side are defeated"
+   ],
+   "surrender": {
+    "cost_gold": 10,
+    "text": "Declared when activating one of your units, before it moves or attacks. Pay the opponent 10 gold and move the hero to a Town or Settlement you control. Not a defeat, no unit losses. Not allowed while defending a Town.",
+    "source": [
+     {
+      "doc": "rulebook",
+      "page": 32
+     }
+    ]
+   },
+   "retreat": {
+    "text": "Not a defeat: take back your remaining units and return the hero to the field it last visited. Not allowed while defending a Town.",
+    "source": [
+     {
+      "doc": "rulebook",
+      "page": 32
+     }
+    ]
+   },
+   "main_hero_defeated_by_player": {
+    "cost_gold": 5,
+    "text": "Pay the victor 5 gold, gain Negative Morale, and place the hero in a Town or Settlement you control.",
+    "source": [
+     {
+      "doc": "rulebook",
+      "page": 32
+     }
+    ]
+   },
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 32
+    }
+   ]
+  }
+ },
+ "solo_ai": {
+  "text": "Campaign play uses an AI hero with two decks: the AI deck (effects scaled by difficulty: Easy, Normal, Expert, Impossible columns on each card) and a Spell deck.",
+  "combat": [
+   "Initiative works as usual, attacker first on ties; each time the AI activates a unit, draw and resolve an AI card.",
+   "Enemy Ground and Flying units attack units of their own tier when possible, otherwise the closest unit within one move, preferring lower tiers.",
+   "Enemy Ranged units prefer Ranged targets of equal tier, then lower, then higher; without Ranged targets they pick Ground/Flying of their tier; closest target breaks ties, then the player chooses."
+  ],
+  "movement": [
+   "AI heroes have 3 MP and repeat this check until MP are spent:",
+   "1. If a player hero is on the same tile, move toward it to start a Combat.",
+   "2. Otherwise move to the closest Mine or Settlement on its tile that it can flag.",
+   "3. Otherwise move toward the player's Town."
+  ],
+  "notes": [
+   "The AI wins every Neutral Unit Combat automatically.",
+   "Enemy heroes start on their faction's Town.",
+   "Scenarios may change AI behaviour."
+  ],
+  "source": [
+   {
+    "doc": "rulebook",
+    "page": 33
+   }
+  ]
+ },
+ "optional_rules": [
+  {
+   "effect_on_difficulty": "increase",
+   "text": "Towns give no resources when flagged, but a captured Town's buildings may be used."
+  },
+  {
+   "effect_on_difficulty": "increase",
+   "text": "No dice rerolls."
+  },
+  {
+   "effect_on_difficulty": "increase",
+   "text": "Treasure and Resource dice give only 1 resource."
+  },
+  {
+   "effect_on_difficulty": "increase",
+   "text": "No starting bonus."
+  },
+  {
+   "effect_on_difficulty": "decrease",
+   "text": "Start with a Secondary Hero."
+  },
+  {
+   "effect_on_difficulty": "decrease",
+   "text": "Every attack deals at least 1 damage."
+  },
+  {
+   "effect_on_difficulty": "decrease",
+   "text": "Mines and Settlements give double income."
+  },
+  {
+   "effect_on_difficulty": "decrease",
+   "text": "Trade at any time; the Trading Post becomes Visitable and gives 1 Artifact card."
+  },
+  {
+   "effect_on_difficulty": "decrease",
+   "text": "Extending a Combat costs no MP."
+  },
+  {
+   "effect_on_difficulty": "variant",
+   "text": "The Attack die no longer changes damage (abilities may still refer to it)."
+  },
+  {
+   "effect_on_difficulty": "variant",
+   "text": "Draw an Astrologers Proclaim card at the start of Resource rounds too."
+  },
+  {
+   "effect_on_difficulty": "variant",
+   "text": "Never draw Astrologers Proclaim cards."
+  },
+  {
+   "effect_on_difficulty": "variant",
+   "text": "Remove black cubes from all Visitable fields in rounds 4, 8 and 12."
+  },
+  {
+   "effect_on_difficulty": "variant",
+   "text": "Cards that would go to your hand go to your discard pile instead."
+  }
+ ],
+ "optional_rules_source": [
+  {
+   "doc": "rulebook",
+   "page": 34
+  }
+ ],
+ "difficulty": {
+  "starting_bonus": [
+   {
+    "level": "Easy",
+    "text": "Roll 2 Resource dice and take both results, or Search (2) the Artifact deck twice."
+   },
+   {
+    "level": "Normal",
+    "text": "Roll 2 Resource dice and take one result, or Search (2) the Artifact deck once."
+   },
+   {
+    "level": "Hard",
+    "text": "Roll 1 Resource die and take it, or reveal Artifact cards until a Minor Artifact appears and take it."
+   },
+   {
+    "level": "Impossible",
+    "text": "No bonus."
+   }
+  ],
+  "after_bonus": "Shuffle the Artifact deck after bonuses are taken.",
+  "field_difficulty_table": {
+   "columns": [
+    "Easy",
+    "Normal",
+    "Hard",
+    "Impossible"
+   ],
+   "rows": {
+    "I": [
+     {
+      "bronze": 1
+     },
+     {
+      "bronze": 1
+     },
+     {
+      "bronze": 2
+     },
+     {
+      "bronze": 3
+     }
+    ],
+    "II": [
+     {
+      "bronze": 2
+     },
+     {
+      "bronze": 2
+     },
+     {
+      "bronze": 3
+     },
+     {
+      "bronze": 2,
+      "silver": 1
+     }
+    ],
+    "III": [
+     {
+      "bronze": 1,
+      "silver": 1
+     },
+     {
+      "bronze": 2,
+      "silver": 1
+     },
+     {
+      "bronze": 1,
+      "silver": 2
+     },
+     {
+      "silver": 3
+     }
+    ],
+    "IV": [
+     {
+      "bronze": 2,
+      "silver": 1
+     },
+     {
+      "bronze": 1,
+      "silver": 2
+     },
+     {
+      "silver": 3
+     },
+     {
+      "silver": 2,
+      "gold": 1
+     }
+    ],
+    "V": [
+     {
+      "bronze": 2,
+      "silver": 1,
+      "gold": 1
+     },
+     {
+      "bronze": 1,
+      "silver": 2,
+      "gold": 1
+     },
+     {
+      "silver": 2,
+      "gold": 2
+     },
+     {
+      "silver": 1,
+      "gold": 3
+     }
+    ],
+    "VI": [
+     {
+      "bronze": 2,
+      "silver": 2,
+      "gold": 1
+     },
+     {
+      "bronze": 1,
+      "silver": 2,
+      "gold": 2
+     },
+     {
+      "silver": 2,
+      "gold": 3
+     },
+     {
+      "silver": 1,
+      "gold": 4
+     }
+    ],
+    "VII": [
+     {
+      "azure": 1
+     },
+     {
+      "azure": 2
+     },
+     {
+      "azure": 2,
+      "gold": 1
+     },
+     {
+      "azure": 2,
+      "gold": 2
+     }
+    ]
+   },
+   "verified": "cell by cell against a 120 dpi render of p. 35 (the text layer scrambles the columns)",
+   "extraction": "fact"
+  },
+  "source": [
+   {
+    "doc": "rulebook",
+    "page": 35
+   }
+  ]
+ },
+ "victory_default": {
+  "text": "Scenarios set their own goals; the usual one is to eliminate all enemy factions by capturing every Town and Settlement they control. Unless a scenario says otherwise, a player with no Town or Settlement for 3 full rounds is eliminated, and so is a player whose Main Hero is defeated while defending a besieged Town when they own no other Town or Settlement. Eliminated players may still control Neutral Units in other players' Combats. Some scenarios count captured enemy faction cubes.",
+  "source": [
+   {
+    "doc": "rulebook",
+    "page": 35
+   }
+  ]
+ },
+ "trade_table": {
+  "rows": [
+   {
+    "sell": "Gold",
+    "for_gold": null,
+    "for_valuables": "6 Gold -> 1 Valuables",
+    "for_building_materials": "2 Gold -> 1 Building Materials"
+   },
+   {
+    "sell": "Valuables",
+    "for_gold": "1 Valuables -> 3 Gold",
+    "for_valuables": null,
+    "for_building_materials": "1 Valuables -> 2 Building Materials"
+   },
+   {
+    "sell": "Building Materials",
+    "for_gold": "1 Building Materials -> 1 Gold",
+    "for_valuables": "3 Building Materials -> 1 Valuables",
+    "for_building_materials": null
+   }
+  ],
+  "remove_card": {
+   "text": "At a Trading Post you may instead Remove 1 card from your hand and gain 1 Gold for it - never a Specialty, Statistic, starting Ability or Magic Arrow card.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 36
+    }
+   ]
+  },
+  "also_printed": {
+   "text": "The Trade Table, the Field Difficulty Level Table and a compact Starting Bonus line are printed a second time on the back cover of the Core Mission Book (p. 32); the two printings agree.",
+   "source": [
+    {
+     "doc": "mb-core",
+     "page": 32
+    }
+   ],
+   "extraction": "fact"
+  },
+  "allied_trade": {
+   "text": "Allied players whose heroes stand on adjacent fields may swap Artifact or Spell cards from hand, one for one.",
+   "source": [
+    {
+     "doc": "rulebook",
+     "page": 36
+    }
+   ]
+  },
+  "refinement": {
+   "text": "One Trading Post visit lets you either trade or remove a card, not both.",
+   "source": [
+    {
+     "doc": "intro-scenario",
+     "page": 29
+    }
+   ]
+  },
+  "extraction": "fact",
+  "source": [
+   {
+    "doc": "rulebook",
+    "page": 36
+   }
+  ]
+ },
+ "symbols_legend": {
+  "card_actions": [
+   "Instant",
+   "Activation",
+   "Map",
+   "Ongoing"
+  ],
+  "unit_actions": [
+   "Activation",
+   "Attack action",
+   "Other action",
+   "Passive",
+   "Retaliate"
+  ],
+  "map_symbols": [
+   {
+    "symbol": "Roman numeral I-VII",
+    "meaning": "Field Difficulty (level of the Neutral Units)"
+   },
+   {
+    "symbol": "Treasure die",
+    "meaning": "roll a Treasure die and take the bonus"
+   },
+   {
+    "symbol": "Resource die",
+    "meaning": "roll a Resource die and take the resources"
+   },
+   {
+    "symbol": "Experience",
+    "meaning": "gain half an Experience level"
+   },
+   {
+    "symbol": "Spell",
+    "meaning": "Search (2) the Spell deck"
+   },
+   {
+    "symbol": "Artifact",
+    "meaning": "Search (2) the Artifact deck"
+   },
+   {
+    "symbol": "Positive / Negative Morale",
+    "meaning": "gain that Morale"
+   },
+   {
+    "symbol": "Movement",
+    "meaning": "gain 1 extra MP"
+   },
+   {
+    "symbol": "?",
+    "meaning": "location with a special effect (look it up in the location list)"
+   },
+   {
+    "symbol": "+ resource",
+    "meaning": "gain that resource at once"
+   },
+   {
+    "symbol": "ongoing arrow + resource",
+    "meaning": "raise that resource's income; first flag also pays it at once"
+   },
+   {
+    "symbol": "pay + resource",
+    "meaning": "pay that resource to get the effect"
+   },
+   {
+    "symbol": "2 + symbol",
+    "meaning": "do the action twice"
+   }
+  ],
+  "source": [
+   {
+    "doc": "rulebook",
+    "page": 40
+   }
+  ]
+ },
+ "components_core_box": {
+  "note": "Counts as printed on Core Rulebook pp. 3-5; they agree with the Core Game Content Guide (see components.json).",
+  "items": [
+   {
+    "name": "Map tiles",
+    "count": 20,
+    "detail": "3 Starting, 9 Far, 6 Near, 2 Center"
+   },
+   {
+    "name": "Dice",
+    "count": 8,
+    "detail": "2 Attack, 3 Resource, 3 Treasure"
+   },
+   {
+    "name": "Unit cards",
+    "count": 21
+   },
+   {
+    "name": "Neutral Unit cards",
+    "count": 41
+   },
+   {
+    "name": "Ability cards",
+    "count": 30
+   },
+   {
+    "name": "Artifact cards",
+    "count": 32
+   },
+   {
+    "name": "Spell cards",
+    "count": 46
+   },
+   {
+    "name": "Specialty cards",
+    "count": 18
+   },
+   {
+    "name": "Statistics cards",
+    "count": 24
+   },
+   {
+    "name": "AI cards",
+    "count": 20
+   },
+   {
+    "name": "Fortification cards",
+    "count": 5,
+    "detail": "3 Walls, 1 Gate, 1 Arrow Tower"
+   },
+   {
+    "name": "Astrologers Proclaim cards",
+    "count": 19
+   },
+   {
+    "name": "Gold tokens",
+    "count": 33
+   },
+   {
+    "name": "Building Materials tokens",
+    "count": 21
+   },
+   {
+    "name": "Valuables tokens",
+    "count": 16
+   },
+   {
+    "name": "Build / Population / Spell Book tokens",
+    "count": 9,
+    "detail": "3 of each"
+   },
+   {
+    "name": "Damage tokens",
+    "count": 15
+   },
+   {
+    "name": "Paralysis/Defense tokens",
+    "count": 6
+   },
+   {
+    "name": "Movement tokens",
+    "count": 17
+   },
+   {
+    "name": "Morale tokens",
+    "count": 2
+   },
+   {
+    "name": "Grail token",
+    "count": 1
+   },
+   {
+    "name": "Acrylic cubes",
+    "count": 100,
+    "detail": "20 blue, 20 purple, 20 grey, 40 black"
+   }
+  ],
+  "source": [
+   {
+    "doc": "rulebook",
+    "page": 3
+   },
+   {
+    "doc": "rulebook",
+    "page": 4
+   },
+   {
+    "doc": "rulebook",
+    "page": 5
+   }
+  ]
+ }
+}

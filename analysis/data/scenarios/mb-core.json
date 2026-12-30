@@ -1,0 +1,2449 @@
+{
+  "book_id": "mb-core",
+  "source_file": "homm-mission-book_EN.pdf",
+  "printed_title": "Mission Book",
+  "version": "1.0 ENG",
+  "pdf_page_count": 32,
+  "printed_equals_pdf_page": true,
+  "page_note": "Printed page numbers 2-31 are identical to the PDF page index. PDF p1 (front cover) and PDF p32 (back cover, which carries the Trade Table and the Field Difficulty Level Table) show no printed number; they appear as null in printed_pages.",
+  "component_list": {
+    "pdf_pages": [],
+    "printed_pages": [],
+    "items": [],
+    "note": null
+  },
+  "rules_sections": [
+    {
+      "id": "mb-core/introduction-and-contents",
+      "title": "Introduction and Table of Contents",
+      "kind": "other",
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "summary": "One introductory paragraph followed by the table of contents and the version line. The paragraph says that every game is played as a single scenario or as a campaign, that each scenario brings its own map, victory conditions and rules, and that a choice of heroes with their own abilities and decks adds replayability. The book prints no component list.",
+      "key_points": [
+        "Version line at the bottom of the page: 1.0 ENG.",
+        "TOC chapter 1: Scenario Preparation - p3.",
+        "TOC chapter 2: Clash Mode - p4; Victory Conditions p4; Monk's Retreat p5; Brave New World p7; All for One p9.",
+        "TOC chapter 3: Cooperative Mode - p11; Gelea's Champions p12; Unholy Quest p15.",
+        "TOC chapter 4: Campaign Mode - p18; Campaign Rules p18; Setting the Player's Income p18; AI Deck - Card Types p19; Resolving Timed Events p19; Finishing the Mission After Each Scenario p19.",
+        "TOC chapter 5: Castle Campaign - p20; 1: Homecoming p20; 2: Guardian Angels p24; 3: Steadwick's Liberation p27.",
+        "TOC chapter 6: Credits - p31.",
+        "All TOC page numbers were checked against the pages and are correct; the tables on the back cover (PDF p32) are not listed in the TOC."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-core/scenario-preparation",
+      "title": "Scenario Preparation",
+      "kind": "setup",
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "summary": "An eight-step checklist for setting up any scenario of the book: pick the scenario and factions, build the map from the scenario's tile list and layout picture, set resources and income, place starting buildings and units, mark timed events on the Round tracker, pick a starting player and start. It points to the Core Rulebook for the general game setup and for how personal Far-tile pools work.",
+      "key_points": [
+        "Step 1: pick a scenario - one printed in the Mission Book or one of your own design.",
+        "Step 2: choose factions from those available and take their components (reference: Core Rulebook p7, 'Game Setup').",
+        "Step 3: read the scenario's 'Map Setup', take the listed Map tiles and arrange them as in the scenario map layout.",
+        "Step 3 (cont.): some scenarios also give each player an individual pool of Far (II-III) Map tiles to add to the map later while exploring (reference: Core Rulebook p19, 'Scenario Map Tiles').",
+        "Step 4: set starting resources and income as the scenario states.",
+        "Step 5: put the starting Building tiles on the Town board, prepare the starting Unit cards and form the army deck.",
+        "Step 6: mark every timed event by placing a Black cube on the Round tracker space of the round in which it happens; when that round is reached, resolve the event and remove the cube.",
+        "Step 7: choose the starting player (no method is given).",
+        "Step 8: begin the game.",
+        "Both cross-references to the Core Rulebook (p7 and p19) were checked and point to the right headings."
+      ],
+      "modifies_core_rules": "Extends the Core Rulebook's 'Game Setup' (Core Rulebook p7) with the scenario-specific steps; it does not change a core rule."
+    },
+    {
+      "id": "mb-core/clash-mode-victory-conditions",
+      "title": "Clash Mode - Victory Conditions (universal Clash rules)",
+      "kind": "mode-rules",
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "summary": "Chapter opener for the competitive mode: the book contains three fully competitive Clash scenarios for 2-3 players. The page lists the universal victory and elimination rules that apply to every Clash scenario on top of the scenario's own conditions, unless a scenario says otherwise, and explains how faction cubes are taken from opponents and when the game ends.",
+      "key_points": [
+        "The Clash chapter holds three fully competitive scenarios for 2-3 players.",
+        "Victory and loss conditions are scenario-specific; in addition, the universal rules below hold in every Clash scenario unless the scenario states otherwise.",
+        "Elimination: a player who controls no Town and no Settlement for 3 rounds loses and is eliminated.",
+        "Elimination: a player who loses the Main Hero in the defence of a besieged Town while owning no other Town or Settlement loses and is out of the game.",
+        "Victory: the only player remaining in the game wins.",
+        "Victory (games with 3 or more players): a player who has collected a faction cube from every opponent still in the game wins.",
+        "Faction cubes are taken from another player by defeating any of that player's Heroes or by capturing that player's Faction Town.",
+        "Timing: once somebody fulfils a Victory Condition, play stops when the current round is over, unless stated otherwise."
+      ],
+      "modifies_core_rules": "Restates the general elimination rules of the Core Rulebook's 'Victory Conditions' (Core Rulebook p35: no Town/Settlement for 3 full rounds; Main Hero beaten while defending the last Town) and adds the last-player-standing win, the faction-cube win for 3+ players and the end-of-round timing."
+    },
+    {
+      "id": "mb-core/cooperative-mode",
+      "title": "Cooperative Mode",
+      "kind": "mode-rules",
+      "pdf_pages": [
+        11
+      ],
+      "printed_pages": [
+        11
+      ],
+      "summary": "Chapter opener for the cooperative mode, which offers two scenarios for 2-3 players; everyone is allied and the group tries to beat the scenario together. It states how Neutral Units are controlled, gives Trading Posts an extra use for passing resources between players, names typical cooperative goals and says that the whole group wins as soon as one player meets the goal.",
+      "key_points": [
+        "The book contains two fully cooperative scenarios for 2-3 players.",
+        "In every cooperative game all players are allied and play together against the scenario.",
+        "Neutral Units are run with the solo-mode Combat rules (reference: Core Rulebook p33, 'AI Combat').",
+        "A Hero visiting a Trading Post may, in addition to the location's normal effects (reference: Core Rulebook p36, 'Trade Table'), pass resources to any player through it.",
+        "Examples of cooperative Victory Conditions named on the page: beating a set number of Neutral Units, or gaining control of particular locations.",
+        "When any player meets the scenario's Victory Condition the game ends immediately and all players win, unless stated otherwise.",
+        "Not covered on this page: turn order, sharing of cards or units, and what happens if a player is knocked out.",
+        "Both cross-references to the Core Rulebook (p33 and p36) were checked and point to the right headings."
+      ],
+      "modifies_core_rules": "Replaces the Clash/Alliance practice of another player controlling Neutral Units (Core Rulebook p29) with the solo 'AI Combat' procedure (Core Rulebook p33); extends the Trading Post (Core Rulebook p36) with giving resources to other players; ends the game immediately on victory instead of at the end of the round as in Clash."
+    },
+    {
+      "id": "mb-core/campaign-mode",
+      "title": "Campaign (chapter introduction)",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        18
+      ],
+      "printed_pages": [
+        18
+      ],
+      "summary": "Introduces the solo campaign: a chain of thematic scenarios played by one player against an AI opponent. The core box contains one campaign, for the Castle faction. The scenarios are linked, each has its own Victory Condition and an AI Enemy Hero, and each scenario text is split into a mechanics part and a story part.",
+      "key_points": [
+        "Campaign = a series of thematic scenarios for solo play against an AI opponent.",
+        "The core box includes exactly one campaign, for the Castle faction.",
+        "The campaign consists of interconnected scenarios; each has its own Victory Condition.",
+        "Every campaign scenario features an AI Enemy Hero.",
+        "Each scenario has two parts: a game-mechanics section (how to play it) and a story section (texts to be read at particular moments).",
+        "The chapter banner reads 'CAMPAIGN'; the TOC calls the chapter 'Campaign Mode'."
+      ],
+      "modifies_core_rules": "Builds on the Core Rulebook's solo chapter ('Player vs AI', Core Rulebook p33); no difficulty selection is mentioned anywhere in this chapter."
+    },
+    {
+      "id": "mb-core/campaign-rules",
+      "title": "Campaign Rules",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        18
+      ],
+      "printed_pages": [
+        18
+      ],
+      "summary": "General rules for all campaign scenarios, mostly about the AI opponent in Combat. The AI Hero (called Enemy Hero from here on) fights with two decks defined by each scenario - an AI deck that dictates its actions and a Spell deck that supplies its spells - plus its own Unit cards and sometimes a reusable skill. The player is told to prepare all listed components in advance because the story sections call for them.",
+      "key_points": [
+        "From this chapter on the book calls the AI Hero(es) 'Enemy Hero(es)'.",
+        "Every campaign scenario has a narrative; each of its sections closes with notes on what changes in the scenario.",
+        "In Combat an AI Hero uses two decks: (a) the AI deck, which tells what the AI Hero does during its turn in a Combat round; (b) the Spell deck, which provides the spells it uses in Combat.",
+        "Each Enemy Hero has its own set of Unit cards. Prepare the Unit cards named in the scenario setup so that, when Combat with an Enemy Hero starts, you can (a) build the enemy army as the scenario lists it and (b) place all of the AI Hero's Unit cards on the Combat board (reference: Core Rulebook p29, 'Neutral Unit Setup').",
+        "Build the AI deck and the Spell deck according to the scenario's setup; leave room for their discard piles.",
+        "Any skill listed by the scenario is placed face up next to the two AI decks.",
+        "Each activation of an enemy unit means drawing one AI-deck card and carrying it out.",
+        "Whenever the AI Hero casts a spell, the spell is drawn from its Spell deck.",
+        "A skill assigned to the AI Hero in the setup stays in play after use: as an exception to the normal rules it can be used again each time the AI deck calls for it.",
+        "Prepare all required components and keep them at hand; the Mission Book calls for them as the story progresses.",
+        "The cross-reference to the Core Rulebook (p29) was checked and points to the right heading."
+      ],
+      "modifies_core_rules": "Supplements the solo rules of the Core Rulebook ('Player vs AI', p33): each scenario prescribes the AI deck, the Spell deck and any skill; the AI's skill card stays in play and is reusable instead of being discarded after use."
+    },
+    {
+      "id": "mb-core/setting-the-players-income",
+      "title": "Setting the Player's Income",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        18
+      ],
+      "printed_pages": [
+        18
+      ],
+      "summary": "A single rule that fixes the player's income at the start of every campaign scenario. Individual scenarios may alter the values through their special rules.",
+      "key_points": [
+        "Every campaign scenario begins with the player's income set to 10 Gold, 0 Building Materials, 0 Valuables.",
+        "Special rules of a scenario may change these values (e.g. scenario 3 adds +2 Building Materials production; scenario 1 limits income to Mines and Settlements).",
+        "The three campaign scenario pages themselves print no income line."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-core/ai-deck-card-types",
+      "title": "AI Deck - Card Types",
+      "kind": "ai-rules",
+      "pdf_pages": [
+        19
+      ],
+      "printed_pages": [
+        19
+      ],
+      "summary": "Names the three kinds of cards an AI deck can contain and shows, for each, its icon and the bottom strip of the card where that icon is printed. Nothing else is explained here: how each card type is resolved, a full AI card list and any deck composition per difficulty level are not printed in this book. The actual deck for each Enemy Hero is given as card-type counts in each campaign scenario.",
+      "key_points": [
+        "An AI deck can contain three card types: Magic, Might and Skill cards.",
+        "Magic cards are marked with a wizard's-hat icon (text-layer placeholder <Magic>).",
+        "Might cards are marked with a horned-helmet icon (text-layer placeholder <Might>).",
+        "Skill cards are marked with a graduation-cap (mortarboard) icon (text-layer placeholder <Skill>).",
+        "For each type the page shows the lower edge of a card with the type icon in the middle.",
+        "No AI deck composition per difficulty level is printed anywhere in the book; decks are defined per scenario: Homecoming 6 Might; Guardian Angels 3 Might + 2 Magic for each Overlord; Steadwick's Liberation 3 Might + 1 Magic (Charging Heroes) and 3 Might + 2 Skill + 2 Magic (Steadwick Army).",
+        "Skill cards are used in only one deck of the campaign (Steadwick Army, scenario 3), together with the 'Armorer' Ability card as the AI's skill."
+      ],
+      "modifies_core_rules": "Adds nothing beyond naming the card types; the AI card anatomy and AI behaviour are in the Core Rulebook ('Player vs AI', p33), which says AI cards change with the game difficulty."
+    },
+    {
+      "id": "mb-core/resolving-timed-events",
+      "title": "Resolving Timed Events",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        19
+      ],
+      "printed_pages": [
+        19
+      ],
+      "summary": "Explains that every campaign scenario has several timed events that tie the story to the game mechanics. It then repeats the bookkeeping rule from Scenario Preparation: mark them on the Round tracker with Black cubes.",
+      "key_points": [
+        "Each campaign scenario has a number of timed events linking story and mechanics.",
+        "Mark all timed events by placing Black cubes on the Round tracker spaces of the rounds in which they occur.",
+        "Campaign scenarios also list events triggered by conditions rather than rounds (e.g. discovering a certain tile, completing the scenario); these cannot be marked on the tracker."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-core/finishing-the-mission",
+      "title": "Finishing the Mission After Each Scenario",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        19
+      ],
+      "printed_pages": [
+        19
+      ],
+      "summary": "The only rule on what carries over between campaign scenarios. After a scenario the player trims the Hero's deck to a new starting deck - all Statistic cards, the level 1 Specialty card and five freely chosen other cards - and the Hero's Experience Level goes back to 1. Nothing is said about units, resources, buildings or the map; each scenario lists those afresh.",
+      "key_points": [
+        "Step 1: remove every Statistic card and the level 1 Specialty card from the current deck and put them to one side.",
+        "Step 2: take the other Specialty cards out of the deck (they are not part of the next starting deck).",
+        "Step 3: choose 5 of the remaining cards and add them to the cards set aside in step 1 - this is the Starting deck for the next scenario.",
+        "Step 4: reset the Hero's Experience Level to 1.",
+        "Scenario 3 overrides the reset by starting the Hero at Level 2.",
+        "No carry-over of units, resources, income, buildings or artifacts outside the deck is mentioned; each campaign scenario prints its own starting army, resources and Town Buildings.",
+        "Not addressed: what to do with fewer than 5 remaining cards, and how the carried deck works if the player switches from Catherine to Rion (allowed in scenarios 2 and 3)."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-core/trade-table",
+      "title": "Trade Table (back cover)",
+      "kind": "table",
+      "pdf_pages": [
+        32
+      ],
+      "printed_pages": [
+        null
+      ],
+      "summary": "A player aid on the unnumbered back cover: the exchange rates between the three resources. The page prints the table only, without any rule text; inside the book only the Cooperative Mode page refers to a Trade Table, and it points to the Core Rulebook's copy. The rates are in the tables array.",
+      "key_points": [
+        "Selling Gold: 6 Gold for 1 Valuable; 2 Gold for 1 Building Material.",
+        "Selling Valuables: 1 Valuable for 3 Gold; 1 Valuable for 2 Building Materials.",
+        "Selling Building Materials: 1 Building Material for 1 Gold; 3 Building Materials for 1 Valuable.",
+        "The content is identical to the Trade Table printed in the Core Rulebook on p36 (compared cell by cell)."
+      ],
+      "modifies_core_rules": "None - reprint of the Core Rulebook table (Core Rulebook p36)."
+    },
+    {
+      "id": "mb-core/field-difficulty-level-table",
+      "title": "Field Difficulty Level Table and Starting Bonus (back cover)",
+      "kind": "table",
+      "pdf_pages": [
+        32
+      ],
+      "printed_pages": [
+        null
+      ],
+      "summary": "Second player aid on the back cover: for each field difficulty level I-VII and each game difficulty (Easy, Normal, Hard, Impossible) it gives how many Neutral Unit cards of which deck make up the encounter. Below the table a four-entry 'Starting Bonus' line gives the bonus per game difficulty in icon shorthand, and a key explains the four star colours. Full data are in the tables array.",
+      "key_points": [
+        "Rows: field levels I to VII; columns: Easy, Normal, Hard, Impossible.",
+        "Levels I-II use Bronze units only, except Impossible level II (2 Bronze + 1 Silver).",
+        "Level VII is the only row with Azure units: 1 Azure (Easy), 2 Azure (Normal), 2 Azure + 1 Gold (Hard), 2 Azure + 2 Gold (Impossible).",
+        "Largest encounters: 5 cards at level VI in every column (Easy 2 Bronze + 2 Silver + 1 Gold; Normal 1 Bronze + 2 Silver + 2 Gold; Hard 2 Silver + 3 Gold; Impossible 1 Silver + 4 Gold); level V has 4 cards in every column.",
+        "Starting Bonus as printed - Easy: 2 Resource-die icons or 2 Artifact icons; Normal: 2 Resource-die icons with an arrow to 1, or Search (2) with an Artifact icon; Hard: 1 Resource-die icon or draw 1 Minor Artifact; Impossible: n/a.",
+        "Table's Key: bronze star = unit from the Bronze deck, silver star = Silver deck, gold star = Gold deck, blue star = Azure deck.",
+        "The table is identical to the one in the Core Rulebook on p35 (compared cell by cell); the Starting Bonus line is a shorthand of the prose rule printed there.",
+        "The campaign scenarios use this table implicitly ('IV Level Neutral Army', 'field difficulty equal to your Hero's level') but never say which difficulty column applies."
+      ],
+      "modifies_core_rules": "None - reprint of the Core Rulebook table (Core Rulebook p35) plus a shorthand of its Starting Bonus rule."
+    }
+  ],
+  "map_locations": [],
+  "scenarios": [
+    {
+      "id": "mb-core/monks-retreat",
+      "title": "Monk's Retreat",
+      "mode": "clash",
+      "mode_as_printed": "CLASH MODE",
+      "campaign": null,
+      "players": {
+        "min": 2,
+        "max": 2,
+        "as_printed": "A 2-player scenario."
+      },
+      "teams": null,
+      "length_rounds": 7,
+      "length_as_printed": "This scenario plays out over 7 rounds.",
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "printed_pages": [
+        5,
+        6
+      ],
+      "factions_and_heroes": {
+        "restriction": "No faction or hero is prescribed. Secondary Heroes cannot be recruited, so each player has only a Main Hero.",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 2,
+            "ids": [],
+            "note": null
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 2,
+            "ids": [],
+            "note": "Placed on the map at setup as part of the printed layout (not a personal pool)."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 2,
+            "ids": [],
+            "note": null
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 6,
+        "layout_description": "Six tiles, all drawn face down, no markers. The two Starting tiles are at the two ends (lower left and right). Between them lie the two Near tiles, touching each other, so the direct route is Starting - Near - Near - Starting. One Far tile sits below the left pair and touches the left Starting tile and the left Near tile; the other Far tile sits above the right pair and touches the right Near tile and the right Starting tile. The picture is point-symmetric, so both players have the same surroundings.",
+        "layout_grid": "              [Far]\n        [Near][Start]\n[Start][Near]\n     [Far]"
+      },
+      "starting_resources": {
+        "gold": 15,
+        "building_materials": 4,
+        "valuables": 2,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 15,
+        "building_materials": 2,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Citadel",
+        "Mage Guild"
+      ],
+      "starting_units": [
+        "2 x Few Bronze units with the highest Recruitment cost"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "Starting Mage Guild: instead of the regular two Search (2) of the Spell deck, each player does a single Search (3).",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Players may not recruit a Secondary Hero.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "At the start of every Resource round each player chooses one extra gain: 2 Building Materials or 1 Valuable.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The first time an Obelisk is visited, the visiting player rolls 2 Resource dice and takes the resources shown on one of them (own choice) into the Resource Pool.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "When a player moves onto another player's Faction Town, the defender does not pay gold to bring their army to the defence and may use their Might and Magic deck in that Combat (overrides the normal paid, card-less siege defence).",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Defeat the enemy Hero in Combat."
+      ],
+      "loss_conditions": [
+        "Your Hero is defeated in Combat by the opponent (mirror of the victory condition; not listed separately).",
+        "No separate loss list is printed; the universal Clash elimination rules (p4) apply unless the scenario overrides them: no Town or Settlement for 3 rounds, or Main Hero defeated while defending the last Town."
+      ],
+      "round_limit_rule": "If nobody has won by the end of round 7, both players refill their hands to the hand limit and fight one final Combat that decides the winner. The player whose Hero has the higher Experience Level attacks; if both Main Heroes have the same Experience, both players roll 2 Resource dice, add up the resources shown, and the higher total attacks.",
+      "timed_events": [],
+      "special_components": [],
+      "required_products_as_stated": null,
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "Where the final Combat is fought, and what happens if the tie-break dice totals are also equal, is not stated.",
+        "No tile IDs are prescribed; all tiles are shown face down.",
+        "How the starting player is chosen is not stated."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 5,
+          "description": "The Obelisk reward is tied to an Obelisk being 'visited for the first time' without saying whether that means the first visit by anyone or each player's first visit. Brave New World (p7) words the same reward per player.",
+          "quote": "Whenever an Obelisk is visited for the first time, the visiting player rolls 2"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 5,
+          "description": "The free Town defence lets the defender bring the army and use the deck, but the scenario does not say whether beating that defending force counts as defeating 'the enemy Hero' for the victory condition on p6.",
+          "quote": "the defending player does not have to pay gold to transport their army to defend"
+        },
+        {
+          "kind": "typo",
+          "pdf_page": 5,
+          "description": "Title and intro use the singular possessive (Monk's / monk's retreat) although the intro text speaks of several monks.",
+          "quote": "freed by the monk's retreat"
+        }
+      ]
+    },
+    {
+      "id": "mb-core/brave-new-world",
+      "title": "Brave New World",
+      "mode": "clash",
+      "mode_as_printed": "CLASH MODE",
+      "campaign": null,
+      "players": {
+        "min": 2,
+        "max": 3,
+        "as_printed": "A scenario for 2-3 players."
+      },
+      "teams": null,
+      "length_rounds": {
+        "min": 8,
+        "max": 9,
+        "note": "8 rounds; a 9th round is played if nobody has won by the end of round 8 (or as the 'final round' after the 5-Mines trigger)."
+      },
+      "length_as_printed": "This scenario plays out over 8-9 rounds.",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "printed_pages": [
+        7,
+        8
+      ],
+      "factions_and_heroes": {
+        "restriction": null,
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": {
+              "2_players": 2,
+              "3_players": 3
+            },
+            "ids": [],
+            "note": null
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": {
+              "2_players": 2,
+              "3_players": 3
+            },
+            "ids": [],
+            "note": null
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": {
+              "2_players": 4,
+              "3_players": 6
+            },
+            "ids": [],
+            "note": "Not placed at setup: each player gets 2 of these tiles."
+          }
+        ],
+        "per_player_tile_pool": "Each player gets 2 Far (II-III) tiles (4 in total with 2 players, 6 with 3 players) to add to the map while exploring.",
+        "layout_pdf_page": 8,
+        "layout_description": "Two layouts on p8; all tiles face down, no Far tiles drawn, no markers. 2-player: a straight diagonal chain Starting - Near - Near - Starting rising from lower left to upper right. 3-player: the three Near tiles form a compact triangle in which each touches the other two; each Starting tile is attached to the outside of a different Near tile (upper left, right, bottom) and touches only that tile.",
+        "layout_grid": "2 players:  [Start]-[Near]-[Near]-[Start]   (one diagonal chain)\n3 players:  [Start]-[Near A]   [Near B]-[Start]   [Near C]-[Start]   with Near A, B, C mutually adjacent"
+      },
+      "starting_resources": {
+        "gold": 15,
+        "building_materials": 3,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 2,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_buildings": [
+        "Bronze Dwelling"
+      ],
+      "starting_units": [
+        "1 x Few Bronze units with the highest Recruitment cost",
+        "1 x Pack of Bronze units with the lowest Recruitment cost"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "A player's first visit to an Obelisk: roll 2 Resource dice and add one of the two results (player's choice) to the Resource Pool.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Defeating another Hero gives the winning player 20 Gold.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "When a round ends with some player holding at least 5 Mines, exactly one more round is played; whoever then holds the most Mines wins.",
+        "If every player has the same number of Mines at that point, the game is a draw."
+      ],
+      "loss_conditions": [
+        "No separate loss list is printed; the universal Clash elimination rules (p4) apply unless the scenario overrides them: no Town or Settlement for 3 rounds, or Main Hero defeated while defending the last Town."
+      ],
+      "round_limit_rule": "With no winner after round 8, a 9th round is played and the Mine count at its end decides the winner (most Mines).",
+      "timed_events": [
+        {
+          "trigger": "start of rounds 3, 6 and 9",
+          "effect": "Remove all Black cubes from every Water Wheel and Windmill on the map.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [],
+      "required_products_as_stated": null,
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "A tie for the most Mines between some but not all players (possible with 3 players) is not resolved; only the all-equal case is defined (draw).",
+        "It is not stated whether reaching 5 Mines only at the end of round 9 adds another round; the Round Tracker rule implies the game stops after round 9.",
+        "'Controls a Mine' is not defined here (presumably a Mine flagged with the player's faction cube).",
+        "No tile IDs are prescribed; all tiles are shown face down."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 7,
+          "description": "Victory Condition and Round Tracker overlap: a 5-Mines trigger at the end of round 8 makes round 9 the final round, but a trigger at the end of round 9 would call for a round beyond the stated 8-9 round length. The draw rule also covers only the case where every player has equally many Mines.",
+          "quote": "If every player has the same amount of Mines the game ends in a draw."
+        }
+      ]
+    },
+    {
+      "id": "mb-core/all-for-one",
+      "title": "All for One",
+      "mode": "clash",
+      "mode_as_printed": "CLASH MODE",
+      "campaign": null,
+      "players": {
+        "min": 3,
+        "max": 3,
+        "as_printed": "A 3-player scenario."
+      },
+      "teams": null,
+      "length_rounds": 11,
+      "length_as_printed": "This scenario plays out over 11 rounds.",
+      "pdf_pages": [
+        9,
+        10
+      ],
+      "printed_pages": [
+        9,
+        10
+      ],
+      "factions_and_heroes": {
+        "restriction": "No faction or hero is prescribed. Every Main Hero starts at level 3.",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 3,
+            "ids": [],
+            "note": null
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 6,
+            "ids": [],
+            "note": "3 of the 6 must contain an Obelisk. Sort them into an Obelisk pile and a non-Obelisk pile and place them alternately so that no two Obelisk tiles are adjacent."
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "C2"
+            ],
+            "note": "Center tile with the Grail field; drawn face up. The ID is read from a small label on the low-resolution tile picture (reads as 'C2'; medium confidence) - the text names no ID."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 6,
+            "ids": [],
+            "note": "Not placed at setup: each player gets 2. Six semi-transparent tiles in the layout only suggest where to place them."
+          }
+        ],
+        "per_player_tile_pool": "Each player gets 2 Far (II-III) tiles; the layout shows six suggested (semi-transparent) positions.",
+        "layout_pdf_page": 10,
+        "layout_description": "The Center tile with the Grail field lies face up in the middle, surrounded by a ring of six face-down Near tiles. The three Starting tiles (drawn face down) are outside the ring at the top left, the right and the bottom left - every second corner of the ring - and each touches exactly one Near tile. Six semi-transparent Far tiles mark suggested positions: two flank each Starting tile, and each of them touches that Starting tile and two Near tiles. On the face-up Center tile one outer field has a thick yellow border (a blocked field); the middle field, marked VII and showing a golden casket, is presumably the Grail field (the picture is small and carries no caption).",
+        "layout_grid": "    [S] (f)\n  (f) [N] [N] (f)\n    [N] [C] [N] [S]\n  (f) [N] [N] (f)\n    [S] (f)\nS = Starting, N = Near, C = Center with Grail (face up), (f) = suggested Far tile position"
+      },
+      "starting_resources": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 15,
+        "building_materials": 2,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "City Hall",
+        "Citadel"
+      ],
+      "starting_units": [
+        "1 x Few Bronze units with the highest Recruitment cost",
+        "1 x Few Silver units with the lowest Recruitment cost"
+      ],
+      "starting_bonus_or_difficulty": "Main Heroes start at level 3 and each player takes two Search (2) picks from the Ability deck into the starting deck (see additional_rules).",
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "All Main Heroes begin at level 3. Each player performs Search (2) on the Ability deck twice and adds those cards to the starting deck.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Visiting an Obelisk: roll 2 Treasure dice and resolve one of them.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player who pays gold to defend their Faction Town may use their Might and Magic deck in that Combat.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "After capturing an opponent's Town the captor (a) raises their income by the amount of income that opponent had and (b) immediately gains 15 Gold, 2 Building Materials and 1 Valuable.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Defeating a Main Hero gives 10 Gold.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player whose Main Hero is defeated while fighting an enemy Hero loses the scenario and is eliminated.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Combat encounters on the Grail field are ignored.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Only a player who has visited at least 2 different Obelisks may enter the Grail field - until some Hero has taken the Grail token for the first time; from then on anyone may.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Picking up the Grail token costs the Hero 2 Movement Points, spent on the Grail field.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A Hero that defeats the Hero carrying the Grail token takes the token.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "If the Hero carrying the Grail token surrenders in Combat, the token is placed on the field where that Hero surrendered.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "If a Neutral Army defeats the Hero carrying the Grail token, the token is placed on the field where the Hero was defeated.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Be the only player remaining in the game.",
+        "Transport the Grail to your own Town."
+      ],
+      "loss_conditions": [
+        "Your Main Hero is defeated while fighting an enemy Hero: you are eliminated.",
+        "End of round 11 with no winner and nobody eliminated: all players lose.",
+        "No separate loss list is printed; the universal Clash elimination rules (p4) apply unless the scenario overrides them: no Town or Settlement for 3 rounds, or Main Hero defeated while defending the last Town."
+      ],
+      "round_limit_rule": "At the end of round 11 with no winner: if nobody has been eliminated, everyone loses the scenario; if one player is out, the other two refill their hands to the hand limit and fight a final Combat that decides the winner.",
+      "timed_events": [
+        {
+          "trigger": "start of rounds 3 and 6",
+          "effect": "Remove all Black cubes from all locations on the map.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "Grail token",
+        "Center Map tile with the Grail field"
+      ],
+      "required_products_as_stated": null,
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "The final Combat at the round limit has no rule for who attacks or where it is fought (Monk's Retreat defines the attacker, this scenario does not).",
+        "What exactly counts as transporting the Grail to your Town (presumably the carrying Hero entering the Town field) is not spelled out.",
+        "Whether 'the amount of income their opponent had' means only the printed base income or everything on the opponent's income tracker is not stated; nor is what happens to the player who lost the Town.",
+        "No tile IDs are prescribed in the text; the only ID visible in the layout is the label on the face-up Center tile (read as 'C2')."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 10,
+          "description": "The round-limit rule orders a final Combat between the two remaining players but, unlike Monk's Retreat (p6), gives no rule for who is the attacker.",
+          "quote": "the remaining two draw cards up to their hand limit and start the final Combat"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 10,
+          "description": "'The field with the Grail' is used both for the printed Grail field and, implicitly, for wherever a dropped token lies. It is unclear whether the 2-Obelisk restriction and the 2-MP pick-up cost also apply to a token dropped on another field after a surrender or a defeat by a Neutral Army.",
+          "quote": "a player's Hero must spend 2 Movement Points on the field with the Grail"
+        },
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 10,
+          "description": "Terminology: one Grail rule places the token on the 'hex' where the Hero surrendered, the next one on the 'field' where the Hero was defeated; the rest of the book says 'field'.",
+          "quote": "the Grail token is placed on the hex where the Hero surrendered"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 9,
+          "description": "The Town-capture reward raises income 'by the amount of income their opponent had' without defining which income is meant or what the loser keeps.",
+          "quote": "That player increases their income by the amount of income their opponent had."
+        }
+      ]
+    },
+    {
+      "id": "mb-core/geleas-champions",
+      "title": "Gelea's Champions",
+      "mode": "cooperative",
+      "mode_as_printed": "COOPERATIVE MODE",
+      "campaign": null,
+      "players": {
+        "min": 2,
+        "max": 3,
+        "as_printed": "A scenario for 2-3 players."
+      },
+      "teams": "All players form one team against the scenario (general Cooperative Mode rule, p11).",
+      "length_rounds": 11,
+      "length_as_printed": "This scenario plays out over 11 rounds.",
+      "pdf_pages": [
+        12,
+        13,
+        14
+      ],
+      "printed_pages": [
+        12,
+        13,
+        14
+      ],
+      "factions_and_heroes": {
+        "restriction": null,
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": {
+              "2_players": 2,
+              "3_players": 3
+            },
+            "ids": [],
+            "note": null
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": {
+              "2_players": 4,
+              "3_players": 6
+            },
+            "ids": [],
+            "note": "Of these, 2 (2-player game) or 3 (3-player game) must contain an Obelisk."
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "C1"
+            ],
+            "note": "Center tile with the Dragon Utopia field; drawn face up. A small label on the tile picture reads 'C1', which matches the ID the book gives for the Dragon Utopia Center tile on p27; the scenario text itself names no ID."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": {
+              "2_players": 4,
+              "3_players": 6
+            },
+            "ids": [],
+            "note": "Not placed at setup: each player takes 2 and keeps them face down next to their Hero card."
+          }
+        ],
+        "per_player_tile_pool": "Each player takes 2 Far (II-III) tiles and keeps them face down next to their Hero card for use during the scenario.",
+        "layout_pdf_page": 13,
+        "layout_description": "The 3-player layout is on p13 and the 2-player layout on p14 (reverse of the order in the setup list). In both, the Dragon Utopia Center tile lies face up in the middle, all other tiles are face down and no Far tiles are drawn. 3 players: six Near tiles form a complete ring around the Center tile; the three Starting tiles are outside the ring (upper left, right, bottom), each touching exactly one Near tile at every second ring position. 2 players: four Near tiles form an arc around the upper side of the Center tile (west, north-west, north and east positions; the two southern positions stay empty); the two Starting tiles are at the ends of the arc (lower left and right), each touching only the Near tile at its end.",
+        "layout_grid": "3 players (p13):  [S]-[N]   ring of 6 [N] around [C]   [N]-[S] (right)   [N]-[S] (bottom)\n2 players (p14):  [S]-[N west]-[N north-west]-[N north]-[N east]-[S], all four N touching [C]\nS = Starting, N = Near, C = Dragon Utopia Center tile (face up)"
+      },
+      "starting_resources": {
+        "gold": 15,
+        "building_materials": 3,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_buildings": [
+        "Bronze Dwelling"
+      ],
+      "starting_units": [
+        "3 x Few Bronze units"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "Visiting an Obelisk: roll 2 Treasure dice and resolve one of them.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A Hero may not move onto the Dragon Utopia field until that Hero's faction has visited at least 2 Obelisks (2-player game) or 3 Obelisks (3-player game).",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The first time a player visits the Dragon Utopia, that player places one of their faction cubes on it.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "No player may attack other Heroes.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Mines and Settlements that are already under a player's control may not be captured.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "The game ends in a joint win as soon as a cube of every faction lies on the Dragon Utopia field."
+      ],
+      "loss_conditions": [
+        "Everyone loses if, when round 11 ends, some player still has no faction cube on the Dragon Utopia."
+      ],
+      "round_limit_rule": "At the end of round 11 all players lose the scenario if at least one player has not placed a faction cube on the Dragon Utopia.",
+      "timed_events": [
+        {
+          "trigger": "start of rounds 4 and 8",
+          "effect": "Remove all Black cubes from every Water Wheel and Windmill on the map.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "Center Map tile with the Dragon Utopia field"
+      ],
+      "required_products_as_stated": null,
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "Which three Bronze units form the starting army is not specified (other scenarios add a Recruitment-cost criterion).",
+        "The scenario does not say whether a visit to the Dragon Utopia requires winning a Combat there, or how such a fight is set up.",
+        "No tile IDs are prescribed in the text; the only ID visible in the layouts is the label on the face-up Center tile (read as 'C1')."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 12,
+          "description": "Starting units are given only as three Few Bronze units, with no rule for choosing them.",
+          "quote": "3 × A Few [Bronze] units"
+        },
+        {
+          "kind": "other",
+          "pdf_page": 13,
+          "description": "The layouts are printed in the opposite order to the setup list: 3-player layout on p13, 2-player layout on p14. The intro text also speaks of 'you and your ally' although the scenario is for 2-3 players."
+        }
+      ]
+    },
+    {
+      "id": "mb-core/unholy-quest",
+      "title": "Unholy Quest",
+      "mode": "cooperative",
+      "mode_as_printed": "COOPERATIVE MODE",
+      "campaign": null,
+      "players": {
+        "min": 2,
+        "max": 3,
+        "as_printed": "A scenario for 2-3 players."
+      },
+      "teams": "All players form one team against the scenario (general Cooperative Mode rule, p11).",
+      "length_rounds": {
+        "easy": 8,
+        "normal": 10,
+        "hard": 12,
+        "impossible": 14
+      },
+      "length_as_printed": "Depending on the chosen difficulty setting of the scenario: Easy: 8 rounds; Normal: 10 rounds; Hard: 12 rounds; Impossible: 14 rounds",
+      "pdf_pages": [
+        15,
+        16,
+        17
+      ],
+      "printed_pages": [
+        15,
+        16,
+        17
+      ],
+      "factions_and_heroes": {
+        "restriction": null,
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": {
+              "2_players": 2,
+              "3_players": 3
+            },
+            "ids": [],
+            "note": null
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": {
+              "2_players": 4,
+              "3_players": 6
+            },
+            "ids": [],
+            "note": "Of these, 2 (2-player game) or 3 (3-player game) must contain an Obelisk."
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "C1"
+            ],
+            "note": "Center tile with the Dragon Utopia field; drawn face up. A small label on the tile picture reads 'C1', which matches the ID the book gives for the Dragon Utopia Center tile on p27; the scenario text itself names no ID."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": {
+              "2_players": 2,
+              "3_players": 3
+            },
+            "ids": [],
+            "note": "Not placed at setup: each player takes 1 and keeps it face down next to their Hero card."
+          }
+        ],
+        "per_player_tile_pool": "Each player takes 1 Far (II-III) tile and keeps it face down next to their Hero card for use during the scenario.",
+        "layout_pdf_page": 17,
+        "layout_description": "Both layouts are on p17. The Dragon Utopia Center tile lies face up in the middle, all other tiles are face down and no Far tiles are drawn. 2 players: four Near tiles form an arc around the upper side of the Center tile (west, north-west, north, east); the left Starting tile is wedged between the west and north-west Near tiles and the right Starting tile between the north and east Near tiles, so each Starting tile touches two Near tiles. 3 players: six Near tiles ring the Center tile; the three Starting tiles (left, upper right, bottom) each sit in the notch between two neighbouring Near tiles and touch both (in Gelea's Champions each Starting tile touches only one Near tile).",
+        "layout_grid": "2 players:  arc [N west][N north-west][N north][N east] around [C]; [S] between west/north-west, [S] between north/east\n3 players:  ring of 6 [N] around [C]; one [S] in each of three alternate notches of the ring (left, upper right, bottom)\nS = Starting, N = Near, C = Dragon Utopia Center tile (face up)"
+      },
+      "starting_resources": {
+        "gold": 6,
+        "building_materials": 2,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 2,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Silver Dwelling",
+        "Citadel"
+      ],
+      "starting_units": [
+        "1 x Few Silver units with the lowest Recruitment cost"
+      ],
+      "starting_bonus_or_difficulty": "The players choose a difficulty (Easy, Normal, Hard, Impossible). It sets the round limit (8/10/12/14) and the composition of the Dragon Utopia deck (14/14/15/17 cards). The scenario does not say whether the usual difficulty-based starting bonus or Field Difficulty column also follows this choice.",
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "Build a separate Dragon Utopia deck by drawing random cards from the matching Neutral Unit decks, then shuffle it. Easy: 5 Bronze, 5 Silver, 3 Gold, 1 Azure. Normal: 4 Bronze, 5 Silver, 3 Gold, 2 Azure. Hard: 2 Bronze, 5 Silver, 5 Gold, 3 Azure. Impossible: 1 Bronze, 5 Silver, 7 Gold, 4 Azure. (Printed under 'During this scenario' although it is a setup step.)",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Whenever a Hero enters the Dragon Utopia, 5 cards are drawn from the Dragon Utopia deck instead of from the normal Neutral Unit decks and set up on the Combat board; if fewer than 5 cards are left, all remaining cards are drawn.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Neutral Units defeated in a Dragon Utopia Combat return to their own Neutral Unit decks, not to the Dragon Utopia deck; survivors of the Combat go back into the Dragon Utopia deck, which is reshuffled.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Extending a Combat against Azure-tier units costs 1 MP per extra Combat round, exactly as against units of other tiers.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Visiting an Obelisk: roll 1 Treasure die and 1 Resource die, choose one of the two dice and resolve it.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Dragon Utopia field is closed to a Hero who has visited fewer than 2 Obelisks (2-player game) or fewer than 3 Obelisks (3-player game).",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "No player may attack other Heroes.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Mines and Settlements that are already under a player's control may not be captured.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "The players win, and the game ends, once every unit of the Dragon Utopia deck has been defeated."
+      ],
+      "loss_conditions": [
+        "The Neutral Units of the Dragon Utopia are not all defeated within the round limit of the chosen difficulty (Easy 8, Normal 10, Hard 12, Impossible 14 rounds)."
+      ],
+      "round_limit_rule": "The time limit depends on the difficulty (Easy 8, Normal 10, Hard 12, Impossible 14 rounds). If the players have not defeated all Neutral Units of the Dragon Utopia within it, they fail the scenario.",
+      "timed_events": [
+        {
+          "trigger": "start of rounds 4 and 8",
+          "effect": "Remove all Black cubes from every Water Wheel and Windmill on the map.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "Center Map tile with the Dragon Utopia field",
+        "Neutral Unit decks of all four tiers (Bronze, Silver, Gold, Azure), used to build the Dragon Utopia deck"
+      ],
+      "required_products_as_stated": null,
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "Whether the Obelisk requirement counts visits per Hero, per player or per faction is not stated (Gelea's Champions says 'their faction').",
+        "No timed event is listed for round 12 although Hard and Impossible games last 12 and 14 rounds.",
+        "The scenario does not say whether the chosen difficulty also governs the normal Field Difficulty Level Table column and the starting bonus.",
+        "No tile IDs are prescribed in the text; the only ID visible in the layouts is the label on the face-up Center tile (read as 'C1')."
+      ],
+      "issues": [
+        {
+          "kind": "other",
+          "pdf_page": 15,
+          "description": "As printed, the round limit grows with the difficulty: Easy has the shortest limit (8 rounds) and Impossible the longest (14), while the Dragon Utopia deck grows from 14 to 17 cards and shifts towards Gold and Azure units. Recorded as printed; not necessarily an error."
+        },
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 16,
+          "description": "The Obelisk gate of the Dragon Utopia is worded differently in the two cooperative scenarios: here Heroes must have visited the Obelisks themselves, in Gelea's Champions (p12) the Hero's faction must have visited them.",
+          "quote": "until they have visited at least 2 Obelisks in a 2-player game"
+        },
+        {
+          "kind": "other",
+          "pdf_page": 15,
+          "description": "The rule for building the Dragon Utopia deck is a setup step but is printed under the heading for rules that apply during the scenario. The setup list also switches wording between 'The 2-player scenario' and 'A 3-player scenario'."
+        }
+      ]
+    },
+    {
+      "id": "mb-core/homecoming",
+      "title": "Homecoming",
+      "mode": "campaign",
+      "mode_as_printed": "CASTLE CAMPAIGN - LONG LIVE THE QUEEN",
+      "campaign": {
+        "name": "Castle Campaign",
+        "faction": "Castle",
+        "index": 1,
+        "of": 3
+      },
+      "players": {
+        "min": 1,
+        "max": 1,
+        "as_printed": "No player count is printed on the scenario page; the Campaign chapter (p18) describes campaign scenarios as 'designed for a solo play against an AI opponent'."
+      },
+      "teams": null,
+      "length_rounds": 8,
+      "length_as_printed": "This scenario plays out over 8 rounds.",
+      "pdf_pages": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "printed_pages": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "factions_and_heroes": {
+        "restriction": "Player: Castle faction, Faction Hero Catherine (fixed). AI opponent: Dungeon faction; one of the Dungeon Hero models stands on the Town of the Dungeon Starting tile.",
+        "fixed_heroes": [
+          "Catherine"
+        ]
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "S2"
+            ],
+            "note": "Dungeon Starting tile. Already discovered (face up) from the start; drawn detached on the right of the map."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 5,
+            "ids": [
+              "F1",
+              "F2",
+              "F3",
+              "F4",
+              "F5",
+              "F6",
+              "F7",
+              "F8",
+              "F9"
+            ],
+            "note": "Any 5 Far tiles of the core factions; the ids list is the pool to choose from (F1-F9), not a fixed set."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "N3"
+            ],
+            "note": "Castle Near tile: the one with green grass and an Obelisk."
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 21,
+        "layout_description": "Six face-down tiles form a closed loop around an empty gap. Clockwise from the upper left: Far (the player's start - a round Hero portrait sits on its leftmost field), Far, Far, Near (lower right), Far (bottom), Far (lower left). So two routes of two Far tiles each lead from the start tile to the Near tile. The Dungeon Starting tile is drawn face up to the right of the loop and does not touch any other tile. The text says the Hero's start tile is already discovered, but the picture shows it face down.",
+        "layout_grid": "[Far*] [Far] [Far]            [S2 Dungeon Start, face up, detached]\n   [Far] [Far] [Near N3]\n* = Hero start on the leftmost field; the six tiles form a loop"
+      },
+      "starting_resources": {
+        "gold": 15,
+        "building_materials": null,
+        "valuables": 1,
+        "note": "Only 15 Gold and 1 Valuable are listed. Building Materials are not mentioned at all (no '0 x' entry as in other scenarios), so the value is null; presumably the player starts with none."
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": "Not printed on the scenario page. Value taken from the general campaign rule on p18: income is set to 10 Gold, 0 Building Materials, 0 Valuables at the start of every campaign scenario. This scenario adds that every round is a Resource round but income is gained only from Mines and Settlements, so it is unclear whether the 10 Gold is ever collected (see issues)."
+      },
+      "starting_buildings": [],
+      "starting_units": [
+        "Few Halberdiers",
+        "Few Marksmen",
+        "Few Griffins"
+      ],
+      "starting_bonus_or_difficulty": "Choose one bonus: (a) Reinforce the Marksmen and Halberdier Unit cards, (b) +3 Valuables, or (c) Search (3) the Artifact deck. No difficulty level is mentioned.",
+      "ai_setup": "AI faction: Dungeon. One Dungeon Hero model is placed on the Town of the Dungeon Starting tile and never moves. Enemy Army: a level IV Neutral Army plus a Few Minotaurs. Enemy (AI) deck: 6 Might cards. Enemy Spell deck: none. Special: keep the Troglodyte Unit card ready for later use. No difficulty modifiers are printed.",
+      "additional_rules": [
+        {
+          "text": "The Dungeon Starting tile on the right of the map is already discovered. The Hero starts on the leftmost tile of the layout, which also counts as discovered; turn that tile so that its empty field is on its left side and becomes the leftmost field of the map.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "The Hero cannot gain Experience beyond Level 4.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "No Town Buildings can be built. Bronze and Silver units may nevertheless be recruited without the required buildings; Gold units cannot be recruited. Units may be Reinforced without the required buildings.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Every round is a Resource round, but income is gained only from Mines and Settlements.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Visiting an Obelisk triggers a special event (story section).",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Enemy Hero does not move; it only waits.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Not controlling a Town does not make the player lose this scenario.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Two Paths: when the second Far tile is discovered the player picks the Grass Path or the Snow Path. The tile just discovered plus the next undiscovered tile connected to it become the chosen path; the other 2 undiscovered Far tiles become the other path.",
+          "timing": "during",
+          "spoiler": true
+        },
+        {
+          "text": "Snow Path: rewards for visiting fields count double, while Mines and Settlements produce their normal amount; on the Snow Path the Hero has 1 Movement Point less. The Grass Path section gives no modifier.",
+          "timing": "during",
+          "spoiler": true
+        },
+        {
+          "text": "Entering a field with an Obelisk moves the Hero to the empty field of the Dungeon Starting tile. A purple cube is placed on every other field of that tile except the Town field; each cube is a Neutral Army whose field difficulty equals the Main Hero's level. A Few Troglodytes unit is added to every Combat encounter. When a Neutral Army is defeated its cube moves to the Hero card.",
+          "timing": "during",
+          "spoiler": true
+        },
+        {
+          "text": "The Town field cannot be entered until at least 2 purple cubes are on the Hero card.",
+          "timing": "during",
+          "spoiler": true
+        }
+      ],
+      "victory_conditions": [
+        "Reach the Town on the Dungeon Starting tile, defeat the Dungeon force occupying it (capture the Town) and thereby free Rion."
+      ],
+      "loss_conditions": [
+        "Losing a single Combat encounter.",
+        "The Town is still not captured when round 8 ends."
+      ],
+      "round_limit_rule": "If the Dungeon faction has not been defeated (the Town captured) by the end of round 8, the scenario is lost.",
+      "timed_events": [
+        {
+          "trigger": "round 1",
+          "effect": "Read the story section 'A Welcoming Party' (narrative only).",
+          "spoiler": false
+        },
+        {
+          "trigger": "end of round 8",
+          "effect": "If the Dungeon faction has not been defeated, the player loses.",
+          "spoiler": false
+        },
+        {
+          "trigger": "the second Far (II-III) tile is discovered",
+          "effect": "Read 'Two Paths': choose between the Grass Path and the Snow Path, which assigns the remaining Far tiles to two routes with different modifiers.",
+          "spoiler": true
+        },
+        {
+          "trigger": "the Hero enters the path that was not chosen",
+          "effect": "Read that path's section ('Grass Path' or 'Snow Path').",
+          "spoiler": true
+        },
+        {
+          "trigger": "the Hero enters a field with an Obelisk",
+          "effect": "Read 'From the Below...': the Hero is moved onto the Dungeon Starting tile, where Neutral Armies marked by purple cubes guard the way to the Town.",
+          "spoiler": true
+        },
+        {
+          "trigger": "the Town is captured (scenario completed)",
+          "effect": "Read 'Bad News Come in Pairs' (narrative only).",
+          "spoiler": true
+        }
+      ],
+      "special_components": [
+        "AI deck: 6 Might cards",
+        "1 Dungeon Hero model (Enemy Hero)",
+        "Dungeon Unit cards: Minotaurs, Troglodytes",
+        "Purple faction cubes (called for by a story section)",
+        "Black cubes for the Round tracker (timed events)",
+        "Map tiles S2, N3 and five Far tiles from F1-F9"
+      ],
+      "required_products_as_stated": "Core box only: p18 states that the core box includes this campaign for the Castle faction.",
+      "campaign_carry_over": "General rule (p19): keep all Statistic cards and the level 1 Specialty card, remove the other Specialty cards, add 5 chosen cards from the rest of the deck - this is the starting deck for scenario 2; the Hero's Experience Level is reset to 1. From scenario 2 on the player may choose Rion instead of Catherine. Nothing else (units, resources, artifacts outside the deck) is said to carry over; scenario 2 lists its own army, resources and buildings.",
+      "extraction_confidence": "high",
+      "gaps": [
+        "No difficulty level is mentioned for the campaign, so it is undefined which column of the Field Difficulty Level Table builds the 'IV Level Neutral Army' and the other Neutral Armies of the scenario.",
+        "Where units are recruited is not stated: the player starts with no Town and no Town Buildings.",
+        "The Dungeon Starting tile is drawn detached from the other tiles; how the Hero gets onto it is explained only in a story section (see the spoiler-flagged additional_rules).",
+        "Several details of the story-section mechanics are left open; they are listed in the issues flagged with spoiler = true.",
+        "The scenario page prints no income line and no Building Materials among the starting resources."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 20,
+          "description": "The general campaign rule (p18) sets income to 10 Gold, but this scenario says income is gained only from Mines and Settlements while every round is a Resource round. Whether the base 10 Gold is collected each round is left open.",
+          "quote": "but you only gain income from Mines and Settlements"
+        },
+        {
+          "kind": "layout-mismatch",
+          "pdf_page": 20,
+          "description": "The placement text on p20 says the Hero's start tile is already discovered, but the layout on p21 draws it face down like the other Far tiles. The same text calls it 'the leftmost tile' and then 'the top-left Map tile'.",
+          "quote": "Place your Hero on the leftmost tile, as shown in the scenario map layout. This tile is already discovered."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 22,
+          "description": "Both path sections define the two routes relative to 'the tile you discovered', and each tells the player to read the other section on entering the other path. Read literally, the second section would swap the route assignment; presumably only its modifiers are meant to apply.",
+          "quote": "If you enter the “Snow path”, read the “Snow Path” section.",
+          "spoiler": true
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 22,
+          "description": "Snow Path: it is not stated whether the doubled visit rewards apply only on the Snow Path tiles or everywhere once that path has been chosen; the Movement penalty is explicitly limited to the path, the doubling is not.",
+          "quote": "All bonuses from visiting fields are doubled.",
+          "spoiler": true
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 23,
+          "description": "The Obelisk section leaves two details open: whether the extra Few Troglodytes also join the Enemy Hero's army at the Town (the text says every Combat encounter), and whether the blocked field of the Dungeon Starting tile also receives a purple cube (the text says every other field except the Town field).",
+          "quote": "Add a Few Troglodytes unit to every Combat encounter you face.",
+          "spoiler": true
+        },
+        {
+          "kind": "typo",
+          "pdf_page": 21,
+          "description": "The closing story section is called 'Bad News Comes in Pairs' in the timed-events list (p21) but 'Bad News Come in Pairs' in the story text and heading (p23).",
+          "quote": "Read the “Bad News Comes in Pairs” section."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 20,
+          "description": "The Enemy Army is defined through a field level without a difficulty column; the campaign chapter never tells the player to choose a difficulty.",
+          "quote": "Enemy Army: IV Level Neutral Army, a Few Minotaurs"
+        },
+        {
+          "kind": "other",
+          "pdf_page": 21,
+          "description": "The goal is phrased three ways on one page: defeat the Dungeon faction occupying the Town (win), capture the Town (lose list), Dungeon faction not defeated (round 8 event). They evidently mean the same thing. The win line also has a language slip.",
+          "quote": "Reach to the Town on the Dungeon Map tile"
+        }
+      ]
+    },
+    {
+      "id": "mb-core/guardian-angels",
+      "title": "Guardian Angels",
+      "mode": "campaign",
+      "mode_as_printed": "CASTLE CAMPAIGN - LONG LIVE THE QUEEN",
+      "campaign": {
+        "name": "Castle Campaign",
+        "faction": "Castle",
+        "index": 2,
+        "of": 3
+      },
+      "players": {
+        "min": 1,
+        "max": 1,
+        "as_printed": "No player count is printed on the scenario page; the Campaign chapter (p18) describes campaign scenarios as 'designed for a solo play against an AI opponent'."
+      },
+      "teams": null,
+      "length_rounds": 10,
+      "length_as_printed": "This scenario plays out over 10 rounds.",
+      "pdf_pages": [
+        24,
+        25,
+        26
+      ],
+      "printed_pages": [
+        24,
+        25,
+        26
+      ],
+      "factions_and_heroes": {
+        "restriction": "Player: Castle faction; choose Catherine or Rion as Faction Hero. AI opponent: Dungeon faction with two Enemy Heroes, the First Overlord and the Second Overlord, represented by the two Dungeon Hero models.",
+        "fixed_heroes": [
+          "Catherine",
+          "Rion"
+        ]
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "S3"
+            ],
+            "note": "Castle Starting tile; drawn face up with the Hero on its centre field."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 3,
+            "ids": [
+              "F3",
+              "F6",
+              "F9"
+            ],
+            "note": "The three Castle Far tiles."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "N2",
+              "N5"
+            ],
+            "note": "The two Dungeon Near tiles; an Enemy Hero appears on each when it is discovered."
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 25,
+        "layout_description": "The Castle Starting tile is face up at the bottom centre with the Hero portrait on its centre field. It touches one Far tile directly above it. From that Far tile the map spreads like a W: one Far tile to its upper left and one to its upper right, and at the outer end of each of those a Near tile (far left and far right). All tiles except the Starting tile are face down.",
+        "layout_grid": "       [Far]       [Far]\n[Near]       [Far]       [Near]\n          [S3 Start]"
+      },
+      "starting_resources": {
+        "gold": 15,
+        "building_materials": 3,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": "Not printed on the scenario page. Value taken from the general campaign rule on p18: income is set to 10 Gold, 0 Building Materials, 0 Valuables at the start of every campaign scenario."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling"
+      ],
+      "starting_units": [
+        "Few Halberdiers",
+        "Few Marksmen",
+        "Few Griffins"
+      ],
+      "starting_bonus_or_difficulty": "Choose one of three bonuses: add a 'Bless' spell to your hand; +10 Gold; or add a Few Zealots to your army. No difficulty level is mentioned.",
+      "ai_setup": "AI faction: Dungeon, two Enemy Heroes (the two Dungeon Hero models) that never move. First Overlord's army: Pack of Troglodytes, Pack of Evil Eyes, Few Minotaurs, Few Manticores. Second Overlord's army: Pack of Evil Eyes, Pack of Minotaurs, Few Manticores, Few Black Dragons. AI deck of each Overlord: 3 Might cards + 2 Magic cards. One Enemy Spell deck shared by both: 2 'Stone Skin' + 2 'Magic Arrow'. Special: keep the Medusas Unit card ready for later use. Whichever Enemy Hero is fought first counts as the First Overlord.",
+      "additional_rules": [
+        {
+          "text": "The Hero starts on the centre field of the Castle Starting tile.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "When a Near (IV-V) tile is discovered, an Enemy Hero model is placed on its Obelisk or Witch Hut field.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Hero cannot gain Experience beyond Level 5.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Enemy Heroes stay where they are for the whole scenario.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Building the 'Glory of Erathia' is forbidden until a special condition has been fulfilled in the course of play.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The first Enemy Hero the player fights is the First Overlord (its army and deck); the second one fought is the Second Overlord.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Settlement: the Neutral Army fought on the Settlement field is strengthened by a Pack of Medusas. Capturing the Settlement gives no standard bonus; instead the 'Glory of Erathia' Town Building is built for free.",
+          "timing": "during",
+          "spoiler": true
+        }
+      ],
+      "victory_conditions": [
+        "Defeat both Enemy Armies (First Overlord and Second Overlord)."
+      ],
+      "loss_conditions": [
+        "Losing a single Combat encounter.",
+        "One or both Enemy Armies are still undefeated when round 10 ends."
+      ],
+      "round_limit_rule": "If both Enemy Armies have not been defeated by the end of round 10, the scenario is lost.",
+      "timed_events": [
+        {
+          "trigger": "round 1",
+          "effect": "Read the story section 'Pressing Forward' (narrative only).",
+          "spoiler": false
+        },
+        {
+          "trigger": "end of round 10",
+          "effect": "If both Enemy Armies have not been defeated, the player loses.",
+          "spoiler": false
+        },
+        {
+          "trigger": "discovery of a Map tile that contains a Settlement",
+          "effect": "Read 'Fair Feather's Guardians': it changes the fight for that Settlement and the reward for capturing it.",
+          "spoiler": true
+        },
+        {
+          "trigger": "discovery of a Map tile containing a Witch Hut or an Obelisk (p25) / entering a field with one of them (p26)",
+          "effect": "Read 'Crawling Underground...' (narrative only).",
+          "spoiler": false
+        },
+        {
+          "trigger": "the scenario is completed",
+          "effect": "Read 'No Time to Wait' (narrative only).",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "AI decks: 3 Might + 2 Magic cards for each of the two Overlords",
+        "Enemy Spell deck: 2 x 'Stone Skin', 2 x 'Magic Arrow'",
+        "2 Dungeon Hero models (Enemy Heroes)",
+        "Dungeon Unit cards: Troglodytes, Evil Eyes, Minotaurs, Manticores, Black Dragons, Medusas",
+        "'Glory of Erathia' Town Building tile",
+        "Zealots Unit card and 'Bless' Spell card (optional starting bonuses)",
+        "Black cubes for the Round tracker (timed events)",
+        "Map tiles S3, F3, F6, F9, N2, N5"
+      ],
+      "required_products_as_stated": "Core box only: p18 states that the core box includes this campaign for the Castle faction.",
+      "campaign_carry_over": "In: the deck built after scenario 1 (p19 rule) with Experience reset to 1; the Hero may be Catherine or Rion. Out: same deck rule again for scenario 3 (which then starts the Hero at Level 2). Nothing else is said to carry over; army, resources and buildings are listed afresh.",
+      "extraction_confidence": "high",
+      "gaps": [
+        "Both Overlords have the same deck recipe (3 Might + 2 Magic); the book does not say whether one deck is reused or two are built.",
+        "Both armies share unit types (Evil Eyes, Minotaurs, Manticores); how to handle the single Unit card of each type is not explained.",
+        "Which Near tile carries the Obelisk and which the Witch Hut is not stated.",
+        "No difficulty level is mentioned, so the column of the Field Difficulty Level Table for Neutral Armies is undefined.",
+        "The story section 'Crawling Underground...' contains no mechanical instruction beyond a pointer to the final section.",
+        "The scenario page prints no income line."
+      ],
+      "issues": [
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 25,
+          "description": "The trigger for the section 'Crawling Underground...' differs: the timed-events list (p25) uses the discovery of a Map tile with a Witch Hut or Obelisk, the story text (p26, twice) uses entering a field with one of them.",
+          "quote": "If a Map tile with either a Witch Hut or an Obelisk is discovered"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 24,
+          "description": "The player may switch to Rion, but the carried-over starting deck (p19) is built from the previous Hero's Statistic and level 1 Specialty cards; the book does not say how the deck is formed for a newly chosen Hero.",
+          "quote": "Faction Hero: Choose one—Catherine or Rion"
+        },
+        {
+          "kind": "typo",
+          "pdf_page": 25,
+          "description": "Capitalisation of the final story section differs: 'No time to Wait' in the timed-events list (p25), 'No Time to Wait' in the story text (p26).",
+          "quote": "Read the “No time to Wait” section."
+        }
+      ]
+    },
+    {
+      "id": "mb-core/steadwicks-liberation",
+      "title": "Steadwick's Liberation",
+      "mode": "campaign",
+      "mode_as_printed": "CASTLE CAMPAIGN - LONG LIVE THE QUEEN",
+      "campaign": {
+        "name": "Castle Campaign",
+        "faction": "Castle",
+        "index": 3,
+        "of": 3
+      },
+      "players": {
+        "min": 1,
+        "max": 1,
+        "as_printed": "No player count is printed on the scenario page; the Campaign chapter (p18) describes campaign scenarios as 'designed for a solo play against an AI opponent'."
+      },
+      "teams": null,
+      "length_rounds": 13,
+      "length_as_printed": "This scenario plays out over 13 rounds.",
+      "pdf_pages": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "printed_pages": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "factions_and_heroes": {
+        "restriction": "Player: Castle faction; choose Catherine or Rion as Faction Hero. AI opponent: Dungeon faction. Enemy forces are two 'Charging Heroes' (the two Dungeon Hero models, entering by timed events) and the 'Steadwick Army' fought at the Dragon Utopia.",
+        "fixed_heroes": [
+          "Catherine",
+          "Rion"
+        ]
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "S3"
+            ],
+            "note": "Castle Starting tile; drawn face up with the Hero on its centre field."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "F3",
+              "F6",
+              "F9"
+            ],
+            "note": "1 Castle Far tile; the ids list is the pool to choose from (F3, F6, F9). Part of the 4 Far tiles listed."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 3,
+            "ids": [
+              "F1",
+              "F4",
+              "F7"
+            ],
+            "note": "The three Necropolis Far tiles. Part of the 4 Far tiles listed."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "N2",
+              "N5"
+            ],
+            "note": "The two Dungeon Near tiles."
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "C1"
+            ],
+            "note": "Dragon Utopia Center tile (ID given in the text); drawn face down in the layout."
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 28,
+        "layout_description": "The Castle Starting tile is face up at the bottom centre (Hero portrait on its centre field); all other tiles are face down. One Far tile touches the Starting tile on its left and leads nowhere else. Another Far tile touches it on the right; two more Far tiles sit above and to the upper right of that one, the three forming a tight cluster. From the upper Far tile of the cluster the route continues to the upper left through the two Near tiles, one after the other, and ends at the Center (VI-VII) tile at the top-left corner of the map. The picture does not show which Far position holds the Castle tile.",
+        "layout_grid": "[Center C1]\n      [Near]--[Near]\n                    [Far]--[Far]\n [Far]--[S3 Start]--[Far]--/\n(the three Far tiles on the right touch one another)"
+      },
+      "starting_resources": {
+        "gold": 15,
+        "building_materials": 3,
+        "valuables": 1,
+        "note": "The same line adds 'additional +2 Building Materials production' - an income bonus, recorded under starting_income."
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 2,
+        "valuables": 0,
+        "note": "Derived, not printed as an income line: general campaign income 10/0/0 (p18) plus this scenario's additional +2 Building Materials production (p27)."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Silver Dwelling",
+        "Citadel"
+      ],
+      "starting_units": [
+        "Few Halberdiers",
+        "Few Marksmen",
+        "Few Griffins",
+        "Few Zealots"
+      ],
+      "starting_bonus_or_difficulty": "The Hero starts at Level 2. Choose one of three bonuses: add a 'Bless' spell to your hand; +10 Gold; or Search (3) the Artifact deck. No difficulty level is mentioned.",
+      "ai_setup": "AI faction: Dungeon. Charging Heroes (two, one after the other, the two Dungeon Hero models): army of a Pack of Evil Eyes, a Few Minotaurs and a Few Manticores; AI deck 3 Might cards + 1 Magic card, used by both Charging Heroes. Steadwick Army (fought at the Dragon Utopia): Pack of Medusas, Pack of Minotaurs, Pack of Manticores, Pack of Black Dragons; AI deck 3 Might + 2 Skill + 2 Magic cards. One Enemy Spell deck for all enemy armies: 2 'Stone Skin' + 2 'Slow'. Skill: the 'Armorer' Ability card. Both decks are reshuffled after each Combat. Enemy Heroes move after the player according to 'the standard rules', which the Mission Book itself does not print.",
+      "additional_rules": [
+        {
+          "text": "The Hero starts at Level 2, on the centre field of the Castle Starting tile.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Each Obelisk gives 2 Valuables.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Enemy Heroes move, after the human player, according to the standard rules (in scenarios 1 and 2 they stood still).",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Enemy Heroes enter play on blocked fields of Far tiles as a result of timed events; the player may enter a blocked field while an Enemy Hero is on it.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Defeating a Charging Hero's army gives 2 Valuables.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "At the Dragon Utopia location the Hero fights the Steadwick Army.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Settlement: its field difficulty equals the Hero's level and a Few Medusas are added to its army. Capturing it gives two rewards: (1) a free Secondary Hero or 10 Gold; (2) a Morale token or a Search (2) of the Artifact deck.",
+          "timing": "during",
+          "spoiler": true
+        }
+      ],
+      "victory_conditions": [
+        "Beat the Steadwick Army, i.e. the Enemy Army stationed at the Dragon Utopia. The Charging Heroes' armies do not have to be defeated."
+      ],
+      "loss_conditions": [
+        "Losing control of your Faction Town.",
+        "The Dragon Utopia army is still undefeated when round 13 ends."
+      ],
+      "round_limit_rule": "The scenario is lost at the end of round 13 if the Enemy Army at the Dragon Utopia has not been defeated.",
+      "timed_events": [
+        {
+          "trigger": "round 1",
+          "effect": "Read the story section 'Those who Fight by the Sword...' (narrative only).",
+          "spoiler": false
+        },
+        {
+          "trigger": "round 5 (start of the round according to p29)",
+          "effect": "Read 'Dark Clouds from the North'; the first Charging Hero's army enters on the blocked field that lies furthest to the right.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 8",
+          "effect": "Provided the first Charging Hero's army is already beaten, the second one enters on the rightmost blocked field.",
+          "spoiler": true
+        },
+        {
+          "trigger": "end of round 13",
+          "effect": "The player loses (printed without a condition; evidently only if the scenario has not been won).",
+          "spoiler": false
+        },
+        {
+          "trigger": "discovery of a Map tile that contains a Settlement",
+          "effect": "Read 'Prisoners': it changes the fight for that Settlement and the rewards for capturing it.",
+          "spoiler": true
+        },
+        {
+          "trigger": "the scenario is completed",
+          "effect": "Read 'Liberation' (narrative only).",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "AI decks: Charging Heroes 3 Might + 1 Magic; Steadwick Army 3 Might + 2 Skill + 2 Magic",
+        "Enemy Spell deck: 2 x 'Stone Skin', 2 x 'Slow'",
+        "'Armorer' Ability card (AI skill)",
+        "2 Dungeon Hero models (Charging Heroes)",
+        "Dungeon Unit cards: Evil Eyes, Minotaurs, Manticores, Medusas, Black Dragons",
+        "Dragon Utopia Center tile C1",
+        "Zealots Unit card; 'Bless' Spell card (optional starting bonus)",
+        "Black cubes for the Round tracker (timed events)",
+        "Map tiles S3, one of F3/F6/F9, F1, F4, F7, N2, N5"
+      ],
+      "required_products_as_stated": "Core box only: p18 states that the core box includes this campaign for the Castle faction.",
+      "campaign_carry_over": "In: the deck built after scenario 2 (p19 rule); instead of the general reset to Level 1 this scenario starts the Hero at Level 2. Out: this is the last scenario of the campaign; nothing is carried further.",
+      "extraction_confidence": "high",
+      "gaps": [
+        "The Mission Book prints no procedure for AI Hero movement; 'the standard rules' must mean the 'AI Movement' section of the Core Rulebook (p33).",
+        "'The rightmost blocked field' is not defined further: Far tiles start face down, so which blocked field is rightmost depends on discovery and orientation, and nothing is said if no Far tile with a blocked field is face up in round 5.",
+        "If the first Charging Hero's army is still undefeated in round 8 nothing is placed; whether the second army can still appear later is not stated.",
+        "How an AI attack on the player's Town is resolved is not described here beyond the loss condition.",
+        "Unlike scenario 2 there is no 'Special: prepare' line for the Medusas Unit card, although Medusas are part of the Steadwick Army.",
+        "No difficulty level is mentioned, so the column of the Field Difficulty Level Table for Neutral Armies is undefined.",
+        "The story section 'Dark Clouds from the North' ends with a question to the player but offers no mechanical choice.",
+        "The scenario page prints no income line."
+      ],
+      "issues": [
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 27,
+          "description": "The setup lists 'Charging Heroes, Steadwick Army' under Enemy Heroes, while the placement text says both Enemy Heroes are the two Dungeon Hero models that arrive by timed events - i.e. the two Charging Heroes. The Steadwick Army is an army at the Dragon Utopia without a model. Singular and plural ('Charging Hero's Army' / 'Charging Heroes' Army') are also mixed.",
+          "quote": "Enemy Heroes: Charging Heroes, Steadwick Army"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 28,
+          "description": "The round 13 event is worded as an unconditional loss; the lose list on the same page makes it conditional on the Dragon Utopia army not being defeated.",
+          "quote": "At the end of this round, you lose and all is lost!"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 28,
+          "description": "Enemy armies are placed on 'the rightmost blocked field' without saying on which tile or what to do if that part of the map is still undiscovered; the second army is tied to the first one having been defeated by round 8, with no rule for a later defeat.",
+          "quote": "Place the first Charging Hero’s Army on the rightmost blocked field."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 27,
+          "description": "The AI skill 'Armorer' is listed without saying which enemy uses it; only the Steadwick Army's deck contains Skill cards (2), the Charging Heroes' deck has none.",
+          "quote": "Skill: “Armorer” Ability card"
+        },
+        {
+          "kind": "possible-conflict-with-core-rules",
+          "pdf_page": 27,
+          "description": "Enemy Heroes enter on blocked fields of Far tiles (and in scenario 2 on Obelisk/Witch Hut fields), whereas the Core Rulebook's solo rules (p33) note that Enemy Heroes are always placed on their faction's Town. The scenario placement evidently overrides the core note, but this is not said.",
+          "quote": "appear on the blocked fields of the Far Map tiles as a result of timed events"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Trade Table",
+      "pdf_pages": [
+        32
+      ],
+      "data": {
+        "columns": [
+          "selling",
+          "to_purchase_gold",
+          "to_purchase_valuables",
+          "to_purchase_building_materials"
+        ],
+        "rows": [
+          {
+            "selling": "Gold",
+            "to_purchase_gold": null,
+            "to_purchase_valuables": {
+              "as_printed": "6 for 1",
+              "give": 6,
+              "get": 1
+            },
+            "to_purchase_building_materials": {
+              "as_printed": "2 for 1",
+              "give": 2,
+              "get": 1
+            }
+          },
+          {
+            "selling": "Valuables",
+            "to_purchase_gold": {
+              "as_printed": "1 for 3",
+              "give": 1,
+              "get": 3
+            },
+            "to_purchase_valuables": null,
+            "to_purchase_building_materials": {
+              "as_printed": "1 for 2",
+              "give": 1,
+              "get": 2
+            }
+          },
+          {
+            "selling": "Building Materials",
+            "to_purchase_gold": {
+              "as_printed": "1 for 1",
+              "give": 1,
+              "get": 1
+            },
+            "to_purchase_valuables": {
+              "as_printed": "3 for 1",
+              "give": 3,
+              "get": 1
+            },
+            "to_purchase_building_materials": null
+          }
+        ]
+      },
+      "note": "Printed on the unnumbered back cover. Columns appear in the order Gold, Valuables, Building Materials; a dash is printed where a resource would be traded for itself (null here). 'give'/'get' is my reading of the printed 'X for Y': give X of the resource you sell, get Y of the resource you purchase. The page has no explanatory text. Cell for cell identical to the Trade Table in the Core Rulebook, p36."
+    },
+    {
+      "title": "Field Difficulty Level Table",
+      "pdf_pages": [
+        32
+      ],
+      "data": {
+        "columns": [
+          "level",
+          "easy",
+          "normal",
+          "hard",
+          "impossible"
+        ],
+        "unit": "number of Neutral Unit cards taken from the Bronze / Silver / Gold / Azure deck",
+        "rows": [
+          {
+            "level": "I",
+            "easy": {
+              "bronze": 1,
+              "silver": 0,
+              "gold": 0,
+              "azure": 0
+            },
+            "normal": {
+              "bronze": 1,
+              "silver": 0,
+              "gold": 0,
+              "azure": 0
+            },
+            "hard": {
+              "bronze": 2,
+              "silver": 0,
+              "gold": 0,
+              "azure": 0
+            },
+            "impossible": {
+              "bronze": 3,
+              "silver": 0,
+              "gold": 0,
+              "azure": 0
+            }
+          },
+          {
+            "level": "II",
+            "easy": {
+              "bronze": 2,
+              "silver": 0,
+              "gold": 0,
+              "azure": 0
+            },
+            "normal": {
+              "bronze": 2,
+              "silver": 0,
+              "gold": 0,
+              "azure": 0
+            },
+            "hard": {
+              "bronze": 3,
+              "silver": 0,
+              "gold": 0,
+              "azure": 0
+            },
+            "impossible": {
+              "bronze": 2,
+              "silver": 1,
+              "gold": 0,
+              "azure": 0
+            }
+          },
+          {
+            "level": "III",
+            "easy": {
+              "bronze": 1,
+              "silver": 1,
+              "gold": 0,
+              "azure": 0
+            },
+            "normal": {
+              "bronze": 2,
+              "silver": 1,
+              "gold": 0,
+              "azure": 0
+            },
+            "hard": {
+              "bronze": 1,
+              "silver": 2,
+              "gold": 0,
+              "azure": 0
+            },
+            "impossible": {
+              "bronze": 0,
+              "silver": 3,
+              "gold": 0,
+              "azure": 0
+            }
+          },
+          {
+            "level": "IV",
+            "easy": {
+              "bronze": 2,
+              "silver": 1,
+              "gold": 0,
+              "azure": 0
+            },
+            "normal": {
+              "bronze": 1,
+              "silver": 2,
+              "gold": 0,
+              "azure": 0
+            },
+            "hard": {
+              "bronze": 0,
+              "silver": 3,
+              "gold": 0,
+              "azure": 0
+            },
+            "impossible": {
+              "bronze": 0,
+              "silver": 2,
+              "gold": 1,
+              "azure": 0
+            }
+          },
+          {
+            "level": "V",
+            "easy": {
+              "bronze": 2,
+              "silver": 1,
+              "gold": 1,
+              "azure": 0
+            },
+            "normal": {
+              "bronze": 1,
+              "silver": 2,
+              "gold": 1,
+              "azure": 0
+            },
+            "hard": {
+              "bronze": 0,
+              "silver": 2,
+              "gold": 2,
+              "azure": 0
+            },
+            "impossible": {
+              "bronze": 0,
+              "silver": 1,
+              "gold": 3,
+              "azure": 0
+            }
+          },
+          {
+            "level": "VI",
+            "easy": {
+              "bronze": 2,
+              "silver": 2,
+              "gold": 1,
+              "azure": 0
+            },
+            "normal": {
+              "bronze": 1,
+              "silver": 2,
+              "gold": 2,
+              "azure": 0
+            },
+            "hard": {
+              "bronze": 0,
+              "silver": 2,
+              "gold": 3,
+              "azure": 0
+            },
+            "impossible": {
+              "bronze": 0,
+              "silver": 1,
+              "gold": 4,
+              "azure": 0
+            }
+          },
+          {
+            "level": "VII",
+            "easy": {
+              "bronze": 0,
+              "silver": 0,
+              "gold": 0,
+              "azure": 1
+            },
+            "normal": {
+              "bronze": 0,
+              "silver": 0,
+              "gold": 0,
+              "azure": 2
+            },
+            "hard": {
+              "bronze": 0,
+              "silver": 0,
+              "gold": 1,
+              "azure": 2
+            },
+            "impossible": {
+              "bronze": 0,
+              "silver": 0,
+              "gold": 2,
+              "azure": 2
+            }
+          }
+        ],
+        "key": {
+          "bronze star": "Unit from the Bronze deck",
+          "silver star": "Unit from the Silver deck",
+          "gold star": "Unit from the Gold deck",
+          "blue star": "Unit from the Azure deck"
+        }
+      },
+      "note": "Printed on the unnumbered back cover together with a 'Table's Key'. Checked against the page image and the text layer. Cell for cell identical to the table in the Core Rulebook, p35. In the level VII row the book prints the Azure units first (e.g. '2 x Azure, 1 x Gold')."
+    },
+    {
+      "title": "Starting Bonus by difficulty (line below the Field Difficulty Level Table)",
+      "pdf_pages": [
+        32
+      ],
+      "data": [
+        {
+          "difficulty": "Easy",
+          "as_printed": "2 [Resource die icon] or 2 [Artifact icon]"
+        },
+        {
+          "difficulty": "Normal",
+          "as_printed": "2 [Resource die icon] -> 1 or Search (2) [Artifact icon]"
+        },
+        {
+          "difficulty": "Hard",
+          "as_printed": "1 [Resource die icon] or draw 1 Minor [Artifact icon]"
+        },
+        {
+          "difficulty": "Impossible",
+          "as_printed": "n/a"
+        }
+      ],
+      "note": "Icon shorthand that the Mission Book does not explain. For orientation only (from the Core Rulebook p35, not from this book): Easy = roll 2 Resource dice and keep both results, or Search (2) the Artifact deck twice; Normal = roll 2 Resource dice and keep one, or Search (2) the Artifact deck; Hard = roll 1 Resource die, or reveal Artifact cards until a Minor Artifact turns up and take it; Impossible = no bonus. The campaign scenarios print their own bonus choices instead (p20, p24, p27)."
+    },
+    {
+      "title": "Unholy Quest - round limit and Dragon Utopia deck by difficulty",
+      "pdf_pages": [
+        15
+      ],
+      "data": [
+        {
+          "difficulty": "Easy",
+          "rounds": 8,
+          "dragon_utopia_deck": {
+            "bronze": 5,
+            "silver": 5,
+            "gold": 3,
+            "azure": 1
+          },
+          "deck_total_computed": 14
+        },
+        {
+          "difficulty": "Normal",
+          "rounds": 10,
+          "dragon_utopia_deck": {
+            "bronze": 4,
+            "silver": 5,
+            "gold": 3,
+            "azure": 2
+          },
+          "deck_total_computed": 14
+        },
+        {
+          "difficulty": "Hard",
+          "rounds": 12,
+          "dragon_utopia_deck": {
+            "bronze": 2,
+            "silver": 5,
+            "gold": 5,
+            "azure": 3
+          },
+          "deck_total_computed": 15
+        },
+        {
+          "difficulty": "Impossible",
+          "rounds": 14,
+          "dragon_utopia_deck": {
+            "bronze": 1,
+            "silver": 5,
+            "gold": 7,
+            "azure": 4
+          },
+          "deck_total_computed": 17
+        }
+      ],
+      "note": "Two printed lists on p15 (Scenario Length; Dragon Utopia deck) combined into one table. Deck numbers verified on a 250 dpi render because the text layer scrambles the lines. 'deck_total_computed' is my sum, not a printed number. 5 cards are drawn per visit to the Dragon Utopia (p16)."
+    },
+    {
+      "title": "Castle campaign - enemy armies and AI decks per scenario (compiled from the three AI Hero Setup boxes)",
+      "pdf_pages": [
+        20,
+        24,
+        27
+      ],
+      "data": [
+        {
+          "scenario": "1. Homecoming",
+          "enemy": "Enemy Hero (Dungeon), on the Town of the Dungeon Starting tile",
+          "army": [
+            "level IV Neutral Army",
+            "Few Minotaurs"
+          ],
+          "ai_deck": {
+            "might": 6,
+            "magic": 0,
+            "skill": 0
+          },
+          "spell_deck": [],
+          "skill": null,
+          "prepare_for_later": [
+            "Troglodyte Unit card"
+          ]
+        },
+        {
+          "scenario": "2. Guardian Angels",
+          "enemy": "First Overlord",
+          "army": [
+            "Pack of Troglodytes",
+            "Pack of Evil Eyes",
+            "Few Minotaurs",
+            "Few Manticores"
+          ],
+          "ai_deck": {
+            "might": 3,
+            "magic": 2,
+            "skill": 0
+          },
+          "spell_deck": [
+            "2 x Stone Skin",
+            "2 x Magic Arrow"
+          ],
+          "skill": null,
+          "prepare_for_later": [
+            "Medusas Unit card"
+          ]
+        },
+        {
+          "scenario": "2. Guardian Angels",
+          "enemy": "Second Overlord",
+          "army": [
+            "Pack of Evil Eyes",
+            "Pack of Minotaurs",
+            "Few Manticores",
+            "Few Black Dragons"
+          ],
+          "ai_deck": {
+            "might": 3,
+            "magic": 2,
+            "skill": 0
+          },
+          "spell_deck": [
+            "shared with the First Overlord: 2 x Stone Skin, 2 x Magic Arrow"
+          ],
+          "skill": null,
+          "prepare_for_later": []
+        },
+        {
+          "scenario": "3. Steadwick's Liberation",
+          "enemy": "Charging Heroes (two, same army list and same AI deck)",
+          "army": [
+            "Pack of Evil Eyes",
+            "Few Minotaurs",
+            "Few Manticores"
+          ],
+          "ai_deck": {
+            "might": 3,
+            "magic": 1,
+            "skill": 0
+          },
+          "spell_deck": [
+            "shared by all enemy armies: 2 x Stone Skin, 2 x Slow"
+          ],
+          "skill": null,
+          "prepare_for_later": []
+        },
+        {
+          "scenario": "3. Steadwick's Liberation",
+          "enemy": "Steadwick Army (at the Dragon Utopia)",
+          "army": [
+            "Pack of Medusas",
+            "Pack of Minotaurs",
+            "Pack of Manticores",
+            "Pack of Black Dragons"
+          ],
+          "ai_deck": {
+            "might": 3,
+            "magic": 2,
+            "skill": 2
+          },
+          "spell_deck": [
+            "shared by all enemy armies: 2 x Stone Skin, 2 x Slow"
+          ],
+          "skill": "'Armorer' Ability card (the setup does not say which enemy uses it; only this deck has Skill cards)",
+          "prepare_for_later": []
+        }
+      ],
+      "note": "Not a printed table: compiled from the 'AI Hero Setup' boxes on p20, p24 and p27. The book prints no AI deck composition per difficulty level and no list of individual AI cards - only these counts by card type. In scenario 3 both decks are reshuffled after every Combat."
+    }
+  ],
+  "book_issues": [
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 4,
+      "description": "The universal faction-cube victory is worded ambiguously: it is unclear whether 'with 3 or more players' limits the rule to games set up for 3+ players or to moments when 3+ players are still in the game, and how cubes of already eliminated opponents count.",
+      "quote": "If you collect a faction cube from each opponent that is still in the game with 3 or more players"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 18,
+      "description": "The Campaign chapter never mentions a difficulty level. Yet campaign setups rely on field levels whose unit mix depends on the difficulty column of the Field Difficulty Level Table (p32), the Starting Bonus on p32 is defined per difficulty while every campaign scenario prints its own bonus choice, and the Core Rulebook's solo chapter (p33) says AI cards change with difficulty. Which difficulty applies, and whether the difficulty starting bonus comes on top of the scenario bonus, is undefined in this book."
+    },
+    {
+      "kind": "other",
+      "pdf_page": 19,
+      "description": "'AI Deck - Card Types' only names the three card types (Magic, Might, Skill) and shows their icons. The book has no list of AI cards, no deck composition per difficulty level and no explanation of how the types differ in play; the only deck recipes are the per-scenario counts on p20, p24 and p27. The three icons appear in the text layer as <Magic>, <Might> and <Skill>, placeholders that are not in the brief's legend: a wizard's hat, a horned helmet and a graduation cap."
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 19,
+      "description": "'Finishing the Mission After Each Scenario' leaves several cases open: what happens to the removed Specialty cards later, what to do with fewer than 5 remaining cards, how the deck is formed if the player switches between Catherine and Rion (allowed in scenarios 2 and 3), and whether anything outside the deck (units, resources, artifacts, buildings) carries over. Scenario 3 also overrides the general reset to Level 1 without comment (Hero starts at Level 2).",
+      "quote": "From the remainder cards choose 5 and add to the cards you set aside in the first step"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 18,
+      "description": "Campaign income is defined only by the general rule on p18 (10/0/0). None of the three scenario pages prints an income line; scenario 1 restricts income to Mines and Settlements and scenario 3 hides its change inside the Starting Resources line as 'additional +2 [Building Materials] production'.",
+      "quote": "Special rules in each scenario may change these values."
+    },
+    {
+      "kind": "other",
+      "pdf_page": 2,
+      "description": "Table of contents versus the book: every page number is correct. Naming differences only: the TOC says 'Campaign Mode' while the chapter banner on p18 reads 'CAMPAIGN'; the scenario banners on p20, p24 and p27 add the campaign subtitle 'Long Live the Queen', which the TOC omits. The tables on the back cover (PDF p32) are not listed in the TOC."
+    },
+    {
+      "kind": "other",
+      "pdf_page": 32,
+      "description": "The back cover is an unnumbered player aid (Trade Table, Field Difficulty Level Table, Starting Bonus line, key) with no rule text, and no page inside the Mission Book refers to it; the Cooperative Mode page points to the Core Rulebook's Trade Table instead. The Starting Bonus line uses icon shorthand that is explained only in the Core Rulebook (p35)."
+    },
+    {
+      "kind": "other",
+      "pdf_page": 2,
+      "description": "The Core Mission Book prints no component list; component_list.items is therefore empty."
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 3,
+      "description": "Scenario Preparation step 7 says to choose the starting player but gives no method, and no scenario in this book specifies one.",
+      "quote": "Choose the starting player."
+    },
+    {
+      "kind": "possible-conflict-with-core-rules",
+      "pdf_page": 24,
+      "description": "Campaign scenarios 2 and 3 place Enemy Heroes on Obelisk/Witch Hut fields or on blocked fields of Far tiles, and in scenarios 1 and 2 the Enemy Heroes never move. The Core Rulebook's solo rules (p33) give AI Heroes 3 Movement Points and note that Enemy Heroes are always placed on their faction's Town. The scenario rules evidently override this, which the book states only for movement (p27 note), not for placement.",
+      "quote": "an Enemy Hero is placed on the Obelisk or the Witch Hut field"
+    },
+    {
+      "kind": "typo",
+      "pdf_page": 19,
+      "description": "Minor language slips in rule text: 'designed for a solo play' (p18), 'From the remainder cards choose 5' (p19), 'Reach to the Town' (p21); two story-section titles are spelled differently in the mechanics and story parts (see scenario issues for p21/p23 and p25/p26).",
+      "quote": "From the remainder cards choose 5"
+    }
+  ],
+  "coverage": {
+    "pages_read": "1-32",
+    "pages_viewed_as_images": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "not_covered": [
+      "p31 Credits: read, intentionally not extracted.",
+      "p22-23, p26, p29-30 story text: read; only the mechanical instructions (printed in red) were extracted, the narrative is deliberately not reproduced."
+    ]
+  }
+}

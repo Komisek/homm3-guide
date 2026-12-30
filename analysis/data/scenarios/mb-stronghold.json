@@ -1,0 +1,3184 @@
+{
+  "book_id": "mb-stronghold",
+  "source_file": "HoMM-Stronghold-Mission-Book_EN.pdf",
+  "printed_title": "Stronghold Mission Book",
+  "version": "1.0 ENG",
+  "pdf_page_count": 36,
+  "printed_equals_pdf_page": true,
+  "page_note": "Printed numbers 2-34 sit on PDF pages 2-34 (checked on every page image). PDF p1 (front cover), p35 (full-page artwork, no text) and p36 (back cover) carry no printed number.",
+  "component_list": {
+    "pdf_pages": [
+      3
+    ],
+    "printed_pages": [
+      3
+    ],
+    "items": [
+      {
+        "name": "Map tile",
+        "count": 5,
+        "breakdown": [
+          {
+            "name": "Starting tile",
+            "count": 1
+          },
+          {
+            "name": "Far tile",
+            "count": 3
+          },
+          {
+            "name": "Near tile",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "name": "Subterranean Map tile",
+        "count": 7,
+        "breakdown": [
+          {
+            "name": "Near tile",
+            "count": 6
+          },
+          {
+            "name": "Center tile",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "name": "Town board",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Mission book",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Player's Aid",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Unit leaflet (Stronghold)",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Hero model",
+        "count": 2,
+        "breakdown": []
+      },
+      {
+        "name": "Town model",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Unit model",
+        "count": 7,
+        "breakdown": []
+      },
+      {
+        "name": "Hero card (double-sided)",
+        "count": 2,
+        "breakdown": []
+      },
+      {
+        "name": "Unit card",
+        "count": 7,
+        "breakdown": []
+      },
+      {
+        "name": "Town Building tile",
+        "count": 7,
+        "breakdown": []
+      },
+      {
+        "name": "Neutral Unit card",
+        "count": 8,
+        "breakdown": []
+      },
+      {
+        "name": "Astrologers Proclaim card",
+        "count": 3,
+        "breakdown": []
+      },
+      {
+        "name": "Artifact card",
+        "count": 4,
+        "breakdown": []
+      },
+      {
+        "name": "Spell card",
+        "count": 6,
+        "breakdown": []
+      },
+      {
+        "name": "Ability card",
+        "count": 3,
+        "breakdown": []
+      },
+      {
+        "name": "Specialty card",
+        "count": 12,
+        "breakdown": []
+      },
+      {
+        "name": "Statistic card",
+        "count": 7,
+        "breakdown": [
+          {
+            "name": "Attack card",
+            "count": 4
+          },
+          {
+            "name": "Defense card",
+            "count": 1
+          },
+          {
+            "name": "Power card",
+            "count": 1
+          },
+          {
+            "name": "Knowledge card",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "name": "Spell Scroll card",
+        "count": 20,
+        "breakdown": []
+      },
+      {
+        "name": "Build token",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Population token",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Spell Book token",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Morale token",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Movement token",
+        "count": 5,
+        "breakdown": []
+      },
+      {
+        "name": "Quicksand token",
+        "count": 12,
+        "breakdown": []
+      },
+      {
+        "name": "Corrosion token",
+        "count": 6,
+        "breakdown": []
+      },
+      {
+        "name": "Attack token",
+        "count": 8,
+        "breakdown": []
+      },
+      {
+        "name": "Time token",
+        "count": 11,
+        "breakdown": []
+      },
+      {
+        "name": "Subterranean Gate token",
+        "count": 6,
+        "breakdown": []
+      },
+      {
+        "name": "Gold token",
+        "count": 18,
+        "breakdown": [
+          {
+            "name": "\"1 Gold\"",
+            "count": 6
+          },
+          {
+            "name": "\"3 Gold\"",
+            "count": 6
+          },
+          {
+            "name": "\"10 Gold\"",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "name": "Building Material(s) token",
+        "count": 14,
+        "breakdown": [
+          {
+            "name": "\"1 Building Material\"",
+            "count": 6
+          },
+          {
+            "name": "\"3 Building Materials\"",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "name": "Valuable(s) token",
+        "count": 9,
+        "breakdown": [
+          {
+            "name": "\"1 Valuable\"",
+            "count": 6
+          },
+          {
+            "name": "\"3 Valuables\"",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "name": "Damage token",
+        "count": 8,
+        "breakdown": [
+          {
+            "name": "\"1 Damage/2 Damage\" (double-sided)",
+            "count": 4
+          },
+          {
+            "name": "\"3 Damage/5 Damage\" (double-sided)",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "name": "Acrylic cube",
+        "count": 30,
+        "breakdown": [
+          {
+            "name": "\"Light Brown\"",
+            "count": 20
+          },
+          {
+            "name": "\"Black\"",
+            "count": 10
+          }
+        ]
+      }
+    ],
+    "note": "Printed in three columns on p3; items above follow the columns top to bottom, left to right. Every printed sub-list adds up to its heading (5, 7, 7, 18, 14, 9, 8, 30). The list gives no tile IDs and does not name the individual cards. Scenario texts in the same book identify the Stronghold tiles as S7 (Starting), F19-F21 (Far) and N13 (Near) and the Subterranean Near tiles as U1-U6; the ID of the Subterranean Center tile is never printed in this book."
+  },
+  "rules_sections": [
+    {
+      "id": "mb-stronghold/introduction",
+      "title": "Introduction and Table of Contents",
+      "kind": "other",
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "summary": "A short flavour paragraph about the Barbarians of Krewlod, one sentence on what the expansion adds, the table of contents and the version line. No rules.",
+      "key_points": [
+        "The expansion is described as bringing a new faction, a campaign, scenarios and optional rules for the Core Game.",
+        "TOC entries and printed page numbers: 1 Introduction 2; 2 Component List 3; 3 New Elements 3 (a Subterranean Map Tiles 4, b Subterranean Gate 4, c Time tokens 4, d Spell Scroll cards 5, e Quicksand spell 5, f Attack tokens 5, g Corrosion tokens 5); 4 Alliance Mode 6 (a Additional Rules 6, b Finishing Scenario 6, c War of the Mighty 7); 5 Clash Mode 9 (a Dungeon Keeper 9); 6 Cooperative Mode 11 (a Dwarven Tunnels 12); 7 Campaign Rules 14; 8 Stronghold Campaign 17 (a Harvest 17, b Gathering the Legion 22, c Secrets Revealed 27); 9 Map Locations 32; 10 Credits 34.",
+        "Version line: 1.0 ENG.",
+        "Only mismatch found between TOC and pages: New Elements is listed at page 3 but its chapter banner is on page 4 (see book_issues)."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-stronghold/component-list",
+      "title": "Component List",
+      "kind": "other",
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "summary": "Full list of what the Stronghold expansion box contains, printed in three columns. The exact items and counts are stored in the top-level component_list object.",
+      "key_points": [
+        "12 map tiles in total: 5 regular (1 Starting, 3 Far, 1 Near) and 7 Subterranean (6 Near, 1 Center).",
+        "Faction material: 1 Town board, 1 Town model, 7 Town Building tiles, 2 Hero models, 2 double-sided Hero cards, 7 Unit models, 7 Unit cards, 1 Unit leaflet (Stronghold).",
+        "Cards: 8 Neutral Unit, 3 Astrologers Proclaim, 4 Artifact, 6 Spell, 3 Ability, 12 Specialty, 7 Statistic (4 Attack, 1 Defense, 1 Power, 1 Knowledge), 20 Spell Scroll.",
+        "New token types: 6 Subterranean Gate, 11 Time, 8 Attack, 6 Corrosion, 12 Quicksand.",
+        "Standard tokens: 1 Build, 1 Population, 1 Spell Book, 1 Morale, 5 Movement, 18 Gold, 14 Building Material(s), 9 Valuable(s), 8 Damage.",
+        "30 acrylic cubes: 20 Light Brown (faction colour) and 10 Black.",
+        "Also 1 Mission book and 1 Player's Aid."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-stronghold/subterranean-map-tiles",
+      "title": "Subterranean Map Tiles",
+      "kind": "new-element",
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "summary": "Adds an underground map layer. Subterranean tiles are used like ordinary map tiles, but the border between a Surface tile and a Subterranean tile cannot be crossed by normal movement.",
+      "key_points": [
+        "Subterranean tiles follow the normal map-tile rules with one exception: no movement between a Surface tile and a Subterranean tile.",
+        "The only ways across are a Subterranean Gate or the Town Portal spell; no other card movement effect works.",
+        "Their backs show the usual Roman numeral inside a frame of stalactites (IV-V on the Near tiles; a VI-VII Center tile appears in the Dwarven Tunnels layout).",
+        "The box holds 7 of them: 6 Near and 1 Center (component list, p3). Campaign setups refer to the Near ones as U1-U6.",
+        "Diagram: a face-down Subterranean tile next to a face-up Stronghold tile, the shared border drawn as a red dashed line with two arrows pointing at the Stronghold fields that touch it.",
+        "The book does not say whether Dungeon-faction tiles placed in the underground part of a layout count as Subterranean tiles (see book_issues)."
+      ],
+      "modifies_core_rules": "Adds a restriction to core movement and exploration: being adjacent is not enough to move between a surface tile and a Subterranean tile."
+    },
+    {
+      "id": "mb-stronghold/subterranean-gate",
+      "title": "Subterranean Gate",
+      "kind": "new-element",
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "summary": "The Gate is a two-hex token laid across the border between a tile and a Subterranean tile; it is the entrance and exit of the underground. The section explains where the token may be placed and how a Hero travels through it.",
+      "key_points": [
+        "Scenario map layouts show which two tiles a Gate joins, not the exact fields; the player chooses the fields within the rules below.",
+        "When the tile carrying a Gate is discovered: place the tile normally, pick one of its fields that touches the Subterranean tile as the 'entrance', and lay the token so that one half covers that field and the other half an adjacent hex of the Subterranean tile.",
+        "The token replaces the original location of the field it covers.",
+        "It cannot go on blocked fields, on other tokens, or on a field whose location is needed for one of the scenario's victory conditions.",
+        "When a Hero enters a Gate field: discover the Subterranean tile, place it normally and choose which of its fields ends up under the token (the 'exit').",
+        "The Hero is then moved from entrance to exit without paying extra Movement Points; the two covered fields count as one location.",
+        "Once both ends are in place the Gate can be used in both directions.",
+        "Map Locations entry (p33): category Revisitable.",
+        "6 Gate tokens are in the box; the scenarios of this book use 1 to 4."
+      ],
+      "modifies_core_rules": "New token/location type. Extends tile discovery: entering the Gate discovers the tile behind it."
+    },
+    {
+      "id": "mb-stronghold/time-tokens",
+      "title": "Time tokens",
+      "kind": "new-element",
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "summary": "Optional bookkeeping tokens for effects that last several rounds.",
+      "key_points": [
+        "Time tokens may be used to track how long an Ongoing effect still lasts.",
+        "They are put on the card or token that provides the effect.",
+        "At the end of each round their total value goes down by 1.",
+        "When no Time token is left the effect ends and its card or token is discarded.",
+        "11 Time tokens in the box. Two different-looking hourglass tokens are pictured; their values are not explained."
+      ],
+      "modifies_core_rules": "Tracking aid for Ongoing effects; the wording ('you can use') makes it optional."
+    },
+    {
+      "id": "mb-stronghold/spell-scroll-cards",
+      "title": "Spell Scroll cards",
+      "kind": "new-element",
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "summary": "A set of 20 cards. Half of them are mixed into the Artifact deck, the rest form a separate Spell Scroll deck. A Spell Scroll holds two face-down spells that its owner can cast outside the normal spell limit but only at minimum power.",
+      "key_points": [
+        "Setup: shuffle 10 Spell Scroll cards into the Artifact deck; the other 10 form the Spell Scroll deck, used when locations or scenario effects call for it.",
+        "Gaining a Spell Scroll: place it next to the Hero card, take the top 2 cards of the Spell deck and put them face down on the scroll; scroll and spells are treated as one from then on.",
+        "The owner may look at the spells at any time and use them like other spells, with 4 exceptions:",
+        "1) Casting from a scroll is outside the spell limit: a spell from the hand may still be played in that same Combat Round.",
+        "2) It can only be cast at the spell's lowest Power; additional Spell Power from any source cannot strengthen it.",
+        "3) It cannot be used to raise the Spell Power of another spell.",
+        "4) Selling: a Trading Post buys a scroll (with the spells lying on it) for 2 Gold for each of those spells.",
+        "Limit: 2 Spell Scrolls in play per player. On gaining a third, draw its spells as usual, then either discard the new scroll or let it replace one already owned.",
+        "A spell used or sold from a scroll is Removed. An empty scroll goes to the Spell Scroll deck formed during setup.",
+        "A sample card is pictured; its small text is only partly legible in the PDF and appears to repeat these rules.",
+        "Campaign rule (p14): scrolls do not count as deck cards and cannot be taken into the next scenario."
+      ],
+      "modifies_core_rules": "Changes Artifact deck composition during setup and adds an exception to the core limit on spells per Combat Round; adds a sale option at the Trading Post."
+    },
+    {
+      "id": "mb-stronghold/quicksand-spell",
+      "title": "Quicksand spell",
+      "kind": "new-element",
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "summary": "Explains how the Quicksand spell uses its tokens: hidden traps placed on empty Combat board spaces, half of them real.",
+      "key_points": [
+        "Depending on the Spell Power used, the caster takes 2, 4 or 6 Quicksand tokens (which Power gives which number is not stated in the book).",
+        "All tokens must come from the same set; half must be empty and half must show the Quicksand symbol.",
+        "They are shuffled face down and placed on empty Combat board spaces chosen by the caster, 1 per space.",
+        "If there are too few empty spaces, the leftover tokens are discarded.",
+        "The caster may look at their own tokens at any time once placed.",
+        "A unit entering a space with a token reveals it: an empty token lets it continue; a token with the Quicksand icon ends the unit's movement and its activation.",
+        "Two Quicksand tokens may share a space only if different players placed them.",
+        "12 tokens in the box; the pictured examples are an empty token and a token with the icon."
+      ],
+      "modifies_core_rules": "Token procedure for one new spell card; no core rule changed."
+    },
+    {
+      "id": "mb-stronghold/attack-tokens",
+      "title": "Attack tokens",
+      "kind": "new-element",
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "summary": "Double-sided tokens that raise a unit's Attack.",
+      "key_points": [
+        "A unit holding the token gets +1 Attack or +2 Attack, depending on the side shown.",
+        "One such token per unit; if a unit would get a second one, its controller chooses which to keep.",
+        "8 tokens in the box. The section does not say what grants them or when they are removed."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-stronghold/corrosion-tokens",
+      "title": "Corrosion tokens",
+      "kind": "new-element",
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "summary": "Tokens that lower a unit's Defense for the rest of a Combat.",
+      "key_points": [
+        "A unit with the token has its Defense reduced by 1, never below 0.",
+        "One per unit; a second one gained by the same unit is simply discarded.",
+        "It stays until the end of Combat unless a spell or other effect removes it.",
+        "6 tokens in the box. The section does not say what applies them."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-stronghold/alliance-mode",
+      "title": "Alliance Mode - Additional Rules",
+      "kind": "mode-rules",
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "summary": "Team mode for exactly 4 players, 2 against 2. The page lists the extra rules that apply to allied players.",
+      "key_points": [
+        "Needs at least one expansion and 4 players, who form two Alliances of 2.",
+        "The teams are fixed at the start of the game and last for the whole scenario.",
+        "Each player chooses a faction at the beginning of the scenario.",
+        "Allies may exchange artifacts when their Heroes stand on adjacent fields.",
+        "Resources can be exchanged between allies freely, without adjacency, during the turn of either ally.",
+        "A player cannot Flag a location that is already Flagged by their ally.",
+        "The only Alliance scenario in this book is War of the Mighty (p7-8)."
+      ],
+      "modifies_core_rules": "Supplies the Alliance rules that the Core Rulebook (Game Modes, p6) says are found in expansion books adding a faction."
+    },
+    {
+      "id": "mb-stronghold/alliance-finishing-scenario",
+      "title": "Alliance Mode - Finishing Scenario",
+      "kind": "mode-rules",
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "summary": "How an Alliance game is scored.",
+      "key_points": [
+        "Allied players share both the victory and the defeat conditions.",
+        "There is no extra step to decide which ally did better or contributed more."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-stronghold/cooperative-mode",
+      "title": "Cooperative Mode",
+      "kind": "mode-rules",
+      "pdf_pages": [
+        11
+      ],
+      "printed_pages": [
+        11
+      ],
+      "summary": "General rules for cooperative scenarios, placed before Dwarven Tunnels. The text is the same as the cooperative introduction of the Core Mission Book (minus its opening line).",
+      "key_points": [
+        "All players are allies and try to beat the scenario together.",
+        "Neutral Units are run with the solo-mode Combat rules (reference: Core Rulebook p33, 'AI Combat').",
+        "A Trading Post can, besides its normal effect (reference: Core Rulebook p36, 'Trade Table'), be used to give resources to any player.",
+        "Typical victory conditions: defeating a given number of Neutral Units, or taking control of given locations.",
+        "Unless the scenario says otherwise, the game ends at once and everybody wins when any one player meets the Victory Condition.",
+        "Both page references were checked against the Core Rulebook text and are correct."
+      ],
+      "modifies_core_rules": "Restates the Core Mission Book's cooperative rules; nothing new."
+    },
+    {
+      "id": "mb-stronghold/campaign-overview",
+      "title": "Campaign - overview",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        14
+      ],
+      "printed_pages": [
+        14
+      ],
+      "summary": "Opening of the campaign chapter (banner 'CAMPAIGN'; the TOC calls it 'Campaign Rules'). It defines a campaign as a string of solo scenarios and points to the Core Game's first Mission Book for the base campaign rules.",
+      "key_points": [
+        "A campaign is a series of scenarios for solo play.",
+        "Each scenario has a game-mechanics part and a story part.",
+        "The base campaign rules are in the first Mission Book of the Core Game; the book advises reading them first.",
+        "This chapter therefore only adds clarifications and extra AI procedures (sections below); it does not repeat how AI decks, AI cards or timed events work.",
+        "No difficulty rules are given here; the only difficulty-dependent instruction in the campaign is a story event of scenario 3 (p31) that names Easy, Normal, Hard and Impossible."
+      ],
+      "modifies_core_rules": "Builds on the Core Mission Book 'Campaign Rules' (AI deck + Spell deck, Might/Magic/Skill cards, timed events); nothing is replaced."
+    },
+    {
+      "id": "mb-stronghold/campaign-clarifications",
+      "title": "Clarification on some rules from the Core Game",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        14
+      ],
+      "printed_pages": [
+        14
+      ],
+      "summary": "Five short clarifications of how the solo rules of the Core Game work in campaigns.",
+      "key_points": [
+        "The player cannot surrender to AI Heroes.",
+        "AI Heroes move after the player.",
+        "An AI Hero's Skill card that asks for a card draw means: take one more AI card and carry out its effect.",
+        "AI cards that raise Defense (or trigger other cards that do) stay on the units until they have been used against one attack; apply them the way a human player would.",
+        "The bonus given in a campaign scenario's setup replaces the default starting bonus."
+      ],
+      "modifies_core_rules": "Clarifies the Core Rulebook's Player vs AI rules (AI Movement / AI Combat, p33) and the difficulty-based Starting Bonus (p35)."
+    },
+    {
+      "id": "mb-stronghold/campaign-using-different-heroes",
+      "title": "Using different Heroes",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        14
+      ],
+      "printed_pages": [
+        14
+      ],
+      "summary": "Allows a free choice of Hero within the campaign's faction.",
+      "key_points": [
+        "Each campaign names a recommended Hero: the campaign's balance is tuned to that Hero, who is also the protagonist of its story.",
+        "Any other Hero may be used as long as it belongs to the same faction as the recommended one.",
+        "In this book the recommended Hero is Yog in scenario 1, Crag Hack in scenario 2, and scenario 3 says to choose any Stronghold Hero."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-stronghold/campaign-deck-between-scenarios",
+      "title": "Your Might and Magic deck between scenarios",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        14
+      ],
+      "printed_pages": [
+        14
+      ],
+      "summary": "The carry-over procedure: what remains of the player's deck after a campaign scenario, what happens after a loss, and how to move a deck to a different Hero.",
+      "key_points": [
+        "Step 1: return hand and discard pile to the deck.",
+        "Step 2: pull every Statistic card plus the level 1 Specialty card out of the deck and keep them apart.",
+        "Step 3: remove the remaining Specialty cards.",
+        "Step 4: choose 5 of the remaining cards and add them to the cards set aside; this is the Starting deck for the next scenario.",
+        "Step 5: write down the cards of the new Starting deck.",
+        "After losing a scenario, reset the deck by removing every card that is not part of the current Starting deck.",
+        "The Hero's Experience Level is reset to 1 at the start of every scenario.",
+        "Spell Scrolls do not count as deck cards, so none of them carries over.",
+        "Changing Hero between scenarios (or replaying with another Hero): the old Hero's Statistic cards and level 1 Specialty card are all swapped for the new Hero's (the text places this 'in step 3').",
+        "If the previous Hero had Empowered Statistic cards, the new Hero may swap Statistic cards of the same type for Empowered Statistic cards of that type (these cards are not explained or listed in this book).",
+        "In step 4 any card left after step 3 may be replaced by the new Hero's starting Ability card and Magic Arrow(s); no second copy of that Ability card and never more than 4 Magic Arrow cards. Then pick the 5 cards as usual."
+      ],
+      "modifies_core_rules": "Expands the Core Mission Book's 'Finishing the mission after each scenario' (same core: Statistic cards + level 1 Specialty + 5 chosen cards, level reset to 1) with numbered steps, a reset-after-loss rule, the Spell Scroll exclusion and hero-swap rules."
+    },
+    {
+      "id": "mb-stronghold/campaign-setting-the-players-income",
+      "title": "Setting the player's income",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        15
+      ],
+      "printed_pages": [
+        15
+      ],
+      "summary": "Default income at the start of each campaign scenario.",
+      "key_points": [
+        "Income tracker on the Town board: 10 Gold, 0 Building Materials, 0 Valuables.",
+        "Scenario special rules can change these values.",
+        "None of the three Stronghold scenarios prints its own starting income, so this default applies to all of them."
+      ],
+      "modifies_core_rules": "Same values as in the Core Mission Book's campaign rules."
+    },
+    {
+      "id": "mb-stronghold/campaign-neutral-units-in-ai-armies",
+      "title": "Neutral Units in AI armies",
+      "kind": "ai-rules",
+      "pdf_pages": [
+        15
+      ],
+      "printed_pages": [
+        15
+      ],
+      "summary": "Explains the notation used in the AI Hero setups for units that come from the Neutral Unit decks.",
+      "key_points": [
+        "A unit taken from a Neutral Unit deck is listed with its tier icon (Bronze, Silver, Gold or Azure) and its name.",
+        "Before the scenario starts, find those cards in the corresponding Neutral Unit decks.",
+        "By implication (not stated outright), units listed as 'a Pack of ...' or 'a Few ...' without a tier icon are faction Unit cards."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-stronghold/campaign-ai-deck-sharing",
+      "title": "AI deck sharing",
+      "kind": "ai-rules",
+      "pdf_pages": [
+        15
+      ],
+      "printed_pages": [
+        15
+      ],
+      "summary": "Default ownership of AI decks and skills when a scenario has several enemy armies.",
+      "key_points": [
+        "Unless the setup says a deck (for example a Spell deck) or a Skill belongs to one AI Enemy Army only, it is shared by all of them.",
+        "After each Combat, shuffle the deck's used and unused cards back together."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-stronghold/campaign-ai-spell-deck-size",
+      "title": "Disproportionate numbers of cards in the AI Spell deck and Magic cards in the AI deck",
+      "kind": "ai-rules",
+      "pdf_pages": [
+        15
+      ],
+      "printed_pages": [
+        15
+      ],
+      "summary": "Reassures the player that an AI Spell deck larger than the number of Magic cards is intended, and says how to recycle it.",
+      "key_points": [
+        "An AI Spell deck may contain more Spell cards than the AI deck has Magic cards; this is deliberate, for variety, and not every spell has to be used.",
+        "If the AI Spell deck runs out before the Combat ends, shuffle the AI Spell discard pile into a new Spell deck.",
+        "After the Combat, shuffle Spell deck and discard pile together."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-stronghold/campaign-not-enough-card-copies",
+      "title": "Not enough card copies during setup",
+      "kind": "ai-rules",
+      "pdf_pages": [
+        15
+      ],
+      "printed_pages": [
+        15
+      ],
+      "summary": "Substitution rules for cases where the same card is needed by the player and the AI, or by several AI Heroes.",
+      "key_points": [
+        "If cards listed in the setup are already in the Hero's Starting deck, other cards may be used instead.",
+        "If several AI Heroes use the same unit and there are too few copies of its card, they share it: set up without it and add it to an AI Hero's Army at the moment Combat with that Hero is triggered.",
+        "AI Skill cards cannot be substituted: if the setup gives the AI a card the player's Hero has, remove it from the Hero's deck and Search (3) the corresponding deck as compensation.",
+        "An unavailable Spell card assigned to the AI Hero is replaced by a Magic Arrow card.",
+        "If the player's Hero is assigned an unavailable Spell, Artifact or Ability card, Search (3) the corresponding deck for a replacement."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-stronghold/campaign-ai-under-siege",
+      "title": "AI under siege - Arrow Tower, Gate, and Walls",
+      "kind": "ai-rules",
+      "pdf_pages": [
+        15
+      ],
+      "printed_pages": [
+        15
+      ],
+      "summary": "How the AI side uses siege pieces when it defends: target selection of the Arrow Tower and default placement and behaviour around Walls and Gate.",
+      "key_points": [
+        "The Arrow Tower counts as a Ranged unit of the Silver tier.",
+        "Its targets, in order: Ranged units of the same tier; then lower-tier Ranged units in descending tier order; then higher-tier Ranged units in ascending tier order.",
+        "If there are no Ranged units to shoot at, it attacks Ground and Flying units in the same order.",
+        "Among several valid targets it picks the one closest to perishing (smallest difference between HP and current Damage); if still tied, the player chooses.",
+        "If Walls and Gate are mentioned for a Combat without placement instructions, arrange them as a human would; the Gate goes before whichever Ground unit has the highest Initiative.",
+        "By default the units do not attack the Walls: they fly over them or move through the Gate; if neither is possible they take a Defense Action."
+      ],
+      "modifies_core_rules": "Extends the Core Rulebook's AI Combat targeting (p33) to siege pieces; the tie-breaker here is 'closest to perishing'."
+    },
+    {
+      "id": "mb-stronghold/campaign-complex-spells",
+      "title": "Rules for more complex spells",
+      "kind": "ai-rules",
+      "pdf_pages": [
+        15,
+        16
+      ],
+      "printed_pages": [
+        15,
+        16
+      ],
+      "summary": "Procedures telling the AI how to cast five families of spells that do not fit the standard handling of AI Magic cards. Each family is named by an example spell.",
+      "key_points": [
+        "Multi-target attack spells (examples: Fireball, Chain Lightning): target a player unit that has one or two adjacent player units, preferring groups with more higher-tier units; ties go to the unit closest to perishing, then to the player's choice.",
+        "Same family: if no player units are adjacent to each other, target units not adjacent to any AI unit. If that is impossible too, do not cast: the AI card that triggered the spell is skipped and goes under the Enemy AI deck, and the spell is shuffled back into the Enemy Spell deck.",
+        "Instant Defense spells (example: Stone Skin): set the card beside the Combat board and mark the highest-Defense unit with a Defense token, which remains until that defence has been resolved. If that unit already has a Defense token, go down in order of Defense. Ties: highest tier, then the greatest Damage value.",
+        "Healing spells (example: Cure): the AI unit carrying the most Damage tokens has its Damage removed, beginning from the highest tier present. With no damaged AI unit, the triggering AI card goes under the Enemy AI deck and the Cure card is shuffled back into the Enemy Spell deck.",
+        "Single-round buffs (example: Fire Shield): look at the tier of the intended target and count the units of the same or higher tier on the board; when over half of those have already had their activation this turn, do not cast now. Keep the spell beside the board, cast it at the first AI unit activation of the following combat round and skip the AI card draw for that activation.",
+        "Attack-weakening spells (example: Weakness): cast only if the activated AI unit is about to make an attack that provokes a Retaliation, on the retaliating enemy, to lower its Attack. Otherwise the triggering AI card is ignored and placed under the Enemy AI deck, and the Spell card is shuffled back into the Enemy Spell deck.",
+        "Of the spells in this campaign's Enemy Spell Decks (Magic Arrow, Curse, Blind, Stone Skin, Fireball as a skill, Lightning Bolt, Cure, Slow) only Stone Skin, Fireball and Cure are named as examples; Curse, Blind and Slow are not mentioned."
+      ],
+      "modifies_core_rules": "Adds casting procedures on top of the standard AI Magic card handling of the Core rules."
+    },
+    {
+      "id": "mb-stronghold/map-locations",
+      "title": "Map Locations",
+      "kind": "map-locations",
+      "pdf_pages": [
+        32,
+        33
+      ],
+      "printed_pages": [
+        32,
+        33
+      ],
+      "summary": "Five location entries, each with a picture, a category and a short effect: two reminders of core locations (Town, Settlement) and three locations that come with this expansion. Details are in the top-level map_locations list.",
+      "key_points": [
+        "Town - Flaggable: a player's starting field; capturing one gives a scenario-dependent bonus.",
+        "Settlement - Flaggable: choose a reward when Flagging it; extra bonus if nobody owned it before (reference to Core Rulebook p25, 'Settlements', checked and correct).",
+        "Cyclops Stockpile - Visitable: its Neutral Army contains 2 Gold-tier Cyclops instead of 1 Azure unit; winning gives 4 Resource dice.",
+        "Spell Scroll - Visitable: take 1 Spell Scroll card.",
+        "Subterranean Gate - Revisitable: move to the connected location on the adjacent tile."
+      ],
+      "modifies_core_rules": "Adds three locations to the core list."
+    }
+  ],
+  "map_locations": [
+    {
+      "name": "Town",
+      "category": "Flaggable",
+      "effect": "A player's starting field. A player who captures a Town gets a bonus that depends on the scenario.",
+      "pdf_page": 32,
+      "printed_page": 32,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Settlement",
+      "category": "Flaggable",
+      "effect": "On Flagging it the player picks a reward from several bonuses; capturing a Settlement that no player has owned before gives an extra bonus (book refers to Core Rulebook p25, 'Settlements').",
+      "pdf_page": 32,
+      "printed_page": 32,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Cyclops Stockpile",
+      "category": "Visitable",
+      "effect": "When building the Neutral Army that guards it, do not draw 1 Azure unit; instead find 2 Gold-tier Cyclops cards (first in the Gold discard pile, then in the Gold Neutral Unit deck) and add them. Winning the Combat: roll and resolve 4 Resource dice. Further effects depend on the scenario.",
+      "pdf_page": 32,
+      "printed_page": 32,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Spell Scroll",
+      "category": "Visitable",
+      "effect": "On entering, take 1 Spell Scroll card, put it next to the Hero card and follow the card's instructions (see Spell Scroll cards, p5).",
+      "pdf_page": 33,
+      "printed_page": 33,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Subterranean Gate",
+      "category": "Revisitable",
+      "effect": "On entering, the Hero moves to the connected location on the adjacent tile; this is how Subterranean tiles are entered and left (see Subterranean Gate, p4).",
+      "pdf_page": 33,
+      "printed_page": 33,
+      "new_in_this_book": true
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "mb-stronghold/war-of-the-mighty",
+      "title": "War of the Mighty",
+      "mode": "alliance",
+      "mode_as_printed": "ALLIANCE MODE",
+      "campaign": null,
+      "players": {
+        "min": 4,
+        "max": 4,
+        "as_printed": "A scenario for 4 players (2 vs. 2)."
+      },
+      "teams": "Two Alliances of 2 players each (2 vs. 2), fixed for the whole scenario. Each Alliance takes one of the two starting areas of the layout (Area A or Area B), which holds both of its players' Starting tiles.",
+      "length_rounds": 13,
+      "length_as_printed": "This scenario plays out over 13 rounds.",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "printed_pages": [
+        7,
+        8
+      ],
+      "factions_and_heroes": {
+        "restriction": "Each player picks a faction at the start (Alliance Mode, p6). The Dungeon faction cannot be chosen, because the Starting tile with the Dungeon Town is the neutral objective in the middle of the underground. No Hero is prescribed.",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 5,
+            "ids": [],
+            "note": "Printed as 5 Starting tiles, 1 of which must contain a Dungeon Town. 4 are the players' Starting tiles (dashed outlines in the layout); the 5th, unmarked one in the middle of the Subterranean ring is by implication the Dungeon Town tile, which the rules say is used as a Subterranean tile."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": "subterranean",
+            "count": 6,
+            "ids": [],
+            "note": "Form a closed ring around the central Starting tile."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 8,
+            "ids": [],
+            "note": "2 next to each player's Starting tile."
+          },
+          {
+            "type": "other",
+            "back": null,
+            "variant": "subterranean-gate-token",
+            "count": 4,
+            "ids": [],
+            "note": "Not a tile: Subterranean Gate tokens named in the NOTE under the MAP SETUP list; kept here so the count is machine-readable. The layout only shows which two tiles each token joins; the exact fields are chosen by the players under the Gate rules (p4)."
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 8,
+        "layout_description": "All 19 tiles are shown face-down. An unmarked Starting tile sits in the centre and is completely ringed by the 6 Near Subterranean tiles (stalactite-framed backs). Two surface wings wrap around that ring. Area B (red dashed outlines, label on the upper right) has Starting tiles at the top and at the right; Area A (blue dashed outlines, label on the lower left) has Starting tiles at the left and at the bottom. Every Starting tile touches 2 Far tiles, and inside each area the two inner Far tiles touch each other, so allies are joined over land. The two areas never touch on the surface: the only link between them is the underground. Four Gate tokens are drawn, one per player: each joins that player's outer Far tile (the one not bordering the ally's tiles) to a different ring tile (the top, right, bottom and left ones; the upper-left and lower-right ring tiles carry no Gate).",
+        "layout_grid": "centre: S(Dungeon, unmarked) ringed by U-top, U-right, U-lowerright, U-bottom, U-left, U-upperleft | Area B (red): S-top touches F1+F2; S-right touches F3+F4; F2-F3 touch | Area A (blue): S-left touches F5+F6; S-bottom touches F7+F8; F6-F7 touch | Gates: F1<->U-top, F4<->U-right, F5<->U-left, F8<->U-bottom"
+      },
+      "starting_resources": {
+        "gold": 14,
+        "building_materials": 4,
+        "valuables": 1,
+        "note": "Per player."
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": "Per player."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling"
+      ],
+      "starting_units": [
+        "2 x Pack of Bronze units with the lowest Recruitment cost"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": "No AI player. The only non-player force named is the fixed garrison of the Dungeon Town (see additional rules); the book does not say who plays those units in Combat.",
+      "additional_rules": [
+        {
+          "text": "Setup note: 4 Subterranean Gate tokens are used; the layout shows which pairs of tiles they join.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "The map has 4 starting positions grouped into 2 starting areas. First the teams choose their area, then each player takes one of the two positions inside their team's area.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Nobody may play the Dungeon faction, because the Dungeon Starting tile serves as a Subterranean tile needed for one of the victory conditions.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Dungeon Town has a fixed garrison: Packs of Evil Eyes, Medusas and Minotaurs, plus a Few Manticores and a Few Black Dragons. For gaining experience its field counts as difficulty level VI.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player who pays Gold to defend their own Faction Town may use their Might and Magic deck in that defence.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "General Alliance Mode rules (p6) apply: allies may swap artifacts when their Heroes stand on adjacent fields, may pass resources to each other freely during either ally's turn, cannot Flag a location their ally has already Flagged, and win or lose together.",
+          "timing": "other",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "An Alliance captures the Town on the Subterranean tile (the Dungeon Town) and keeps Control of it for the next round.",
+        "Or: an Alliance captures one of the enemy Towns and keeps Control of it for the next 2 rounds."
+      ],
+      "loss_conditions": [
+        "If no team has fulfilled a victory condition when the game ends, both Alliances lose.",
+        "If both teams fulfil a victory condition, the game is a draw."
+      ],
+      "round_limit_rule": "Without a winner the game ends with round 13. If a player Flags an enemy Town in round 12, play continues to the end of round 14; if in round 13, to the end of round 15.",
+      "timed_events": [],
+      "special_components": [
+        "Near (IV-V) Subterranean Map tiles x 6",
+        "Subterranean Gate tokens x 4",
+        "Starting tile with a Dungeon Town (and the Dungeon Town defenders' Unit cards: Evil Eyes, Medusas, Minotaurs, Manticores, Black Dragons)"
+      ],
+      "required_products_as_stated": "The Alliance Mode page (p6) says the mode needs at least one expansion and 4 players. The scenario itself names no product. It asks for a Starting tile with a Dungeon Town, 4 more Starting tiles (one per player, none of them Dungeon), 8 Far tiles, 6 Near Subterranean tiles and 4 Gate tokens. Measured against this book's own component list (p3), the Stronghold box supplies all 6 Near Subterranean tiles and the Gate tokens, but only 1 Starting tile and 3 Far tiles.",
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "The book does not name the products that supply the Dungeon Starting tile, the other three players' factions and Starting tiles, or the 5 Far tiles missing from this box.",
+        "Who controls the Dungeon Town garrison in Combat, whether the garrison is restored after a failed attack, and whether Town defences (walls, towers) apply there are not stated.",
+        "The effect of capturing the Dungeon Town other than the victory condition is not stated (the Town entry on p32 only says that the bonus for a captured Town depends on the scenario).",
+        "The layout does not label which Starting tile is the Dungeon one; the central, unmarked tile is taken as such because it is the only one inside the Subterranean ring and without a team outline."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 8,
+          "description": "The round extension covers only Flagging an enemy Town in round 12 or 13. Capturing the Town on the Subterranean tile in round 13 also needs one more round of Control, but no extension is given for it, so it is unclear whether such a capture can still win.",
+          "quote": "If one of the players Flags an enemy Town in the 12th or 13th round, the game extends"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 7,
+          "description": "The Dungeon Town gets a list of defenders and an experience level, but nothing on how the fight is run: who plays the defenders, whether it is a siege, and whether the garrison comes back after a failed attempt.",
+          "quote": "The Dungeon Town is defended by: a Pack of Evil Eyes, a Pack of Medusas"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 6,
+          "description": "The requirement line of Alliance Mode on p6 ('at least one expansion') understates this scenario (p7): four players each need a faction and Starting tile that is not Dungeon, and the book does not say how many expansions that takes.",
+          "quote": "This mode requires at least one expansion and 4 players"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 7,
+          "description": "The scenario never says outright that the Dungeon Starting tile goes in the middle of the layout; it has to be inferred from the phrase about the tile being used as a Subterranean tile and from the unmarked centre tile. Whether that tile then follows all Subterranean rules (entry only by Gate or Town Portal) is likewise left to inference.",
+          "quote": "its Starting tile is used as a Subterranean tile required for a victory condition"
+        }
+      ]
+    },
+    {
+      "id": "mb-stronghold/dungeon-keeper",
+      "title": "Dungeon Keeper",
+      "mode": "clash",
+      "mode_as_printed": "CLASH MODE",
+      "campaign": null,
+      "players": {
+        "min": 2,
+        "max": 2,
+        "as_printed": "A scenario for 2 players."
+      },
+      "teams": null,
+      "length_rounds": 12,
+      "length_as_printed": "This scenario plays out over 12 rounds.",
+      "pdf_pages": [
+        9,
+        10
+      ],
+      "printed_pages": [
+        9,
+        10
+      ],
+      "factions_and_heroes": {
+        "restriction": "One of the two players must play the Dungeon faction; the other faction is free. No Hero is prescribed. Nobody may have a Secondary Hero.",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 2,
+            "ids": [],
+            "note": "One per player. Since one player must be Dungeon, one of them is by implication the Dungeon Starting tile; both sit on the surface in the layout."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": "subterranean",
+            "count": 4,
+            "ids": [],
+            "note": "Form the chain that separates the two players."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 4,
+            "ids": [],
+            "note": "Printed with the qualifier 'none of which must contain a Settlement' (see issues). 2 next to each Starting tile."
+          },
+          {
+            "type": "other",
+            "back": null,
+            "variant": "subterranean-gate-token",
+            "count": 2,
+            "ids": [],
+            "note": "Not a tile: Subterranean Gate tokens named in the NOTE under the MAP SETUP list; kept here so the count is machine-readable. The layout only shows which two tiles each token joins; the exact fields are chosen by the players under the Gate rules (p4)."
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 10,
+        "layout_description": "A full-page layout, all 10 tiles face-down. Two surface clusters lie in opposite corners (top and bottom): each is a Starting tile plus 2 Far tiles, all three touching one another. Between them a diagonal chain of 4 Near Subterranean tiles runs from the upper right to the lower left. The top cluster's lower Far tile borders the two upper-right chain tiles and is joined by a Gate token to the outermost (upper-right end) one; the bottom cluster's upper Far tile borders the two lower-left chain tiles and is gated to the outermost (lower-left end) one. Read that way, the only route between the two Starting tiles runs through all 4 Subterranean tiles.",
+        "layout_grid": "top cluster: S1 + Fa + Fb (mutually adjacent) | chain upper-right to lower-left: U1 - U2 - U3 - U4 | bottom cluster: Fc + Fd + S2 (mutually adjacent) | Gates: Fb<->U1 (Fb also borders U2), Fc<->U4 (Fc also borders U3)"
+      },
+      "starting_resources": {
+        "gold": 10,
+        "building_materials": 3,
+        "valuables": 1,
+        "note": "Per player."
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": "Per player."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Mage Guild"
+      ],
+      "starting_units": [
+        "1 x Pack of Bronze units with the highest Recruitment cost"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "Setup note: 2 Subterranean Gate tokens are used; the layout shows which pairs of tiles they join.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Both players roll 2 Resource dice. Whoever shows the highest raw amount of resources decides who is the starting player and who is the second player.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "One player has to take Dungeon as their faction.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Visiting an Obelisk lets the player Search (2) the Ability, Artifact or Spell deck.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Secondary Heroes are not allowed.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player who pays Gold to defend their own Faction Town may use their Might and Magic deck in that defence.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Capture the opponent's Town, or defeat the opponent's Hero."
+      ],
+      "loss_conditions": [
+        "No separate loss condition is printed; a player loses when the opponent fulfils the victory condition (own Town captured or own Hero defeated)."
+      ],
+      "round_limit_rule": "If nobody has won by the end of round 12, the game is a draw.",
+      "timed_events": [
+        {
+          "trigger": "start of rounds 3, 6 and 9",
+          "effect": "The Main Hero of the second player gains 1 Movement (Movement icon in the text).",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "Near (IV-V) Subterranean Map tiles x 4",
+        "Subterranean Gate tokens x 2",
+        "Dungeon faction (one player must play it)"
+      ],
+      "required_products_as_stated": "No product is named. The scenario needs the Dungeon faction for one player, a second faction, 2 Starting tiles, 4 Far tiles without a Settlement, 4 Near Subterranean tiles and 2 Gate tokens. Measured against this book's own component list (p3), the Stronghold box supplies the Subterranean tiles and Gate tokens but only 1 Starting tile and 3 Far tiles, so the Dungeon faction and at least 1 more Far tile must come from elsewhere.",
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "The book does not name the product that contains the Dungeon faction, nor say whether the second player has to play Stronghold.",
+        "Which Starting position the Dungeon player takes is not stated (the flavour text casts Dungeon as an underground power, yet both Starting tiles lie on the surface).",
+        "How long the +1 Movement from the timed event lasts (one-off Movement Point or lasting increase, cumulative or not) is not stated.",
+        "No tile in the MAP SETUP list is required to contain an Obelisk, although a scenario rule changes what Obelisks do; whether the Obelisk Search replaces or adds to the normal Obelisk effect is not stated either.",
+        "A tie in the opening Resource dice roll is not addressed.",
+        "Whether this box's 3 Far tiles contain Settlements cannot be told from this book."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 9,
+          "description": "The Far tile requirement is worded so that it literally only says a Settlement is not required; the probable intent is that Far tiles with a Settlement may not be used.",
+          "quote": "4 × Far (II–III) Map tile, none of which must contain a Settlement"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 9,
+          "description": "The catch-up event gives the second player's Main Hero 1 Movement three times, without saying whether each gain is a single extra Movement Point for that round or a permanent, stacking increase.",
+          "quote": "the second player’s Main Hero gains 1 [Movement icon]"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 9,
+          "description": "The opening roll-off compares the 'raw amount of resources' on 2 Resource dice; how different resource types are added up and what happens on a tie is not explained.",
+          "quote": "The player with the highest raw amount of resources on their dice"
+        }
+      ]
+    },
+    {
+      "id": "mb-stronghold/dwarven-tunnels",
+      "title": "Dwarven Tunnels",
+      "mode": "cooperative",
+      "mode_as_printed": "COOPERATIVE MODE",
+      "campaign": null,
+      "players": {
+        "min": 2,
+        "max": 3,
+        "as_printed": "A scenario for 2–3 players."
+      },
+      "teams": "All players are allied (Cooperative Mode, p11).",
+      "length_rounds": {
+        "normal": 10,
+        "hard": 11,
+        "impossible": 12
+      },
+      "length_as_printed": "Depending on the chosen difficulty setting of the scenario: Normal: 10 rounds; Hard: 11 rounds; Impossible: 12 rounds",
+      "pdf_pages": [
+        12,
+        13
+      ],
+      "printed_pages": [
+        12,
+        13
+      ],
+      "factions_and_heroes": {
+        "restriction": "No faction or Hero is prescribed. Nobody may have a Secondary Hero.",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": {
+              "2_players": 2,
+              "3_players": 3
+            },
+            "ids": [],
+            "note": "One per player."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": "subterranean",
+            "count": {
+              "2_players": 4,
+              "3_players": 6
+            },
+            "ids": [],
+            "note": "Surround the Center tile (2 on each side with 2 players, a full ring with 3)."
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": "subterranean",
+            "count": {
+              "2_players": 1,
+              "3_players": 1
+            },
+            "ids": [],
+            "note": "Subterranean Center tile in the middle of the layout; holds the level VII Neutral Units of the victory condition. Discovering it costs a toll (see additional rules)."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": {
+              "2_players": 4,
+              "3_players": 6
+            },
+            "ids": [],
+            "note": "Printed with the qualifier 'none of which must contain a Settlement' (see issues). 2 next to each Starting tile."
+          },
+          {
+            "type": "other",
+            "back": null,
+            "variant": "subterranean-gate-token",
+            "count": {
+              "2_players": 2,
+              "3_players": 3
+            },
+            "ids": [],
+            "note": "Not a tile: Subterranean Gate tokens named in the NOTE under the MAP SETUP list; kept here so the count is machine-readable. The layout only shows which two tiles each token joins; the exact fields are chosen by the players under the Gate rules (p4)."
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 13,
+        "layout_description": "Two layouts on p13, all tiles face-down. In both, the Subterranean Center tile (VI-VII) is in the middle and touches every Near Subterranean tile; each player has a surface corner made of a Starting tile and 2 Far tiles; and one Gate token per player joins one of that player's Far tiles to one Near Subterranean tile. 2-PLAYER SCENARIO (upper right, a vertical strip): top corner, then 2 Near Subterranean tiles, the Center tile, 2 more Near Subterranean tiles, then the bottom corner; Gates at the top and at the bottom. 3-PLAYER SCENARIO (lower left, a triangle): the 6 Near Subterranean tiles ring the Center tile and the three corners sit at the top, lower left and lower right, each gated to a different ring tile (top, lower-left and lower-right ring tiles). One Far tile back in the 2-player picture reads 'III-II' (see issues).",
+        "layout_grid": "2 players: [S + F + F] -Gate-> U | U | C(VI-VII, centre, touches all 4 U) | U | U <-Gate- [F + F + S] ; 3 players: C(VI-VII) ringed by 6 U; corners [S + F + F] at top, lower left, lower right; Gates: top corner F<->U-top, left corner F<->U-lowerleft, right corner F<->U-lowerright"
+      },
+      "starting_resources": {
+        "gold": 14,
+        "building_materials": 4,
+        "valuables": 1,
+        "note": "Per player."
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": "Per player."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling"
+      ],
+      "starting_units": [
+        "3 x Few Bronze units"
+      ],
+      "starting_bonus_or_difficulty": "The players choose a difficulty setting; the scenario prints a round limit for Normal (10), Hard (11) and Impossible (12) only - no Easy value. Nothing else on this page depends on the difficulty; what a difficulty setting changes otherwise is not explained in this book.",
+      "ai_setup": "No AI Hero. Neutral Units are played with the solo-mode Combat rules, for which the Cooperative Mode page (p11) points to 'AI Combat' on page 33 of the Core Rulebook.",
+      "additional_rules": [
+        {
+          "text": "Setup note: 2 (2 players) or 3 (3 players) Subterranean Gate tokens are used; the layout shows which pairs of tiles they join.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Secondary Heroes are not allowed.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "On their own turn a player may hand Building Materials and Valuables to a fellow player; no Trading Post visit is needed.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Gold can never be passed between players.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The level VII Neutral Units may be attacked any number of times, but each player can win that Combat only once: a Hero who wins it is removed from the map at once.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Discovering the Center tile costs 2 Gold, 2 Building Materials and 2 Valuables per player (the book's example: 6 / 6 / 6 in a 3-player game). The players may split the payment any way they like; a single player may even pay all of it.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "General Cooperative Mode rules (p11) apply: all players are allied, and a Trading Post visit additionally lets the visiting Hero's player pass resources to any player.",
+          "timing": "other",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Every player must win a Combat against the level VII Neutral Units on the Center tile (within the round limit of the chosen difficulty)."
+      ],
+      "loss_conditions": [
+        "The players fail the scenario if the level VII Neutral Units are not beaten within the time limit."
+      ],
+      "round_limit_rule": "The time limit depends on the chosen difficulty (Normal 10, Hard 11, Impossible 12 rounds); if the level VII Neutral Units on the Center tile are not defeated in time, all players fail.",
+      "timed_events": [],
+      "special_components": [
+        "Near (IV-V) Subterranean Map tiles x 4 (2 players) or x 6 (3 players)",
+        "Center (VI-VII) Subterranean Map tile x 1",
+        "Subterranean Gate tokens x 2 or x 3"
+      ],
+      "required_products_as_stated": "No product is named. Measured against this book's own component list (p3), the Stronghold box supplies every Subterranean tile needed (6 Near, 1 Center) and the Gate tokens, but only 1 Starting tile and 3 Far tiles; the other 1-2 Starting tiles (with their factions) and 1-3 Far tiles without a Settlement have to come from other products, which the book does not name. The Cooperative Mode page relies on the Core Rulebook.",
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "No round limit is printed for Easy difficulty, and the book does not say whether Easy may be chosen.",
+        "What the difficulty setting changes apart from the round limit is not stated in this book.",
+        "The contents of the Subterranean Center tile (which field holds the level VII Neutral Units) and the tile's ID are not printed in this book.",
+        "What a player does after their Hero has won and been removed from the map (further turns, Town actions, giving resources) is not stated.",
+        "When exactly the toll for the Center tile is paid, and what happens if the players cannot pay it, is not stated.",
+        "Whether this box's 3 Far tiles contain Settlements cannot be told from this book."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 12,
+          "description": "The Far tile requirement (printed for both player counts) literally only says a Settlement is not required; the probable intent is that Far tiles with a Settlement may not be used.",
+          "quote": "6 × Far (II–III) Map tile, none of which must contain a Settlement"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 12,
+          "description": "The scenario length lists only three difficulty settings; Easy is missing without comment, although the campaign part of the same book (p31) names Easy among the difficulty levels.",
+          "quote": "Normal: 10 rounds • Hard: 11 rounds • Impossible: 12 rounds"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 12,
+          "description": "A Hero that wins the final Combat is removed from the map, but the rules do not say what that player may still do while the others are trying to win theirs.",
+          "quote": "a victorious Hero is immediately removed from the map"
+        },
+        {
+          "kind": "other",
+          "pdf_page": 13,
+          "description": "In the 2-player layout one Far tile back is labelled 'III-II' instead of 'II-III' (the tile graphic is mirrored or rotated); it is still a Far tile and the count of 4 Far tiles matches the list.",
+          "quote": null
+        }
+      ]
+    },
+    {
+      "id": "mb-stronghold/harvest",
+      "title": "Harvest",
+      "mode": "campaign",
+      "mode_as_printed": "STRONGHOLD CAMPAIGN—BARBARIC BROTHERHOOD",
+      "campaign": {
+        "name": "Stronghold Campaign - Barbaric Brotherhood",
+        "faction": "Stronghold",
+        "index": 1,
+        "of": 3
+      },
+      "players": {
+        "min": 1,
+        "max": 1,
+        "as_printed": "No player count is printed on the scenario pages; the Campaign chapter (p14) defines a campaign as 'a series of scenarios designed for solo play'."
+      },
+      "teams": null,
+      "length_rounds": 10,
+      "length_as_printed": "This scenario plays out over 10 rounds.",
+      "pdf_pages": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "printed_pages": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "factions_and_heroes": {
+        "restriction": "Player: Stronghold with the printed Faction Hero Yog (the Campaign chapter, p14, treats the named Hero as a recommendation and allows any other Hero of the same faction). AI: Necropolis with two Enemy Heroes, Isra and Aislinn, shown on the map by two Necropolis models.",
+        "fixed_heroes": [
+          "Yog"
+        ]
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 3,
+            "ids": [
+              "S1",
+              "S2",
+              "S7"
+            ],
+            "note": "Printed as 1 x Necropolis (S1), 1 x Dungeon (S2), 1 x Stronghold (S7). S7 is the player's tile and starts discovered (face-up in the layout); Aislinn stands on the Town of S1, Isra on the Town of S2."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 3,
+            "ids": [
+              "F3",
+              "F6",
+              "F9",
+              "F19",
+              "F20",
+              "F21"
+            ],
+            "note": "3 random tiles from a pool: Castle (F3, F6, F9) and Stronghold (printed as the range F19–F21, so F20 is implied). The ids list is the pool, not a fixed set."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 3,
+            "ids": [
+              "N1",
+              "N4",
+              "N13"
+            ],
+            "note": "Printed as 3 Near tiles from Necropolis (N1, N4) and Stronghold (N13) - i.e. all three named tiles. The layout does not say which tile goes to which Near position."
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 18,
+        "layout_description": "Bottom right of p18. The Stronghold Starting tile is face-up at the lower left with a Hero portrait on its Town; every other tile is face-down. The 3 Far tiles cluster around it (above, to the right and below it). From the upper Far tile a chain of the 3 Near tiles runs to the right and ends at a Starting tile with a dark-grey outline (legend 'Necropolis Map Tiles'). A second Starting tile with a purple outline (legend 'Dungeon Map Tiles') sits at the top and touches only the middle Near tile of the chain - so that middle Near tile is the one whose discovery releases Isra.",
+        "layout_grid": "S7(face-up) touches Fa(above), Fb(right), Fc(below) | Fa - N(1st) - N(2nd) - N(3rd) - S1(Necropolis, grey outline) | S2(Dungeon, purple outline) touches only N(2nd)"
+      },
+      "starting_resources": {
+        "gold": 12,
+        "building_materials": 0,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": "Not printed on the scenario pages. Default for every campaign scenario from the Campaign chapter (p15): 10 Gold, 0 Building Materials, 0 Valuables, unless a scenario rule changes it."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Citadel"
+      ],
+      "starting_units": [
+        "Pack of Goblins",
+        "Pack of Wolf Raiders"
+      ],
+      "starting_bonus_or_difficulty": "Choose one bonus: a Pack of Orcs; or Search (4) the Artifact deck; or +6 Building Materials. (Per p14 a campaign scenario's bonus replaces the default starting bonus.) No difficulty-dependent values are printed for this scenario.",
+      "ai_setup": "AI faction: Necropolis. Enemy Heroes: Isra (model on the Town field of the Dungeon Starting tile) and Aislinn (model on the Town field of the Necropolis Starting tile). Isra's Army: Pack of Skeletons, a Bronze-tier Neutral Unit card Skeletons, Pack of Vampires, Few Liches, Few Dread Knights. Aislinn's Army: Pack of Skeletons, Pack of Zombies, Pack of Vampires, Pack of Dread Knights. Isra's Deck: 3 Might + 2 Magic cards. Aislinn's Deck: 5 Magic + 2 Skill cards. Enemy Spell Deck: 3 Magic Arrow, 1 Curse, 1 Blind, 1 Stone Skin. Skill: the 'Fireball' Spell card - each activation of the skill puts one Necropolis faction cube on that card, and if that makes two cubes Fireball is cast with Spell Power 4. Special: keep 3 Wall cards and 1 Arrow Tower card ready for a story event. No difficulty modifiers are printed. Decks and skills are shared between AI armies unless stated otherwise (p15).",
+      "additional_rules": [
+        {
+          "text": "Neutral Unit decks are cut down before play: keep only Bronze - Rogues, Zombies, Wraiths, Harpies, Evil Eyes; Silver - Nomads, Mummies, Vampires, Liches, Medusas; Gold - Enchanters, Dread Knights, Ghost Dragons, Manticores, Black Dragons. Keep the removed cards and the reduced decks apart after the scenario; the later scenarios of the campaign use them.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "The player's Hero starts on the Town field of the Stronghold Starting tile, which counts as already discovered.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "The first time the Hero visits an Obelisk a special story event is triggered; once it is resolved every Obelisk is treated as an empty field.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Isra stays put until the player discovers the tile next to the Dungeon Starting tile. From then on she heads straight for the player's Hero and ignores the normal order of AI Movement.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Aislinn stays in the Necropolis Town and never moves.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Each defeated AI Enemy Army gives 1 Experience icon (half a level).",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Defeat both Enemy Armies (Isra's and Aislinn's)."
+      ],
+      "loss_conditions": [
+        "The Hero is defeated in any Combat (retreating remains possible, but only from Neutral Armies that are not Azure tier).",
+        "The end of round 10 is reached without a win."
+      ],
+      "round_limit_rule": "The scenario is lost at the end of round 10.",
+      "timed_events": [
+        {
+          "trigger": "round 1",
+          "effect": "Read the story section 'Checking out the Rumors' (narrative only).",
+          "spoiler": false
+        },
+        {
+          "trigger": "round 4",
+          "effect": "Discard your whole hand, then gain Negative Morale. Remove all Black cubes from every location on the map, so those locations can be visited again. Read the story section 'The Decaying Lands'.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 10",
+          "effect": "At the end of the round the scenario is lost.",
+          "spoiler": false
+        },
+        {
+          "trigger": "the Hero enters a field with an Obelisk",
+          "effect": "Read the story section 'The Seer's Hut'.",
+          "spoiler": false
+        },
+        {
+          "trigger": "inside story section 'The Seer's Hut'",
+          "effect": "Choose one option. (1) Only with a Silver Dwelling: discard units worth 20 Gold (for a Pack count Recruitment plus Reinforcement cost), build the Gold Dwelling for free and stop reading the section. (2) Gain Negative Morale, gain 20 Gold, and draw from the Artifact deck until two cards that give units a Defense bonus have turned up - one goes to your hand, the other is shuffled back - then read on. Either way your faction cube goes on the field and it cannot be visited again.",
+          "spoiler": true
+        },
+        {
+          "trigger": "Combat with Isra's Army starts",
+          "effect": "Read the story section 'Isra' (narrative; it ends by starting the Combat).",
+          "spoiler": false
+        },
+        {
+          "trigger": "Combat with Aislinn's Army starts",
+          "effect": "Read the story section 'Aislinn'.",
+          "spoiler": false
+        },
+        {
+          "trigger": "inside story section 'Aislinn'",
+          "effect": "Siege-style setup: the Arrow Tower card goes into one corner on the AI side of the Combat board and is surrounded by the three Wall cards; the AI Army is then lined up in the third row. Then the Combat starts.",
+          "spoiler": true
+        },
+        {
+          "trigger": "the scenario is completed",
+          "effect": "Read the story section 'Nothing Personal' (narrative only).",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "2 Necropolis Hero models (stand-ins for Isra and Aislinn)",
+        "Necropolis Unit cards: Skeletons, Zombies, Vampires, Liches, Dread Knights",
+        "Bronze-tier Neutral Unit card: Skeletons",
+        "AI deck cards: Might, Magic and Skill cards",
+        "Spell cards for the Enemy Spell Deck: 3 Magic Arrow, 1 Curse, 1 Blind, 1 Stone Skin; plus 1 Fireball (the AI Skill)",
+        "3 Wall cards and 1 Arrow Tower card",
+        "Necropolis faction cubes (counter for the AI Skill)",
+        "Map tiles S1, S2, S7, N1, N4, N13 and 3 Far tiles out of F3, F6, F9, F19-F21",
+        "Neutral Unit cards named in the reduced decks (Bronze, Silver, Gold)"
+      ],
+      "required_products_as_stated": "No product is named outright. The Campaign chapter (p14) says campaigns use the additional rules found in the first Mission Book of the Core Game. The MAP SETUP identifies tiles by faction and ID: Necropolis S1, N1, N4; Dungeon S2; Castle F3, F6, F9 (pool); Stronghold S7, N13, F19-F21 (pool). Against this book's own component list (p3) only the Stronghold tiles (1 Starting, 3 Far, 1 Near) come from this box; the Necropolis, Dungeon and Castle tiles, the Necropolis models and Unit cards, the AI cards and the Wall / Arrow Tower cards are not on that list.",
+      "campaign_carry_over": "General campaign rule (p14): after the scenario return hand and discard pile to the deck, set aside all Statistic cards and the level 1 Specialty card, remove the other Specialty cards, then pick 5 of the remaining cards - together they form the Starting deck of the next scenario (write it down). After a lost scenario the deck is reset to the current Starting deck. The Hero's Experience Level is back at 1 at the start of every scenario, and Spell Scrolls are never carried over. The Hero may be swapped for another Stronghold Hero between scenarios (p14). Scenario-specific: the reduced Neutral Unit decks and the removed cards must be kept apart for the following scenarios.",
+      "extraction_confidence": "high",
+      "gaps": [
+        "The book does not say which of the listed tiles contain an Obelisk, although the first Obelisk visit triggers a story event.",
+        "The layout does not show which of N1, N4 and N13 goes to which Near position.",
+        "Starting income is not printed in the scenario (campaign default from p15 used).",
+        "What happens to the cubes on the Fireball card after the spell is cast, and whether they persist between Combats, is not stated.",
+        "How fast and along which path Isra moves once released is not specified beyond ignoring the normal AI Movement order.",
+        "Curse and Blind (Enemy Spell Deck) are not named among the examples of the 'more complex spells' rules on p15-16 (those name Fireball, Chain Lightning, Stone Skin, Cure, Fire Shield and Weakness), so it is not stated how the AI uses them."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 17,
+          "description": "The Fireball skill fires when a second cube lands on the card, but the text never says to remove the cubes afterwards. Read literally the spell is cast only once; the likely intent (a cast on every second activation) is not written.",
+          "quote": "After adding the cube, if there are two on the card, cast Fireball"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 18,
+          "description": "Isra's release condition and behaviour are loosely worded: 'the tile that is adjacent to the Dungeon Starting tile' is identifiable only from the layout picture (the middle Near tile), and her rush has no stated speed or pathing.",
+          "quote": "she rushes towards your Hero, ignoring the normal order of AI Movement"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 18,
+          "description": "The additional rule limits the Obelisk story event to the first Obelisk visit, while the timed-event list says to read the section whenever an Obelisk field is entered; the two only agree if the 'empty field' rule is applied first.",
+          "quote": "When you enter a field with an Obelisk"
+        }
+      ]
+    },
+    {
+      "id": "mb-stronghold/gathering-the-legion",
+      "title": "Gathering the Legion",
+      "mode": "campaign",
+      "mode_as_printed": "STRONGHOLD CAMPAIGN—BARBARIC BROTHERHOOD",
+      "campaign": {
+        "name": "Stronghold Campaign - Barbaric Brotherhood",
+        "faction": "Stronghold",
+        "index": 2,
+        "of": 3
+      },
+      "players": {
+        "min": 1,
+        "max": 1,
+        "as_printed": "No player count is printed on the scenario pages; the Campaign chapter (p14) defines a campaign as 'a series of scenarios designed for solo play'."
+      },
+      "teams": null,
+      "length_rounds": 10,
+      "length_as_printed": "This scenario plays out over 10 rounds.",
+      "pdf_pages": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "printed_pages": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "factions_and_heroes": {
+        "restriction": "Player: Stronghold with the printed Faction Hero Crag Hack (per p14 any other Stronghold Hero may be used). AI: three Enemy Heroes - Lord Chasim and Lord Velmor, shown by the two Castle models, and Tyranell, who has no model and is not on the map. No AI 'Faction:' line is printed.",
+        "fixed_heroes": [
+          "Crag Hack"
+        ]
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 4,
+            "ids": [
+              "S1",
+              "S2",
+              "S3",
+              "S7"
+            ],
+            "note": "Printed as 1 x Necropolis (S1), 1 x Dungeon (S2), 1 x Castle (S3), 1 x Stronghold (S7). S7 is the player's tile and starts discovered; Lord Chasim stands on the Town of S3, Lord Velmor on the Town of S1; the Town of S2 is where Tyranell's Army is fought. In the layout S2 lies beyond the two Subterranean tiles."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 5,
+            "ids": [
+              "F3",
+              "F6",
+              "F9",
+              "F1",
+              "F4",
+              "F7",
+              "F19",
+              "F20",
+              "F21"
+            ],
+            "note": "5 random tiles from a pool: Castle (F3, F6, F9), Necropolis (F1, F4, F7) and Stronghold (printed as the range F19–F21, so F20 is implied). The ids list is the pool, not a fixed set."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "N3"
+            ],
+            "note": "Castle tile with an Obelisk; labelled 'N3' in the layout."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "N5"
+            ],
+            "note": "Dungeon tile with an Obelisk; labelled 'N5' in the layout. Drawn with an ordinary back, but it sits on the far side of the Gate, between N3 and the two Subterranean tiles (see issues)."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": "subterranean",
+            "count": 2,
+            "ids": [
+              "U1",
+              "U2",
+              "U3",
+              "U4",
+              "U5",
+              "U6"
+            ],
+            "note": "2 random Subterranean tiles from the pool printed as U1–U6 (ids list is the pool). Both are discovered by the round-7 timed event."
+          },
+          {
+            "type": "other",
+            "back": null,
+            "variant": "subterranean-gate-token",
+            "count": 1,
+            "ids": [],
+            "note": "Not a tile: Subterranean Gate token(s) named in the NOTE under the MAP SETUP list; kept here so the count is machine-readable. The layout shows which two tiles each token joins. Here: N3 and N5."
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 24,
+        "layout_description": "Full-page layout on p24. Only the Stronghold Starting tile is face-up (top right, Hero portrait on the Town). A row runs along the top: Necropolis Starting tile (dark-grey outline, top left) - Far - Far - Far - Stronghold Starting tile. The Near tile labelled N3 hangs below the row and touches its left and middle Far tiles. From N3 a branch leads down to the right: Far - Far - Castle Starting tile (blue outline). On N3's lower left a Gate token joins it to the Near tile labelled N5. Below N5 lie the two stalactite-framed Subterranean Near tiles side by side (N5 touches both), and below them the Dungeon Starting tile (purple outline) touches both. Legends: 'Necropolis Map Tiles', 'Castle Map Tiles', 'Dungeon Map Tiles'. Tile counts match the list (4 Starting, 5 Far, 4 Near, 1 Gate).",
+        "layout_grid": "top row: S1(Necropolis) - F - F - F - S7(Stronghold, face-up) | N3 touches the 1st and 2nd F of the row | N3 - F - F - S3(Castle) going down-right | N3 <-Gate-> N5 | N5 touches U and U | S2(Dungeon) touches U and U"
+      },
+      "starting_resources": {
+        "gold": 8,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": "Not printed on the scenario pages. Default for every campaign scenario from the Campaign chapter (p15): 10 Gold, 0 Building Materials, 0 Valuables, unless a scenario rule changes it. The round-7 timed event makes the player pay 5 Gold after income."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "City Hall"
+      ],
+      "starting_units": [
+        "Pack of Goblins",
+        "Pack of Wolf Raiders"
+      ],
+      "starting_bonus_or_difficulty": "Choose one bonus: the Bronze-tier Neutral Unit card Peasants; or +6 Gold; or Search (4) the Spell deck. No difficulty-dependent values are printed for this scenario.",
+      "ai_setup": "No AI faction line is printed. Enemy Heroes: Lord Chasim (Castle model on the Town field of the Castle Starting tile), Lord Velmor (Castle model on the Town field of the Necropolis Starting tile) and Tyranell (no model, off the map; fought on the Town field of the Dungeon Starting tile). Lord Chasim's Army: Pack of Halberdiers, Pack of Griffins, Few Crusaders, Few Zealots. Lord Velmor's Army: Few Marksmen, Few Crusaders, Pack of Zealots. Tyranell's Army: Pack of Halberdiers, Pack of Marksmen, Pack of Zealots, Pack of Crusaders, Few Champions. Decks: Lord Chasim and Lord Velmor 3 Might + 1 Magic cards; Tyranell 4 Might + 2 Magic + 2 Skill cards. Enemy Spell Deck: 2 Magic Arrow, 1 Lightning Bolt, 2 Cure. Skill: the 'Offense' Ability card. From round 7 a Few Champions join Chasim's and Velmor's armies if those are still undefeated (spoiler). No difficulty modifiers are printed.",
+      "additional_rules": [
+        {
+          "text": "Neutral Unit decks: remove Bronze - Rogues, Zombies, Wraiths, Harpies, Evil Eyes; Silver - Nomads, Mummies, Vampires, Liches, Medusas; Gold - Enchanters, Dread Knights, Ghost Dragons, Manticores, Black Dragons (exactly the cards that scenario 1 kept).",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Legion Deck: if you own them, pull Arms of Legion, Head of Legion, Legs of Legion, Loins of Legion and Torso of Legion out of the Artifact deck and make a separate pile. Any of them already in the Hero's Might and Magic deck is swapped for a 'Magic Arrow' Spell card.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "The player's Hero starts on the Town field of the Stronghold Starting tile, which counts as already discovered.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Units cannot be Recruited from the player's faction Dwellings.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Once during the Resource round (the first round included), and whenever the Hero makes a first visit to an Obelisk, the player may draw the top 2 cards of the Neutral Unit deck matching one of their Dwellings and may Recruit one of them by paying its Recruitment cost; the cards not Recruited are shuffled back.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "After every Combat with a Neutral Army its Unit cards are shuffled back into their decks.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Enemy Heroes do not move until a timed event sets them in motion.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Each defeated AI Enemy Army gives Search (2) the Legion Deck, 1 Experience icon (half a level) and 5 Gold.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Entering the Town field of the Dungeon Starting tile starts Combat with Tyranell's Army.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "The player wins at the moment their deck contains 3 'Legion' cards."
+      ],
+      "loss_conditions": [
+        "The Hero is defeated in any Combat (retreating remains possible, but only from Neutral Armies that are not Azure tier).",
+        "The end of round 10 is reached without a win."
+      ],
+      "round_limit_rule": "The scenario is lost at the end of round 10.",
+      "timed_events": [
+        {
+          "trigger": "round 1",
+          "effect": "Read the story section 'The Town of Hartferd' (narrative only).",
+          "spoiler": false
+        },
+        {
+          "trigger": "round 3",
+          "effect": "The Silver Dwelling (named Fort under the Nest) is built at no cost. Both enemy Lords, Chasim and Velmor, begin to move. Then read the story section 'The Peasants and the Lords'.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 7",
+          "effect": "The Gold Dwelling (named Mountain Caves) is built at no cost. Lord Chasim's and Lord Velmor's armies each get a Few Champions, unless that Lord has already been defeated. After receiving income this round, pay 5 Gold. Discover both Subterranean tiles. Read the story section 'Old Retainer'.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 10",
+          "effect": "At the end of the round the scenario is lost.",
+          "spoiler": false
+        },
+        {
+          "trigger": "the Hero enters a field with the Subterranean Gate",
+          "effect": "Read the story section 'Guards'.",
+          "spoiler": false
+        },
+        {
+          "trigger": "inside story section 'Guards'",
+          "effect": "Toll at the Gate - choose one: pay 15 Gold; or discard units worth 12 Gold (for a Pack count Recruitment plus Reinforcement cost); or step back to the field visited last. After either payment the faction cube goes on the field and, as printed, it cannot be visited again.",
+          "spoiler": true
+        }
+      ],
+      "special_components": [
+        "2 Castle Hero models (stand-ins for Lord Chasim and Lord Velmor)",
+        "Unit cards for the enemy armies: Halberdiers, Marksmen, Griffins, Crusaders, Zealots, Champions",
+        "AI deck cards: Might, Magic and Skill cards",
+        "Spell cards for the Enemy Spell Deck: 2 Magic Arrow, 1 Lightning Bolt, 2 Cure",
+        "'Offense' Ability card (the AI Skill)",
+        "Artifact cards for the Legion Deck: Arms of Legion, Head of Legion, Legs of Legion, Loins of Legion, Torso of Legion",
+        "Bronze-tier Neutral Unit card Peasants (bonus option)",
+        "2 Near (IV-V) Subterranean Map tiles out of U1-U6",
+        "1 Subterranean Gate token",
+        "Map tiles S1, S2, S3, S7, N3, N5 and 5 Far tiles out of F1, F3, F4, F6, F7, F9, F19-F21",
+        "Neutral Unit decks (Bronze, Silver, Gold) for recruiting"
+      ],
+      "required_products_as_stated": "No product is named outright. The MAP SETUP identifies tiles by faction and ID: Necropolis S1 and F1, F4, F7 (pool); Dungeon S2, N5; Castle S3, N3 and F3, F6, F9 (pool); Stronghold S7 and F19-F21 (pool); Subterranean U1-U6 (pool). Against this book's own component list (p3) the Stronghold tiles, the Subterranean tiles and the Gate token come from this box; everything else does not. The five Legion artifacts are introduced with 'If you have them', i.e. the book itself expects that a player may not own all of them, without saying where they come from.",
+      "campaign_carry_over": "General campaign rule (p14): after the scenario return hand and discard pile to the deck, set aside all Statistic cards and the level 1 Specialty card, remove the other Specialty cards, then pick 5 of the remaining cards - together they form the Starting deck of the next scenario (write it down). After a lost scenario the deck is reset to the current Starting deck. The Hero's Experience Level is back at 1 at the start of every scenario, and Spell Scrolls are never carried over. The Hero may be swapped for another Stronghold Hero between scenarios (p14).",
+      "extraction_confidence": "high",
+      "gaps": [
+        "The text layer shows an unlisted placeholder '<Pay>' in the recruiting rule on p23: the page image shows a small black icon of a hand with pinched fingers, as if handing something over; it is read here as 'pay' (the Recruitment cost).",
+        "No AI 'Faction:' line is printed for this scenario.",
+        "The book does not say which products contain the five Legion artifacts, nor what to do if fewer than 3 are available (the win condition needs 3).",
+        "Starting income is not printed in the scenario (campaign default from p15 used).",
+        "Whether the Dungeon tiles N5 and S2, which lie on the underground side of the Gate, count as Subterranean tiles is never stated.",
+        "How Lord Chasim and Lord Velmor move once released is not described here (by default the AI movement rules of the core game would apply).",
+        "Whether the starting faction units may still be Reinforced while Recruiting from faction Dwellings is forbidden is not stated."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 22,
+          "description": "The MAP SETUP note (p22) only points to the layout picture (p24). There the Gate token joins N3 and N5, neither of which is a Subterranean Map tile, and N5 (ordinary back) then borders the two Subterranean tiles and S2 without any further Gate. This only works if the Dungeon tiles N5 and S2 are treated as underground, which the scenario never says (the Alliance scenario on p7 does say it for its Dungeon tile).",
+          "quote": "NOTE: Place a Subterranean Gate token as shown in the map layout."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 26,
+          "description": "Both paying options of the Gate toll end with the field being barred for good. Taken literally the Hero can pass the only Gate once and never come back; the alternative reading (the toll is paid only once) is not written. The map-location list (p33) classes the Gate as Revisitable.",
+          "quote": "then put your faction cube on this field. You cannot visit it again."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 23,
+          "description": "The Legion Deck is built only from cards the player happens to own, yet victory needs 3 Legion cards and each of the three enemy armies yields one Search (2) in that deck. No fallback is given for a smaller collection.",
+          "quote": "If you have them, take the following cards out of the Artifact deck"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 23,
+          "description": "The recruiting rule says 'once during the Resource round' in the singular; whether it means once in every Resource round is left to the reader.",
+          "quote": "Once during the Resource round (including the first round)"
+        },
+        {
+          "kind": "other",
+          "pdf_page": 22,
+          "description": "Unlike scenarios 1 and 3, the AI HERO SETUP has no 'Faction:' line, although cubes of the AI faction can matter for AI skills elsewhere in the campaign.",
+          "quote": null
+        }
+      ]
+    },
+    {
+      "id": "mb-stronghold/secrets-revealed",
+      "title": "Secrets Revealed",
+      "mode": "campaign",
+      "mode_as_printed": "STRONGHOLD CAMPAIGN—BARBARIC BROTHERHOOD",
+      "campaign": {
+        "name": "Stronghold Campaign - Barbaric Brotherhood",
+        "faction": "Stronghold",
+        "index": 3,
+        "of": 3
+      },
+      "players": {
+        "min": 1,
+        "max": 1,
+        "as_printed": "No player count is printed on the scenario pages; the Campaign chapter (p14) defines a campaign as 'a series of scenarios designed for solo play'."
+      },
+      "teams": null,
+      "length_rounds": 13,
+      "length_as_printed": "This scenario plays out over 13 rounds.",
+      "pdf_pages": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "printed_pages": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "factions_and_heroes": {
+        "restriction": "Player: Stronghold; the Faction Hero line lets the player choose any Stronghold Hero. AI faction printed as Necropolis, with four enemy forces: Orc Chieftains, Necromancer Attackers, Nimbus and Moandor. Only the Necromancer Attackers appear on the map (either Necropolis model).",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "S2",
+              "S7"
+            ],
+            "note": "Printed as 1 x Dungeon (S2), 1 x Stronghold (S7). S7 is the player's tile and starts discovered; the Town of S2 is where the Necromancer Attackers appear and where Moandor is fought. In the layout S2 lies beyond the Subterranean tiles."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 3,
+            "ids": [
+              "F19",
+              "F20",
+              "F21"
+            ],
+            "note": "Printed as 3 x Stronghold (F19–F21); F20 is implied by the range."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "N6"
+            ],
+            "note": "Castle Near tile without any Obelisk."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "N13"
+            ],
+            "note": "Stronghold Near tile without any Obelisk."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": "subterranean",
+            "count": 2,
+            "ids": [
+              "U1",
+              "U2",
+              "U3",
+              "U4",
+              "U5",
+              "U6"
+            ],
+            "note": "2 random Subterranean tiles from the pool printed as U1–U6 (ids list is the pool)."
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "C1"
+            ],
+            "note": "Center tile with Dragon Utopia (C1); ordinary back in the layout. A scenario rule requires its center field to be flagged before the Subterranean Gate may be entered."
+          },
+          {
+            "type": "other",
+            "back": null,
+            "variant": "subterranean-gate-token",
+            "count": 2,
+            "ids": [],
+            "note": "Not a tile: Subterranean Gate token(s) named in the NOTE under the MAP SETUP list; kept here so the count is machine-readable. The layout shows which two tiles each token joins. Here: Center tile <-> one Subterranean tile, and one surface Near tile <-> the other Subterranean tile."
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 29,
+        "layout_description": "Full-page layout on p29. Only the Stronghold Starting tile is face-up (top right, Hero portrait on the Town). Two Far tiles extend to its left in a row and the third Far tile lies below it. A surface Near tile is at the far top left and the Center tile (VI-VII, ordinary back) below that; both touch the leftmost Far tile. The second surface Near tile lies in the middle, under the third Far tile. Two stalactite-framed Subterranean Near tiles lie side by side lower down: one Gate token joins the Center tile to the left one, the other joins the middle surface Near tile to the right one. The Dungeon Starting tile (purple outline, legend 'Dungeon Map Tiles') is at the bottom and touches only the right Subterranean tile. The picture does not say which surface Near position is N6 and which is N13. Tile counts match the list (2 Starting, 3 Far, 4 Near, 1 Center, 2 Gates).",
+        "layout_grid": "N(surface, top left) - F1 - F2 - S7(face-up, top right); F3 below S7, touching S7 and F2 | C(VI-VII) touches F1 | N(surface, middle) touches F3 | C <-Gate-> U(left) | N(middle) <-Gate-> U(right) | U(left) - U(right) adjacent | S2(Dungeon) touches U(right) only"
+      },
+      "starting_resources": {
+        "gold": 10,
+        "building_materials": 3,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": "Not printed on the scenario pages. Default for every campaign scenario from the Campaign chapter (p15): 10 Gold, 0 Building Materials, 0 Valuables, unless a scenario rule changes it. A story event can raise the Gold income by 5 (spoiler)."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Citadel",
+        "City Hall"
+      ],
+      "starting_units": [
+        "Pack of Goblins",
+        "Pack of Wolf Riders",
+        "Pack of Orcs"
+      ],
+      "starting_bonus_or_difficulty": "Choose one bonus: +10 Gold; or +3 Valuables; or draw from the Artifact deck until 2 cards that grant bonuses to Spells have turned up, add one of them to the deck and shuffle the other drawn cards back. Difficulty appears only inside one story event (which effect of the AI's 'Archery' card is used); the book has no rule for choosing a campaign difficulty.",
+      "ai_setup": "AI faction: Necropolis. Enemy forces: Orc Chieftains, Necromancer Attackers, Nimbus, Moandor. Orc Chieftains' Army (Neutral Unit cards): Bronze Goblins, Bronze Wolf Riders, Bronze Orcs, Silver Ogres. Necromancer Attackers' Army: a Neutral Army whose level is the current round number divided by two, rounded up; if it would have fewer than 5 units, a Pack of Skeletons is added. Nimbus's Army: Pack of Zombies, Pack of Wraiths, Pack of Vampires, Pack of Dread Knights. Moandor's Army: Pack of Vampires, Pack of Dread Knights, Pack of Ghost Dragons, Pack of Liches, plus the Silver-tier Neutral Unit card Liches. Decks: Nimbus 2 Might + 4 Magic; Moandor 5 Might + 2 Magic + 2 Skill; other AI Heroes 1 Might + 2 Magic. Enemy Spell Deck: 3 Magic Arrow, 1 Lightning Bolt, 1 Slow. Skill: the 'Bowstring of the Unicorn's Mane' Artifact card - each activation puts a Necropolis faction cube on it; when a unit of Moandor's Army rolls a '-1' and the card holds a cube, one cube is removed and the Attack die is rolled again. Special: keep the 'Archery' Ability card ready for a story event. Necromancer Attackers enter on the Town field of the Dungeon tile through timed events; the other three have no model and are fought at fixed places.",
+      "additional_rules": [
+        {
+          "text": "Neutral Unit decks: remove everything except Bronze - Rogues, Zombies, Wraiths, Harpies, Evil Eyes; Silver - Nomads, Mummies, Vampires, Liches, Medusas; Gold - Dread Knights, Ghost Dragons, Manticores, Black Dragons (no Enchanters this time).",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "The player's Hero starts on the Town field of the Stronghold Starting tile, which counts as already discovered.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Necromancer Attackers are shown by either Necropolis model and come onto the Town field of the Dungeon tile through timed events. Nimbus, Moandor and the Orc Chieftains have no model and never stand on the map.",
+          "timing": "other",
+          "spoiler": false
+        },
+        {
+          "text": "After every Combat with a Neutral Army its Unit cards are shuffled back into their decks.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Each defeated AI Enemy Army gives 1 Experience icon (half a level).",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Subterranean Gate may not be entered until the center field of the Center tile has been flagged.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Win all Combats with the Enemy Armies."
+      ],
+      "loss_conditions": [
+        "The Hero is defeated in any Combat (retreating remains possible, but only from Neutral Armies that are not Azure tier).",
+        "The end of round 13 is reached without a win."
+      ],
+      "round_limit_rule": "The scenario is lost at the end of round 13.",
+      "timed_events": [
+        {
+          "trigger": "round 1",
+          "effect": "Necromancer Attackers appear on the Dungeon tile's Town field. Read the story section 'Two Barbarians'.",
+          "spoiler": false
+        },
+        {
+          "trigger": "round 4",
+          "effect": "Necromancer Attackers appear on the Dungeon tile's Town field (again).",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 8",
+          "effect": "Necromancer Attackers appear on the Dungeon tile's Town field (again).",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 13",
+          "effect": "At the end of the round the scenario is lost.",
+          "spoiler": false
+        },
+        {
+          "trigger": "the first time the Hero enters a field with a Settlement",
+          "effect": "Fight the Orc Chieftains' Army in place of the regular Neutral Army; after beating it read the story section 'Gold is Gold'.",
+          "spoiler": true
+        },
+        {
+          "trigger": "inside story section 'Gold is Gold'",
+          "effect": "The Settlement is captured, but the standard bonus is replaced: gain 15 Gold and raise the Gold income by 5.",
+          "spoiler": true
+        },
+        {
+          "trigger": "the Hero enters the center field of the Center tile",
+          "effect": "Fight Nimbus's Army in place of the regular Neutral Army; after beating it put your faction cube on the field and read the story section 'Nimbus' (narrative).",
+          "spoiler": true
+        },
+        {
+          "trigger": "the Hero enters the field with the Dungeon Town",
+          "effect": "Read the story section 'The Last Necromancer in the Region'.",
+          "spoiler": false
+        },
+        {
+          "trigger": "inside story section 'The Last Necromancer in the Region'",
+          "effect": "Combat with Moandor's Army. Before any unit activates, Moandor uses the 'Archery' Ability card for his army: its Basic effect on Easy and Normal difficulty, its Expert effect on Hard and Impossible.",
+          "spoiler": true
+        },
+        {
+          "trigger": "the scenario is completed",
+          "effect": "Read the story section 'Gathering Allies' (narrative only).",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "1 Necropolis Hero model (either one) for the Necromancer Attackers",
+        "Necropolis Unit cards: Skeletons, Zombies, Wraiths, Vampires, Liches, Dread Knights, Ghost Dragons",
+        "Neutral Unit cards: Bronze Goblins, Bronze Wolf Riders, Bronze Orcs, Silver Ogres, Silver Liches",
+        "AI deck cards: Might, Magic and Skill cards",
+        "Spell cards for the Enemy Spell Deck: 3 Magic Arrow, 1 Lightning Bolt, 1 Slow",
+        "'Bowstring of the Unicorn's Mane' Artifact card (the AI Skill) and Necropolis faction cubes as its counter",
+        "'Archery' Ability card",
+        "2 Near (IV-V) Subterranean Map tiles out of U1-U6",
+        "2 Subterranean Gate tokens",
+        "Center tile with Dragon Utopia (C1)",
+        "Map tiles S2, S7, F19-F21, N6, N13"
+      ],
+      "required_products_as_stated": "No product is named outright. The MAP SETUP identifies tiles by faction and ID: Dungeon S2; Stronghold S7, F19-F21, N13; Castle N6; Subterranean U1-U6 (pool); Center tile with Dragon Utopia C1. Against this book's own component list (p3) the Stronghold tiles, the Subterranean tiles and the Gate tokens come from this box; S2, N6, C1, the Necropolis model and Unit cards, the AI cards and the 'Archery' card are not on that list.",
+      "campaign_carry_over": "Last scenario of the campaign: nothing is carried further. (For replays the general deck rules of p14 apply.)",
+      "extraction_confidence": "high",
+      "gaps": [
+        "Which Combats count for the win condition is not spelled out: the Orc Chieftains, Nimbus and Moandor are single fixed fights, but the Necromancer Attackers are placed three times (rounds 1, 4, 8).",
+        "How the Necromancer Attackers move from the Dungeon Town (underground, behind tiles that may be undiscovered and behind Gates) is not described, nor what happens when a new group is placed while an earlier one is still on the map (the text speaks of 'either Necropolis model').",
+        "Whether the level of the Necromancer Attackers' Neutral Army is fixed when they are placed or when Combat starts is not stated.",
+        "The layout does not show which surface Near position holds N6 and which N13, and the book does not say which tile contains the Settlement.",
+        "Starting income is not printed in the scenario (campaign default from p15 used).",
+        "The book has no rule for choosing a difficulty in the campaign, although the Moandor event depends on it.",
+        "Whether the Dungeon Starting tile S2, which lies behind the Subterranean tiles, counts as Subterranean is not stated.",
+        "Slow (Enemy Spell Deck) is not named among the examples of the 'more complex spells' rules on p15-16, so it is not stated how the AI uses it."
+      ],
+      "issues": [
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 27,
+          "description": "The Stronghold unit is called Wolf Riders here (in the player's army and in the Orc Chieftains' army), while scenarios 1 and 2 (p17, p22) call it Wolf Raiders.",
+          "quote": "Faction Army: A Pack of Goblins, a Pack of Wolf Riders, a Pack of Orcs"
+        },
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 28,
+          "description": "The Gold-tier list of Neutral Units to keep has four names and leaves out Enchanters, which scenario 1 (p18) keeps and scenario 2 (p23) removes together with the same other four. Whether the omission is intended is not explained.",
+          "quote": "Dread Knights, Ghost Dragons, Manticores, Black Dragons"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 28,
+          "description": "The win condition does not say which enemy armies it covers. With Necromancer Attackers arriving three times, 'all Combats' could mean every group or only the fights that actually take place.",
+          "quote": "Win: You must win all Combats with Enemy Armies."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 28,
+          "description": "The Gate restriction is worded for a single Gate although two tokens are placed, and it relies on 'flagging' the center field of the Center tile, where the only instruction given is to put a faction cube after beating Nimbus.",
+          "quote": "You cannot enter the Subterranean Gate before flagging the center field of the Center tile."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 31,
+          "description": "The final fight scales with a difficulty level (Easy, Normal, Hard, Impossible), but neither the scenario nor this book's Campaign chapter says how a campaign difficulty is chosen or what else it affects.",
+          "quote": "use the Basic effect for Easy and Normal difficulties, and the Expert effect for Hard and Impossible ones"
+        },
+        {
+          "kind": "typo",
+          "pdf_page": 28,
+          "description": "Stray article in the Nimbus event text.",
+          "quote": "After defeating the Nimbus’s Army, put your faction cube on this field."
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Dwarven Tunnels - round limit by difficulty",
+      "pdf_pages": [
+        12
+      ],
+      "data": [
+        {
+          "difficulty": "Easy",
+          "rounds": null
+        },
+        {
+          "difficulty": "Normal",
+          "rounds": 10
+        },
+        {
+          "difficulty": "Hard",
+          "rounds": 11
+        },
+        {
+          "difficulty": "Impossible",
+          "rounds": 12
+        }
+      ],
+      "note": "Printed as a three-item list under SCENARIO LENGTH. Easy is not listed (null = not printed)."
+    },
+    {
+      "title": "Dwarven Tunnels - map setup by player count",
+      "pdf_pages": [
+        12,
+        13
+      ],
+      "data": [
+        {
+          "players": 2,
+          "starting_I": 2,
+          "near_IV-V_subterranean": 4,
+          "center_VI-VII_subterranean": 1,
+          "far_II-III": 4,
+          "subterranean_gate_tokens": 2,
+          "center_tile_toll": {
+            "gold": 4,
+            "building_materials": 4,
+            "valuables": 4
+          }
+        },
+        {
+          "players": 3,
+          "starting_I": 3,
+          "near_IV-V_subterranean": 6,
+          "center_VI-VII_subterranean": 1,
+          "far_II-III": 6,
+          "subterranean_gate_tokens": 3,
+          "center_tile_toll": {
+            "gold": 6,
+            "building_materials": 6,
+            "valuables": 6
+          }
+        }
+      ],
+      "note": "Far tiles carry the printed qualifier 'none of which must contain a Settlement'. The toll for discovering the Center tile is printed as 2 Gold, 2 Building Materials and 2 Valuables per player; the 3-player total (6/6/6) is the book's own example, the 2-player total (4/4/4) is my multiplication."
+    },
+    {
+      "title": "Stand-alone scenarios - setup at a glance",
+      "pdf_pages": [
+        7,
+        8,
+        9,
+        10,
+        12,
+        13
+      ],
+      "data": [
+        {
+          "scenario": "War of the Mighty",
+          "mode": "Alliance",
+          "players": "4 (2 vs. 2)",
+          "rounds": "13 (up to 14 or 15 after a late Town capture)",
+          "tiles": "5 Starting (1 with a Dungeon Town), 6 Near Subterranean, 8 Far",
+          "gate_tokens": 4,
+          "resources": "14 Gold / 4 Building Materials / 1 Valuable",
+          "income": "10 / 0 / 0",
+          "buildings": "Bronze Dwelling",
+          "units": "2 x Pack of Bronze units with the lowest Recruitment cost"
+        },
+        {
+          "scenario": "Dungeon Keeper",
+          "mode": "Clash",
+          "players": "2",
+          "rounds": "12",
+          "tiles": "2 Starting, 4 Near Subterranean, 4 Far (no Settlement)",
+          "gate_tokens": 2,
+          "resources": "10 Gold / 3 Building Materials / 1 Valuable",
+          "income": "10 / 0 / 0",
+          "buildings": "Bronze Dwelling, Mage Guild",
+          "units": "1 x Pack of Bronze units with the highest Recruitment cost"
+        },
+        {
+          "scenario": "Dwarven Tunnels",
+          "mode": "Cooperative",
+          "players": "2-3",
+          "rounds": "Normal 10 / Hard 11 / Impossible 12",
+          "tiles": "2 or 3 Starting, 4 or 6 Near Subterranean, 1 Center Subterranean, 4 or 6 Far (no Settlement)",
+          "gate_tokens": "2 or 3",
+          "resources": "14 Gold / 4 Building Materials / 1 Valuable",
+          "income": "10 / 0 / 0",
+          "buildings": "Bronze Dwelling",
+          "units": "3 x Few Bronze units"
+        }
+      ],
+      "note": "Compiled by the extractor from the three scenario pages; every value is per player and as printed."
+    },
+    {
+      "title": "Stronghold campaign - player setup per scenario",
+      "pdf_pages": [
+        17,
+        22,
+        27
+      ],
+      "data": [
+        {
+          "scenario": "1. Harvest",
+          "rounds": 10,
+          "faction_hero": "Yog",
+          "army": [
+            "Pack of Goblins",
+            "Pack of Wolf Raiders"
+          ],
+          "resources": {
+            "gold": 12,
+            "building_materials": 0,
+            "valuables": 1
+          },
+          "town_buildings": [
+            "Bronze Dwelling",
+            "Citadel"
+          ],
+          "bonus_options": [
+            "Pack of Orcs",
+            "Search (4) the Artifact deck",
+            "+6 Building Materials"
+          ]
+        },
+        {
+          "scenario": "2. Gathering the Legion",
+          "rounds": 10,
+          "faction_hero": "Crag Hack",
+          "army": [
+            "Pack of Goblins",
+            "Pack of Wolf Raiders"
+          ],
+          "resources": {
+            "gold": 8,
+            "building_materials": 0,
+            "valuables": 0
+          },
+          "town_buildings": [
+            "Bronze Dwelling",
+            "City Hall"
+          ],
+          "bonus_options": [
+            "Bronze-tier Neutral Unit card Peasants",
+            "+6 Gold",
+            "Search (4) the Spell deck"
+          ]
+        },
+        {
+          "scenario": "3. Secrets Revealed",
+          "rounds": 13,
+          "faction_hero": "any Stronghold Hero",
+          "army": [
+            "Pack of Goblins",
+            "Pack of Wolf Riders",
+            "Pack of Orcs"
+          ],
+          "resources": {
+            "gold": 10,
+            "building_materials": 3,
+            "valuables": 1
+          },
+          "town_buildings": [
+            "Bronze Dwelling",
+            "Citadel",
+            "City Hall"
+          ],
+          "bonus_options": [
+            "+10 Gold",
+            "+3 Valuables",
+            "draw from the Artifact deck until 2 cards granting bonuses to Spells appear; add one to the deck, shuffle the rest back"
+          ]
+        }
+      ],
+      "note": "Income is not printed per scenario; the Campaign chapter (p15) sets it to 10 Gold / 0 / 0 for every campaign scenario. Unit name spelling follows each page (Wolf Raiders on p17 and p22, Wolf Riders on p27)."
+    },
+    {
+      "title": "Stronghold campaign - AI setup per scenario (armies, AI decks, spell decks, skills)",
+      "pdf_pages": [
+        17,
+        22,
+        27
+      ],
+      "data": [
+        {
+          "scenario": "1. Harvest",
+          "ai_faction": "Necropolis",
+          "enemies": [
+            {
+              "name": "Isra",
+              "on_map": "Necropolis model on the Town of the Dungeon Starting tile",
+              "army": [
+                "Pack of Skeletons",
+                "Bronze Neutral Unit: Skeletons",
+                "Pack of Vampires",
+                "Few Liches",
+                "Few Dread Knights"
+              ],
+              "ai_deck": {
+                "might": 3,
+                "magic": 2,
+                "skill": 0
+              }
+            },
+            {
+              "name": "Aislinn",
+              "on_map": "Necropolis model on the Town of the Necropolis Starting tile",
+              "army": [
+                "Pack of Skeletons",
+                "Pack of Zombies",
+                "Pack of Vampires",
+                "Pack of Dread Knights"
+              ],
+              "ai_deck": {
+                "might": 0,
+                "magic": 5,
+                "skill": 2
+              }
+            }
+          ],
+          "spell_deck": {
+            "Magic Arrow": 3,
+            "Curse": 1,
+            "Blind": 1,
+            "Stone Skin": 1
+          },
+          "skill": "'Fireball' Spell card: +1 Necropolis cube per activation; at two cubes cast Fireball with Spell Power 4",
+          "special": "3 Wall cards + 1 Arrow Tower card for a story event"
+        },
+        {
+          "scenario": "2. Gathering the Legion",
+          "ai_faction": null,
+          "enemies": [
+            {
+              "name": "Lord Chasim",
+              "on_map": "Castle model on the Town of the Castle Starting tile",
+              "army": [
+                "Pack of Halberdiers",
+                "Pack of Griffins",
+                "Few Crusaders",
+                "Few Zealots"
+              ],
+              "ai_deck": {
+                "might": 3,
+                "magic": 1,
+                "skill": 0
+              }
+            },
+            {
+              "name": "Lord Velmor",
+              "on_map": "Castle model on the Town of the Necropolis Starting tile",
+              "army": [
+                "Few Marksmen",
+                "Few Crusaders",
+                "Pack of Zealots"
+              ],
+              "ai_deck": {
+                "might": 3,
+                "magic": 1,
+                "skill": 0
+              }
+            },
+            {
+              "name": "Tyranell",
+              "on_map": "no model; fought on the Town field of the Dungeon Starting tile",
+              "army": [
+                "Pack of Halberdiers",
+                "Pack of Marksmen",
+                "Pack of Zealots",
+                "Pack of Crusaders",
+                "Few Champions"
+              ],
+              "ai_deck": {
+                "might": 4,
+                "magic": 2,
+                "skill": 2
+              }
+            }
+          ],
+          "spell_deck": {
+            "Magic Arrow": 2,
+            "Lightning Bolt": 1,
+            "Cure": 2
+          },
+          "skill": "'Offense' Ability card",
+          "special": "From round 7: a Few Champions are added to Chasim's and Velmor's armies if still undefeated (spoiler)"
+        },
+        {
+          "scenario": "3. Secrets Revealed",
+          "ai_faction": "Necropolis",
+          "enemies": [
+            {
+              "name": "Orc Chieftains",
+              "on_map": "no model; fought at the first Settlement entered (spoiler)",
+              "army": [
+                "Bronze Neutral Unit: Goblins",
+                "Bronze Neutral Unit: Wolf Riders",
+                "Bronze Neutral Unit: Orcs",
+                "Silver Neutral Unit: Ogres"
+              ],
+              "ai_deck": {
+                "might": 1,
+                "magic": 2,
+                "skill": 0
+              }
+            },
+            {
+              "name": "Necromancer Attackers",
+              "on_map": "either Necropolis model; placed on the Town of the Dungeon tile in rounds 1, 4 and 8",
+              "army": [
+                "Neutral Army of level = current round / 2, rounded up",
+                "plus a Pack of Skeletons if the army would have fewer than 5 units"
+              ],
+              "ai_deck": {
+                "might": 1,
+                "magic": 2,
+                "skill": 0
+              }
+            },
+            {
+              "name": "Nimbus",
+              "on_map": "no model; fought on the center field of the Center tile (spoiler)",
+              "army": [
+                "Pack of Zombies",
+                "Pack of Wraiths",
+                "Pack of Vampires",
+                "Pack of Dread Knights"
+              ],
+              "ai_deck": {
+                "might": 2,
+                "magic": 4,
+                "skill": 0
+              }
+            },
+            {
+              "name": "Moandor",
+              "on_map": "no model; fought on the Dungeon Town field (spoiler)",
+              "army": [
+                "Pack of Vampires",
+                "Pack of Dread Knights",
+                "Pack of Ghost Dragons",
+                "Pack of Liches",
+                "Silver Neutral Unit: Liches"
+              ],
+              "ai_deck": {
+                "might": 5,
+                "magic": 2,
+                "skill": 2
+              }
+            }
+          ],
+          "spell_deck": {
+            "Magic Arrow": 3,
+            "Lightning Bolt": 1,
+            "Slow": 1
+          },
+          "skill": "'Bowstring of the Unicorn's Mane' Artifact card: +1 Necropolis cube per activation; a cube is spent to re-roll an Attack die when a unit of Moandor's Army rolls '-1'",
+          "special": "'Archery' Ability card for a story event"
+        }
+      ],
+      "note": "Deck sizes exactly as printed. The 1 Might + 2 Magic deck of the Orc Chieftains and Necromancer Attackers is printed as 'Other AI Heroes' Deck'. Units without a tier are faction Unit cards (Few/Pack side as stated); units with a tier are Neutral Unit cards (p15). Spell decks and skills are shared between a scenario's AI armies unless stated otherwise (p15). No values vary by difficulty."
+    },
+    {
+      "title": "Stronghold campaign - Neutral Unit decks per scenario",
+      "pdf_pages": [
+        18,
+        23,
+        28
+      ],
+      "data": [
+        {
+          "scenario": "1. Harvest",
+          "instruction": "keep only these, remove all others",
+          "bronze": [
+            "Rogues",
+            "Zombies",
+            "Wraiths",
+            "Harpies",
+            "Evil Eyes"
+          ],
+          "silver": [
+            "Nomads",
+            "Mummies",
+            "Vampires",
+            "Liches",
+            "Medusas"
+          ],
+          "gold": [
+            "Enchanters",
+            "Dread Knights",
+            "Ghost Dragons",
+            "Manticores",
+            "Black Dragons"
+          ]
+        },
+        {
+          "scenario": "2. Gathering the Legion",
+          "instruction": "remove these, keep all others",
+          "bronze": [
+            "Rogues",
+            "Zombies",
+            "Wraiths",
+            "Harpies",
+            "Evil Eyes"
+          ],
+          "silver": [
+            "Nomads",
+            "Mummies",
+            "Vampires",
+            "Liches",
+            "Medusas"
+          ],
+          "gold": [
+            "Enchanters",
+            "Dread Knights",
+            "Ghost Dragons",
+            "Manticores",
+            "Black Dragons"
+          ]
+        },
+        {
+          "scenario": "3. Secrets Revealed",
+          "instruction": "keep only these, remove all others",
+          "bronze": [
+            "Rogues",
+            "Zombies",
+            "Wraiths",
+            "Harpies",
+            "Evil Eyes"
+          ],
+          "silver": [
+            "Nomads",
+            "Mummies",
+            "Vampires",
+            "Liches",
+            "Medusas"
+          ],
+          "gold": [
+            "Dread Knights",
+            "Ghost Dragons",
+            "Manticores",
+            "Black Dragons"
+          ]
+        }
+      ],
+      "note": "Scenario 1 adds that the removed cards and the reduced decks must be kept for the later scenarios. The Azure deck is not mentioned in any of the three lists. Scenario 3's Gold list lacks Enchanters (see issues)."
+    },
+    {
+      "title": "Campaign - deck carry-over steps between scenarios",
+      "pdf_pages": [
+        14
+      ],
+      "data": [
+        {
+          "step": 1,
+          "action": "Put the cards from hand and discard pile back into the deck."
+        },
+        {
+          "step": 2,
+          "action": "Pull every Statistic card plus the level 1 Specialty card out of the deck and keep them apart."
+        },
+        {
+          "step": 3,
+          "action": "Remove the remaining Specialty cards."
+        },
+        {
+          "step": 4,
+          "action": "Choose 5 of the cards that are left and add them to the cards set aside in step 2: this is the Starting deck for the next scenario."
+        },
+        {
+          "step": 5,
+          "action": "Write down the cards of the new Starting deck."
+        },
+        {
+          "step": "after a loss",
+          "action": "Reset the deck by removing every card that is not part of the current Starting deck."
+        },
+        {
+          "step": "every scenario start",
+          "action": "Hero Experience Level is reset to 1; Spell Scrolls do not count as deck cards and never carry over."
+        },
+        {
+          "step": "changing Hero",
+          "action": "Swap the old Hero's Statistic cards and level 1 Specialty card for the new Hero's; Empowered Statistic cards may be kept by type; in step 4 any remaining card may be replaced by the new Hero's starting Ability card and Magic Arrow(s) - never a second copy of that Ability card and never more than 4 Magic Arrows."
+        }
+      ],
+      "note": "Own-words rendering of the numbered list and the two 'Remember!' lines on p14."
+    },
+    {
+      "title": "AI under siege - Arrow Tower targeting order",
+      "pdf_pages": [
+        15
+      ],
+      "data": [
+        {
+          "priority": 1,
+          "target": "Ranged units of the same tier as the Arrow Tower (it counts as a Ranged unit of the Silver tier)"
+        },
+        {
+          "priority": 2,
+          "target": "Ranged units of lower tiers, in descending tier order"
+        },
+        {
+          "priority": 3,
+          "target": "Ranged units of higher tiers, in ascending tier order"
+        },
+        {
+          "priority": 4,
+          "target": "If no Ranged unit can be targeted: Ground and Flying units, in the same tier order"
+        },
+        {
+          "priority": "tie-break 1",
+          "target": "The unit closest to perishing (smallest gap between its HP and its current Damage)"
+        },
+        {
+          "priority": "tie-break 2",
+          "target": "The player chooses"
+        }
+      ],
+      "note": "Walls and Gate without further instructions: set them up as a human player would, with the Gate before whichever Ground unit has the highest Initiative. AI units do not attack Walls by default: they fly over or go through the Gate, and if neither is possible they take a Defense Action."
+    },
+    {
+      "title": "AI procedures for more complex spells",
+      "pdf_pages": [
+        15,
+        16
+      ],
+      "data": [
+        {
+          "spell_type": "Spells hitting several targets",
+          "examples": [
+            "Fireball",
+            "Chain Lightning"
+          ],
+          "procedure": "Aim at a player unit that has one or two adjacent player units, preferring groups with more higher-tier units; ties go to the group closest to perishing, then the player chooses. With no adjacent player units, aim at units not adjacent to any AI unit.",
+          "if_not_possible": "Do not cast: the triggering AI card is skipped and goes under the Enemy AI deck; the spell is then shuffled back into the Enemy Spell deck."
+        },
+        {
+          "spell_type": "Instant Defense spells",
+          "examples": [
+            "Stone Skin"
+          ],
+          "procedure": "Set the card beside the Combat board and put a Defense token on the AI unit with the highest Defense; it stays until that defence is resolved. If that unit already has a Defense token, go down in order of Defense; ties go to the highest tier, then to the most Damage.",
+          "if_not_possible": null
+        },
+        {
+          "spell_type": "Healing spells",
+          "examples": [
+            "Cure"
+          ],
+          "procedure": "Remove the Damage from the AI unit carrying the most Damage tokens, starting with the highest tier available.",
+          "if_not_possible": "If no AI unit has Damage, the AI card that triggered the spell goes to the bottom of the Enemy AI deck and the Cure card is shuffled back into the Enemy Spell Deck."
+        },
+        {
+          "spell_type": "Single-round buffs",
+          "examples": [
+            "Fire Shield"
+          ],
+          "procedure": "Look at the tier of the intended target and count the units of that tier or higher on the board. When over half of those have already had their activation this turn, hold the spell beside the board and play it at the first AI unit activation of the following combat round, skipping the AI card draw for that activation.",
+          "if_not_possible": null
+        },
+        {
+          "spell_type": "Attack-weakening spells",
+          "examples": [
+            "Weakness"
+          ],
+          "procedure": "If the activated AI unit is about to make an attack that provokes a Retaliation, cast the spell on the retaliating enemy to lower its Attack.",
+          "if_not_possible": "If no Retaliation would follow, do not cast: the triggering AI card is ignored and placed under the Enemy AI deck, and the Spell card is shuffled back into the Enemy Spell deck."
+        }
+      ],
+      "note": "Own-words summary. Spells used by this book's campaign but not named in these examples: Curse, Blind, Slow (plus the plain damage spells Magic Arrow and Lightning Bolt)."
+    },
+    {
+      "title": "New elements - counts in the box and key numbers",
+      "pdf_pages": [
+        3,
+        4,
+        5
+      ],
+      "data": [
+        {
+          "element": "Subterranean Map tiles",
+          "count_in_box": 7,
+          "detail": "6 Near + 1 Center; entered or left only through a Subterranean Gate or a Town Portal spell"
+        },
+        {
+          "element": "Subterranean Gate tokens",
+          "count_in_box": 6,
+          "detail": "each token covers two fields on two different tiles (entrance + exit), treated as one location; no extra Movement Points to pass"
+        },
+        {
+          "element": "Time tokens",
+          "count_in_box": 11,
+          "detail": "optional markers for Ongoing effects; total value drops by 1 at the end of each round"
+        },
+        {
+          "element": "Spell Scroll cards",
+          "count_in_box": 20,
+          "detail": "10 shuffled into the Artifact deck at setup, 10 form the Spell Scroll deck; each scroll holds the top 2 Spell cards; at most 2 scrolls in play; sells for 2 Gold per spell on it"
+        },
+        {
+          "element": "Quicksand tokens",
+          "count_in_box": 12,
+          "detail": "the Quicksand spell uses 2, 4 or 6 of one set, half empty and half with the symbol"
+        },
+        {
+          "element": "Attack tokens",
+          "count_in_box": 8,
+          "detail": "+1 or +2 Attack depending on the side; one per unit"
+        },
+        {
+          "element": "Corrosion tokens",
+          "count_in_box": 6,
+          "detail": "-1 Defense (minimum 0); one per unit; lasts until the end of Combat unless removed"
+        }
+      ],
+      "note": "Counts from the Component List (p3); details from New Elements (p4-5). See the rules_sections for full rules."
+    },
+    {
+      "title": "DERIVED - tiles and special components each scenario needs, compared with this box",
+      "pdf_pages": [
+        3,
+        7,
+        9,
+        12,
+        17,
+        22,
+        27
+      ],
+      "data": {
+        "this_box_per_component_list_p3": {
+          "starting": 1,
+          "far": 3,
+          "near": 1,
+          "near_subterranean": 6,
+          "center_subterranean": 1,
+          "subterranean_gate_tokens": 6
+        },
+        "scenarios": [
+          {
+            "scenario": "War of the Mighty",
+            "needs": {
+              "starting": 5,
+              "far": 8,
+              "near_subterranean": 6,
+              "gate_tokens": 4
+            },
+            "named_requirements": [
+              "Starting tile with a Dungeon Town",
+              "four player factions other than Dungeon",
+              "Dungeon Town defenders: Evil Eyes, Medusas, Minotaurs, Manticores, Black Dragons"
+            ],
+            "beyond_this_box": "4 Starting tiles (one of them Dungeon), 5 Far tiles, 3 more factions",
+            "cross_document": "Core Game: Dungeon Starting tile S2 and the Castle and Necropolis factions. A fourth non-Dungeon faction (after Castle, Necropolis, Stronghold) needs one more faction expansion."
+          },
+          {
+            "scenario": "Dungeon Keeper",
+            "needs": {
+              "starting": 2,
+              "far": 4,
+              "near_subterranean": 4,
+              "gate_tokens": 2
+            },
+            "named_requirements": [
+              "Dungeon faction for one player",
+              "Far tiles without a Settlement"
+            ],
+            "beyond_this_box": "the Dungeon faction with its Starting tile, at least 1 Far tile",
+            "cross_document": "Core Game supplies the Dungeon faction and further Far tiles (F1-F9)."
+          },
+          {
+            "scenario": "Dwarven Tunnels",
+            "needs": {
+              "starting": "2 or 3",
+              "far": "4 or 6",
+              "near_subterranean": "4 or 6",
+              "center_subterranean": 1,
+              "gate_tokens": "2 or 3"
+            },
+            "named_requirements": [
+              "Far tiles without a Settlement",
+              "level VII Neutral Units on the Center tile"
+            ],
+            "beyond_this_box": "1-2 Starting tiles with their factions, 1-3 Far tiles",
+            "cross_document": "Core Game supplies further factions and Far tiles; the Subterranean Center tile is U7 in the Stronghold Content Guide."
+          },
+          {
+            "scenario": "Harvest",
+            "needs": {
+              "starting": 3,
+              "far": 3,
+              "near": 3
+            },
+            "named_requirements": [
+              "S1, S2, S7",
+              "3 of F3, F6, F9, F19-F21",
+              "N1, N4, N13",
+              "2 Necropolis models",
+              "Necropolis units",
+              "3 Wall cards + 1 Arrow Tower card",
+              "AI cards"
+            ],
+            "beyond_this_box": "S1, S2, N1, N4, Castle Far tiles (optional part of the pool), Necropolis models and units, Wall and Arrow Tower cards, AI cards",
+            "cross_document": "All of these are Core Game components per the Core Game Content Guide (S1-S3, N1-N6, F1-F9, two Hero models per core faction, Gate + 3 Wall cards, 1 Arrow Tower card, AI Hero cards)."
+          },
+          {
+            "scenario": "Gathering the Legion",
+            "needs": {
+              "starting": 4,
+              "far": 5,
+              "near": 2,
+              "near_subterranean": 2,
+              "gate_tokens": 1
+            },
+            "named_requirements": [
+              "S1, S2, S3, S7",
+              "5 of F1, F3, F4, F6, F7, F9, F19-F21",
+              "N3, N5",
+              "2 of U1-U6",
+              "2 Castle models",
+              "Castle units",
+              "Legion artifacts (Arms, Head, Legs, Loins, Torso)",
+              "Peasants (bonus option)",
+              "AI cards"
+            ],
+            "beyond_this_box": "S1, S2, S3, N3, N5, at least 2 Far tiles, Castle models and units, Legion artifacts, AI cards",
+            "cross_document": "Core Game for the tiles, models, units, Peasants and three Legion artifacts (Head, Legs, Loins of Legion). Arms of Legion is listed in the Fortress Content Guide and Torso of Legion in the Rampart Content Guide - so with Core + Stronghold only, the Legion Deck has exactly 3 cards."
+          },
+          {
+            "scenario": "Secrets Revealed",
+            "needs": {
+              "starting": 2,
+              "far": 3,
+              "near": 2,
+              "near_subterranean": 2,
+              "center": 1,
+              "gate_tokens": 2
+            },
+            "named_requirements": [
+              "S2, S7",
+              "F19-F21",
+              "N6, N13",
+              "2 of U1-U6",
+              "C1 (Center tile with Dragon Utopia)",
+              "1 Necropolis model",
+              "Necropolis units",
+              "'Archery' Ability card",
+              "'Bowstring of the Unicorn's Mane' Artifact card",
+              "AI cards"
+            ],
+            "beyond_this_box": "S2, N6, C1, Necropolis model and units, 'Archery', AI cards",
+            "cross_document": "All Core Game components per the Core Game Content Guide; 'Bowstring of the Unicorn's Mane' is listed in the Stronghold Content Guide."
+          }
+        ]
+      },
+      "note": "Extractor-derived, not a printed table. 'needs', 'named_requirements' and 'beyond_this_box' use only this book (scenario pages against the Component List on p3). The 'cross_document' lines are NOT from this book: they come from the Core Game, Stronghold, Fortress and Rampart Content Guides and are given only to help map scenarios to products. The book itself never names a product."
+    },
+    {
+      "title": "DERIVED - campaign rules here compared with the Core Game's campaign rules",
+      "pdf_pages": [
+        14,
+        15,
+        16
+      ],
+      "data": [
+        {
+          "topic": "Basis",
+          "core_game": "Core Mission Book p18-19: campaign = themed solo scenarios against an AI opponent; AI deck (Might, Magic, Skill cards) + Spell deck built per scenario; timed events marked with Black cubes on the Round tracker.",
+          "stronghold_mission_book": "Does not repeat these rules; says campaigns use the additional rules described in the first Mission Book of the Core Game and recommends reading them first (p14)."
+        },
+        {
+          "topic": "AI behaviour on the map",
+          "core_game": "Core Rulebook p33: AI Heroes have 3 Movement Points and a fixed priority list (chase a Hero on the same tile, Flag Mines/Settlements, else head for the player's Town); Enemy Heroes start on their faction's Town.",
+          "stronghold_mission_book": "Clarifies that AI Heroes move after the player (p14). Each scenario then overrides movement (heroes that wait for a trigger, never move, or have no model at all)."
+        },
+        {
+          "topic": "Surrender / retreat",
+          "core_game": "Core Rulebook p32: surrender is only possible against an enemy player; retreat only from Neutral Units other than Azure tier.",
+          "stronghold_mission_book": "States outright that you cannot surrender to AI Heroes (p14); every scenario repeats the retreat limit in its Lose condition."
+        },
+        {
+          "topic": "AI decks and skills",
+          "core_game": "Core Mission Book p18: a scenario skill is not discarded after use and is used again whenever the AI deck says so.",
+          "stronghold_mission_book": "Adds: a Skill card that says to draw a card means drawing and resolving another AI card; Defense-raising AI cards stay on units until used against one attack; decks, Spell decks and Skills are shared by all AI armies of a scenario unless declared exclusive, and are reshuffled (used and unused cards) after each Combat (p14-15)."
+        },
+        {
+          "topic": "AI Spell deck",
+          "core_game": "Core Mission Book p18: spells are drawn from the Spell deck whenever the AI casts.",
+          "stronghold_mission_book": "Adds: the Spell deck may hold more spells than the AI deck has Magic cards; an empty Spell deck is rebuilt from its discard pile during Combat; extended procedures for multi-target, instant Defense, healing, single-round buff and Attack-weakening spells (p15-16)."
+        },
+        {
+          "topic": "Sieges",
+          "core_game": "Core Rulebook p33 gives AI targeting for Ground/Flying and Ranged units only.",
+          "stronghold_mission_book": "Adds AI handling of Arrow Tower (a Silver-tier Ranged unit with its own target order), Walls and Gate (p15)."
+        },
+        {
+          "topic": "Missing or duplicated cards",
+          "core_game": "Not covered in the Core Mission Book's campaign rules.",
+          "stronghold_mission_book": "Adds: AI armies share a unit card if copies run out; an AI Skill card that the player's Hero owns is taken from the Hero, who gets a Search (3) in that card's deck; an unavailable AI spell becomes a Magic Arrow; an unavailable card assigned to the Hero is replaced through a Search (3) (p15)."
+        },
+        {
+          "topic": "Difficulty",
+          "core_game": "Core Rulebook p33 and p35: difficulty is chosen during setup, changes the starting bonus and the size of Neutral Armies, and AI cards carry a modifier per difficulty.",
+          "stronghold_mission_book": "No difficulty section. The scenario bonus replaces the default starting bonus (p14). Difficulty is mentioned once, inside the last scenario's final story event (p31). AI deck sizes are fixed per scenario, not per difficulty."
+        },
+        {
+          "topic": "Income",
+          "core_game": "Core Mission Book p18: 10 Gold / 0 / 0 at the start of each campaign scenario, unless a scenario changes it.",
+          "stronghold_mission_book": "Same values and same caveat (p15)."
+        },
+        {
+          "topic": "Carry-over between scenarios",
+          "core_game": "Core Mission Book p19: keep all Statistic cards and the level 1 Specialty card, drop the other Specialty cards, add 5 chosen cards; Experience Level back to 1.",
+          "stronghold_mission_book": "Same core rule as a 5-step list (first return hand and discard pile; finally write the deck down). New: after a loss the deck is reset to the current Starting deck; Spell Scrolls never carry over; any Hero of the campaign's faction may be used, with a procedure for changing Hero between scenarios (p14)."
+        }
+      ],
+      "note": "Extractor-derived comparison requested by the lead analyst. The 'stronghold_mission_book' column is from this book. The 'core_game' column is NOT from this book: it paraphrases the Core Mission Book (p18-19) and the Core Rulebook (p32-35), which were consulted only for this comparison."
+    }
+  ],
+  "book_issues": [
+    {
+      "kind": "wrong-cross-reference",
+      "pdf_page": 2,
+      "description": "The table of contents puts chapter 3 'New Elements' on page 3, but page 3 holds only the Component List; the New Elements chapter starts on page 4 (its sub-entries a-g are listed correctly on pages 4-5).",
+      "quote": "3. New Elements ............ 3"
+    },
+    {
+      "kind": "other",
+      "pdf_page": 2,
+      "description": "TOC wording differs from the page headings: entry 7 is 'Campaign Rules' while page 14 is headed 'CAMPAIGN', and entry 5 'Clash Mode' (page 9) has no mode rules of its own - page 9 is directly the scenario Dungeon Keeper under a 'CLASH MODE' banner. All other TOC page numbers match.",
+      "quote": null
+    },
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 27,
+      "description": "One Stronghold unit has two spellings: 'Wolf Raiders' in campaign scenarios 1 and 2 (p17, p22) and 'Wolf Riders' in scenario 3 (p27, both in the player's army and in the Orc Chieftains' army).",
+      "quote": "a Pack of Wolf Riders"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 14,
+      "description": "The hero-change rule mentions 'Empowered Statistics cards' / 'Empowered Statistic cards'. Nothing with that name is defined in this book or listed in its Component List (p3).",
+      "quote": "If the previous Hero had Empowered Statistics cards"
+    },
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 14,
+      "description": "The hero-change paragraph says to swap the Statistic cards and the level 1 Specialty card 'in step 3', but in the numbered list those cards are handled in step 2 (step 3 only removes the other Specialty cards).",
+      "quote": "in step 3 replace all of the previous Hero’s Statistic cards and the level 1 Specialty card"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 31,
+      "description": "Difficulty levels are used in two places (round limit of Dwarven Tunnels on p12, the final campaign fight on p31) but the book never explains how a difficulty is chosen or what it changes, and the Campaign chapter (p14-16) has no difficulty rule at all.",
+      "quote": "use the Basic effect for Easy and Normal difficulties"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 4,
+      "description": "New Elements never says whether Dungeon map tiles count as Subterranean. Yet three scenarios put Dungeon tiles on the underground side of the map: War of the Mighty says so only in passing (p7), while Gathering the Legion (p24) and Secrets Revealed (p29) show Dungeon tiles S2 / N5 behind the Gate without comment.",
+      "quote": "you cannot move between a Surface and a Subterranean tile without using a Subterranean Gate"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 4,
+      "description": "The Gate procedure covers only the case where the surface tile is discovered first and a Hero then walks into the Gate. It does not say how the token is placed if the Subterranean tile is revealed first (as the round-7 event of Gathering the Legion does, p23).",
+      "quote": "When a Hero enters a field with a Subterranean Gate, discover the Subterranean Map tile"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 5,
+      "description": "The Quicksand rule depends on things this book does not give: which Spell Power yields 2, 4 or 6 tokens, and what a 'set' of tokens is (the Component List has a single line of 12 Quicksand tokens).",
+      "quote": "Make sure that all of them are taken from the same set"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 4,
+      "description": "Time tokens are said to have a 'total value' that drops by 1 each round, but what a single token is worth is never explained. The illustration shows two hourglass tokens with different sand levels and no numerals; the Component List just says 11 Time tokens.",
+      "quote": "reduce their total value by 1 at the end of the round"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 5,
+      "description": "When a third Spell Scroll replaces an older one (or is discarded straight away), the rules do not say what happens to the Spell cards lying on the scroll that leaves play.",
+      "quote": "decide whether you discard the newly gained Spell Scroll or use it to replace one"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 32,
+      "description": "Cyclops Stockpile says further effects depend on the scenario, yet none of the six scenarios in this book mentions the location. It also gives no fallback if 2 Gold-tier Cyclops cards cannot be found (for example after a scenario rule has removed cards from the Gold deck). The unit is spelled 'Cyclops' here.",
+      "quote": "Any additional effects depend on the scenario."
+    },
+    {
+      "kind": "other",
+      "pdf_page": 5,
+      "description": "Several new elements are introduced but never used by a scenario of this book: Time tokens, Attack tokens, Corrosion tokens, the Quicksand procedure and the Spell Scroll location are referenced only by their own rules (Spell Scrolls also in one campaign reminder on p14). They are evidently meant for cards and for general play.",
+      "quote": null
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 6,
+      "description": "Alliance Mode is said to need 'at least one expansion' without saying why or which; the only Alliance scenario in the book actually needs four non-Dungeon factions plus the Dungeon Starting tile.",
+      "quote": "This mode requires at least one expansion and 4 players"
+    },
+    {
+      "kind": "other",
+      "pdf_page": 32,
+      "description": "Possible clash between two of the publisher's own books: the Naval Battles Mission Book (p9) also has a location called Cyclops Stockpile - there a Creature Bank guarded by 4 Cyclopes that pays 8 Building Materials and 2 Valuables - while here it is a field with a Neutral Army reinforced by 2 Gold-tier Cyclops and a reward of 4 Resource dice. Neither book refers to the other.",
+      "quote": null
+    },
+    {
+      "kind": "other",
+      "pdf_page": 11,
+      "description": "Cross-document note (NOT from this book - taken from other official documents that were only consulted for checking): the three page references to the Core Rulebook were checked against the Core Rulebook text and are correct - 'AI Combat' is on its p33 and 'Trade Table' on its p36 (both cited on p11 here), 'Settlements' on its p25 (cited on p32 here).",
+      "quote": null
+    },
+    {
+      "kind": "other",
+      "pdf_page": 3,
+      "description": "Cross-document note (NOT from this book - taken from other official documents that were only consulted for checking): product mapping. Core Game Content Guide: tiles S1 (Necropolis), S2 (Dungeon), S3 (Castle), N1-N6, F1-F9, C1-C2; Peasants; Archery; Arrow Tower x1, Gate x1, Wall x3; two Hero models per core faction; Head, Legs and Loins of Legion. Stronghold Content Guide: S7, F19-F21, N13, Subterranean Near U1-U6 and Subterranean Center U7; Quicksand tokens in a blue and a red set (3 with icon + 3 empty each); Gold Neutral Unit 'Cyclopes' x2. Arms of Legion: Fortress Content Guide. Torso of Legion: Rampart Content Guide. 'Empowered Statistics': Inferno Content Guide.",
+      "quote": null
+    },
+    {
+      "kind": "other",
+      "pdf_page": 27,
+      "description": "Cross-document note (NOT from this book - taken from other official documents that were only consulted for checking): the Stronghold Content Guide names both the faction Unit card and the Neutral Unit card 'Wolf Raiders' (the miniature is called 'Wolf Rider'), so 'Wolf Riders' on p27 looks like the slip.",
+      "quote": null
+    }
+  ],
+  "coverage": {
+    "pages_read": "1-36 (text layer for 1-34; p35 and p36 have no text layer and were checked as images)",
+    "pages_viewed_as_images": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "not_covered": [
+      "p34 Credits: read, not extracted (the brief allows skipping credits).",
+      "p19-21, p25-26, p30-31 story sections: read in full; only the mechanical instructions embedded in them were extracted (flagged as spoilers), the narrative itself is deliberately not reproduced.",
+      "p35 (full-page artwork) and p36 (back cover): no rules content."
+    ]
+  }
+}

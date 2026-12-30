@@ -1,0 +1,4276 @@
+{
+ "_about": {
+  "what": "Flat index of everything that can be chosen in the scenario browser: 61 Mission Book scenarios, the Introduction Scenario, 3 Tournament scenarios and the 7 Battlefield modes. Details live in scenarios/<book>.json, rules-intro-scenario.json, rules-tournament.json and rules-battlefield.json.",
+  "status": {
+   "title, mode, players, length_rounds, pages": "directly extracted (copied from the per-book files)",
+   "products_stated_in_text": "directly extracted - hand-entered from the cited page (REVIEW.md S-13)",
+   "requirements_note_from_book": "our paraphrase of what the book says about required products (copied from the per-book file); null = the book says nothing",
+   "tile_ids_named / products_of_named_tiles": "tile IDs are extracted; the product of each tile is looked up in map-tiles.json",
+   "tile_ids_in_pool_notes / products_of_tile_pools": "tile IDs that the setup names only as a pool for random draws ('2 random Far tiles from ...'); products_of_tile_pools lists the products of such pools that are not already required. A player without one of these products has a smaller pool; no book says what to do then.",
+   "products_required_derived": "INFERRED by us: Core Game + the book's own product + products of the named tiles + products the text requires. It is a lower bound: a scenario that only asks for 'a Far tile' or 'another faction' may need more, and no book prints a full requirements line.",
+   "all_required_products_in_pavels_boxes": "inferred from the owner records (Naval Battles is not confirmed as owned)",
+   "review_refs": "links to REVIEW.md findings (R-38 lines are parsed from the review text)"
+  },
+  "pavel_owned_products": [
+   "core",
+   "tower-sg",
+   "rampart",
+   "fortress",
+   "inferno",
+   "battlefield",
+   "stronghold",
+   "conflux",
+   "cove",
+   "sg-regular",
+   "sg-crystal"
+  ],
+  "count": 72,
+  "generated_by": "tools/build_indexes.py"
+ },
+ "entries": [
+  {
+   "id": "mb-core/monks-retreat",
+   "kind": "mission-book-scenario",
+   "book": "mb-core",
+   "book_product": "core",
+   "number_in_book": 1,
+   "title": "Monk's Retreat",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": 7,
+   "pages": [
+    5,
+    6
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 2
+    },
+    {
+     "type": "far",
+     "count": 2
+    },
+    {
+     "type": "near",
+     "count": 2
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 3,
+   "review_refs": []
+  },
+  {
+   "id": "mb-core/brave-new-world",
+   "kind": "mission-book-scenario",
+   "book": "mb-core",
+   "book_product": "core",
+   "number_in_book": 2,
+   "title": "Brave New World",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 3
+   },
+   "length_rounds": {
+    "min": 8,
+    "max": 9,
+    "note": "8 rounds; a 9th round is played if nobody has won by the end of round 8 (or as the 'final round' after the 5-Mines trigger)."
+   },
+   "pages": [
+    7,
+    8
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": {
+      "2_players": 2,
+      "3_players": 3
+     }
+    },
+    {
+     "type": "near",
+     "count": {
+      "2_players": 2,
+      "3_players": 3
+     }
+    },
+    {
+     "type": "far",
+     "count": {
+      "2_players": 4,
+      "3_players": 6
+     }
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 1,
+   "review_refs": []
+  },
+  {
+   "id": "mb-core/all-for-one",
+   "kind": "mission-book-scenario",
+   "book": "mb-core",
+   "book_product": "core",
+   "number_in_book": 3,
+   "title": "All for One",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 3,
+    "max": 3
+   },
+   "length_rounds": 11,
+   "pages": [
+    9,
+    10
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "C2"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 3
+    },
+    {
+     "type": "near",
+     "count": 6
+    },
+    {
+     "type": "far",
+     "count": 6
+    }
+   ],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 4,
+   "review_refs": []
+  },
+  {
+   "id": "mb-core/geleas-champions",
+   "kind": "mission-book-scenario",
+   "book": "mb-core",
+   "book_product": "core",
+   "number_in_book": 4,
+   "title": "Gelea's Champions",
+   "mode": "cooperative",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 3
+   },
+   "length_rounds": 11,
+   "pages": [
+    12,
+    14
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "C1"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": {
+      "2_players": 2,
+      "3_players": 3
+     }
+    },
+    {
+     "type": "near",
+     "count": {
+      "2_players": 4,
+      "3_players": 6
+     }
+    },
+    {
+     "type": "far",
+     "count": {
+      "2_players": 4,
+      "3_players": 6
+     }
+    }
+   ],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 2,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p16, p12",
+     "what": "Obelisk condition for the Dragon Utopia worded per Hero in one, per faction in the other",
+     "suggestion": "use each scenario's own wording"
+    }
+   ]
+  },
+  {
+   "id": "mb-core/unholy-quest",
+   "kind": "mission-book-scenario",
+   "book": "mb-core",
+   "book_product": "core",
+   "number_in_book": 5,
+   "title": "Unholy Quest",
+   "mode": "cooperative",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 3
+   },
+   "length_rounds": {
+    "easy": 8,
+    "normal": 10,
+    "hard": 12,
+    "impossible": 14
+   },
+   "pages": [
+    15,
+    17
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "C1"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": {
+      "2_players": 2,
+      "3_players": 3
+     }
+    },
+    {
+     "type": "near",
+     "count": {
+      "2_players": 4,
+      "3_players": 6
+     }
+    },
+    {
+     "type": "far",
+     "count": {
+      "2_players": 2,
+      "3_players": 3
+     }
+    }
+   ],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 3,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p16, p12",
+     "what": "Obelisk condition for the Dragon Utopia worded per Hero in one, per faction in the other",
+     "suggestion": "use each scenario's own wording"
+    }
+   ]
+  },
+  {
+   "id": "mb-core/homecoming",
+   "kind": "mission-book-scenario",
+   "book": "mb-core",
+   "book_product": "core",
+   "number_in_book": 6,
+   "title": "Homecoming",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Castle Campaign",
+    "faction": "Castle",
+    "index": 1
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 8,
+   "pages": [
+    20,
+    23
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "Core box only: p18 states that the core box includes this campaign for the Castle faction.",
+   "tile_ids_named": [
+    "S2",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "N3"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 8,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p20-21",
+     "what": "start tile \"already discovered\" in the text, face down in the layout",
+     "suggestion": "the text governs"
+    }
+   ]
+  },
+  {
+   "id": "mb-core/guardian-angels",
+   "kind": "mission-book-scenario",
+   "book": "mb-core",
+   "book_product": "core",
+   "number_in_book": 7,
+   "title": "Guardian Angels",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Castle Campaign",
+    "faction": "Castle",
+    "index": 2
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 10,
+   "pages": [
+    24,
+    26
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "Core box only: p18 states that the core box includes this campaign for the Castle faction.",
+   "tile_ids_named": [
+    "S3",
+    "F3",
+    "F6",
+    "F9",
+    "N2",
+    "N5"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 3,
+   "review_refs": []
+  },
+  {
+   "id": "mb-core/steadwicks-liberation",
+   "kind": "mission-book-scenario",
+   "book": "mb-core",
+   "book_product": "core",
+   "number_in_book": 8,
+   "title": "Steadwick's Liberation",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Castle Campaign",
+    "faction": "Castle",
+    "index": 3
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 13,
+   "pages": [
+    27,
+    30
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "Core box only: p18 states that the core box includes this campaign for the Castle faction.",
+   "tile_ids_named": [
+    "S3",
+    "F3",
+    "F6",
+    "F9",
+    "F1",
+    "F4",
+    "F7",
+    "N2",
+    "N5",
+    "C1"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 5,
+   "review_refs": []
+  },
+  {
+   "id": "mb-sg/savaging-the-scavengers",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg",
+   "book_product": "tower-sg",
+   "number_in_book": 1,
+   "title": "Savaging the Scavengers",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Dungeon Campaign - Dragon's Blood",
+    "faction": "Dungeon",
+    "index": 1
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 11,
+   "pages": [
+    4,
+    7
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "S2",
+    "F2",
+    "F5",
+    "F8",
+    "N2",
+    "N5"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "tower-sg"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 8,
+   "review_refs": []
+  },
+  {
+   "id": "mb-sg/blood-of-the-dragon-father",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg",
+   "book_product": "tower-sg",
+   "number_in_book": 2,
+   "title": "Blood of the Dragon Father",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Dungeon Campaign - Dragon's Blood",
+    "faction": "Dungeon",
+    "index": 2
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 11,
+   "pages": [
+    8,
+    11
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "S2",
+    "F2",
+    "F5",
+    "F8",
+    "N2",
+    "N5",
+    "C1"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "tower-sg"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 6,
+   "review_refs": []
+  },
+  {
+   "id": "mb-sg/blood-thirsty",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg",
+   "book_product": "tower-sg",
+   "number_in_book": 3,
+   "title": "Blood Thirsty",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Dungeon Campaign - Dragon's Blood",
+    "faction": "Dungeon",
+    "index": 3
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 10,
+   "pages": [
+    12,
+    15
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "S2",
+    "F2",
+    "F5",
+    "F8",
+    "N2",
+    "N5",
+    "C1"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "tower-sg"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 6,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p12-15",
+     "what": "10 rounds but no round-10 event; \"Dungeon Enemy Hero\" where Castle and Necropolis models are used",
+     "suggestion": "play to the end of round 10"
+    }
+   ]
+  },
+  {
+   "id": "mb-sg/target",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg",
+   "book_product": "tower-sg",
+   "number_in_book": 4,
+   "title": "Target",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Necropolis Campaign - Rise of the Necromancer",
+    "faction": "Necropolis",
+    "index": 1
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 8,
+   "pages": [
+    16,
+    19
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "Only indirectly: the MAP SETUP says the 4 Far tiles and 3 Near tiles are random tiles 'from Core Box' (F1-F9, N1-N6). Nothing else is said about required products.",
+   "tile_ids_named": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "far",
+     "count": 4
+    },
+    {
+     "type": "near",
+     "count": 3
+    }
+   ],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5",
+    "N6"
+   ],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "tower-sg"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 6,
+   "review_refs": []
+  },
+  {
+   "id": "mb-sg/master",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg",
+   "book_product": "tower-sg",
+   "number_in_book": 5,
+   "title": "Master",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Necropolis Campaign - Rise of the Necromancer",
+    "faction": "Necropolis",
+    "index": 2
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 10,
+   "pages": [
+    20,
+    23
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "Only indirectly: the MAP SETUP says the 4 Near tiles are random tiles 'from Core Box' (N1-N6). Nothing else is said about required products.",
+   "tile_ids_named": [
+    "S1",
+    "S2",
+    "F1",
+    "F4",
+    "F7"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "near",
+     "count": 4
+    }
+   ],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5",
+    "N6"
+   ],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "tower-sg"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 6,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p20-21",
+     "what": "starting Gold not printed; a lost Combat is not a loss condition, unlike the scenario before",
+     "suggestion": "unknown - gap"
+    }
+   ]
+  },
+  {
+   "id": "mb-sg/duke-alarice",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg",
+   "book_product": "tower-sg",
+   "number_in_book": 6,
+   "title": "Duke Alarice",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Necropolis Campaign - Rise of the Necromancer",
+    "faction": "Necropolis",
+    "index": 3
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 11,
+   "pages": [
+    24,
+    27
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "S1",
+    "N3",
+    "N6",
+    "C1"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "far",
+     "count": 2
+    },
+    {
+     "type": "near",
+     "count": 1
+    }
+   ],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [
+    "F1",
+    "F4",
+    "F7",
+    "N1",
+    "N4"
+   ],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "tower-sg"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 6,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p24, p26",
+     "what": "three Near tiles in all, yet after the second one the story asks to discover \"the remaining two\"",
+     "suggestion": "discover the remaining one"
+    }
+   ]
+  },
+  {
+   "id": "mb-sg/crystal-dragons",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg",
+   "book_product": "tower-sg",
+   "number_in_book": 7,
+   "title": "Crystal Dragons",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Tower Campaign - The Dragon Slayer",
+    "faction": "Tower",
+    "index": 1
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 9,
+   "pages": [
+    28,
+    29
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "Only indirectly: the MAP SETUP says the 3 Far tiles are random tiles 'from Core Box or SG Box' (F1-F9 and #F1-#F3). Nothing else is said about required products.",
+   "tile_ids_named": [
+    "#S1",
+    "N3",
+    "N6"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "far",
+     "count": 3
+    }
+   ],
+   "products_of_named_tiles": [
+    "core",
+    "tower-sg"
+   ],
+   "tile_ids_in_pool_notes": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "#F1",
+    "#F2",
+    "#F3"
+   ],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "tower-sg"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 3,
+   "review_refs": []
+  },
+  {
+   "id": "mb-sg/rust-dragons",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg",
+   "book_product": "tower-sg",
+   "number_in_book": 8,
+   "title": "Rust Dragons",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Tower Campaign - The Dragon Slayer",
+    "faction": "Tower",
+    "index": 2
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 11,
+   "pages": [
+    30,
+    32
+   ],
+   "products_stated_in_text": [
+    {
+     "product": "fortress",
+     "strength": "required",
+     "page": 30,
+     "note": "the scenario says it is playable with the Fortress expansion and is to be skipped without it"
+    }
+   ],
+   "requirements_note_from_book": "The scenario opens with the statement that it is playable with the Fortress expansion and should be skipped by players who do not own it (p30). Nothing else is said about required products.",
+   "tile_ids_named": [
+    "#S1",
+    "#F2",
+    "F14",
+    "F15",
+    "N1",
+    "N4"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "fortress",
+    "tower-sg"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "fortress",
+    "tower-sg"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 6,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p30, p33",
+     "what": "playable only with Fortress / Rampart; the book does not say how the campaign continues without them",
+     "suggestion": "Pavel owns both"
+    }
+   ]
+  },
+  {
+   "id": "mb-sg/faerie-dragons",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg",
+   "book_product": "tower-sg",
+   "number_in_book": 9,
+   "title": "Faerie Dragons",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Tower Campaign - The Dragon Slayer",
+    "faction": "Tower",
+    "index": 3
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 13,
+   "pages": [
+    33,
+    37
+   ],
+   "products_stated_in_text": [
+    {
+     "product": "rampart",
+     "strength": "required",
+     "page": 33,
+     "note": "the scenario says it is playable with the Rampart expansion and is to be skipped without it"
+    }
+   ],
+   "requirements_note_from_book": "The scenario opens with the statement that it is playable with the Rampart expansion and should be skipped by players who do not own it (p33). Nothing else is said about required products.",
+   "tile_ids_named": [
+    "#S1",
+    "F1",
+    "F2",
+    "F3",
+    "F10",
+    "#F2",
+    "#F3",
+    "N3"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "rampart",
+    "tower-sg"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "rampart",
+    "tower-sg"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 7,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p30, p33",
+     "what": "playable only with Fortress / Rampart; the book does not say how the campaign continues without them",
+     "suggestion": "Pavel owns both"
+    }
+   ]
+  },
+  {
+   "id": "mb-sg/azure-dragons",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg",
+   "book_product": "tower-sg",
+   "number_in_book": 10,
+   "title": "Azure Dragons",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Tower Campaign - The Dragon Slayer",
+    "faction": "Tower",
+    "index": 4
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 11,
+   "pages": [
+    38,
+    40
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "#S1",
+    "#F1",
+    "#F2",
+    "#F3",
+    "N3",
+    "N4",
+    "N5",
+    "C1"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "tower-sg"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "tower-sg"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 3,
+   "review_refs": []
+  },
+  {
+   "id": "mb-rampart/the-challenge",
+   "kind": "mission-book-scenario",
+   "book": "mb-rampart",
+   "book_product": "rampart",
+   "number_in_book": 1,
+   "title": "The Challenge",
+   "mode": "alliance",
+   "campaign": null,
+   "players": {
+    "min": 4,
+    "max": 4
+   },
+   "length_rounds": {
+    "min": 11,
+    "max": 14,
+    "note": "11 rounds as the basic limit; play goes on to round 14 only if some Hero has picked up the Grail token before round 11 is over."
+   },
+   "pages": [
+    5,
+    6
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "Only the Alliance Mode header on p. 4 states a requirement: at least one expansion and 4 players. The scenario page itself names no product; its tile list (4 Starting, 8 Near of which 4 with an Obelisk, 2 Center of which 1 with a Grail, 8 Far) is not tied to specific boxes.",
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 4
+    },
+    {
+     "type": "near",
+     "count": 8
+    },
+    {
+     "type": "center",
+     "count": 2
+    },
+    {
+     "type": "far",
+     "count": 8
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "rampart"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 6,
+   "review_refs": []
+  },
+  {
+   "id": "mb-rampart/dwarven-gold",
+   "kind": "mission-book-scenario",
+   "book": "mb-rampart",
+   "book_product": "rampart",
+   "number_in_book": 2,
+   "title": "Dwarven Gold",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 3
+   },
+   "length_rounds": 10,
+   "pages": [
+    7,
+    9
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": {
+      "2_players": 2,
+      "3_players": 3
+     }
+    },
+    {
+     "type": "near",
+     "count": {
+      "2_players": 4,
+      "3_players": 6
+     }
+    },
+    {
+     "type": "center",
+     "count": {
+      "2_players": 1,
+      "3_players": 1
+     }
+    },
+    {
+     "type": "far",
+     "count": {
+      "2_players": 4,
+      "3_players": 6
+     }
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "rampart"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 5,
+   "review_refs": []
+  },
+  {
+   "id": "mb-rampart/search-for-a-killer",
+   "kind": "mission-book-scenario",
+   "book": "mb-rampart",
+   "book_product": "rampart",
+   "number_in_book": 3,
+   "title": "Search for a Killer",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Dead-Cold Revenge",
+    "faction": "Rampart",
+    "index": 1
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 11,
+   "pages": [
+    10,
+    14
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "S1",
+    "S4",
+    "F10",
+    "F11",
+    "F12",
+    "N1",
+    "N4",
+    "N7",
+    "N8",
+    "F2",
+    "F5",
+    "F8",
+    "N2",
+    "N5"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "rampart"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "rampart"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 13,
+   "review_refs": []
+  },
+  {
+   "id": "mb-rampart/final-peace",
+   "kind": "mission-book-scenario",
+   "book": "mb-rampart",
+   "book_product": "rampart",
+   "number_in_book": 4,
+   "title": "Final Peace",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Dead-Cold Revenge",
+    "faction": "Rampart",
+    "index": 2
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 13,
+   "pages": [
+    15,
+    18
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "S1",
+    "S2",
+    "S4",
+    "F10",
+    "F11",
+    "F12",
+    "N2",
+    "N5",
+    "N1",
+    "N4",
+    "N7",
+    "N8"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "rampart"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "rampart"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 9,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p16",
+     "what": "win needs all Enemy Armies beaten; the round-13 event names only Lord Fayette",
+     "suggestion": "the Win/Lose box governs"
+    }
+   ]
+  },
+  {
+   "id": "mb-rampart/agents-of-vengeance",
+   "kind": "mission-book-scenario",
+   "book": "mb-rampart",
+   "book_product": "rampart",
+   "number_in_book": 5,
+   "title": "Agents of Vengeance",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Dead-Cold Revenge",
+    "faction": "Rampart",
+    "index": 3
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 12,
+   "pages": [
+    19,
+    24
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "S1",
+    "S4",
+    "F10",
+    "F11",
+    "F12",
+    "F1",
+    "F4",
+    "F7",
+    "N1",
+    "N4",
+    "N7",
+    "N8",
+    "C1",
+    "C3"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "rampart"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "rampart"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 12,
+   "review_refs": []
+  },
+  {
+   "id": "mb-fortress/arrogance",
+   "kind": "mission-book-scenario",
+   "book": "mb-fortress",
+   "book_product": "fortress",
+   "number_in_book": 1,
+   "title": "Arrogance",
+   "mode": "alliance",
+   "campaign": null,
+   "players": {
+    "min": 4,
+    "max": 4
+   },
+   "length_rounds": 12,
+   "pages": [
+    6,
+    7
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "Only the Alliance Mode header on p. 5 states a requirement: at least one expansion and 4 players. The scenario page itself names no product; its tile list (4 Starting, 8 Near of which 4 with an Obelisk, 2 Center of which 1 with a Grail, 8 Far) is not tied to specific boxes.",
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 4
+    },
+    {
+     "type": "near",
+     "count": 8
+    },
+    {
+     "type": "center",
+     "count": 2
+    },
+    {
+     "type": "far",
+     "count": 8
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "fortress"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 6,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p6, p8",
+     "what": "a rule for \"two tiles with the Grail\" where the setup allows only one",
+     "suggestion": "the rule cannot trigger"
+    }
+   ]
+  },
+  {
+   "id": "mb-fortress/search-for-the-grail",
+   "kind": "mission-book-scenario",
+   "book": "mb-fortress",
+   "book_product": "fortress",
+   "number_in_book": 2,
+   "title": "Search for the Grail",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 3
+   },
+   "length_rounds": {
+    "min": 10,
+    "max": 13,
+    "note": "10 rounds as the basic limit; a player who holds the Grail token at the end of round 10 gets until the end of round 13 to bring it home."
+   },
+   "pages": [
+    8,
+    9
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": {
+      "2_players": 2,
+      "3_players": 3
+     }
+    },
+    {
+     "type": "near",
+     "count": {
+      "2_players": 6,
+      "3_players": 6
+     }
+    },
+    {
+     "type": "center",
+     "count": {
+      "2_players": 1,
+      "3_players": 1
+     }
+    },
+    {
+     "type": "far",
+     "count": {
+      "2_players": 4,
+      "3_players": 6
+     }
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "fortress"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 5,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p6, p8",
+     "what": "a rule for \"two tiles with the Grail\" where the setup allows only one",
+     "suggestion": "the rule cannot trigger"
+    }
+   ]
+  },
+  {
+   "id": "mb-fortress/farming-towns",
+   "kind": "mission-book-scenario",
+   "book": "mb-fortress",
+   "book_product": "fortress",
+   "number_in_book": 3,
+   "title": "Farming Towns",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Playing with Fire",
+    "faction": "Fortress",
+    "index": 1
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 13,
+   "pages": [
+    10,
+    15
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "S5",
+    "F3",
+    "F6",
+    "F9",
+    "F13",
+    "F14",
+    "F15",
+    "N1",
+    "N4",
+    "N9",
+    "N10"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "fortress"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "fortress"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 10,
+   "review_refs": []
+  },
+  {
+   "id": "mb-fortress/march-of-the-undead",
+   "kind": "mission-book-scenario",
+   "book": "mb-fortress",
+   "book_product": "fortress",
+   "number_in_book": 4,
+   "title": "March of the Undead",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Playing with Fire",
+    "faction": "Fortress",
+    "index": 2
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 12,
+   "pages": [
+    16,
+    20
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "S5",
+    "F13",
+    "F14",
+    "F15",
+    "N2",
+    "N5",
+    "N9",
+    "N10"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "fortress"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "fortress"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 8,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p16-17",
+     "what": "win by Flagging all Settlements and Mines; the round-12 event makes defeat depend on the Enemy Army",
+     "suggestion": "both conditions apply"
+    }
+   ]
+  },
+  {
+   "id": "mb-fortress/burning-of-tatalia",
+   "kind": "mission-book-scenario",
+   "book": "mb-fortress",
+   "book_product": "fortress",
+   "number_in_book": 5,
+   "title": "Burning of Tatalia",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Playing with Fire",
+    "faction": "Fortress",
+    "index": 3
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 14,
+   "pages": [
+    21,
+    25
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "S5",
+    "F1",
+    "F4",
+    "F7",
+    "F13",
+    "F14",
+    "F15",
+    "N1",
+    "N4",
+    "N9",
+    "N10",
+    "C1"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "fortress"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "fortress"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 12,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p21",
+     "what": "three Enemy Heroes listed, \"both\" placed with two models",
+     "suggestion": "Lord Haart has no model"
+    }
+   ]
+  },
+  {
+   "id": "mb-inferno/tale-of-two-lands",
+   "kind": "mission-book-scenario",
+   "book": "mb-inferno",
+   "book_product": "inferno",
+   "number_in_book": 1,
+   "title": "Tale of Two Lands",
+   "mode": "alliance",
+   "campaign": null,
+   "players": {
+    "min": 4,
+    "max": 4
+   },
+   "length_rounds": {
+    "min": 11,
+    "max": 13,
+    "note": "The game ends with round 11. If an enemy Town is Flagged in round 10, play continues to the end of round 12; if it is Flagged in round 11, to the end of round 13."
+   },
+   "pages": [
+    6,
+    7
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "Alliance mode 'requires at least one expansion and 4 players' (p5). The scenario itself names no product.",
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 4
+    },
+    {
+     "type": "near",
+     "count": 8
+    },
+    {
+     "type": "far",
+     "count": 4
+    },
+    {
+     "type": "far",
+     "count": 4
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "inferno"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 4,
+   "review_refs": []
+  },
+  {
+   "id": "mb-inferno/manifest-destiny",
+   "kind": "mission-book-scenario",
+   "book": "mb-inferno",
+   "book_product": "inferno",
+   "number_in_book": 2,
+   "title": "Manifest Destiny",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 3,
+    "max": 3
+   },
+   "length_rounds": {
+    "min": 12,
+    "max": 14,
+    "note": "The game ends with round 12. If an enemy Town is Flagged in round 11, play continues to the end of round 13; if it is Flagged in round 12, to the end of round 14."
+   },
+   "pages": [
+    8,
+    9
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 3
+    },
+    {
+     "type": "near",
+     "count": 6
+    },
+    {
+     "type": "far",
+     "count": 6
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "inferno"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 4,
+   "review_refs": []
+  },
+  {
+   "id": "mb-inferno/carpe-diem",
+   "kind": "mission-book-scenario",
+   "book": "mb-inferno",
+   "book_product": "inferno",
+   "number_in_book": 3,
+   "title": "Carpe Diem",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": 14,
+   "pages": [
+    10,
+    11
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "Not stated for the scenario. The Map Locations page (p12) only notes that the tile with the Random Town can be used if at least 1 faction is unused in the game.",
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 2
+    },
+    {
+     "type": "near",
+     "count": 4
+    },
+    {
+     "type": "center",
+     "count": 1
+    },
+    {
+     "type": "far",
+     "count": 4
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "inferno"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 4,
+   "review_refs": []
+  },
+  {
+   "id": "mb-stronghold/war-of-the-mighty",
+   "kind": "mission-book-scenario",
+   "book": "mb-stronghold",
+   "book_product": "stronghold",
+   "number_in_book": 1,
+   "title": "War of the Mighty",
+   "mode": "alliance",
+   "campaign": null,
+   "players": {
+    "min": 4,
+    "max": 4
+   },
+   "length_rounds": 13,
+   "pages": [
+    7,
+    8
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "The Alliance Mode page (p6) says the mode needs at least one expansion and 4 players. The scenario itself names no product. It asks for a Starting tile with a Dungeon Town, 4 more Starting tiles (one per player, none of them Dungeon), 8 Far tiles, 6 Near Subterranean tiles and 4 Gate tokens. Measured against this book's own component list (p3), the Stronghold box supplies all 6 Near Subterranean tiles and the Gate tokens, but only 1 Starting tile and 3 Far tiles.",
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 5
+    },
+    {
+     "type": "near",
+     "count": 6
+    },
+    {
+     "type": "far",
+     "count": 8
+    },
+    {
+     "type": "other",
+     "count": 4
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "stronghold"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 4,
+   "review_refs": []
+  },
+  {
+   "id": "mb-stronghold/dungeon-keeper",
+   "kind": "mission-book-scenario",
+   "book": "mb-stronghold",
+   "book_product": "stronghold",
+   "number_in_book": 2,
+   "title": "Dungeon Keeper",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": 12,
+   "pages": [
+    9,
+    10
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "No product is named. The scenario needs the Dungeon faction for one player, a second faction, 2 Starting tiles, 4 Far tiles without a Settlement, 4 Near Subterranean tiles and 2 Gate tokens. Measured against this book's own component list (p3), the Stronghold box supplies the Subterranean tiles and Gate tokens but only 1 Starting tile and 3 Far tiles, so the Dungeon faction and at least 1 more Far tile must come from elsewhere.",
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 2
+    },
+    {
+     "type": "near",
+     "count": 4
+    },
+    {
+     "type": "far",
+     "count": 4
+    },
+    {
+     "type": "other",
+     "count": 2
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "stronghold"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 3,
+   "review_refs": []
+  },
+  {
+   "id": "mb-stronghold/dwarven-tunnels",
+   "kind": "mission-book-scenario",
+   "book": "mb-stronghold",
+   "book_product": "stronghold",
+   "number_in_book": 3,
+   "title": "Dwarven Tunnels",
+   "mode": "cooperative",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 3
+   },
+   "length_rounds": {
+    "normal": 10,
+    "hard": 11,
+    "impossible": 12
+   },
+   "pages": [
+    12,
+    13
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "No product is named. Measured against this book's own component list (p3), the Stronghold box supplies every Subterranean tile needed (6 Near, 1 Center) and the Gate tokens, but only 1 Starting tile and 3 Far tiles; the other 1-2 Starting tiles (with their factions) and 1-3 Far tiles without a Settlement have to come from other products, which the book does not name. The Cooperative Mode page relies on the Core Rulebook.",
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": {
+      "2_players": 2,
+      "3_players": 3
+     }
+    },
+    {
+     "type": "near",
+     "count": {
+      "2_players": 4,
+      "3_players": 6
+     }
+    },
+    {
+     "type": "center",
+     "count": {
+      "2_players": 1,
+      "3_players": 1
+     }
+    },
+    {
+     "type": "far",
+     "count": {
+      "2_players": 4,
+      "3_players": 6
+     }
+    },
+    {
+     "type": "other",
+     "count": {
+      "2_players": 2,
+      "3_players": 3
+     }
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "stronghold"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 4,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p12",
+     "what": "round limits for Normal / Hard / Impossible, none for Easy",
+     "suggestion": "Easy is not offered"
+    }
+   ]
+  },
+  {
+   "id": "mb-stronghold/harvest",
+   "kind": "mission-book-scenario",
+   "book": "mb-stronghold",
+   "book_product": "stronghold",
+   "number_in_book": 4,
+   "title": "Harvest",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Stronghold Campaign - Barbaric Brotherhood",
+    "faction": "Stronghold",
+    "index": 1
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 10,
+   "pages": [
+    17,
+    21
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "No product is named outright. The Campaign chapter (p14) says campaigns use the additional rules found in the first Mission Book of the Core Game. The MAP SETUP identifies tiles by faction and ID: Necropolis S1, N1, N4; Dungeon S2; Castle F3, F6, F9 (pool); Stronghold S7, N13, F19-F21 (pool). Against this book's own component list (p3) only the Stronghold tiles (1 Starting, 3 Far, 1 Near) come from this box; the Necropolis, Dungeon and Castle tiles, the Necropolis models and Unit cards, the AI cards and the Wall / Arrow Tower cards are not on that list.",
+   "tile_ids_named": [
+    "S1",
+    "S2",
+    "S7",
+    "F3",
+    "F6",
+    "F9",
+    "F19",
+    "F20",
+    "F21",
+    "N1",
+    "N4",
+    "N13"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "stronghold"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "stronghold"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 3,
+   "review_refs": []
+  },
+  {
+   "id": "mb-stronghold/gathering-the-legion",
+   "kind": "mission-book-scenario",
+   "book": "mb-stronghold",
+   "book_product": "stronghold",
+   "number_in_book": 5,
+   "title": "Gathering the Legion",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Stronghold Campaign - Barbaric Brotherhood",
+    "faction": "Stronghold",
+    "index": 2
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 10,
+   "pages": [
+    22,
+    26
+   ],
+   "products_stated_in_text": [
+    {
+     "product": "rampart",
+     "strength": "optional",
+     "page": 23,
+     "note": "Legion artifact cards \"if you have them\"; two of the five are in the Rampart and Fortress boxes"
+    },
+    {
+     "product": "fortress",
+     "strength": "optional",
+     "page": 23,
+     "note": "Legion artifact cards \"if you have them\"; two of the five are in the Rampart and Fortress boxes"
+    }
+   ],
+   "requirements_note_from_book": "No product is named outright. The MAP SETUP identifies tiles by faction and ID: Necropolis S1 and F1, F4, F7 (pool); Dungeon S2, N5; Castle S3, N3 and F3, F6, F9 (pool); Stronghold S7 and F19-F21 (pool); Subterranean U1-U6 (pool). Against this book's own component list (p3) the Stronghold tiles, the Subterranean tiles and the Gate token come from this box; everything else does not. The five Legion artifacts are introduced with 'If you have them', i.e. the book itself expects that a player may not own all of them, without saying where they come from.",
+   "tile_ids_named": [
+    "S1",
+    "S2",
+    "S3",
+    "S7",
+    "F3",
+    "F6",
+    "F9",
+    "F1",
+    "F4",
+    "F7",
+    "F19",
+    "F20",
+    "F21",
+    "N3",
+    "N5",
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "other",
+     "count": 1
+    }
+   ],
+   "products_of_named_tiles": [
+    "core",
+    "stronghold"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "stronghold"
+   ],
+   "products_optional": [
+    "fortress",
+    "rampart"
+   ],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 5,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p23",
+     "what": "needs 3 Legion cards \"if you have them\"; Core + Stronghold contain exactly 3, the other two are in Rampart and Fortress",
+     "suggestion": "Pavel owns all five"
+    }
+   ]
+  },
+  {
+   "id": "mb-stronghold/secrets-revealed",
+   "kind": "mission-book-scenario",
+   "book": "mb-stronghold",
+   "book_product": "stronghold",
+   "number_in_book": 6,
+   "title": "Secrets Revealed",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Stronghold Campaign - Barbaric Brotherhood",
+    "faction": "Stronghold",
+    "index": 3
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 13,
+   "pages": [
+    27,
+    31
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "No product is named outright. The MAP SETUP identifies tiles by faction and ID: Dungeon S2; Stronghold S7, F19-F21, N13; Castle N6; Subterranean U1-U6 (pool); Center tile with Dragon Utopia C1. Against this book's own component list (p3) the Stronghold tiles, the Subterranean tiles and the Gate tokens come from this box; S2, N6, C1, the Necropolis model and Unit cards, the AI cards and the 'Archery' card are not on that list.",
+   "tile_ids_named": [
+    "S2",
+    "S7",
+    "F19",
+    "F20",
+    "F21",
+    "N6",
+    "N13",
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "C1"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "other",
+     "count": 2
+    }
+   ],
+   "products_of_named_tiles": [
+    "core",
+    "stronghold"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "stronghold"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 6,
+   "review_refs": []
+  },
+  {
+   "id": "mb-conflux/one-bad-day",
+   "kind": "mission-book-scenario",
+   "book": "mb-conflux",
+   "book_product": "conflux",
+   "number_in_book": 1,
+   "title": "One Bad Day",
+   "mode": "alliance",
+   "campaign": null,
+   "players": {
+    "min": 4,
+    "max": 4
+   },
+   "length_rounds": 16,
+   "pages": [
+    8,
+    9
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "The Alliance Mode page (p7) says the mode 'requires at least one expansion and 4 players'. The scenario page names no products. It needs 4 Starting, 6 Near and 8 Far tiles, i.e. more than this box's own 1 Starting / 3 Far / 8 Elemental Near tiles, plus four factions.",
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 4
+    },
+    {
+     "type": "near",
+     "count": 6
+    },
+    {
+     "type": "far",
+     "count": 8
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "conflux",
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 3,
+   "review_refs": []
+  },
+  {
+   "id": "mb-conflux/deluge",
+   "kind": "mission-book-scenario",
+   "book": "mb-conflux",
+   "book_product": "conflux",
+   "number_in_book": 2,
+   "title": "Deluge",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 3,
+    "max": 3
+   },
+   "length_rounds": 10,
+   "pages": [
+    10,
+    11
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 4
+    },
+    {
+     "type": "near",
+     "count": 6
+    },
+    {
+     "type": "far",
+     "count": 6
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "conflux",
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 4,
+   "review_refs": []
+  },
+  {
+   "id": "mb-conflux/too-many-monsters",
+   "kind": "mission-book-scenario",
+   "book": "mb-conflux",
+   "book_product": "conflux",
+   "number_in_book": 3,
+   "title": "Too Many Monsters",
+   "mode": "cooperative",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 3
+   },
+   "length_rounds": {
+    "easy": 11,
+    "normal": 12,
+    "hard": 14,
+    "impossible": 16
+   },
+   "pages": [
+    13,
+    15
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": {
+      "2_players": 2,
+      "3_players": 3
+     }
+    },
+    {
+     "type": "near",
+     "count": {
+      "2_players": 4,
+      "3_players": 6
+     }
+    },
+    {
+     "type": "center",
+     "count": {
+      "2_players": 2,
+      "3_players": 3
+     }
+    },
+    {
+     "type": "far",
+     "count": {
+      "2_players": 4,
+      "3_players": 6
+     }
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "conflux",
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 7,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p13",
+     "what": "\"3 sectors, one per player\" but both layouts put every Starting tile in sector 1",
+     "suggestion": "follow the layout picture"
+    }
+   ]
+  },
+  {
+   "id": "mb-conflux/troubled-walking-on-clouds",
+   "kind": "mission-book-scenario",
+   "book": "mb-conflux",
+   "book_product": "conflux",
+   "number_in_book": 4,
+   "title": "Troubled Walking on Clouds",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Conflux Campaign - Masters of the Elements",
+    "faction": "Conflux",
+    "index": 1
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 13,
+   "pages": [
+    19,
+    25
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "No product is named. The setup identifies components only by origin: the Dragon Utopia Center tile C1, the Castle Starting tile S3, Far tiles 'from Castle, Tower, Fortress and Rampart', a Dungeon Near tile N5, and the units and Town board of one of Castle / Dungeon / Tower / Fortress / Rampart / Stronghold. None of these matches this box's own component list (1 Starting tile, 3 Far tiles, 8 Elemental Near tiles, one Town board).",
+   "tile_ids_named": [
+    "C1",
+    "S3",
+    "S8",
+    "N5",
+    "N18",
+    "N19"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "far",
+     "count": 2
+    }
+   ],
+   "products_of_named_tiles": [
+    "conflux",
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [
+    "F3",
+    "F6",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "#F1",
+    "#F2",
+    "#F3"
+   ],
+   "products_of_tile_pools": [
+    "fortress",
+    "rampart",
+    "tower-sg"
+   ],
+   "products_required_derived": [
+    "conflux",
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 7,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p19, p20",
+     "what": "length 13 rounds, but the timed events make the player lose at the end of round 12",
+     "suggestion": "play to the end of round 12 (the event is the more specific text); flag it"
+    },
+    {
+     "finding": "R-38",
+     "pages": "p19, p38",
+     "what": "the Tower Far-tile pool is \"#F1-#F3\" in one and \"#F1-#F3, #F7\" in the other, otherwise identical lists",
+     "suggestion": "use the list of the scenario being played"
+    }
+   ]
+  },
+  {
+   "id": "mb-conflux/dancing-in-water-and-fire",
+   "kind": "mission-book-scenario",
+   "book": "mb-conflux",
+   "book_product": "conflux",
+   "number_in_book": 5,
+   "title": "Dancing in Water and Fire",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Conflux Campaign - Masters of the Elements",
+    "faction": "Conflux",
+    "index": 2
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 16,
+   "pages": [
+    26,
+    31
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "The only product named is 'the Conflux Expansion', as the source of the listed Neutral Unit and Summon cards. Everything else is identified by origin only: Castle Starting tile S3, a Castle Far tile (F3, F6 or F9), Necropolis Near tile N1, and the faction chosen from Castle / Dungeon / Tower / Fortress / Rampart / Stronghold. None of these matches this box's own component list (1 Starting tile, 3 Far tiles, 8 Elemental Near tiles, one Town board).",
+   "tile_ids_named": [
+    "S3",
+    "N1",
+    "N14",
+    "N15",
+    "N16",
+    "N17"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "far",
+     "count": 1
+    }
+   ],
+   "products_of_named_tiles": [
+    "conflux",
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [
+    "F3",
+    "F6",
+    "F9"
+   ],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "conflux",
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 3,
+   "review_refs": []
+  },
+  {
+   "id": "mb-conflux/hard-place",
+   "kind": "mission-book-scenario",
+   "book": "mb-conflux",
+   "book_product": "conflux",
+   "number_in_book": 6,
+   "title": "Hard Place",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Conflux Campaign - Masters of the Elements",
+    "faction": "Conflux",
+    "index": 3
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 10,
+   "pages": [
+    32,
+    37
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "No product is named. Outside components are identified by origin only or not at all: Dungeon Starting tile S2, Dungeon Far tiles (F2, F5, F8), 'the two Dungeon Faction Hero models', unit cards without tier icon in the AI armies (Troglodytes, Evil Eyes, Medusas, Manticores, Black Dragons), Arrow Tower / Gate / Wall cards, the Silver Neutral card Mummies, and Neutral Unit decks containing the listed cards (e.g. Rogues, Zombies, Nomads, Vampires, Enchanters, Dread Knights).",
+   "tile_ids_named": [
+    "S8",
+    "S2",
+    "N20",
+    "N21"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "far",
+     "count": 2
+    }
+   ],
+   "products_of_named_tiles": [
+    "conflux",
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [
+    "F2",
+    "F5",
+    "F8"
+   ],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "conflux",
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 6,
+   "review_refs": []
+  },
+  {
+   "id": "mb-conflux/master-of-the-elements",
+   "kind": "mission-book-scenario",
+   "book": "mb-conflux",
+   "book_product": "conflux",
+   "number_in_book": 7,
+   "title": "Master of the Elements",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Conflux Campaign - Masters of the Elements",
+    "faction": "Conflux",
+    "index": 4
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 14,
+   "pages": [
+    38,
+    43
+   ],
+   "products_stated_in_text": [
+    {
+     "product": "tower-sg",
+     "strength": "optional",
+     "page": 42,
+     "note": "one option of a timed event requires the Tower Expansion"
+    }
+   ],
+   "requirements_note_from_book": "One product is named: the second option of a choice offered by a timed event 'requires the Tower Expansion' (instruction printed inside the story text on p42; details under timed_events). Otherwise components are identified by origin only or not at all: Far tiles 'from Castle, Tower, Fortress, Rampart'; unit cards without tier icon (Troglodytes, Black Dragons, Manticores) and nine different Neutral Unit cards in the AI armies.",
+   "tile_ids_named": [
+    "S8"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "far",
+     "count": 2
+    },
+    {
+     "type": "near",
+     "count": 1
+    },
+    {
+     "type": "near",
+     "count": 1
+    },
+    {
+     "type": "near",
+     "count": 1
+    },
+    {
+     "type": "near",
+     "count": 1
+    }
+   ],
+   "products_of_named_tiles": [
+    "conflux"
+   ],
+   "tile_ids_in_pool_notes": [
+    "F3",
+    "F6",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "N14",
+    "N15",
+    "N16",
+    "N17",
+    "N18",
+    "N19",
+    "N20",
+    "N21",
+    "#F1",
+    "#F2",
+    "#F3",
+    "#F7"
+   ],
+   "products_of_tile_pools": [
+    "fortress",
+    "rampart",
+    "tower-sg"
+   ],
+   "products_required_derived": [
+    "conflux",
+    "core"
+   ],
+   "products_optional": [
+    "tower-sg"
+   ],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 3,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p19, p38",
+     "what": "the Tower Far-tile pool is \"#F1-#F3\" in one and \"#F1-#F3, #F7\" in the other, otherwise identical lists",
+     "suggestion": "use the list of the scenario being played"
+    }
+   ]
+  },
+  {
+   "id": "mb-cove/strait-of-storms",
+   "kind": "mission-book-scenario",
+   "book": "mb-cove",
+   "book_product": "cove",
+   "number_in_book": 1,
+   "title": "Strait of Storms",
+   "mode": "alliance",
+   "campaign": null,
+   "players": {
+    "min": 4,
+    "max": 4
+   },
+   "length_rounds": 14,
+   "pages": [
+    7,
+    8
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "The Alliance Mode page (p. 6) says the mode needs at least one expansion and 4 players. The scenario itself names no product; it only demands a Starting tile with a Dungeon Town (p. 7). No Ship model or other naval component is mentioned.",
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 4
+    },
+    {
+     "type": "near",
+     "count": 6
+    },
+    {
+     "type": "far",
+     "count": 8
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "cove"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 5,
+   "review_refs": []
+  },
+  {
+   "id": "mb-cove/with-sword-and-fire",
+   "kind": "mission-book-scenario",
+   "book": "mb-cove",
+   "book_product": "cove",
+   "number_in_book": 2,
+   "title": "With Sword and Fire",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": 11,
+   "pages": [
+    9,
+    10
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 2
+    },
+    {
+     "type": "near",
+     "count": 4
+    },
+    {
+     "type": "far",
+     "count": 4
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "cove"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 3,
+   "review_refs": []
+  },
+  {
+   "id": "mb-cove/blazing-archipelago",
+   "kind": "mission-book-scenario",
+   "book": "mb-cove",
+   "book_product": "cove",
+   "number_in_book": 3,
+   "title": "Blazing Archipelago",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 3,
+    "max": 3
+   },
+   "length_rounds": 13,
+   "pages": [
+    11,
+    12
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 3
+    },
+    {
+     "type": "near",
+     "count": 6
+    },
+    {
+     "type": "center",
+     "count": 1
+    },
+    {
+     "type": "far",
+     "count": 6
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [
+    "W7"
+   ],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "cove"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 7,
+   "review_refs": []
+  },
+  {
+   "id": "mb-cove/evenmorn",
+   "kind": "mission-book-scenario",
+   "book": "mb-cove",
+   "book_product": "cove",
+   "number_in_book": 4,
+   "title": "Evenmorn",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Cove Campaign – Terror of the Seas",
+    "faction": "Cove",
+    "index": 1
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 13,
+   "pages": [
+    16,
+    22
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "No product list is printed. The Campaign Rules (p. 13) refer to the campaign rules in the first Mission Book of the Core Game, and the setup names Necropolis and Castle tiles next to the Cove ones and calls for a Necropolis and a Dungeon model (pp. 16-17). No Ship model or other naval component is mentioned.",
+   "tile_ids_named": [
+    "S1",
+    "S3",
+    "S9",
+    "F3",
+    "F6",
+    "F9",
+    "F25",
+    "F26",
+    "F27",
+    "N1",
+    "N4",
+    "N22",
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "cove"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "cove"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 5,
+   "review_refs": []
+  },
+  {
+   "id": "mb-cove/in-search-of-the-horn",
+   "kind": "mission-book-scenario",
+   "book": "mb-cove",
+   "book_product": "cove",
+   "number_in_book": 5,
+   "title": "In Search of the Horn",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Cove Campaign – Terror of the Seas",
+    "faction": "Cove",
+    "index": 2
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 13,
+   "pages": [
+    23,
+    29
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "No product list is printed. The Campaign Rules (p. 13) refer to the campaign rules in the first Mission Book of the Core Game, and the setup names Castle and Dungeon tiles next to the Cove and Sea ones (p. 23). No Ship model or other naval component is mentioned; the Hero even starts on a sea field.",
+   "tile_ids_named": [
+    "S3",
+    "S9",
+    "F25",
+    "F26",
+    "F27",
+    "F3",
+    "F6",
+    "F9",
+    "F2",
+    "F5",
+    "F8",
+    "N2",
+    "N5",
+    "N3",
+    "N6",
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W7"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "cove"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "cove"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 6,
+   "review_refs": []
+  },
+  {
+   "id": "mb-cove/treachery",
+   "kind": "mission-book-scenario",
+   "book": "mb-cove",
+   "book_product": "cove",
+   "number_in_book": 6,
+   "title": "Treachery",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Cove Campaign – Terror of the Seas",
+    "faction": "Cove",
+    "index": 3
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 12,
+   "pages": [
+    30,
+    34
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "No product list is printed. The Campaign Rules (p. 13) refer to the campaign rules in the first Mission Book of the Core Game, and the setup names Castle tiles and the Center tile C1 with the Dragon Utopia next to the Cove and Sea tiles (p. 30). No Ship model or other naval component is mentioned.",
+   "tile_ids_named": [
+    "S3",
+    "S9",
+    "F3",
+    "F6",
+    "F9",
+    "F25",
+    "F26",
+    "F27",
+    "N22",
+    "N3",
+    "N6",
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "C1"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "cove"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "cove"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 7,
+   "review_refs": []
+  },
+  {
+   "id": "mb-sg2/ascension",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg2",
+   "book_product": "sg-regular",
+   "number_in_book": 1,
+   "title": "Ascension",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 4,
+    "max": 4
+   },
+   "length_rounds": 10,
+   "pages": [
+    11,
+    12
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 4
+    },
+    {
+     "type": "near",
+     "count": 6
+    },
+    {
+     "type": "center",
+     "count": 2
+    },
+    {
+     "type": "far",
+     "count": 8
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "sg-regular"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 4,
+   "review_refs": []
+  },
+  {
+   "id": "mb-sg2/emerald-isles",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg2",
+   "book_product": "sg-regular",
+   "number_in_book": 2,
+   "title": "Emerald Isles",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 4,
+    "max": 4
+   },
+   "length_rounds": 16,
+   "pages": [
+    13,
+    14
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 4
+    },
+    {
+     "type": "near",
+     "count": 2
+    },
+    {
+     "type": "near",
+     "count": 4
+    },
+    {
+     "type": "center",
+     "count": 2
+    },
+    {
+     "type": "far",
+     "count": 8
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "sg-regular"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 3,
+   "review_refs": []
+  },
+  {
+   "id": "mb-sg2/realm-of-chaos",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg2",
+   "book_product": "sg-regular",
+   "number_in_book": 3,
+   "title": "Realm of Chaos",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 4
+   },
+   "length_rounds": 14,
+   "pages": [
+    15,
+    17
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "C1"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": {
+      "2_players": 2,
+      "4_players": 4
+     }
+    },
+    {
+     "type": "far",
+     "count": {
+      "2_players": 4,
+      "4_players": 6
+     }
+    },
+    {
+     "type": "near",
+     "count": {
+      "2_players": 6,
+      "4_players": 4
+     }
+    }
+   ],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "sg-regular"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 4,
+   "review_refs": []
+  },
+  {
+   "id": "mb-sg2/loss-of-innocence",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg2",
+   "book_product": "sg-regular",
+   "number_in_book": 4,
+   "title": "Loss of Innocence",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 3,
+    "max": 3
+   },
+   "length_rounds": 11,
+   "pages": [
+    18,
+    19
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [
+    "C2"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 3
+    },
+    {
+     "type": "far",
+     "count": 3
+    },
+    {
+     "type": "near",
+     "count": 3
+    }
+   ],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "sg-regular"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 3,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p18",
+     "what": "the intro speaks of \"you and your ally\" in a 3-player scenario without an alliance rule",
+     "suggestion": "ignore the intro sentence"
+    }
+   ]
+  },
+  {
+   "id": "mb-sg2/crimson-and-clover",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg2",
+   "book_product": "sg-regular",
+   "number_in_book": 5,
+   "title": "Crimson and Clover",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 4
+   },
+   "length_rounds": 14,
+   "pages": [
+    20,
+    21
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": {
+      "per_player": 1,
+      "2_players": 2,
+      "3_players": 3,
+      "4_players": 4
+     }
+    },
+    {
+     "type": "far",
+     "count": {
+      "per_player": 2,
+      "2_players": 4,
+      "3_players": 6,
+      "4_players": 8
+     }
+    },
+    {
+     "type": "near",
+     "count": 3
+    },
+    {
+     "type": "other",
+     "count": {
+      "per_player": 1,
+      "additional": 1,
+      "2_players": 3,
+      "3_players": 4,
+      "4_players": 5
+     }
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "sg-regular"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 4,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p20",
+     "what": "a winner is named at the end of round 14, and \"all players lose\" if the condition is not met by then",
+     "suggestion": "unresolved; decide before play"
+    }
+   ]
+  },
+  {
+   "id": "mb-sg2/a-devilish-plan",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg2",
+   "book_product": "sg-regular",
+   "number_in_book": 6,
+   "title": "A Devilish Plan",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Inferno Campaign - Makers of Sorrows",
+    "faction": "Inferno",
+    "index": 1
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 12,
+   "pages": [
+    25,
+    30
+   ],
+   "products_stated_in_text": [
+    {
+     "product": "rampart",
+     "strength": "required",
+     "page": 25,
+     "note": "printed: playable with the Rampart and Inferno Expansions"
+    },
+    {
+     "product": "inferno",
+     "strength": "required",
+     "page": 25,
+     "note": "printed: playable with the Rampart and Inferno Expansions"
+    }
+   ],
+   "requirements_note_from_book": "Printed at the top of the scenario: 'The scenario is playable with the Rampart and Inferno Expansions.' Nothing else is said. The Core Game is implied (the Campaign Rules point to its first Mission Book, and scenarios 2 and 3 cite the Core Rulebook), and the setup also uses Castle tiles and Castle Hero models whose source the book does not name. This book's own component list (p. 3) contains no faction unit decks or Town boards, so the Inferno faction required here is not supplied by this box.",
+   "tile_ids_named": [
+    "S3",
+    "S4",
+    "S6",
+    "F3",
+    "F6",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "N3",
+    "N7",
+    "C1"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "inferno",
+    "rampart"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "inferno",
+    "rampart",
+    "sg-regular"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 3,
+   "review_refs": []
+  },
+  {
+   "id": "mb-sg2/strike-the-iron-while-its-cold",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg2",
+   "book_product": "sg-regular",
+   "number_in_book": 7,
+   "title": "Strike the Iron While It’s Cold",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Inferno Campaign - Makers of Sorrows",
+    "faction": "Inferno",
+    "index": 2
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 13,
+   "pages": [
+    31,
+    35
+   ],
+   "products_stated_in_text": [
+    {
+     "product": "rampart",
+     "strength": "required",
+     "page": 31,
+     "note": "printed: playable with the Rampart and Inferno Expansions"
+    },
+    {
+     "product": "inferno",
+     "strength": "required",
+     "page": 31,
+     "note": "printed: playable with the Rampart and Inferno Expansions"
+    }
+   ],
+   "requirements_note_from_book": "Printed at the top of the scenario: 'The scenario is playable with the Rampart and Inferno Expansions.' Nothing else is said. The setup also calls for Castle, Necropolis and Dungeon tiles and for many unit cards whose source the book does not name (it does place the Near tiles N1-N6 in the Core Game, p. 37, and cites the Core Rulebook). This box does not supply the Inferno faction.",
+   "tile_ids_named": [
+    "S3",
+    "S6",
+    "F16",
+    "F17",
+    "F18",
+    "F1",
+    "F4",
+    "F7",
+    "F2",
+    "F5",
+    "F8",
+    "F3",
+    "F6",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "N1",
+    "N4",
+    "N11",
+    "N12",
+    "C5"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core",
+    "inferno",
+    "rampart"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "inferno",
+    "rampart",
+    "sg-regular"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 7,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p32-33",
+     "what": "the Lose paragraph is garbled (the Town clause hangs on the retreat sentence) and clashes with rules that let Towns fall",
+     "suggestion": "read: lose when the countdown started by 2 fallen Towns runs out"
+    }
+   ]
+  },
+  {
+   "id": "mb-sg2/keepers-of-sorrows",
+   "kind": "mission-book-scenario",
+   "book": "mb-sg2",
+   "book_product": "sg-regular",
+   "number_in_book": 8,
+   "title": "Keepers of Sorrows",
+   "mode": "campaign",
+   "campaign": {
+    "name": "Inferno Campaign - Makers of Sorrows",
+    "faction": "Inferno",
+    "index": 3
+   },
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 13,
+   "pages": [
+    36,
+    42
+   ],
+   "products_stated_in_text": [
+    {
+     "product": "conflux",
+     "strength": "required",
+     "page": 36,
+     "note": "printed: playable with the Conflux and Inferno Expansions"
+    },
+    {
+     "product": "inferno",
+     "strength": "required",
+     "page": 36,
+     "note": "printed: playable with the Conflux and Inferno Expansions"
+    }
+   ],
+   "requirements_note_from_book": "Printed at the top of the scenario: 'The scenario is playable with the Conflux and Inferno Expansions.' The map setup also names 'all Near tiles from the Core Game (N1-N6)'. The source of the One-way Monolith tokens is not stated (this book's component list has Monolith models only). This box does not supply the Inferno faction.",
+   "tile_ids_named": [
+    "S6",
+    "F16",
+    "F17",
+    "F18",
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5",
+    "N6",
+    "N14",
+    "N15",
+    "N16",
+    "N17",
+    "N20",
+    "N21"
+   ],
+   "generic_tile_requirements": [
+    {
+     "type": "other",
+     "count": 3
+    }
+   ],
+   "products_of_named_tiles": [
+    "conflux",
+    "core",
+    "inferno"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "conflux",
+    "core",
+    "inferno",
+    "sg-regular"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 7,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p36",
+     "what": "starting Building Materials not printed; Phoenixes listed twice",
+     "suggestion": "unknown - gap"
+    }
+   ]
+  },
+  {
+   "id": "mb-naval/barbarian-breakout",
+   "kind": "mission-book-scenario",
+   "book": "mb-naval",
+   "book_product": "naval-battles",
+   "number_in_book": 1,
+   "title": "Barbarian Breakout",
+   "mode": "cooperative",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 4
+   },
+   "length_rounds": 11,
+   "pages": [
+    11,
+    13
+   ],
+   "products_stated_in_text": [
+    {
+     "product": "stronghold",
+     "strength": "optional",
+     "page": 11,
+     "note": "Stronghold is recommended for the Enemy Town; any unused faction may be used instead"
+    }
+   ],
+   "requirements_note_from_book": "No product list is printed. The text recommends the Stronghold faction for the Enemy Town and explicitly allows any other unused faction for players who do not own that expansion. Of the Naval Battles components the scenario text only calls for Empowered Ability tokens (and, through them, Empowered Ability cards); it mentions no Creature Bank, Stack token, Naval Combat board or Sea tile. Tiles are generic: Starting, Far, and Near tiles with an Obelisk.",
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": {
+      "2_players": 3,
+      "3_players": 4,
+      "4_players": 5
+     }
+    },
+    {
+     "type": "near",
+     "count": {
+      "2_players": 3,
+      "3_players": 4,
+      "4_players": 5
+     }
+    },
+    {
+     "type": "far",
+     "count": {
+      "2_players": 4,
+      "3_players": 6,
+      "4_players": 8
+     }
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "naval-battles"
+   ],
+   "products_optional": [
+    "stronghold"
+   ],
+   "all_required_products_in_pavels_boxes": false,
+   "missing_or_unconfirmed_products": [
+    "naval-battles"
+   ],
+   "issues_logged": 4,
+   "review_refs": []
+  },
+  {
+   "id": "mb-naval/gorlams-tentacle-swampland",
+   "kind": "mission-book-scenario",
+   "book": "mb-naval",
+   "book_product": "naval-battles",
+   "number_in_book": 2,
+   "title": "Gorlam's Tentacle Swampland",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": 14,
+   "pages": [
+    14,
+    15
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "No product is named. The scenario text relies on three things from this expansion: Creature Banks (reward rule), Empowered Ability tokens, and Naval Combat (timed event). The map uses only generic tiles (2 Starting, 3 Near, 4 Far) and no Sea tiles.",
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 2
+    },
+    {
+     "type": "near",
+     "count": 3
+    },
+    {
+     "type": "far",
+     "count": 4
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "naval-battles"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": false,
+   "missing_or_unconfirmed_products": [
+    "naval-battles"
+   ],
+   "issues_logged": 4,
+   "review_refs": []
+  },
+  {
+   "id": "mb-naval/island-of-fire",
+   "kind": "mission-book-scenario",
+   "book": "mb-naval",
+   "book_product": "naval-battles",
+   "number_in_book": 3,
+   "title": "Island of Fire",
+   "mode": "solo",
+   "campaign": null,
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "length_rounds": 16,
+   "pages": [
+    16,
+    21
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": "No product is named. The scenario cannot be played without this expansion's Creature Bank material: its victory condition is to win at every Creature Bank, and the tokens, their Unit cards and the Stack tokens are Naval Battles components. The map uses only generic tiles (1 Starting, 4 Near, 2 Far). The story layer additionally presupposes a Water Wheel, at least two Witch Huts and Trading Posts, and names tile F5 with a Mystical Garden, without saying which products' tiles carry them.",
+   "tile_ids_named": [],
+   "generic_tile_requirements": [
+    {
+     "type": "starting",
+     "count": 1
+    },
+    {
+     "type": "near",
+     "count": 4
+    },
+    {
+     "type": "far",
+     "count": 2
+    }
+   ],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [
+    "F5"
+   ],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core",
+    "naval-battles"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": false,
+   "missing_or_unconfirmed_products": [
+    "naval-battles"
+   ],
+   "issues_logged": 6,
+   "review_refs": [
+    {
+     "finding": "R-38",
+     "pages": "p16, p18",
+     "what": "\"first resolve\" the story effect against \"the field is not resolved\"",
+     "suggestion": "unresolved"
+    }
+   ]
+  },
+  {
+   "id": "intro/introduction-scenario",
+   "kind": "tutorial",
+   "book": "intro-scenario",
+   "book_product": "core",
+   "number_in_book": 1,
+   "title": "Introduction Scenario",
+   "mode": "clash",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": {
+    "note": "no last round printed; the deciding Combat is forced at the end of round 8 at the latest (p20)"
+   },
+   "pages": [
+    3,
+    30
+   ],
+   "products_stated_in_text": [
+    {
+     "product": "core",
+     "strength": "required",
+     "page": 3,
+     "note": "Core Game components only"
+    }
+   ],
+   "requirements_note_from_book": "Core Game components only; expansions are not explained in the booklet.",
+   "tile_ids_named": [
+    "S1",
+    "S2",
+    "F4",
+    "F5",
+    "F7",
+    "F8",
+    "N1",
+    "N2"
+   ],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [
+    "core"
+   ],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": 25,
+   "review_refs": []
+  },
+  {
+   "id": "tournament/last-chance",
+   "kind": "tournament-scenario",
+   "book": "tournament-book",
+   "book_product": "core",
+   "number_in_book": 1,
+   "title": "Last Chance",
+   "mode": "tournament (1 vs 1)",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": 8,
+   "pages": [
+    5,
+    5
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": null,
+   "review_refs": [
+    {
+     "finding": "R-36"
+    },
+    {
+     "finding": "R-37"
+    }
+   ]
+  },
+  {
+   "id": "tournament/the-great-race",
+   "kind": "tournament-scenario",
+   "book": "tournament-book",
+   "book_product": "core",
+   "number_in_book": 2,
+   "title": "The Great Race",
+   "mode": "tournament (1 vs 1)",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": 11,
+   "pages": [
+    6,
+    6
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": null,
+   "review_refs": [
+    {
+     "finding": "R-36"
+    },
+    {
+     "finding": "R-37"
+    }
+   ]
+  },
+  {
+   "id": "tournament/unexpected-inheritance",
+   "kind": "tournament-scenario",
+   "book": "tournament-book",
+   "book_product": "core",
+   "number_in_book": 3,
+   "title": "Unexpected Inheritance",
+   "mode": "tournament (1 vs 1)",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": 14,
+   "pages": [
+    7,
+    8
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": null,
+   "review_refs": [
+    {
+     "finding": "R-36"
+    },
+    {
+     "finding": "R-37"
+    }
+   ]
+  },
+  {
+   "id": "battlefield/bf-adventure-small",
+   "kind": "battlefield-mode",
+   "book": "battlefield-rulebook",
+   "book_product": "battlefield",
+   "number_in_book": 1,
+   "title": "Adventure Mode - Small",
+   "mode": "battlefield",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": {
+    "note": "The Adventure ends with the 9th round (rounds 1-8 with an Adventure card draw, round 9 without a draw), then one Battlefield Combat."
+   },
+   "pages": [
+    6,
+    6
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "battlefield",
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": null,
+   "review_refs": [
+    {
+     "finding": "R-34"
+    },
+    {
+     "finding": "R-35"
+    }
+   ]
+  },
+  {
+   "id": "battlefield/bf-adventure-medium",
+   "kind": "battlefield-mode",
+   "book": "battlefield-rulebook",
+   "book_product": "battlefield",
+   "number_in_book": 2,
+   "title": "Adventure Mode - Medium",
+   "mode": "battlefield",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": {
+    "note": "The Adventure ends with the 13th round (rounds 1-12 with an Adventure card draw, round 13 without a draw), then one Battlefield Combat."
+   },
+   "pages": [
+    6,
+    6
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "battlefield",
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": null,
+   "review_refs": [
+    {
+     "finding": "R-34"
+    },
+    {
+     "finding": "R-35"
+    }
+   ]
+  },
+  {
+   "id": "battlefield/bf-adventure-large",
+   "kind": "battlefield-mode",
+   "book": "battlefield-rulebook",
+   "book_product": "battlefield",
+   "number_in_book": 3,
+   "title": "Adventure Mode - Large",
+   "mode": "battlefield",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": {
+    "note": "The Adventure ends with the 16th round (rounds 1-15 with an Adventure card draw, round 16 without a draw), then one Battlefield Combat."
+   },
+   "pages": [
+    6,
+    6
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "battlefield",
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": null,
+   "review_refs": [
+    {
+     "finding": "R-34"
+    },
+    {
+     "finding": "R-35"
+    }
+   ]
+  },
+  {
+   "id": "battlefield/bf-skirmish-large",
+   "kind": "battlefield-mode",
+   "book": "battlefield-rulebook",
+   "book_product": "battlefield",
+   "number_in_book": 4,
+   "title": "Skirmish Mode - LARGE",
+   "mode": "battlefield",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": {
+    "note": "One Battlefield Combat; no round limit is printed."
+   },
+   "pages": [
+    10,
+    10
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "battlefield",
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": null,
+   "review_refs": [
+    {
+     "finding": "R-34"
+    },
+    {
+     "finding": "R-35"
+    }
+   ]
+  },
+  {
+   "id": "battlefield/bf-skirmish-medium",
+   "kind": "battlefield-mode",
+   "book": "battlefield-rulebook",
+   "book_product": "battlefield",
+   "number_in_book": 5,
+   "title": "Skirmish Mode - MEDIUM",
+   "mode": "battlefield",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": {
+    "note": "One Battlefield Combat; no round limit is printed."
+   },
+   "pages": [
+    10,
+    10
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "battlefield",
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": null,
+   "review_refs": [
+    {
+     "finding": "R-34"
+    },
+    {
+     "finding": "R-35"
+    }
+   ]
+  },
+  {
+   "id": "battlefield/bf-skirmish-short",
+   "kind": "battlefield-mode",
+   "book": "battlefield-rulebook",
+   "book_product": "battlefield",
+   "number_in_book": 6,
+   "title": "Skirmish Mode - SHORT",
+   "mode": "battlefield",
+   "campaign": null,
+   "players": {
+    "min": 2,
+    "max": 2
+   },
+   "length_rounds": {
+    "note": "One Battlefield Combat; no round limit is printed."
+   },
+   "pages": [
+    10,
+    10
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "battlefield",
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": null,
+   "review_refs": [
+    {
+     "finding": "R-34"
+    },
+    {
+     "finding": "R-35"
+    }
+   ]
+  },
+  {
+   "id": "battlefield/bf-regular-games",
+   "kind": "battlefield-mode",
+   "book": "battlefield-rulebook",
+   "book_product": "battlefield",
+   "number_in_book": 7,
+   "title": "Battlefield in Regular Games",
+   "mode": "battlefield",
+   "campaign": null,
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "length_rounds": {
+    "note": "Set by the scenario. A fight against Neutral Units on the Battlefield board has no round limit."
+   },
+   "pages": [
+    11,
+    11
+   ],
+   "products_stated_in_text": [],
+   "requirements_note_from_book": null,
+   "tile_ids_named": [],
+   "generic_tile_requirements": [],
+   "products_of_named_tiles": [],
+   "tile_ids_in_pool_notes": [],
+   "products_of_tile_pools": [],
+   "products_required_derived": [
+    "battlefield",
+    "core"
+   ],
+   "products_optional": [],
+   "all_required_products_in_pavels_boxes": true,
+   "missing_or_unconfirmed_products": [],
+   "issues_logged": null,
+   "review_refs": [
+    {
+     "finding": "R-34"
+    },
+    {
+     "finding": "R-35"
+    }
+   ]
+  }
+ ]
+}

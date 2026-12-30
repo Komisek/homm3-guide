@@ -1,0 +1,1135 @@
+{
+ "_about": {
+  "what": "Registry of the sources used for the analysis and to be deep-linked from the app.",
+  "extraction": "URLs and registry hashes: copied from the skill's official-source-registry.md (verified there on 2026-11-01). HTTP status, sizes and dates: our own HEAD requests on 2026-12-30 (all 44 returned 200). Page counts: pdfinfo on the local archive.",
+  "limits": [
+   "The landing page https://archon-studio.com/downloads/heroes-iii answered HTTP 403 to automated requests on 2026-12-30, so the list of links on that page could not be re-read; each direct file URL was checked individually instead.",
+   "Czech companion PDFs were not opened; only their URLs were verified.",
+   "Nothing was downloaded into the output; hashes of published files were computed in-stream for the five files whose local copies differ."
+  ],
+  "deep_link_rule": "Open '<url>#page=<n>' - printed page numbers equal PDF page indexes in every official book."
+ },
+ "landing_pages": [
+  {
+   "id": "archon-downloads",
+   "url": "https://archon-studio.com/downloads/heroes-iii",
+   "official": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "status": "HTTP 403 for automated clients (page exists for browsers per the skill registry, 2026-11-01)"
+   }
+  }
+ ],
+ "documents": [
+  {
+   "id": "rulebook",
+   "kind": "rules",
+   "title": "Core Rulebook",
+   "product": "core",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/homm-rulebook_EN.pdf",
+   "file_name": "homm-rulebook_EN.pdf",
+   "pages": 40,
+   "pages_in_skill_registry": 40,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2022",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "d00921795733b37fbf968f1db01bc735f692399b72ddc3abd76a3d8ce67c214e",
+   "sha256_local_archive": "d00921795733b37fbf968f1db01bc735f692399b72ddc3abd76a3d8ce67c214e",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "14757161",
+    "last_modified": "Wed, 31 Jan 2024 10:08:13 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/HoMM-Rulebook_CZ.pdf",
+    "sha256_registry": "f6e06dc2f0893c789cc42505682482a3f43db230371ae1f7d93c727fe043f9a6",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "19692562",
+     "last_modified": "Mon, 29 Apr 2024 09:55:17 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "mb-core",
+   "kind": "mission_book",
+   "title": "Core Mission Book",
+   "product": "core",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/homm-mission-book_EN.pdf",
+   "file_name": "homm-mission-book_EN.pdf",
+   "pages": 32,
+   "pages_in_skill_registry": 32,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2022",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "cc8f05bc2b428dd2bbbdddc800ca3d80896f876c19f22a25fbc9ae3e3f11e2a2",
+   "sha256_local_archive": "cc8f05bc2b428dd2bbbdddc800ca3d80896f876c19f22a25fbc9ae3e3f11e2a2",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "8781226",
+    "last_modified": "Wed, 31 Jan 2024 10:08:24 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/HoMM-Mission-Book_CZ.pdf",
+    "sha256_registry": "7f5299453506552d5d7966c61a992e62bca2833c9c5ebac878f9c6754a2a11bb",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "9938980",
+     "last_modified": "Mon, 29 Apr 2024 09:55:19 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "mb-sg",
+   "kind": "mission_book",
+   "title": "Stretch Goals Mission Book (Tower + first-campaign stretch goals)",
+   "product": "tower-sg",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/homm-sg-mission-book_EN.pdf",
+   "file_name": "homm-sg-mission-book_EN.pdf",
+   "pages": 44,
+   "pages_in_skill_registry": 44,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2022",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "fc10eae8222ddf715dff1869c4cfa62901490afb5525527ce67594682c544c23",
+   "sha256_local_archive": "fc10eae8222ddf715dff1869c4cfa62901490afb5525527ce67594682c544c23",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "5282515",
+    "last_modified": "Wed, 31 Jan 2024 10:08:32 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/HoMM-SG-Mission-Book_CZ.pdf",
+    "sha256_registry": "5eff1ea82a4e52b3fd7c0bafa7cfc6322bfdca2a58882eb81d1f64ad7975dc67",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "6770290",
+     "last_modified": "Mon, 29 Apr 2024 09:55:19 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "mb-rampart",
+   "kind": "mission_book",
+   "title": "Rampart Mission Book",
+   "product": "rampart",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/homm-rampart-mission-book_EN.pdf",
+   "file_name": "homm-rampart-mission-book_EN.pdf",
+   "pages": 28,
+   "pages_in_skill_registry": 28,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2022",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "13c3cebb7bcd6fdac8486f86db41e075b0c7aa0605e31a2b64b273bbe3df096b",
+   "sha256_local_archive": "13c3cebb7bcd6fdac8486f86db41e075b0c7aa0605e31a2b64b273bbe3df096b",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "3708137",
+    "last_modified": "Wed, 31 Jan 2024 10:08:24 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/HoMM-Rampart-Mission-Book_CZ.pdf",
+    "sha256_registry": "9f647e2d18bfcd5b3618e3496f42b188b1a549b89422d3f67a221bd6ddc8d491",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "4948512",
+     "last_modified": "Mon, 29 Apr 2024 09:55:20 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "mb-fortress",
+   "kind": "mission_book",
+   "title": "Fortress Mission Book",
+   "product": "fortress",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/homm-fortress-mission-book_EN.pdf",
+   "file_name": "homm-fortress-mission-book_EN.pdf",
+   "pages": 28,
+   "pages_in_skill_registry": 28,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2022",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "e3285a3f0b207e49b4a9327790930c382574ea1b08b34f3993201dbf3e4426bf",
+   "sha256_local_archive": "e3285a3f0b207e49b4a9327790930c382574ea1b08b34f3993201dbf3e4426bf",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "3750137",
+    "last_modified": "Wed, 31 Jan 2024 10:08:32 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/HoMM-Fortress-Mission-Book_CZ.pdf",
+    "sha256_registry": "182aed68b4e48a335f64b67cac3de80e51aa569e9790b6de922bffe7f3617603",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "6953735",
+     "last_modified": "Mon, 29 Apr 2024 09:55:19 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "mb-inferno",
+   "kind": "mission_book",
+   "title": "Inferno Mission Book",
+   "product": "inferno",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/homm-inferno-mission-book_EN.pdf",
+   "file_name": "homm-inferno-mission-book_EN.pdf",
+   "pages": 16,
+   "pages_in_skill_registry": 16,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2022",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "417e550c36d2d14bb77bcfbec24fa7c75379d7526b7c361bf17c22d87ef1c811",
+   "sha256_local_archive": "417e550c36d2d14bb77bcfbec24fa7c75379d7526b7c361bf17c22d87ef1c811",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "2766109",
+    "last_modified": "Wed, 31 Jan 2024 10:08:32 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/HoMM-Inferno-Mission-Book_CZ.pdf",
+    "sha256_registry": "3955699f59a19117c0a56f51517eb2bef3c43ade534d3c67c7d80eda0e267c44",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "5361188",
+     "last_modified": "Mon, 29 Apr 2024 09:55:19 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "tournament-book",
+   "kind": "rules",
+   "title": "Tournament Book",
+   "product": "core",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/homm-tournament-book_EN.pdf",
+   "file_name": "homm-tournament-book_EN.pdf",
+   "pages": 12,
+   "pages_in_skill_registry": 12,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2022",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "bec8b85810adcd4fe5da7947f26dd680568f1e49298c4519615f3808de1cdab1",
+   "sha256_local_archive": "bec8b85810adcd4fe5da7947f26dd680568f1e49298c4519615f3808de1cdab1",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "1651083",
+    "last_modified": "Wed, 31 Jan 2024 10:08:32 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/HoMM-Tournament-Book_CZ.pdf",
+    "sha256_registry": "2c6d2b01747c0bc8e1dfa86bf66ebbc40b1f2b3bff566edbfdcf2b4e70b80fa9",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "2120598",
+     "last_modified": "Mon, 29 Apr 2024 09:55:19 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "battlefield-rulebook",
+   "kind": "rules",
+   "title": "Battlefield Rulebook",
+   "product": "battlefield",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/homm-battlefield-rulebook_EN.pdf",
+   "file_name": "homm-battlefield-rulebook_EN.pdf",
+   "pages": 16,
+   "pages_in_skill_registry": 16,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2022",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "ffe7f35f937176b0be9a216a410d511ce7520f854e799ee25b22c20b30ed2cc3",
+   "sha256_local_archive": "ffe7f35f937176b0be9a216a410d511ce7520f854e799ee25b22c20b30ed2cc3",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "3662841",
+    "last_modified": "Wed, 31 Jan 2024 10:08:32 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/HoMM-Battlefield-Rulebook_CZ.pdf",
+    "sha256_registry": "e4d452d98ad885fd2b3bf700d0d84d3e12b4b8d52759a8a32754dfbfe0aa72b8",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "6766716",
+     "last_modified": "Mon, 29 Apr 2024 09:55:19 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "astrologers-answer",
+   "kind": "clarifications",
+   "title": "Astrologers Answer (Designer's Commentary)",
+   "product": "core",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/homm-designers-commentary_EN.pdf",
+   "file_name": "homm-designers-commentary_EN.pdf",
+   "pages": 12,
+   "pages_in_skill_registry": 12,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2023",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "d484f9c5b05714ad2beeb5c6275c1df1abd6d2e04e7a243aa8739ca0419670c8",
+   "sha256_local_archive": "d484f9c5b05714ad2beeb5c6275c1df1abd6d2e04e7a243aa8739ca0419670c8",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "6478278",
+    "last_modified": "Wed, 31 Jan 2024 10:08:32 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/HoMM-Designer%E2%80%99s-Commentary_CZ.pdf",
+    "sha256_registry": "8336649c19ccb2e21f4d41df162df8b1af8796c6662bb231d022708470cbbac4",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "5666627",
+     "last_modified": "Mon, 29 Apr 2024 09:55:19 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "intro-scenario",
+   "kind": "rules",
+   "title": "Introduction Scenario (Rulebook Supplement)",
+   "product": "intro",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/ENG%20HoMM%20-%20Rulebook%20Supplement%20-%20WEB_EN.pdf",
+   "file_name": "ENG HoMM - Rulebook Supplement - WEB_EN.pdf",
+   "pages": 32,
+   "pages_in_skill_registry": 32,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2024",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "25ff20e3921eac130da214f1f1b2d6b0717d10c969513d429a7f6e0dda9f09b4",
+   "sha256_local_archive": "25ff20e3921eac130da214f1f1b2d6b0717d10c969513d429a7f6e0dda9f09b4",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "10662323",
+    "last_modified": "Tue, 26 Nov 2024 11:08:28 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/CZ%20HoMM%20-%20Rulebook%20Supplement%20-%20WEB_CZ.pdf",
+    "sha256_registry": "52620a59ad8074cf00d54ca396d03e2c175624ff92c1caf2104aaaa749276cee",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "10707277",
+     "last_modified": "Tue, 26 Nov 2024 11:08:28 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "mb-stronghold",
+   "kind": "mission_book",
+   "title": "Stronghold Mission Book",
+   "product": "stronghold",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Stronghold-Mission-Book_EN.pdf",
+   "file_name": "HoMM-Stronghold-Mission-Book_EN.pdf",
+   "pages": 36,
+   "pages_in_skill_registry": 36,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2024",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "7776189784186bfd736413325403f2b5fe6b476bae49f43f36d0eb8e037738a2",
+   "sha256_local_archive": "7776189784186bfd736413325403f2b5fe6b476bae49f43f36d0eb8e037738a2",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "10466295",
+    "last_modified": "Tue, 05 Aug 2025 13:55:23 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/HoMM-Stronghold-Mission-Book_CZ.pdf",
+    "sha256_registry": "6bd61a529de5e5a094527b6a4c1300e8d9970e327aa8733aa870c74d310e6a61",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "7583549",
+     "last_modified": "Mon, 13 Jul 2026 10:55:20 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "mb-conflux",
+   "kind": "mission_book",
+   "title": "Conflux Mission Book",
+   "product": "conflux",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Conflux-Mission-Book_EN.pdf",
+   "file_name": "HoMM-Conflux-Mission-Book_EN.pdf",
+   "pages": 48,
+   "pages_in_skill_registry": 48,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2024",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "83a21a47f941cdd03cdb8d110f76921fcf5894aa572b6422e8a45a78a551f473",
+   "sha256_local_archive": "83a21a47f941cdd03cdb8d110f76921fcf5894aa572b6422e8a45a78a551f473",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "12634575",
+    "last_modified": "Tue, 05 Aug 2025 13:55:21 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/HoMM-Conflux-Mission-Book_CZ.pdf",
+    "sha256_registry": "3db04609654fa6c7bf2548de0dd659e11c19d8bfb7b6ade7451d3a233333d9b5",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "10047768",
+     "last_modified": "Mon, 13 Jul 2026 10:55:20 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "mb-cove",
+   "kind": "mission_book",
+   "title": "Cove Mission Book",
+   "product": "cove",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Cove-Mission-Book_EN.pdf",
+   "file_name": "HoMM-Cove-Mission-Book_EN.pdf",
+   "pages": 40,
+   "pages_in_skill_registry": 40,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2024",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "3cd6f458da92a34643fb5573469cc55b94868c1217ecf8ea9e509fcde07f8b1e",
+   "sha256_local_archive": "3cd6f458da92a34643fb5573469cc55b94868c1217ecf8ea9e509fcde07f8b1e",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "6026892",
+    "last_modified": "Tue, 05 Aug 2025 13:55:25 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/HoMM-Cove-Mission-Book_CZ.pdf",
+    "sha256_registry": "3de4ac22c730f43c19c6157e47f4948ccf1e2f767fba02cf0b1b696d4c849923",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "7770200",
+     "last_modified": "Mon, 13 Jul 2026 10:55:20 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "mb-naval",
+   "kind": "mission_book",
+   "title": "Naval Battles Mission Book",
+   "product": "naval-battles",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Naval-Battles-Mission-Book_EN.pdf",
+   "file_name": "HoMM-Naval-Battles-Mission-Book_EN.pdf",
+   "pages": 24,
+   "pages_in_skill_registry": 24,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2024",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "64194c711ce3bed723a3952e55b6a379a208aad696b6ba534050149f3fb930c7",
+   "sha256_local_archive": "64194c711ce3bed723a3952e55b6a379a208aad696b6ba534050149f3fb930c7",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "8943320",
+    "last_modified": "Tue, 05 Aug 2025 13:55:23 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/HoMM-Naval-Battles-Mission-Book_CZ.pdf",
+    "sha256_registry": "d6cc79b15576ffe458a0b75f623e3d4c3f8a47e1e9502453e5b9fb0036bac1c5",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "5282486",
+     "last_modified": "Mon, 13 Jul 2026 10:55:20 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "mb-sg2",
+   "kind": "mission_book",
+   "title": "Additional Content Mission Book (SG2)",
+   "product": "sg-regular",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-SG2-Mission-Book_EN.pdf",
+   "file_name": "HoMM-SG2-Mission-Book_EN.pdf",
+   "pages": 48,
+   "pages_in_skill_registry": 48,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2024",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "e55a0d9a4ca68bd4c26402754bcfc8e290ab21ce51f8fcc5e25887247905e62b",
+   "sha256_local_archive": "e55a0d9a4ca68bd4c26402754bcfc8e290ab21ce51f8fcc5e25887247905e62b",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "9195026",
+    "last_modified": "Tue, 05 Aug 2025 13:55:23 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": {
+    "url": "https://archon-studio.com/files/manuals/homm/HoMM-SG2-Mission-Book_CZ.pdf",
+    "sha256_registry": "c08561d7251c8903f6616b9fc319e4e8a8b041b5ca93532c77ce2ed70061cfa1",
+    "language": "cs",
+    "http_check": {
+     "date": "2026-12-30",
+     "method": "HEAD",
+     "status": "HTTP/2 200",
+     "content_length": "9850354",
+     "last_modified": "Mon, 13 Jul 2026 12:23:22 GMT"
+    },
+    "note": "Not downloaded or read in this analysis; URL verified only."
+   }
+  },
+  {
+   "id": "cg-core",
+   "kind": "content_guide",
+   "title": "Core Game Content Guide",
+   "product": "core",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Core-Game-Content-Guide_EN.pdf",
+   "file_name": "HoMM-Core-Game-Content-Guide_EN.pdf",
+   "pages": 37,
+   "pages_in_skill_registry": 37,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2023",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "52cace15c7d74d468fa201d7f739a6e7caf02e032c044db6342f1f08510f28ad",
+   "sha256_local_archive": "52cace15c7d74d468fa201d7f739a6e7caf02e032c044db6342f1f08510f28ad",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "16002469",
+    "last_modified": "Tue, 14 May 2024 14:13:20 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": null
+  },
+  {
+   "id": "cg-tower-sg",
+   "kind": "content_guide",
+   "title": "Tower + Stretch Goals Content Guide",
+   "product": "tower-sg",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Tower+SG-Content-Guide_EN.pdf",
+   "file_name": "HoMM-Tower+SG-Content-Guide_EN.pdf",
+   "pages": 30,
+   "pages_in_skill_registry": 30,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2023",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "4f7269230d4b5bab140062f2c2dc05ab9677a2fee6a05590bfd64c0ee78ed5b6",
+   "sha256_local_archive": "4f7269230d4b5bab140062f2c2dc05ab9677a2fee6a05590bfd64c0ee78ed5b6",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "25837986",
+    "last_modified": "Tue, 14 May 2024 14:13:40 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": null
+  },
+  {
+   "id": "cg-rampart",
+   "kind": "content_guide",
+   "title": "Rampart Content Guide",
+   "product": "rampart",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Rampart-Content-Guide_EN.pdf",
+   "file_name": "HoMM-Rampart-Content-Guide_EN.pdf",
+   "pages": 20,
+   "pages_in_skill_registry": 20,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2023",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "98e62c00d222f9295433a369b544f042e1f3522765e8621319a5d7e74a38df84",
+   "sha256_local_archive": "98e62c00d222f9295433a369b544f042e1f3522765e8621319a5d7e74a38df84",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "21684576",
+    "last_modified": "Tue, 14 May 2024 14:13:34 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": null
+  },
+  {
+   "id": "cg-fortress",
+   "kind": "content_guide",
+   "title": "Fortress Content Guide",
+   "product": "fortress",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Fortress-Content-Guide_EN.pdf",
+   "file_name": "HoMM-Fortress-Content-Guide_EN.pdf",
+   "pages": 21,
+   "pages_in_skill_registry": 21,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2023",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "884ffea2400355e0c5ce6423c40af36313e2b0d6873b40970c345983d6c4550a",
+   "sha256_local_archive": "884ffea2400355e0c5ce6423c40af36313e2b0d6873b40970c345983d6c4550a",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "15556890",
+    "last_modified": "Tue, 14 May 2024 14:13:25 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": null
+  },
+  {
+   "id": "cg-inferno",
+   "kind": "content_guide",
+   "title": "Inferno Content Guide",
+   "product": "inferno",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Inferno-Content-Guide_EN.pdf",
+   "file_name": "HoMM-Inferno-Content-Guide_EN.pdf",
+   "pages": 21,
+   "pages_in_skill_registry": 21,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2023",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "ec5d6caa1962885adc50b4212bdc0e1dd759fc0cb52741d352e94d54b40d2b8e",
+   "sha256_local_archive": "ec5d6caa1962885adc50b4212bdc0e1dd759fc0cb52741d352e94d54b40d2b8e",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "16435001",
+    "last_modified": "Tue, 14 May 2024 14:13:26 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": null
+  },
+  {
+   "id": "cg-battlefield",
+   "kind": "content_guide",
+   "title": "Battlefield Content Guide",
+   "product": "battlefield",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Battlefield-Content-Guide_EN.pdf",
+   "file_name": "HoMM-Battlefield-Content-Guide_EN.pdf",
+   "pages": 13,
+   "pages_in_skill_registry": 13,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2023",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "b041a8ba3c409ce320b6af22f8621601b18a727123bb47cd7db84c4bdc2ab15c",
+   "sha256_local_archive": "b041a8ba3c409ce320b6af22f8621601b18a727123bb47cd7db84c4bdc2ab15c",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "8199027",
+    "last_modified": "Tue, 14 May 2024 14:13:40 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": null
+  },
+  {
+   "id": "cg-stronghold",
+   "kind": "content_guide",
+   "title": "Stronghold Content Guide",
+   "product": "stronghold",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Stronghold-Content-Guide_EN.pdf",
+   "file_name": "HoMM-Stronghold-Content-Guide_EN.pdf",
+   "pages": 25,
+   "pages_in_skill_registry": 25,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2024",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "55c8eaac4a90582d98710855e789ac3ac62e03d4da4c87e50a072c0504744ff6",
+   "sha256_local_archive": "8b29cc1bf11d2a49ba988c235b6d6f7d02b9c5ecaa3e72c406cdafee83fa947a",
+   "local_archive_matches_registry": false,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "8678390",
+    "last_modified": "Mon, 19 Oct 2026 10:00:57 GMT",
+    "size_equals_local_archive": false
+   },
+   "czech_companion": null,
+   "sha256_published_file_2026-12-30": "55c8eaac4a90582d98710855e789ac3ac62e03d4da4c87e50a072c0504744ff6",
+   "note": "Local archive copy is byte-different from the published file (hash differs, file is larger) but the text layer is identical; the registry hash equals the published file."
+  },
+  {
+   "id": "cg-conflux",
+   "kind": "content_guide",
+   "title": "Conflux Content Guide",
+   "product": "conflux",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Conflux-Content-Guide_EN.pdf",
+   "file_name": "HoMM-Conflux-Content-Guide_EN.pdf",
+   "pages": 24,
+   "pages_in_skill_registry": 24,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2024",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "e005c354d5bbd980162d35797f22c63f1f39d3432fda64bc908099be6c64a21b",
+   "sha256_local_archive": "8b18547415f3746a373a1ad9e5a725c3c172f20a35e46aa1da15f21dab25a3e5",
+   "local_archive_matches_registry": false,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "9570619",
+    "last_modified": "Mon, 19 Oct 2026 10:00:56 GMT",
+    "size_equals_local_archive": false
+   },
+   "czech_companion": null,
+   "sha256_published_file_2026-12-30": "e005c354d5bbd980162d35797f22c63f1f39d3432fda64bc908099be6c64a21b",
+   "note": "Local archive copy is byte-different from the published file (hash differs, file is larger) but the text layer is identical; the registry hash equals the published file."
+  },
+  {
+   "id": "cg-cove",
+   "kind": "content_guide",
+   "title": "Cove Content Guide",
+   "product": "cove",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Cove-Content-Guide_EN.pdf",
+   "file_name": "HoMM-Cove-Content-Guide_EN.pdf",
+   "pages": 24,
+   "pages_in_skill_registry": 24,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2024",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "84ec6f191d5c73bbe72e1f13c3f977062a4b85fb0eea7b6a9e79f0779d8ca399",
+   "sha256_local_archive": "58dca1f0432025abe2299cf0fd54065d8d40a39f38a8137a028ea4d49a50bd75",
+   "local_archive_matches_registry": false,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "8755500",
+    "last_modified": "Mon, 19 Oct 2026 10:00:56 GMT",
+    "size_equals_local_archive": false
+   },
+   "czech_companion": null,
+   "sha256_published_file_2026-12-30": "84ec6f191d5c73bbe72e1f13c3f977062a4b85fb0eea7b6a9e79f0779d8ca399",
+   "note": "Local archive copy is byte-different from the published file (hash differs, file is larger) but the text layer is identical; the registry hash equals the published file."
+  },
+  {
+   "id": "cg-naval",
+   "kind": "content_guide",
+   "title": "Naval Battles Content Guide",
+   "product": "naval-battles",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Naval-Battles-Content-Guide_EN.pdf",
+   "file_name": "HoMM-Naval-Battles-Content-Guide_EN.pdf",
+   "pages": 10,
+   "pages_in_skill_registry": 10,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2024",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "7592c899425e191a852b86280937b7ce36edd5b7e4e13e6fdbb2310295a2c970",
+   "sha256_local_archive": "a3091625d5c2639f41d687caff4acdb8a5319bb50a2b7086a6f149a3b01900ac",
+   "local_archive_matches_registry": false,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "4397539",
+    "last_modified": "Mon, 19 Oct 2026 10:00:56 GMT",
+    "size_equals_local_archive": false
+   },
+   "czech_companion": null,
+   "sha256_published_file_2026-12-30": "7592c899425e191a852b86280937b7ce36edd5b7e4e13e6fdbb2310295a2c970",
+   "note": "Local archive copy is byte-different from the published file (hash differs, file is larger) but the text layer is identical; the registry hash equals the published file."
+  },
+  {
+   "id": "cg-sg-regular",
+   "kind": "content_guide",
+   "title": "Stretch Goals Regular Content Guide",
+   "product": "sg-regular",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-SG-Regular-Content-Guide_EN.pdf",
+   "file_name": "HoMM-SG-Regular-Content-Guide_EN.pdf",
+   "pages": 32,
+   "pages_in_skill_registry": 32,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2024",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "3373d948c1106da3461e7adb8c94bea7d9c024e88c66ab242e6c23eed2245bb9",
+   "sha256_local_archive": "3373d948c1106da3461e7adb8c94bea7d9c024e88c66ab242e6c23eed2245bb9",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "13867480",
+    "last_modified": "Mon, 19 Oct 2026 10:00:55 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": null
+  },
+  {
+   "id": "cg-sg-crystal",
+   "kind": "content_guide",
+   "title": "Stretch Goals Crystal Content Guide",
+   "product": "sg-crystal",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-SG-Crystal-Content-Guide_EN.pdf",
+   "file_name": "HoMM-SG-Crystal-Content-Guide_EN.pdf",
+   "pages": 5,
+   "pages_in_skill_registry": 5,
+   "version_printed": "1.0 ENG",
+   "copyright_year_printed": "2024",
+   "printed_page_equals_pdf_page": true,
+   "sha256_registry": "27857c7aeffa91d130c9cc026af54f6d24ff9f75d21facfa30931d15ba6e94b3",
+   "sha256_local_archive": "3321ee6b0ee4b28eb31daa0002fd1356fc0e3bfea2f141d51f3cc9969e372d56",
+   "local_archive_matches_registry": false,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "1748567",
+    "last_modified": "Mon, 19 Oct 2026 10:00:56 GMT",
+    "size_equals_local_archive": false
+   },
+   "czech_companion": null,
+   "sha256_published_file_2026-12-30": "27857c7aeffa91d130c9cc026af54f6d24ff9f75d21facfa30931d15ba6e94b3",
+   "note": "Local archive copy is byte-different from the published file (hash differs, file is larger) but the text layer is identical; the registry hash equals the published file."
+  },
+  {
+   "id": "trays-b1",
+   "kind": "tray_guide",
+   "title": "Trays Guide (Big Box 1)",
+   "product": "box-1",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Trays-Guide_EN.pdf",
+   "file_name": "HoMM-Trays-Guide_EN.pdf",
+   "pages": 2,
+   "pages_in_skill_registry": 2,
+   "version_printed": null,
+   "copyright_year_printed": "2022",
+   "printed_page_equals_pdf_page": null,
+   "sha256_registry": "7f3d54a90e192d2e228c98450038605f1d93ebceb58989f81a105e6230301f04",
+   "sha256_local_archive": "7f3d54a90e192d2e228c98450038605f1d93ebceb58989f81a105e6230301f04",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "822707",
+    "last_modified": "Tue, 30 Apr 2024 08:55:04 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": null
+  },
+  {
+   "id": "trays-b2",
+   "kind": "tray_guide",
+   "title": "Trays Guide (Big Box 2)",
+   "product": "box-2",
+   "language": "en",
+   "official": true,
+   "publisher": "Archon Studio",
+   "url": "https://archon-studio.com/files/manuals/homm/HoMM-Trays-Guide-BB2_EN.pdf",
+   "file_name": "HoMM-Trays-Guide-BB2_EN.pdf",
+   "pages": 2,
+   "pages_in_skill_registry": 2,
+   "version_printed": null,
+   "copyright_year_printed": null,
+   "printed_page_equals_pdf_page": null,
+   "sha256_registry": "346e8c9d57c7822fe4f10cf0bb28d2da1ced9989beb248f190395ad4a829a463",
+   "sha256_local_archive": "346e8c9d57c7822fe4f10cf0bb28d2da1ced9989beb248f190395ad4a829a463",
+   "local_archive_matches_registry": true,
+   "http_check": {
+    "date": "2026-12-30",
+    "method": "HEAD",
+    "status": "HTTP/2 200",
+    "content_length": "1291860",
+    "last_modified": "Fri, 03 Jul 2026 09:07:43 GMT",
+    "size_equals_local_archive": true
+   },
+   "czech_companion": null,
+   "note": "Image-only PDF (no text layer); cavity codes were read from a 100 dpi render."
+  }
+ ],
+ "other_official_links": [
+  {
+   "id": "archon-combat-article",
+   "url": "https://archon-studio.com/blog/news-1/fight-fight-fight-combat-system-explained",
+   "title": "Archon news article on the combat system",
+   "official": true,
+   "verified_by_us": false,
+   "source": "skill/references/sources.md"
+  },
+  {
+   "id": "archon-discord",
+   "url": "https://discord.com/invite/KpBCetd",
+   "title": "Archon Studio Discord invite",
+   "official": true,
+   "verified_by_us": false,
+   "source": "skill/references/sources.md"
+  }
+ ],
+ "community_sources_unofficial": [
+  {
+   "id": "rewrite-repo",
+   "url": "https://github.com/Heegu-sama/Homm3BG",
+   "title": "Rule Book Rewrite project",
+   "official": false
+  },
+  {
+   "id": "rewrite-v2.0.1",
+   "url": "https://github.com/Heegu-sama/Homm3BG/releases/download/v2.0.1/Heroes3_English_Rules_Rewrite_2_0_1.pdf",
+   "title": "Rules Rewrite v2.0.1 (EN)",
+   "official": false,
+   "sha256_in_skill": "72d6ec8fad4cb132ac5aad9d3d24cdf9412cc7bc41264f2aee528fc8f2a6f405"
+  },
+  {
+   "id": "rewrite-cs-build",
+   "url": "https://raw.githubusercontent.com/qwrtln/Homm3BG-build-artifacts/cs/main_cs.pdf",
+   "title": "Rules Rewrite - Czech experimental build",
+   "official": false
+  },
+  {
+   "id": "fan-mission-book-repo",
+   "url": "https://github.com/qwrtln/Homm3BG-mission-book",
+   "title": "Fan-Made Mission Book project",
+   "official": false
+  },
+  {
+   "id": "fan-mission-book-v2.0",
+   "url": "https://github.com/qwrtln/Homm3BG-mission-book/releases/download/v2.0/Heroes3_English_Fan_Made_Mission_Book_2_0.pdf",
+   "title": "Fan-Made Mission Book v2.0 (EN)",
+   "official": false,
+   "sha256_in_skill": "737e420ee1395f516e23028e1d24c5884aeeb7a867862a75e398c267fa7d7749"
+  },
+  {
+   "id": "fan-mission-book-cs-build",
+   "url": "https://raw.githubusercontent.com/qwrtln/Homm3BG-mission-book-build-artifacts/cs/main_cs.pdf",
+   "title": "Fan-Made Mission Book - Czech experimental build",
+   "official": false
+  },
+  {
+   "id": "wiki",
+   "url": "https://en.homm3bg.wiki/",
+   "title": "Community card database / wiki",
+   "official": false
+  },
+  {
+   "id": "bgg",
+   "url": "https://boardgamegeek.com/boardgame/355326/heroes-of-might-and-magic-iii-the-board-game",
+   "title": "BoardGameGeek game page",
+   "official": false
+  },
+  {
+   "id": "bgg-rewrite-thread",
+   "url": "https://boardgamegeek.com/thread/3235221/the-rule-book-rewrite-project",
+   "title": "BGG rewrite discussion",
+   "official": false
+  },
+  {
+   "id": "map-editor",
+   "url": "https://github.com/zedero/HoMM3Boardgame",
+   "title": "Scenario map editor",
+   "official": false
+  },
+  {
+   "id": "zatrolene-hry",
+   "url": "https://www.zatrolene-hry.cz/spolecenska-hra/heroes-of-might-magic-iii-the-board-game-12914/",
+   "title": "Czech discussion and files (Zatrolene hry)",
+   "official": false
+  },
+  {
+   "id": "reddit",
+   "url": "https://www.reddit.com/r/homm3boardgame/",
+   "title": "Subreddit",
+   "official": false
+  }
+ ],
+ "community_note": "Community URLs are copied from skill/references/sources.md and were NOT re-verified by us. They are not rules authorities; the app should list them only as 'further reading' and never mix them with official citations.",
+ "local_inputs_not_public": [
+  {
+   "id": "skill",
+   "path": "homm3-board-game-skill/skill (SKILL.md + references/*.md)",
+   "what": "Pavel's private rules-assistant skill"
+  },
+  {
+   "id": "inventory-guide",
+   "path": "homm3-board-game-skill/data/inventory/Heroes_III_inventar_a_mapa_krabic.pdf (+ .docx)",
+   "what": "Pavel's inventory and box map, 8 pages, with 11 photographs"
+  }
+ ]
+}

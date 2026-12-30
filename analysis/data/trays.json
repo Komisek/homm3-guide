@@ -1,0 +1,1206 @@
+{
+ "_meta": {
+  "title": "Official miniature tray maps (cavity code -> content)",
+  "status": "directly extracted (codes and names as printed); 'product' and 'kind' assigned by us from the content guides",
+  "sources": [
+   {
+    "doc_id": "trays-b1",
+    "file": "HoMM-Trays-Guide_EN.pdf",
+    "pages": 2,
+    "copyright_year": 2022,
+    "read_method": "text layer + 150 dpi view of the diagrams"
+   },
+   {
+    "doc_id": "trays-b2",
+    "file": "HoMM-Trays-Guide-BB2_EN.pdf",
+    "pages": 2,
+    "copyright_year": 2025,
+    "read_method": "image-only PDF, legend read by eye from a 100 dpi render"
+   }
+  ],
+  "code_scheme": {
+   "letter": {
+    "C": "Castle",
+    "D": "Dungeon",
+    "N": "Necropolis",
+    "T": "Tower",
+    "R": "Rampart",
+    "F": "Fortress",
+    "I": "Inferno",
+    "U": "Neutral / Stretch Goals (first wave)",
+    "S": "Stronghold",
+    "X": "Conflux",
+    "V": "Cove",
+    "W": "War Machines",
+    "G": "Stretch Goals (second wave)"
+   },
+   "numbers": "1-7 = the seven units of a faction in level order; 8 and 9 = the two hero models; 10 = the town model. U and G codes number neutral and stretch-goal models.",
+   "note": "The guides show which model sits in which cavity; they do not state how the trays are stacked in the box. The stacking order comes from the owner's own inventory (see box-mapping.json)."
+  },
+  "model_colours_seen_in_the_guides": {
+   "note": "Colours as they appear in the tray pictures (our observation, not a printed statement).",
+   "Castle": "blue",
+   "Dungeon": "purple",
+   "Necropolis": "grey",
+   "Tower": "white",
+   "Rampart": "light green",
+   "Fortress": "dark green",
+   "Inferno": "red",
+   "Neutral": "yellow"
+  },
+  "publisher_issues": [
+   {
+    "id": "TRAYS-B1-P2-T10",
+    "page": 2,
+    "issue": "Diagram of the lower tray marks a cavity T10; the legend below it has no T10 entry (27 legend lines for 28 marked cavities)."
+   },
+   {
+    "id": "TRAYS-B1-P1-F1",
+    "page": 1,
+    "issue": "Legend prints 'F1: Gnolls' twice; the diagram marks F1 once near two adjacent cavities."
+   }
+  ],
+  "cavity_count": 132
+ },
+ "trays": [
+  {
+   "id": "B1-TM1",
+   "box": "B1",
+   "guide": "trays-b1",
+   "page": 1,
+   "position_on_page": "whole page",
+   "skill_locator": "TM1",
+   "cavities": [
+    {
+     "code": "C1",
+     "content": "Halberdiers",
+     "kind": "unit",
+     "group": "Castle",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "C2",
+     "content": "Marksmen",
+     "kind": "unit",
+     "group": "Castle",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "C4",
+     "content": "Crusaders",
+     "kind": "unit",
+     "group": "Castle",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "C5",
+     "content": "Zealots",
+     "kind": "unit",
+     "group": "Castle",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "C8",
+     "content": "Castle Hero I",
+     "kind": "hero",
+     "group": "Castle",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "C9",
+     "content": "Castle Hero II",
+     "kind": "hero",
+     "group": "Castle",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "D1",
+     "content": "Troglodytes",
+     "kind": "unit",
+     "group": "Dungeon",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "D2",
+     "content": "Harpies",
+     "kind": "unit",
+     "group": "Dungeon",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "D3",
+     "content": "Evil Eyes",
+     "kind": "unit",
+     "group": "Dungeon",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "D4",
+     "content": "Medusas",
+     "kind": "unit",
+     "group": "Dungeon",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "D5",
+     "content": "Minotaurs",
+     "kind": "unit",
+     "group": "Dungeon",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "D8",
+     "content": "Dungeon Hero I",
+     "kind": "hero",
+     "group": "Dungeon",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "D9",
+     "content": "Dungeon Hero II",
+     "kind": "hero",
+     "group": "Dungeon",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "F1",
+     "content": "Gnolls",
+     "kind": "unit",
+     "group": "Fortress",
+     "product": "fortress",
+     "in_legend": true,
+     "note": "The code F1 is printed twice in the legend and marks two cavities in the diagram."
+    },
+    {
+     "code": "F2",
+     "content": "Lizardmen",
+     "kind": "unit",
+     "group": "Fortress",
+     "product": "fortress",
+     "in_legend": true
+    },
+    {
+     "code": "F3",
+     "content": "Dragon Flies",
+     "kind": "unit",
+     "group": "Fortress",
+     "product": "fortress",
+     "in_legend": true
+    },
+    {
+     "code": "F8",
+     "content": "Fortress Hero I",
+     "kind": "hero",
+     "group": "Fortress",
+     "product": "fortress",
+     "in_legend": true
+    },
+    {
+     "code": "F9",
+     "content": "Fortress Hero II",
+     "kind": "hero",
+     "group": "Fortress",
+     "product": "fortress",
+     "in_legend": true
+    },
+    {
+     "code": "N1",
+     "content": "Skeletons",
+     "kind": "unit",
+     "group": "Necropolis",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "N2",
+     "content": "Zombies",
+     "kind": "unit",
+     "group": "Necropolis",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "N3",
+     "content": "Wraiths",
+     "kind": "unit",
+     "group": "Necropolis",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "N4",
+     "content": "Vampires",
+     "kind": "unit",
+     "group": "Necropolis",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "N5",
+     "content": "Liches",
+     "kind": "unit",
+     "group": "Necropolis",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "N8",
+     "content": "Necropolis Hero I",
+     "kind": "hero",
+     "group": "Necropolis",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "N9",
+     "content": "Necropolis Hero II",
+     "kind": "hero",
+     "group": "Necropolis",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "R1",
+     "content": "Centaurs",
+     "kind": "unit",
+     "group": "Rampart",
+     "product": "rampart",
+     "in_legend": true
+    },
+    {
+     "code": "R2",
+     "content": "Dwarves",
+     "kind": "unit",
+     "group": "Rampart",
+     "product": "rampart",
+     "in_legend": true
+    },
+    {
+     "code": "R3",
+     "content": "Elves",
+     "kind": "unit",
+     "group": "Rampart",
+     "product": "rampart",
+     "in_legend": true
+    },
+    {
+     "code": "R5",
+     "content": "Dendroids",
+     "kind": "unit",
+     "group": "Rampart",
+     "product": "rampart",
+     "in_legend": true
+    },
+    {
+     "code": "R8",
+     "content": "Rampart Hero I",
+     "kind": "hero",
+     "group": "Rampart",
+     "product": "rampart",
+     "in_legend": true
+    },
+    {
+     "code": "R9",
+     "content": "Rampart Hero II",
+     "kind": "hero",
+     "group": "Rampart",
+     "product": "rampart",
+     "in_legend": true
+    },
+    {
+     "code": "T1",
+     "content": "Gremlins",
+     "kind": "unit",
+     "group": "Tower",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "T2",
+     "content": "Gargoyles",
+     "kind": "unit",
+     "group": "Tower",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "T3",
+     "content": "Iron Golems",
+     "kind": "unit",
+     "group": "Tower",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "T4",
+     "content": "Magi",
+     "kind": "unit",
+     "group": "Tower",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "T5",
+     "content": "Genies",
+     "kind": "unit",
+     "group": "Tower",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "T6",
+     "content": "Nagas",
+     "kind": "unit",
+     "group": "Tower",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "T8",
+     "content": "Tower Hero I",
+     "kind": "hero",
+     "group": "Tower",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "T9",
+     "content": "Tower Hero II",
+     "kind": "hero",
+     "group": "Tower",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U3",
+     "content": "Rogues",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U7",
+     "content": "Sharpshooters",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U11",
+     "content": "Enchanters",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    }
+   ],
+   "unlabelled": [
+    "Small cavities with red, yellow and black pieces are drawn but carry no code and no legend line (content not named by the guide)."
+   ]
+  },
+  {
+   "id": "B1-TM2",
+   "box": "B1",
+   "guide": "trays-b1",
+   "page": 2,
+   "position_on_page": "upper tray",
+   "skill_locator": "TM2",
+   "cavities": [
+    {
+     "code": "C3",
+     "content": "Griffins",
+     "kind": "unit",
+     "group": "Castle",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "C6",
+     "content": "Champions",
+     "kind": "unit",
+     "group": "Castle",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "D6",
+     "content": "Manticores",
+     "kind": "unit",
+     "group": "Dungeon",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "D7",
+     "content": "Black Dragon",
+     "kind": "unit",
+     "group": "Dungeon",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "F4",
+     "content": "Basilisks",
+     "kind": "unit",
+     "group": "Fortress",
+     "product": "fortress",
+     "in_legend": true
+    },
+    {
+     "code": "F5",
+     "content": "Gorgons",
+     "kind": "unit",
+     "group": "Fortress",
+     "product": "fortress",
+     "in_legend": true
+    },
+    {
+     "code": "F6",
+     "content": "Wyverns",
+     "kind": "unit",
+     "group": "Fortress",
+     "product": "fortress",
+     "in_legend": true
+    },
+    {
+     "code": "F7",
+     "content": "Hydras",
+     "kind": "unit",
+     "group": "Fortress",
+     "product": "fortress",
+     "in_legend": true
+    },
+    {
+     "code": "N6",
+     "content": "Dread Knights",
+     "kind": "unit",
+     "group": "Necropolis",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "N7",
+     "content": "Ghost Dragons",
+     "kind": "unit",
+     "group": "Necropolis",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "R6",
+     "content": "Unicorns",
+     "kind": "unit",
+     "group": "Rampart",
+     "product": "rampart",
+     "in_legend": true
+    },
+    {
+     "code": "R7",
+     "content": "Gold Dragons",
+     "kind": "unit",
+     "group": "Rampart",
+     "product": "rampart",
+     "in_legend": true
+    },
+    {
+     "code": "T7",
+     "content": "Titans",
+     "kind": "unit",
+     "group": "Tower",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U12",
+     "content": "Crystal Dragons",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U13",
+     "content": "Azure Dragon",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U15",
+     "content": "Rust Dragons",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    }
+   ],
+   "unlabelled": []
+  },
+  {
+   "id": "B1-TM3",
+   "box": "B1",
+   "guide": "trays-b1",
+   "page": 2,
+   "position_on_page": "lower tray",
+   "skill_locator": "TM3",
+   "cavities": [
+    {
+     "code": "C7",
+     "content": "Archangels",
+     "kind": "unit",
+     "group": "Castle",
+     "product": "core",
+     "in_legend": true
+    },
+    {
+     "code": "C10",
+     "content": "Castle Town",
+     "kind": "town",
+     "group": "Castle",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "D10",
+     "content": "Dungeon Town",
+     "kind": "town",
+     "group": "Dungeon",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "F10",
+     "content": "Fortress Town",
+     "kind": "town",
+     "group": "Fortress",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "I1",
+     "content": "Familiars",
+     "kind": "unit",
+     "group": "Inferno",
+     "product": "inferno",
+     "in_legend": true
+    },
+    {
+     "code": "I2",
+     "content": "Magogs",
+     "kind": "unit",
+     "group": "Inferno",
+     "product": "inferno",
+     "in_legend": true
+    },
+    {
+     "code": "I3",
+     "content": "Cerberi",
+     "kind": "unit",
+     "group": "Inferno",
+     "product": "inferno",
+     "in_legend": true
+    },
+    {
+     "code": "I4",
+     "content": "Demons",
+     "kind": "unit",
+     "group": "Inferno",
+     "product": "inferno",
+     "in_legend": true
+    },
+    {
+     "code": "I5",
+     "content": "Pit Lords",
+     "kind": "unit",
+     "group": "Inferno",
+     "product": "inferno",
+     "in_legend": true
+    },
+    {
+     "code": "I6",
+     "content": "Efreet",
+     "kind": "unit",
+     "group": "Inferno",
+     "product": "inferno",
+     "in_legend": true
+    },
+    {
+     "code": "I7",
+     "content": "Arch Devils",
+     "kind": "unit",
+     "group": "Inferno",
+     "product": "inferno",
+     "in_legend": true
+    },
+    {
+     "code": "I8",
+     "content": "Inferno Hero I",
+     "kind": "hero",
+     "group": "Inferno",
+     "product": "inferno",
+     "in_legend": true
+    },
+    {
+     "code": "I9",
+     "content": "Inferno Hero II",
+     "kind": "hero",
+     "group": "Inferno",
+     "product": "inferno",
+     "in_legend": true
+    },
+    {
+     "code": "I10",
+     "content": "Inferno Town",
+     "kind": "town",
+     "group": "Inferno",
+     "product": "inferno",
+     "in_legend": true
+    },
+    {
+     "code": "N10",
+     "content": "Necropolis Town",
+     "kind": "town",
+     "group": "Necropolis",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "R4",
+     "content": "Pegasi",
+     "kind": "unit",
+     "group": "Rampart",
+     "product": "rampart",
+     "in_legend": true
+    },
+    {
+     "code": "R10",
+     "content": "Rampart Town",
+     "kind": "town",
+     "group": "Rampart",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "T10",
+     "content": "Tower Town (inferred)",
+     "kind": "town",
+     "group": "Tower",
+     "product": "tower-sg",
+     "in_legend": false,
+     "note": "The cavity T10 is marked in the diagram (white town model between D10 and R10) but the printed legend has no T10 line. 'Tower Town' is inferred from the code pattern (x10 = town) and the Tower + Stretch Goals content guide p27, which lists a Tower Town miniature."
+    },
+    {
+     "code": "U1",
+     "content": "Peasants",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U2",
+     "content": "Halflings",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U4",
+     "content": "Boars",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U5",
+     "content": "Nomads",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U6",
+     "content": "Mummies",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U8",
+     "content": "Trolls",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U9",
+     "content": "Gold Golems",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U10",
+     "content": "Diamond Golems",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U14",
+     "content": "Faerie Dragons",
+     "kind": "unit",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    },
+    {
+     "code": "U16",
+     "content": "Dragon Utopia",
+     "kind": "location_model",
+     "group": "Neutral / Stretch Goals (first wave)",
+     "product": "tower-sg",
+     "in_legend": true
+    }
+   ],
+   "unlabelled": [
+    "Several small cavities with yellow pieces (cone/pyramid shapes and a small chest-like piece) carry no code (content not named by the guide)."
+   ]
+  },
+  {
+   "id": "B2-T1",
+   "box": "B2",
+   "guide": "trays-b2",
+   "page": 1,
+   "position_on_page": "whole page",
+   "skill_locator": null,
+   "read_status": "read_from_image",
+   "cavities": [
+    {
+     "code": "S1",
+     "content": "Goblins",
+     "kind": "unit",
+     "group": "Stronghold",
+     "product": "stronghold",
+     "in_legend": true
+    },
+    {
+     "code": "S3",
+     "content": "Orcs",
+     "kind": "unit",
+     "group": "Stronghold",
+     "product": "stronghold",
+     "in_legend": true
+    },
+    {
+     "code": "S4",
+     "content": "Ogres",
+     "kind": "unit",
+     "group": "Stronghold",
+     "product": "stronghold",
+     "in_legend": true
+    },
+    {
+     "code": "S6",
+     "content": "Cyclopes",
+     "kind": "unit",
+     "group": "Stronghold",
+     "product": "stronghold",
+     "in_legend": true
+    },
+    {
+     "code": "S8",
+     "content": "Stronghold Hero I",
+     "kind": "hero",
+     "group": "Stronghold",
+     "product": "stronghold",
+     "in_legend": true
+    },
+    {
+     "code": "X1",
+     "content": "Sprites",
+     "kind": "unit",
+     "group": "Conflux",
+     "product": "conflux",
+     "in_legend": true
+    },
+    {
+     "code": "X2",
+     "content": "Storm Elementals",
+     "kind": "unit",
+     "group": "Conflux",
+     "product": "conflux",
+     "in_legend": true
+    },
+    {
+     "code": "X3",
+     "content": "Ice Elementals",
+     "kind": "unit",
+     "group": "Conflux",
+     "product": "conflux",
+     "in_legend": true
+    },
+    {
+     "code": "X4",
+     "content": "Energy Elementals",
+     "kind": "unit",
+     "group": "Conflux",
+     "product": "conflux",
+     "in_legend": true
+    },
+    {
+     "code": "X5",
+     "content": "Magma Elementals",
+     "kind": "unit",
+     "group": "Conflux",
+     "product": "conflux",
+     "in_legend": true
+    },
+    {
+     "code": "X6",
+     "content": "Magic Elementals",
+     "kind": "unit",
+     "group": "Conflux",
+     "product": "conflux",
+     "in_legend": true
+    },
+    {
+     "code": "X8",
+     "content": "Conflux Hero I",
+     "kind": "hero",
+     "group": "Conflux",
+     "product": "conflux",
+     "in_legend": true
+    },
+    {
+     "code": "X9",
+     "content": "Conflux Hero II",
+     "kind": "hero",
+     "group": "Conflux",
+     "product": "conflux",
+     "in_legend": true
+    },
+    {
+     "code": "V1",
+     "content": "Oceanids",
+     "kind": "unit",
+     "group": "Cove",
+     "product": "cove",
+     "in_legend": true
+    },
+    {
+     "code": "V2",
+     "content": "Seamen",
+     "kind": "unit",
+     "group": "Cove",
+     "product": "cove",
+     "in_legend": true
+    },
+    {
+     "code": "V3",
+     "content": "Sea Dogs",
+     "kind": "unit",
+     "group": "Cove",
+     "product": "cove",
+     "in_legend": true
+    },
+    {
+     "code": "V5",
+     "content": "Sorceresses",
+     "kind": "unit",
+     "group": "Cove",
+     "product": "cove",
+     "in_legend": true
+    },
+    {
+     "code": "V8",
+     "content": "Cove Hero I",
+     "kind": "hero",
+     "group": "Cove",
+     "product": "cove",
+     "in_legend": true
+    },
+    {
+     "code": "V9",
+     "content": "Cove Hero II",
+     "kind": "hero",
+     "group": "Cove",
+     "product": "cove",
+     "in_legend": true
+    },
+    {
+     "code": "W1",
+     "content": "First Aid Tent",
+     "kind": "war_machine",
+     "group": "War Machines",
+     "product": "sg-crystal",
+     "in_legend": true,
+     "models_in_cavity": 2
+    },
+    {
+     "code": "W2",
+     "content": "Ammo Cart",
+     "kind": "war_machine",
+     "group": "War Machines",
+     "product": "sg-crystal",
+     "in_legend": true,
+     "models_in_cavity": 2
+    },
+    {
+     "code": "G1",
+     "content": "Air Elemental",
+     "kind": "unit",
+     "group": "Stretch Goals (second wave)",
+     "product": "sg-crystal",
+     "in_legend": true,
+     "models_in_cavity": 2
+    },
+    {
+     "code": "G2",
+     "content": "Fire Elemental",
+     "kind": "unit",
+     "group": "Stretch Goals (second wave)",
+     "product": "sg-crystal",
+     "in_legend": true,
+     "models_in_cavity": 2
+    },
+    {
+     "code": "G3",
+     "content": "Earth Elemental",
+     "kind": "unit",
+     "group": "Stretch Goals (second wave)",
+     "product": "sg-crystal",
+     "in_legend": true,
+     "models_in_cavity": 2
+    },
+    {
+     "code": "G4",
+     "content": "Water Elemental",
+     "kind": "unit",
+     "group": "Stretch Goals (second wave)",
+     "product": "sg-crystal",
+     "in_legend": true,
+     "models_in_cavity": 2
+    },
+    {
+     "code": "G5",
+     "content": "Leprechaun",
+     "kind": "unit",
+     "group": "Stretch Goals (second wave)",
+     "product": "sg-crystal",
+     "in_legend": true
+    },
+    {
+     "code": "G6",
+     "content": "Steel Golems",
+     "kind": "unit",
+     "group": "Stretch Goals (second wave)",
+     "product": "sg-crystal",
+     "in_legend": true
+    },
+    {
+     "code": "G7",
+     "content": "Satyrs",
+     "kind": "unit",
+     "group": "Stretch Goals (second wave)",
+     "product": "sg-crystal",
+     "in_legend": true
+    }
+   ],
+   "unlabelled": [
+    "4 windmill models",
+    "witch-hut-like tower models",
+    "5 small statue-like pieces (Negative Morale markers by shape)",
+    "obelisk and learning-stone models",
+    "monolith models in yellow, red and black",
+    "5 small and 5 large ship models",
+    "Names for the unlabelled pieces are our reading of the shapes against the SG Regular (p31) and SG Crystal (pp3-4) content guides - inferred, not printed in the tray guide."
+   ]
+  },
+  {
+   "id": "B2-T2",
+   "box": "B2",
+   "guide": "trays-b2",
+   "page": 2,
+   "position_on_page": "whole page",
+   "skill_locator": null,
+   "read_status": "read_from_image",
+   "cavities": [
+    {
+     "code": "S2",
+     "content": "Wolf Raiders",
+     "kind": "unit",
+     "group": "Stronghold",
+     "product": "stronghold",
+     "in_legend": true
+    },
+    {
+     "code": "S5",
+     "content": "Thunderbirds",
+     "kind": "unit",
+     "group": "Stronghold",
+     "product": "stronghold",
+     "in_legend": true
+    },
+    {
+     "code": "S7",
+     "content": "Behemoths",
+     "kind": "unit",
+     "group": "Stronghold",
+     "product": "stronghold",
+     "in_legend": true
+    },
+    {
+     "code": "S9",
+     "content": "Stronghold Hero II",
+     "kind": "hero",
+     "group": "Stronghold",
+     "product": "stronghold",
+     "in_legend": true
+    },
+    {
+     "code": "S10",
+     "content": "Stronghold Town",
+     "kind": "town",
+     "group": "Stronghold",
+     "product": "stronghold",
+     "in_legend": true
+    },
+    {
+     "code": "X7",
+     "content": "Phoenixes",
+     "kind": "unit",
+     "group": "Conflux",
+     "product": "conflux",
+     "in_legend": true
+    },
+    {
+     "code": "X10",
+     "content": "Conflux Town",
+     "kind": "town",
+     "group": "Conflux",
+     "product": "conflux",
+     "in_legend": true
+    },
+    {
+     "code": "V4",
+     "content": "Ayssids",
+     "kind": "unit",
+     "group": "Cove",
+     "product": "cove",
+     "in_legend": true
+    },
+    {
+     "code": "V6",
+     "content": "Nix",
+     "kind": "unit",
+     "group": "Cove",
+     "product": "cove",
+     "in_legend": true
+    },
+    {
+     "code": "V7",
+     "content": "Haspids",
+     "kind": "unit",
+     "group": "Cove",
+     "product": "cove",
+     "in_legend": true
+    },
+    {
+     "code": "V10",
+     "content": "Cove Town",
+     "kind": "town",
+     "group": "Cove",
+     "product": "cove",
+     "in_legend": true
+    },
+    {
+     "code": "W3",
+     "content": "Ballista",
+     "kind": "war_machine",
+     "group": "War Machines",
+     "product": "sg-crystal",
+     "in_legend": true,
+     "models_in_cavity": 2
+    },
+    {
+     "code": "W4",
+     "content": "Catapult",
+     "kind": "war_machine",
+     "group": "War Machines",
+     "product": "sg-crystal",
+     "in_legend": true,
+     "models_in_cavity": 2
+    },
+    {
+     "code": "W5",
+     "content": "Cannon",
+     "kind": "war_machine",
+     "group": "War Machines",
+     "product": "sg-crystal",
+     "in_legend": true,
+     "models_in_cavity": 2
+    },
+    {
+     "code": "G8",
+     "content": "Fangarm",
+     "kind": "unit",
+     "group": "Stretch Goals (second wave)",
+     "product": "sg-crystal",
+     "in_legend": true
+    },
+    {
+     "code": "G9",
+     "content": "Tarnum Hero",
+     "kind": "hero",
+     "group": "Stretch Goals (second wave)",
+     "product": "sg-regular",
+     "in_legend": true
+    },
+    {
+     "code": "G10",
+     "content": "Random Town",
+     "kind": "town",
+     "group": "Stretch Goals (second wave)",
+     "product": "sg-crystal",
+     "in_legend": true
+    },
+    {
+     "code": "G11",
+     "content": "Temple of Sea",
+     "kind": "location_model",
+     "group": "Stretch Goals (second wave)",
+     "product": "sg-crystal",
+     "in_legend": true
+    }
+   ],
+   "unlabelled": [
+    "4 hexagonal terrain pieces (Subterranean, by shape and count in SG Regular guide p31) - inferred",
+    "A cavity marked '*': the guide's footnote says it is for a campaign-follower gift miniature (Crag Hack) that only early followers received."
+   ]
+  }
+ ]
+}

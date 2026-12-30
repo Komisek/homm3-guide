@@ -1,0 +1,1922 @@
+{
+  "book_id": "mb-naval",
+  "source_file": "HoMM-Naval-Battles-Mission-Book_EN.pdf",
+  "printed_title": "Naval Battles Mission Book",
+  "version": "1.0 ENG",
+  "pdf_page_count": 24,
+  "printed_equals_pdf_page": true,
+  "page_note": "Printed numbers 2-21 and 23 sit on the PDF pages with the same index (checked on the page images). PDF p1 (front cover) and p24 (back cover) carry no number. PDF p22 (full-bleed artwork with a dedication box) shows no visible number, although its text layer contains '22'.",
+  "component_list": {
+    "pdf_pages": [
+      2
+    ],
+    "printed_pages": [
+      2
+    ],
+    "items": [
+      {
+        "name": "Mission book",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Neoprene Combat board",
+        "count": 2,
+        "breakdown": []
+      },
+      {
+        "name": "Creature Bank Unit card",
+        "count": 50,
+        "breakdown": []
+      },
+      {
+        "name": "Empowered Ability card",
+        "count": 32,
+        "breakdown": []
+      },
+      {
+        "name": "Creature Bank token",
+        "count": 24,
+        "breakdown": []
+      },
+      {
+        "name": "Empowered Ability token",
+        "count": 10,
+        "breakdown": []
+      },
+      {
+        "name": "Stacked Unit token",
+        "count": 9,
+        "breakdown": []
+      },
+      {
+        "name": "Attack die",
+        "count": 4,
+        "breakdown": []
+      }
+    ],
+    "note": "Printed at the bottom of p2, below the table of contents, in three columns; items above follow the columns top to bottom, left to right. No item has a printed breakdown: the list does not say which Creature Banks the 24 tokens show (or how many are Near and Far), which units the 50 cards show, which abilities the 32 Empowered cards cover, or which values the 9 tokens carry. 'Stacked Unit token' is this list's name for what the rules pages call Stack tokens. The list contains no map tiles, no models and no cubes - although the introduction on the same page announces 'a new type of tiles'."
+  },
+  "rules_sections": [
+    {
+      "id": "mb-naval/introduction",
+      "title": "Introduction and Table of Contents",
+      "kind": "other",
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "summary": "One introductory sentence on what the expansion adds, the table of contents and (at the bottom, below the Component List) the version line. No rules.",
+      "key_points": [
+        "The intro advertises three things: an additional tile type, extra scenarios (one of them solo) and optional rules that work with any scenario.",
+        "The introduction does not say which of the new rules are the 'optional' ones; Naval Combat (p3) and the placing of Creature Bank tokens (p5) are both worded as optional ('may').",
+        "TOC entries and printed page numbers: 1 Component List 2; 2 New Elements 3 (a Neoprene Combat Boards 3, b Naval Combat 3, c Empowered Ability Tokens 4, d Empowered Ability Cards 4, e Creature Bank Tokens 5, f Stack Tokens 5, g Creature Bank Unit Cards 5, h Creature Bank Combat 6); 3 List of Creature Banks 7; 4 Cooperative Mode 10 (a Barbarian Breakout 11); 5 Clash Mode 14 (a Gorlam's Tentacle Swampland 14); 6 Solo Mode 16 (a Island of fire 16); 7 Story locations 18 (a Story locations 18, b Special Tiles 18); 8 Paragraphs 19; 9 Credits 23.",
+        "All TOC page numbers match the pages. Quirks only: 'Island of fire' is lower-cased, the dedication page (p22) is not listed, and chapter 7 'Story locations' sits under a 'SOLO MODE' banner.",
+        "Version line: 1.0 ENG."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-naval/component-list",
+      "title": "Component List",
+      "kind": "other",
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "summary": "Eight lines listing the contents of the Naval Battles box, printed under the table of contents. Exact items are in the top-level component_list object.",
+      "key_points": [
+        "1 Mission book, 2 Neoprene Combat boards, 50 Creature Bank Unit cards, 32 Empowered Ability cards, 24 Creature Bank tokens, 10 Empowered Ability tokens, 9 Stacked Unit tokens, 4 Attack dice.",
+        "No breakdown is given for any item.",
+        "There are no map tiles in the list: the Creature Bank tokens (small hex tokens placed on blocked fields) are the only tile-like component, and the Sea Map tile pictured on p3 is not part of this box's list.",
+        "'Stacked Unit token' here = 'Stack token' in the rules (p5-6).",
+        "Arithmetic check against the List of Creature Banks: 12 banks x 4 guards = 48 unit cards, 2 fewer than the 50 listed; the book does not say what the other 2 are."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-naval/neoprene-combat-boards",
+      "title": "Neoprene Combat Boards",
+      "kind": "new-element",
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "summary": "Introduces the two double-sided neoprene boards of the expansion: one side is an ordinary Combat board, the other the Naval Combat board.",
+      "key_points": [
+        "Two neoprene Combat boards come in the box; both are double-sided, with the ordinary Combat board on one face and the Naval Combat board on the reverse.",
+        "The regular sides can be used in place of the original cardboard Combat boards.",
+        "Having two boards is presented as a help for groups, e.g. to resolve fights simultaneously in cooperative scenarios and cut downtime.",
+        "The Naval side adds a variant for battles at sea locations (see Naval Combat).",
+        "Pictures: the regular side is a snowy field with a grid of 5 columns by 4 rows; the Naval side shows two ship decks facing each other across a strip of water with planks between them."
+      ],
+      "modifies_core_rules": "No rule change: the regular side is a substitute for the core Combat board."
+    },
+    {
+      "id": "mb-naval/naval-combat",
+      "title": "Naval Combat",
+      "kind": "new-element",
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "summary": "An optional variant for fights on Sea tiles, played on the Naval side of the neoprene board, where the two centre spaces are missing and units have to move around or over the gap.",
+      "key_points": [
+        "Condition and timing: if the scenario about to be played uses Sea tiles, the players may decide before the game starts to use the Naval Combat board for any Combat that takes place on those tiles.",
+        "Board difference: the two spaces in the centre of the board are removed.",
+        "Ground units must go around the gap, along the left or the right side of the board.",
+        "Flying units may move across the missing spaces as if they existed, but can never end their movement on them (just as they cannot move off the board).",
+        "Diagram on p3 with four arrows: a Flying unit crossing the gap (allowed), a Flying unit stopping in the gap (not allowed), a Ground unit moving into the gap (not allowed), a Ground unit passing along the side (allowed).",
+        "Nothing else is changed: the text calls it a minor modification to the Combat rules. Ranged attacks across the gap are not mentioned.",
+        "A 'Sea Map tile' is pictured (a water tile face and a IV-V back with a wave pattern) but no such tile is in this box's Component List.",
+        "In this book the only scenario that calls for Naval Combat is Gorlam's Tentacle Swampland (p14), and it does so through a timed event on ordinary tiles; none of the three scenarios lists Sea tiles."
+      ],
+      "modifies_core_rules": "Optional alternative to the core Combat board for fights on Sea tiles: two centre spaces are unusable, which changes movement of Ground and Flying units."
+    },
+    {
+      "id": "mb-naval/empowered-ability-tokens",
+      "title": "Empowered Ability Tokens",
+      "kind": "new-element",
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "summary": "A token that upgrades the next Ability card a Hero gains into its Empowered version.",
+      "key_points": [
+        "The token is used at the moment a new Ability card is gained, whatever the source (level-up, a location, or anything else).",
+        "When gained, the token is placed on the Hero card; when used, it is discarded. It may be saved for a later Ability card.",
+        "Tokens are obtained as rewards at certain locations (the section names none; in this book they come from scenario rules: Obelisk visits in Barbarian Breakout, Creature Bank wins in the other two scenarios).",
+        "Printed example: on reaching level 2 with Crag Hack, the player does Search (2) in the Ability deck and draws Offense and Wisdom, keeps Offense and discards the other; using the token, the player Removes the Offense card and takes the Empowered Offense card instead.",
+        "The tokens are pictured as dark round tokens with a golden crown. 10 are in the box (Component List)."
+      ],
+      "modifies_core_rules": "Adds an optional upgrade step to gaining an Ability card."
+    },
+    {
+      "id": "mb-naval/empowered-ability-cards",
+      "title": "Empowered Ability Cards",
+      "kind": "new-element",
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "summary": "Stronger versions of the Ability cards, taken in place of the normal card by spending an Empowered Ability token. The section also explains faction-specific Ability cards.",
+      "key_points": [
+        "They work exactly like Ability cards but have a single effect, and that effect needs no use of the Hero's Expert icon (printed as a small crown).",
+        "When gaining an Ability card a player may use an Empowered token to gain its Empowered version instead; the ordinary Ability card that would have been gained is Removed.",
+        "The Empowered Ability deck lies face up next to the Ability deck.",
+        "NOTE: the text says there is only 1 copy of 'each Ability card' - in context each Empowered Ability card - so a player who takes a particular Empowered Ability card blocks everybody else from it (the note's own example: Empowered Offense).",
+        "Card anatomy legend: 1 Name, 2 Basic effect, 3 Expert effect, 4 Faction-specific card marker. The pictured ordinary card (Necromancy) carries all four labels, the pictured Empowered card only 1, 2 and 4.",
+        "Faction-specific cards may sit in any faction's Might and Magic deck but can be used only by their own faction.",
+        "If a Search in the Ability deck turns up a faction-specific card the player's faction cannot use, the player may reveal it, put it on the Ability discard pile and draw one more card from the Ability deck.",
+        "Cards with the skull symbol can be used only by the Necropolis faction.",
+        "32 Empowered Ability cards are in the box (Component List); the book does not list their names."
+      ],
+      "modifies_core_rules": "Adds a parallel face-up deck to the core Ability deck and a redraw rule for unusable faction-specific Ability cards."
+    },
+    {
+      "id": "mb-naval/creature-bank-tokens",
+      "title": "Creature Bank Tokens",
+      "kind": "new-element",
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "summary": "Small tokens that turn a blocked field of a newly discovered Near or Far tile into a guarded, visitable treasure location (a Creature Bank).",
+      "key_points": [
+        "A Creature Bank token is a new kind of token that turns blocked fields into visitable ones.",
+        "Two types exist, matching the tiles they may be placed on: Near tokens and Far tokens. The Roman numerals printed on a token's back tell which is which; they equal those on the backs of the tiles (pictured: II-III for Far, IV-V for Near).",
+        "Setup: before the game sort the tokens into a Near pile and a Far pile by their backs, shuffle each pile and put both near the map.",
+        "On discovering a Near or Far Map tile, the player MAY turn one blocked field of that tile into a Creature Bank by putting a token of the matching type on it.",
+        "Entering such a field: defeat the Neutral Army defending it (Creature Bank Combat, p6), resolve the field's effect, then mark the field with a Black cube like any other visitable field.",
+        "The text does not say outright that the token is taken at random from its pile; the shuffled piles imply it. Scenario rules can override this (Island of Fire prescribes a specific bank for each tile).",
+        "No token type exists for Starting or Center tiles.",
+        "24 tokens are in the box (Component List); the book does not say how many belong to each type or bank."
+      ],
+      "modifies_core_rules": "Adds an optional step to discovering a Near or Far tile and a new family of Visitable locations."
+    },
+    {
+      "id": "mb-naval/stack-tokens",
+      "title": "Stack Tokens",
+      "kind": "new-element",
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "summary": "Tokens that turn a Neutral Unit into a 'Stacked' unit: it gets one better statistic and has to be beaten twice.",
+      "key_points": [
+        "A Stack token stands for a stack of Neutral Units. While it lies on a unit it raises one statistic: Initiative by 2, or Attack, Defense or HP by 1, as shown on the token.",
+        "The book likens units carrying Stack tokens to reinforced faction units. Once the damage on a Stacked Neutral Unit reaches or exceeds its maximum HP: discard 1 Stack token from it, remove all its damage, then apply any leftover damage against the new maximum HP.",
+        "A Neutral Unit without a Stack token that takes damage equal to or above its maximum HP perishes as usual.",
+        "Defeated Creature Bank Unit cards are not discarded; they go back to the Creature Bank Unit deck.",
+        "All Stack tokens are pooled face down (values hidden) near the Creature Bank Unit deck. A needed token is taken at random; a returned token is shuffled back into the pool.",
+        "Pictured as dark round tokens with crossed axes. The Component List calls them 'Stacked Unit token' and gives 9."
+      ],
+      "modifies_core_rules": "New state for Neutral Units, modelled on the Few/Pack reinforcement of faction units."
+    },
+    {
+      "id": "mb-naval/creature-bank-unit-cards",
+      "title": "Creature Bank Unit Cards",
+      "kind": "new-element",
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "summary": "A separate face-up deck holding the units that guard Creature Banks (and the units some banks give as a reward).",
+      "key_points": [
+        "The deck resembles the Neutral Unit decks and represents units fought in Creature Banks.",
+        "Every Creature Bank has its own set of 4 units, looked up in this deck when the bank is visited.",
+        "Because cards are searched for, the deck is never shuffled and always lies face up, near the Neutral Unit decks.",
+        "The list of guards per bank starts on page 7.",
+        "NOTE: a Stacked unit can be gained as an extra reward; if so, one Stack token is placed on that unit as well.",
+        "Pictured: a green card back and a sample card 'Familiars' with the bank name 'Imp Cache' under its artwork and four statistics reading 1 / 0 / 2 / 5 (Attack, Defense, HP, Initiative icons).",
+        "The sample card's ability text is only partly legible in the PDF; it appears to say that while the unit is Stacked, an enemy casting a spell has its Spell Power reduced by 1 (minimum 0).",
+        "50 cards are in the box (Component List)."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-naval/creature-bank-combat",
+      "title": "Creature Bank Combat",
+      "kind": "new-element",
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "summary": "The special fight at a Creature Bank: fixed deployment zones with the player in the middle and the guards in the corners, random Stack tokens scaled by difficulty, no time limit, and rewards that grow with the number of Stacked guards.",
+      "key_points": [
+        "Deployment: the player places up to 5 units in the player deployment zone. In the diagram (a board of 5 columns by 4 rows) that zone is the 6 central spaces - the three middle columns of the two middle rows.",
+        "The guards listed for the visited bank are taken from the Creature Bank Unit deck and placed randomly in the Neutral Units deployment zone - the 4 corner spaces of the board.",
+        "Stack tokens by game difficulty level: Easy 1, Normal 2, Hard 3, Impossible 4.",
+        "The tokens are dealt randomly among the guards, at most one per unit. A unit with a token is a Stacked unit and has one statistic raised: +1 Attack, +1 Defense, +1 HP or +2 Initiative.",
+        "Winning: the player claims the bank's Reward and, in addition, the Extra reward for every Stacked unit defeated.",
+        "If the reward is a unit, the indicated unit is taken from the Creature Bank Unit deck. Whenever such a Stacked unit is used in a Combat, it receives 1 random Stack token before that Combat begins.",
+        "As with Azure Neutral Units, there is no round limit and no Movement Points have to be spent to extend the Combat.",
+        "Note: a Creature Bank has no field difficulty level, so Quick Combat never happens there, and these fields give no Experience.",
+        "Not stated on this page: who moves the guards (the Cooperative Mode page points to the Core Rulebook's AI Combat rules for Neutral Units), whether the player may retreat, and what happens to the bank after a lost fight."
+      ],
+      "modifies_core_rules": "Replaces the usual Neutral Army set-up (field difficulty level, Neutral Unit decks, Quick Combat, Experience) for these fields with fixed guards, fixed deployment and Stack tokens."
+    },
+    {
+      "id": "mb-naval/list-of-creature-banks",
+      "title": "List of Creature Banks",
+      "kind": "map-locations",
+      "pdf_pages": [
+        7,
+        8,
+        9
+      ],
+      "printed_pages": [
+        7,
+        8,
+        9
+      ],
+      "summary": "Twelve Creature Bank entries, each with a picture, the category (always Visitable), the four guarding units, the Reward and the Extra reward tied to Stacked units. Full data are in map_locations and in the table 'List of Creature Banks'.",
+      "key_points": [
+        "p7: Derelict Ship (4 x Water Elementals), Pyramid (2 x Gold Golems + 2 x Diamond Golems), Shipwreck (4 x Wraiths), Dragon Fly Hive (4 x Dragon Flies).",
+        "p8: Medusa Stores (4 x Medusas), Dwarven Treasury (4 x Dwarves), Griffin Conservatory (4 x Griffins), Naga Bank (4 x Nagas), Crypt (Skeletons, Zombies, Wraiths, Vampires - 1 each), Imp Cache (4 x Familiars).",
+        "p9: Cyclops Stockpile (4 x Cyclopes), Dragon Utopia (Black, Gold, Crystal and Faerie Dragons - 1 each).",
+        "Reward types: resources (Gold, Valuables, Building Materials) at 9 banks; a deck Search as the only Reward at the Pyramid and as part of the Reward at Dragon Utopia; a unit at 2 banks (Dragon Fly Hive, Griffin Conservatory). Extra rewards are resources or Searches (Derelict Ship, Shipwreck, Pyramid, Dragon Utopia).",
+        "Derelict Ship and Shipwreck also inflict Negative Morale as part of the Reward, and each carries the note that the field is not considered a sea field.",
+        "Unit banks: the Reward is 1 unit of the guarding type; if the bank was guarded by at least 2 Stacked units the player gains a Stacked unit of that type instead.",
+        "Largest reward: Dragon Utopia - 40 Gold and Search (3) the Artifact deck, plus Search (5) the Artifact or Spell deck per Stacked unit.",
+        "NOTE on Dragon Utopia: it is not the Dragon Utopia location of the Center Map tile named in scenario descriptions; unless a scenario says otherwise it does not satisfy victory conditions as a Dragon Utopia, though it can count for conditions such as visiting every field of a tile.",
+        "The list does not say which banks are Near tokens and which are Far tokens."
+      ],
+      "modifies_core_rules": "Adds 12 Visitable locations. Dragon Utopia reuses the name of a core Center-tile location (the note separates the two)."
+    },
+    {
+      "id": "mb-naval/cooperative-mode",
+      "title": "Cooperative Mode",
+      "kind": "mode-rules",
+      "pdf_pages": [
+        10
+      ],
+      "printed_pages": [
+        10
+      ],
+      "summary": "General rules for cooperative scenarios, placed before Barbarian Breakout. Same wording as the Cooperative Mode page of the Stronghold Mission Book (p11).",
+      "key_points": [
+        "All players are allies and try to beat the scenario together.",
+        "Neutral Units are run with the solo-mode Combat rules (reference: Core Rulebook p33, 'AI Combat').",
+        "A Trading Post can, besides its normal effect (reference: Core Rulebook p36, 'Trade Table'), be used to give resources to any player.",
+        "Typical victory conditions: defeating a given number of Neutral Units, or taking control of given locations.",
+        "Unless the scenario says otherwise, the game ends at once and everybody wins when any one player meets the Victory Condition.",
+        "Both page references were checked against the Core Rulebook text and are correct."
+      ],
+      "modifies_core_rules": "Restates the cooperative rules of the Core Mission Book; nothing new."
+    },
+    {
+      "id": "mb-naval/story-locations",
+      "title": "Solo Mode - Story Locations",
+      "kind": "other",
+      "pdf_pages": [
+        18
+      ],
+      "printed_pages": [
+        18
+      ],
+      "summary": "Scenario-specific list for Island of Fire: four kinds of ordinary map locations whose normal effect is replaced by a numbered story paragraph under stated conditions.",
+      "key_points": [
+        "Page banner 'SOLO MODE', heading 'STORY LOCATIONS'. The scenario (p16) sends the player here: on entering a location, the Story Location effect is resolved first.",
+        "Water Wheel: on the first visit do not resolve the field; read paragraph 1 instead.",
+        "Witch Hut: first visit - read paragraph 2; a visit to another Witch Hut - read paragraph 13; a visit to a Witch Hut that carries a Defense token - read paragraph 23. In each case the field's own effect is not resolved.",
+        "Trading Post: first visit - read paragraph 3; a visit while the keyword 'Job' is noted down - read paragraph 8. In each case the field's own effect is not resolved.",
+        "NOTE: after reading the paragraph, a Black cube is placed on the visited location.",
+        "Keywords are things the paragraphs tell the player to write down; the page itself names only 'Job'."
+      ],
+      "modifies_core_rules": "For this one scenario, overrides the normal effects of Water Wheel, Witch Hut and Trading Post under the listed conditions."
+    },
+    {
+      "id": "mb-naval/special-tiles",
+      "title": "Solo Mode - Special Tiles",
+      "kind": "other",
+      "pdf_pages": [
+        18
+      ],
+      "printed_pages": [
+        18
+      ],
+      "summary": "Second list on the same page: one entry that ties a story paragraph to a location on a specific map tile.",
+      "key_points": [
+        "Single entry: 'F5 Mystical Garden' - the first time it is visited, the field's own effect is skipped: paragraph 4 is read instead and a Black cube is put on the field.",
+        "F5 is a tile ID (Far tile). The scenario's MAP SETUP does not require this tile, so the entry only matters if F5 happens to be one of the 2 Far tiles in play.",
+        "The book does not say which product contains tile F5."
+      ],
+      "modifies_core_rules": "For this one scenario, overrides the normal effect of the Mystical Garden on tile F5."
+    },
+    {
+      "id": "mb-naval/paragraphs",
+      "title": "Paragraphs",
+      "kind": "other",
+      "pdf_pages": [
+        19,
+        20,
+        21
+      ],
+      "printed_pages": [
+        19,
+        20,
+        21
+      ],
+      "summary": "A gamebook-style section of numbered story paragraphs used only by the solo scenario Island of Fire. Not reproduced here; this entry records only its structure.",
+      "key_points": [
+        "Pages 19-21 under the heading 'PARAGRAPHS': 29 numbered paragraphs, 1 to 29, none missing and none duplicated (p19: 1-7; p20: 8-18; p21: 19-29). They are laid out in two columns and not in strict numeric order on the page.",
+        "How the scenario refers to them: Island of Fire (p16) says that on entering a location the Story Location effect (p18) is resolved first; the lists on p18 give the entry paragraphs - 1 (Water Wheel), 2, 13 and 23 (Witch Hut), 3 and 8 (Trading Post), 4 (Mystical Garden on tile F5).",
+        "The other 22 paragraphs are reached only from inside other paragraphs, through 'read paragraph N' instructions tied to a choice or to a noted keyword. Every one of the 29 numbers is referenced at least once.",
+        "Each paragraph is a short piece of narrative followed (in most cases) by a rules instruction or by a choice between further paragraphs.",
+        "Kinds of instructions used (no specifics given here): paying, gaining or losing Gold, Building Materials and Valuables; gaining Positive or Negative Morale; gaining or losing a Movement Point; Searches in the Artifact or Spell deck; weakening one unit; noting down keywords and one acquired card; placing a marker token on a map location so that it can be revisited; closing a location for the rest of the game; and bets decided by rolling two Attack dice.",
+        "Four keywords exist in total; only 'Job' is named outside the paragraphs (p18).",
+        "Components the paragraphs call for besides the normal game: 2 Attack dice, a Defense token used as a map marker, Black cubes, and something to write on."
+      ],
+      "modifies_core_rules": "Scenario-specific narrative layer; no general rule is changed."
+    }
+  ],
+  "map_locations": [
+    {
+      "name": "Derelict Ship",
+      "category": "Visitable",
+      "effect": "Creature Bank. Guards: 4 x Water Elementals. Reward: Negative Morale and 7 Gold. Extra: 2 Gold per Stacked unit, plus Search (X) in the Spell deck with X = number of Stacked units. Printed note: the field does not count as a sea field.",
+      "pdf_page": 7,
+      "printed_page": 7,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Pyramid",
+      "category": "Visitable",
+      "effect": "Creature Bank. Guards: 2 x Gold Golems and 2 x Diamond Golems. Reward: Search (5) in the Spell deck. Extra per Stacked unit: the player may Remove 1 Spell, Ability or Artifact card (hand or discard pile) and then Search (5) in the 'appropriate' deck.",
+      "pdf_page": 7,
+      "printed_page": 7,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Shipwreck",
+      "category": "Visitable",
+      "effect": "Creature Bank. Guards: 4 x Wraiths. Reward: Negative Morale and 5 Gold. Extra: 2 Gold per Stacked unit, plus Search (X) in the Artifact deck with X = number of Stacked units. Printed note: the field does not count as a sea field.",
+      "pdf_page": 7,
+      "printed_page": 7,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Dragon Fly Hive",
+      "category": "Visitable",
+      "effect": "Creature Bank. Guards: 4 x Dragon Flies. Reward: 1 Dragon Flies unit. Extra: if 2 or more of the guards were Stacked units, the player gains Stacked Dragon Flies instead.",
+      "pdf_page": 7,
+      "printed_page": 7,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Medusa Stores",
+      "category": "Visitable",
+      "effect": "Creature Bank. Guards: 4 x Medusas. Reward: 6 Gold and 1 Valuable. Extra per Stacked unit: 3 Gold or 1 Valuable.",
+      "pdf_page": 8,
+      "printed_page": 8,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Dwarven Treasury",
+      "category": "Visitable",
+      "effect": "Creature Bank. Guards: 4 x Dwarves. Reward: 7 Gold. Extra per Stacked unit: 3 Gold.",
+      "pdf_page": 8,
+      "printed_page": 8,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Griffin Conservatory",
+      "category": "Visitable",
+      "effect": "Creature Bank. Guards: 4 x Griffins. Reward: 1 Griffins unit. Extra: if 2 or more of the guards were Stacked units, the player gains Stacked Griffins instead.",
+      "pdf_page": 8,
+      "printed_page": 8,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Naga Bank",
+      "category": "Visitable",
+      "effect": "Creature Bank. Guards: 4 x Nagas. Reward: 6 Gold and 2 Valuables. Extra per Stacked unit: 6 Gold and 1 Valuable.",
+      "pdf_page": 8,
+      "printed_page": 8,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Crypt",
+      "category": "Visitable",
+      "effect": "Creature Bank. Guards: 1 x Skeletons, 1 x Zombies, 1 x Wraiths, 1 x Vampires. Reward: 6 Gold. Extra per Stacked unit: 2 Gold.",
+      "pdf_page": 8,
+      "printed_page": 8,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Imp Cache",
+      "category": "Visitable",
+      "effect": "Creature Bank. Guards: 4 x Familiars. Reward: 3 Gold. Extra per Stacked unit: 1 Gold.",
+      "pdf_page": 8,
+      "printed_page": 8,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Cyclops Stockpile",
+      "category": "Visitable",
+      "effect": "Creature Bank. Guards: 4 x Cyclopes. Reward: 8 Building Materials and 2 Valuables. Extra per Stacked unit: 2 Building Materials and 1 Valuable.",
+      "pdf_page": 9,
+      "printed_page": 9,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Dragon Utopia",
+      "category": "Visitable",
+      "effect": "Creature Bank. Guards: 1 x Black Dragons, 1 x Gold Dragons, 1 x Crystal Dragons, 1 x Faerie Dragons. Reward: 40 Gold plus Search (3) in the Artifact deck. Extra per Stacked unit: Search (5) in the Artifact deck or the Spell deck. Note: this is not the Dragon Utopia of the Center Map tile that scenario descriptions refer to; unless a scenario says otherwise it does not fulfil victory conditions as a Dragon Utopia, but it can help with conditions such as visiting every field of a tile.",
+      "pdf_page": 9,
+      "printed_page": 9,
+      "new_in_this_book": true
+    },
+    {
+      "name": "Water Wheel (Island of Fire story location)",
+      "category": "other/none",
+      "effect": "Island of Fire only: on the first visit the field's own effect is not resolved; read paragraph 1 instead, then put a Black cube on the location.",
+      "pdf_page": 18,
+      "printed_page": 18,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Witch Hut (Island of Fire story location)",
+      "category": "other/none",
+      "effect": "Island of Fire only: the field's own effect is not resolved; instead read paragraph 2 on the first visit, paragraph 13 on a visit to another Witch Hut, and paragraph 23 on a visit to a Witch Hut carrying a Defense token. Afterwards put a Black cube on the location.",
+      "pdf_page": 18,
+      "printed_page": 18,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Trading Post (Island of Fire story location)",
+      "category": "other/none",
+      "effect": "Island of Fire only: each Trading Post is a Visitable location (p16). The field's own effect is not resolved on the first visit (read paragraph 3) or on a visit while the keyword 'Job' is noted down (read paragraph 8). Afterwards put a Black cube on the location.",
+      "pdf_page": 18,
+      "printed_page": 18,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Mystical Garden on tile F5 (Island of Fire special tile)",
+      "category": "other/none",
+      "effect": "Island of Fire only: on the first visit the field's own effect is not resolved; read paragraph 4 instead and put a Black cube on the field.",
+      "pdf_page": 18,
+      "printed_page": 18,
+      "new_in_this_book": false
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "mb-naval/barbarian-breakout",
+      "title": "Barbarian Breakout",
+      "mode": "cooperative",
+      "mode_as_printed": "COOPERATIVE MODE",
+      "campaign": null,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "as_printed": "A scenario for 2–4 players."
+      },
+      "teams": "All players are allied (Cooperative Mode, p10).",
+      "length_rounds": 11,
+      "length_as_printed": "This scenario plays out over 11 rounds.",
+      "pdf_pages": [
+        11,
+        12,
+        13
+      ],
+      "printed_pages": [
+        11,
+        12,
+        13
+      ],
+      "factions_and_heroes": {
+        "restriction": "Players: no faction or Hero prescribed. The central 'Enemy Town' tile should be the Stronghold Starting tile (a recommendation); without the Stronghold expansion it is the Starting tile of any faction that nobody is playing.",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": {
+              "2_players": 3,
+              "3_players": 4,
+              "4_players": 5
+            },
+            "ids": [],
+            "note": "One per player plus the enemy's Starting tile, which lies face-up in the middle of the layout."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": {
+              "2_players": 3,
+              "3_players": 4,
+              "4_players": 5
+            },
+            "ids": [],
+            "note": "Every one of them must be a Near tile with an Obelisk."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": {
+              "2_players": 4,
+              "3_players": 6,
+              "4_players": 8
+            },
+            "ids": [],
+            "note": null
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 12,
+        "layout_description": "Three layouts: 3-player and 2-player on p12, 4-player on p13. In each, one Starting tile lies face-up in the middle (the enemy's) and everything else is face-down. Every player's Starting tile touches the central tile, side by side along the ring of six around it; the rest of that ring is Far tiles (2 players: 2 Starting + 4 Far; 3 players: 3 Starting + 3 Far; 4 players: 4 Starting + 2 Far). Near tiles are always the outermost tips. 2 players: the 3 Near tiles hang off the ring's Far tiles (left, top, right). 3 players: 3 further Far tiles lie beyond the players' Starting tiles; 2 Near tiles sit beyond the ring's Far tiles and 2 beyond the outer Far tiles. 4 players: 6 further Far tiles in three outer pairs; 3 Near tiles sit beyond those pairs and 2 are wedged between a ring Far tile and a player's Starting tile. The three pictures show three different face-up centre tiles (brown ground with a dark fortress; grey ground with a tall dark tower; green ground with a stone castle). All tile counts match the MAP SETUP lists.",
+        "layout_grid": "ring around E(enemy Starting, face-up): 2p = S S F F F F | 3p = S S S F F F | 4p = S S S S F F ; outside the ring: 2p = N N N | 3p = F F F + N N N N | 4p = F F F F F F + N N N N N"
+      },
+      "starting_resources": {
+        "gold": 10,
+        "building_materials": 4,
+        "valuables": 0,
+        "note": "Per player."
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": "Per player."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "City Hall"
+      ],
+      "starting_units": [
+        "3 x Few Bronze units"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": "No AI Hero. The 'Enemy Town' field on the central Starting tile is held by defenders printed as 3 x a Pack of (Bronze tier icon) and 2 x a Few of (Gold tier icon); the book gives tiers only, no unit names and no source. Each player has to beat these defenders separately. For Neutral Units in cooperative games the mode page (p10) points to the Core Rulebook's AI Combat rules.",
+      "additional_rules": [
+        {
+          "text": "The Starting tile in the middle belongs to the enemy and is laid out as in the picture.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "The Stronghold faction is recommended for the 'Enemy Town'; players without that expansion use any other faction that is not taking part.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Players may exchange artifacts when their Heroes stand on adjacent fields.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player cannot Flag a location that another player has already Flagged.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "No Hero may move onto the 'Enemy Town' field until all Near tiles have been discovered and every Obelisk has been visited at least once by any player.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player who visits an Obelisk gains an Empowered Ability token.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Entering the 'Enemy Town' field starts a Combat against its defenders: 3 x a Pack of Bronze-tier units and 2 x a Few of Gold-tier units.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player who wins that Combat puts a cube of their faction on the field. It then counts as visited for that player only; the field can be visited again, each time by a different faction, so several cubes can lie on it.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "General Cooperative Mode rules (p10) apply: all players are allied, and a Trading Post visit additionally lets the visiting Hero's player pass resources to any player.",
+          "timing": "other",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Once the 'Enemy Town' field holds a cube of every faction, the game is over and everybody wins."
+      ],
+      "loss_conditions": [
+        "If that has not happened by the end of round 11, the game ends and all players lose."
+      ],
+      "round_limit_rule": "If round 11 ends without the victory condition being fulfilled, all players lose.",
+      "timed_events": [],
+      "special_components": [
+        "Empowered Ability tokens (one per Obelisk visit) and the Empowered Ability card deck they unlock",
+        "Near (IV-V) tiles with an Obelisk: 3 / 4 / 5",
+        "One extra Starting tile of a faction nobody plays (Stronghold recommended) as the Enemy Town",
+        "Unit cards for the defenders: 3 Bronze-tier (Pack side) and 2 Gold-tier (Few side)"
+      ],
+      "required_products_as_stated": "No product list is printed. The text recommends the Stronghold faction for the Enemy Town and explicitly allows any other unused faction for players who do not own that expansion. Of the Naval Battles components the scenario text only calls for Empowered Ability tokens (and, through them, Empowered Ability cards); it mentions no Creature Bank, Stack token, Naval Combat board or Sea tile. Tiles are generic: Starting, Far, and Near tiles with an Obelisk.",
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "The defenders are given as tier icons only; the book does not say whether they are the enemy faction's own units or Neutral Units, nor which units to take when there is a choice.",
+        "Not stated: whether the fight at the Enemy Town is a siege, whether the defenders are fully restored for every player's attempt, and what happens to a player who loses it.",
+        "Whether the Empowered Ability token replaces the normal Obelisk effect or comes on top of it is not stated, nor whether repeat visits to the same Obelisk give further tokens.",
+        "The scenario does not say whether Creature Bank tokens may be used here (the general rule on p5 is optional, and the introduction calls the expansion's rules usable in every scenario).",
+        "The book does not say which products supply enough Near tiles with an Obelisk (up to 5) and enough Starting and Far tiles (up to 5 and 8).",
+        "No difficulty setting is mentioned for this cooperative scenario."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 11,
+          "description": "'This expansion' in the recommendation refers to the Stronghold expansion named in the same sentence, not to Naval Battles - easy to misread in a Naval Battles book.",
+          "quote": "but if you don’t have this expansion, use any other faction not participating in the game"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 11,
+          "description": "The Enemy Town's garrison is defined only by tier icons and Pack/Few sides. Nothing says where the cards come from (the enemy faction's Unit cards or the Neutral Unit decks) or how the fight is run.",
+          "quote": "defenders: 3 × a Pack of [Bronze icon] and 2 × a Few [Gold icon]"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 11,
+          "description": "The Obelisk rule gives a token on every visit without saying whether the Obelisk's usual effect still applies; the lock on the Enemy Town needs each Obelisk visited only once by anybody.",
+          "quote": "When a player visits an Obelisk, they gain an Empowered Ability token."
+        },
+        {
+          "kind": "other",
+          "pdf_page": 11,
+          "description": "The setup text (p11) says to arrange the central tile 'as shown in the picture' and recommends Stronghold, but the three layout pictures (p12-13) show three different face-up tiles in the centre, none of them the sandy Stronghold Starting tile drawn in the Stronghold Mission Book's layouts. The pictures therefore look illustrative rather than prescriptive.",
+          "quote": "Arrange it as shown in the picture."
+        }
+      ]
+    },
+    {
+      "id": "mb-naval/gorlams-tentacle-swampland",
+      "title": "Gorlam's Tentacle Swampland",
+      "mode": "clash",
+      "mode_as_printed": "CLASH MODE",
+      "campaign": null,
+      "players": {
+        "min": 2,
+        "max": 2,
+        "as_printed": "A scenario for 2 players."
+      },
+      "teams": null,
+      "length_rounds": 14,
+      "length_as_printed": "This scenario plays out over 14 rounds.",
+      "pdf_pages": [
+        14,
+        15
+      ],
+      "printed_pages": [
+        14,
+        15
+      ],
+      "factions_and_heroes": {
+        "restriction": null,
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 2,
+            "ids": [],
+            "note": "One per player, at the two lower ends of the layout."
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 3,
+            "ids": [],
+            "note": "Clustered at the top of the layout."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 4,
+            "ids": [],
+            "note": "2 between each Starting tile and the Near cluster."
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 15,
+        "layout_description": "Full-page layout on p15, all 9 tiles face-down with ordinary backs (no Sea tiles). The 3 Near tiles form a tight cluster at the top, each touching the other two. Two arms run down from it like an inverted V: to the lower left Far - Far - Starting tile, to the lower right Far - Far - Starting tile. The first Far tile of each arm touches two of the Near tiles. The Starting tiles do not touch each other; the only link between them runs up one arm, through the Near cluster and down the other. Tile counts match the list.",
+        "layout_grid": "S - F - F - [N N N cluster] - F - F - S (inverted V, Near cluster at the apex)"
+      },
+      "starting_resources": {
+        "gold": 16,
+        "building_materials": 4,
+        "valuables": 1,
+        "note": "Per player."
+      },
+      "starting_income": {
+        "gold": 15,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": "Per player."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling"
+      ],
+      "starting_units": [
+        "3 x Few Bronze units"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "A player who wins a Combat at a Creature Bank also receives an Empowered Ability token.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "If at the end of a round any player controls 6 or more Mines, one final round is played; whoever holds the most Mines when that last round is over wins."
+      ],
+      "loss_conditions": [
+        "No separate loss condition is printed; by implication the player with fewer Mines at the end of the final round loses."
+      ],
+      "round_limit_rule": "If the Mine condition has not been met by the end of round 14, the game ends in a draw.",
+      "timed_events": [
+        {
+          "trigger": "rounds 4, 5, 6, 10, 11 and 12",
+          "effect": "Mines on edge fields of the map produce no income. In addition, any Combat a player starts on an edge field during these rounds is treated as Naval Combat. An edge field is defined as a field with at least one edge that is not adjacent to another field.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "Naval Combat board (Naval side of a neoprene Combat board) - required by the timed event",
+        "Creature Bank tokens, Creature Bank Unit cards and Stack tokens - implied by the Creature Bank reward rule",
+        "Empowered Ability tokens and the Empowered Ability card deck"
+      ],
+      "required_products_as_stated": "No product is named. The scenario text relies on three things from this expansion: Creature Banks (reward rule), Empowered Ability tokens, and Naval Combat (timed event). The map uses only generic tiles (2 Starting, 3 Near, 4 Far) and no Sea tiles.",
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "The scenario never tells the players to place Creature Bank tokens; under the general rule (p5) placing one on a discovered Near or Far tile is optional, so how many banks are in play is left to the players.",
+        "The number of Stack tokens in a Creature Bank fight depends on the 'game difficulty level' (p6); the scenario does not set a difficulty for this Clash game.",
+        "Who plays the Creature Bank guards in a 2-player game is not stated in this book.",
+        "How many Mines the map holds depends on the tiles chosen; the book does not check that 6 can be reached.",
+        "A tie in Mines at the end of the final round is not addressed.",
+        "Whether undiscovered (face-down) tiles count as 'another field' when judging edge fields is not stated.",
+        "No faction or Hero restrictions and no starting-player rule are printed."
+      ],
+      "issues": [
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 14,
+          "description": "The general rule (p3) presents Naval Combat as an optional variant for scenarios that use Sea tiles. Here it is imposed by a timed event on edge fields of ordinary tiles, in a scenario without Sea tiles, and nothing says whether players may opt out.",
+          "quote": "the battle is treated as Naval Combat"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 14,
+          "description": "End-game timing is loose: the trigger is checked at the end of a round and adds one final round, but the round tracker rule ends the game after round 14 if the condition 'is not met'. Whether a trigger at the end of round 14 still gives a final round, and how ties in Mines are settled, is not said.",
+          "quote": "The player with the most Mines at the end of that round is the winner."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 14,
+          "description": "The edge-field definition speaks of an edge 'non-adjacent to another field' without saying whether hidden tiles, blocked fields or gaps inside the layout count, so the set of edge fields can change as the map is explored.",
+          "quote": "An edge field is a field with at least one edge being non-adjacent to another field."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 14,
+          "description": "The only special rule presupposes Creature Banks on the map, yet the scenario contains no instruction to place any.",
+          "quote": "When a player wins Combat at a Creature Bank, they additionally receive an Empowered Ability token."
+        }
+      ]
+    },
+    {
+      "id": "mb-naval/island-of-fire",
+      "title": "Island of Fire",
+      "mode": "solo",
+      "mode_as_printed": "SOLO MODE",
+      "campaign": null,
+      "players": {
+        "min": 1,
+        "max": 1,
+        "as_printed": "A scenario for 1 player."
+      },
+      "teams": null,
+      "length_rounds": 16,
+      "length_as_printed": "This scenario plays out over 16 rounds.",
+      "pdf_pages": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "printed_pages": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "factions_and_heroes": {
+        "restriction": null,
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 1,
+            "ids": [],
+            "note": null
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 4,
+            "ids": [],
+            "note": "Each receives a fixed Creature Bank token in the order of discovery: 1st Griffin Conservatory, 2nd Naga Bank, 3rd Pyramid, 4th Dragon Utopia."
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 2,
+            "ids": [],
+            "note": "Each receives an Imp Cache token when discovered. The Special Tiles list (p18) has an entry for tile F5 (Mystical Garden); the MAP SETUP does not require F5, so that entry applies only if F5 is one of the two Far tiles used."
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 17,
+        "layout_description": "Full-page layout on p17, all 7 tiles face-down with ordinary backs. The Starting tile is at the upper left of the group. The 2 Far tiles extend from it in a row towards the upper right (only the first touches the Starting tile). The 4 Near tiles hang below in a loose two-by-two block around a one-field hole: the upper two both touch the Starting tile (the upper-right one also touches the first Far tile) and each lower one touches the Near tile above it and the other lower one. Tile counts match the list.",
+        "layout_grid": "S - F - F (row to the upper right) | below S: N N / N N (2 x 2 block with a hole in the middle)"
+      },
+      "starting_resources": {
+        "gold": 10,
+        "building_materials": 4,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_buildings": [
+        "Bronze Dwelling"
+      ],
+      "starting_units": [
+        "3 x Few Bronze units"
+      ],
+      "starting_bonus_or_difficulty": "The scenario prints no difficulty setting and no starting bonus. A difficulty is nevertheless needed, because the Creature Bank Combat rule (p6) sets the number of Stack tokens by game difficulty level: Easy 1, Normal 2, Hard 3, Impossible 4.",
+      "ai_setup": "No AI Hero is set up, although the introductory text names a devil and his hordes as the enemy. The opposition is the guards of the Creature Banks that must be placed during exploration: Imp Cache (4 x Familiars) on each of the 2 Far tiles; Griffin Conservatory (4 x Griffins), Naga Bank (4 x Nagas), Pyramid (2 x Gold Golems + 2 x Diamond Golems) and Dragon Utopia (Black, Gold, Crystal and Faerie Dragons) on the 1st to 4th Near tile. Each bank fight adds 1-4 Stack tokens by difficulty (p6). How the guards are controlled in solo play is not stated in this book.",
+      "additional_rules": [
+        {
+          "text": "Every time a tile is discovered a Creature Bank token must be placed on it: a Far tile gets an Imp Cache; the first Near tile a Griffin Conservatory; the second a Naga Bank; the third a Pyramid; the fourth a Dragon Utopia.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Winning a Combat at a Creature Bank also gives an Empowered Ability token.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Each Trading Post is a Visitable location.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "On entering a location, first resolve the effect given for it under Story Locations (p18): for a Water Wheel, Witch Hut, Trading Post and the Mystical Garden on tile F5 a numbered paragraph (p19-21) is read instead of the field's normal effect, under the conditions listed in the events below.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "After reading the paragraph for a story location, put a Black cube on the visited location.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Paragraphs can tell the player to write down keywords and to follow further paragraphs; their content is not reproduced in this data set.",
+          "timing": "other",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Every Creature Bank on the map must be beaten in Combat."
+      ],
+      "loss_conditions": [
+        "If that has not been done by the end of round 16, the game ends and the player loses."
+      ],
+      "round_limit_rule": "If round 16 ends without the victory condition being fulfilled, the scenario is lost.",
+      "timed_events": [
+        {
+          "trigger": "first visit to a Water Wheel",
+          "effect": "Do not resolve the field; read paragraph 1 instead.",
+          "spoiler": false
+        },
+        {
+          "trigger": "first visit to a Witch Hut",
+          "effect": "Do not resolve the field; read paragraph 2 instead.",
+          "spoiler": false
+        },
+        {
+          "trigger": "visit to another Witch Hut",
+          "effect": "Do not resolve the field; read paragraph 13 instead.",
+          "spoiler": false
+        },
+        {
+          "trigger": "visit to a Witch Hut that carries a Defense token",
+          "effect": "Do not resolve the field; read paragraph 23 instead.",
+          "spoiler": false
+        },
+        {
+          "trigger": "first visit to a Trading Post",
+          "effect": "Do not resolve the field; read paragraph 3 instead.",
+          "spoiler": false
+        },
+        {
+          "trigger": "visit to a Trading Post while the keyword 'Job' is noted down",
+          "effect": "Do not resolve the field; read paragraph 8 instead.",
+          "spoiler": false
+        },
+        {
+          "trigger": "first visit to the Mystical Garden on tile F5",
+          "effect": "Do not resolve the field; read paragraph 4 instead and put a Black cube on the field.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [
+        "Creature Bank tokens: 2 x Imp Cache, 1 x Griffin Conservatory, 1 x Naga Bank, 1 x Pyramid, 1 x Dragon Utopia",
+        "Creature Bank Unit cards for those banks: Familiars, Griffins, Nagas, Gold Golems, Diamond Golems, Black / Gold / Crystal / Faerie Dragons",
+        "Stack tokens (1-4 per bank fight, by difficulty)",
+        "Empowered Ability tokens and the Empowered Ability card deck",
+        "Attack dice (two are rolled in some paragraphs)",
+        "A Defense token used as a marker on a map location (some paragraphs)",
+        "Black cubes; pen and paper for keywords",
+        "The Paragraphs section of this book (p19-21)"
+      ],
+      "required_products_as_stated": "No product is named. The scenario cannot be played without this expansion's Creature Bank material: its victory condition is to win at every Creature Bank, and the tokens, their Unit cards and the Stack tokens are Naval Battles components. The map uses only generic tiles (1 Starting, 4 Near, 2 Far). The story layer additionally presupposes a Water Wheel, at least two Witch Huts and Trading Posts, and names tile F5 with a Mystical Garden, without saying which products' tiles carry them.",
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "The scenario does not say how to choose the difficulty that the Creature Bank rules need.",
+        "No 'Timed Event' heading is printed for this scenario (the other two scenarios have one); the story-location triggers of p18 are recorded as events here.",
+        "The MAP SETUP is generic and does not guarantee that the story locations (Water Wheel, Witch Huts, Trading Posts, tile F5) are on the map; the book does not name the products those tiles come from.",
+        "What to do when a discovered tile has no blocked field for the mandatory Creature Bank token is not stated.",
+        "The book does not say how the Creature Bank guards (or other Neutral Units) are controlled in solo play, what happens when the Hero is defeated, or whether a lost bank fight can be repeated.",
+        "The text layer shows an unlisted placeholder '<Pay>' in paragraph 1 on p19: the page image shows a small black icon of a hand with pinched fingers, as if handing something over; it is read here as 'pay' (the same icon appears on p23 of the Stronghold Mission Book).",
+        "The 29 paragraphs (p19-21) are deliberately not reproduced; only their numbering and entry points are recorded."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 16,
+          "description": "The scenario rule says the Story Location effect is resolved 'first', which suggests the field's normal effect follows; the Story Locations page (p18) says the normal effect is not resolved at all.",
+          "quote": "When you enter a location, first resolve the effect of the location listed in Story Location (see page 18)."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 16,
+          "description": "Placing a Creature Bank token is mandatory here on every discovered tile, but tokens replace a blocked field (p5) and no fallback is given for a tile without one.",
+          "quote": "Whenever you discover a tile, you must place a Creature Bank token on it, as indicated below."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 16,
+          "description": "The victory condition counts the Creature Banks 'on the map'. Read literally, banks on tiles that were never discovered do not exist yet, so it is unclear whether all six banks (2 Imp Caches and four Near-tile banks) must be placed and beaten.",
+          "quote": "You must win Combat at every Creature Bank on the map."
+        },
+        {
+          "kind": "other",
+          "pdf_page": 16,
+          "description": "The introduction sets the goal of destroying a named devil, but no such enemy appears in the rules, the victory condition or the Story Locations list; the win is purely about Creature Banks.",
+          "quote": "Destroy him before his influence corrupts the entire region."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 18,
+          "description": "Some paragraphs identify a location only as the one 'that already has a Black cube'; this works only if the Black cube required by the NOTE on p18 is placed after the whole chain of paragraphs has been read, which the NOTE does not spell out.",
+          "quote": "after reading the relevant paragraph, place a Black cube on the visited location"
+        },
+        {
+          "kind": "other",
+          "pdf_page": 18,
+          "description": "The Special Tiles entry depends on one specific tile (F5) that the MAP SETUP does not ask for, so part of the story content is unreachable unless the player happens to include that tile.",
+          "quote": "F5 Mystical Garden - On your first visit to this Location do not resolve the effect of this field."
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "List of Creature Banks",
+      "pdf_pages": [
+        7,
+        8,
+        9
+      ],
+      "data": [
+        {
+          "creature_bank": "Derelict Ship",
+          "category": "Visitable",
+          "units": [
+            {
+              "count": 4,
+              "unit": "Water Elementals"
+            }
+          ],
+          "reward": "Negative Morale and 7 Gold",
+          "extra": "2 Gold per Stacked unit, plus Search (X) in the Spell deck with X = number of Stacked units",
+          "note": "Printed note: the field does not count as a sea field.",
+          "pdf_page": 7
+        },
+        {
+          "creature_bank": "Pyramid",
+          "category": "Visitable",
+          "units": [
+            {
+              "count": 2,
+              "unit": "Gold Golems"
+            },
+            {
+              "count": 2,
+              "unit": "Diamond Golems"
+            }
+          ],
+          "reward": "Search (5) the Spell deck",
+          "extra": "Per Stacked unit: may Remove 1 Spell, Ability or Artifact card (hand or discard pile) and then Search (5) in the 'appropriate' deck",
+          "note": null,
+          "pdf_page": 7
+        },
+        {
+          "creature_bank": "Shipwreck",
+          "category": "Visitable",
+          "units": [
+            {
+              "count": 4,
+              "unit": "Wraiths"
+            }
+          ],
+          "reward": "Negative Morale and 5 Gold",
+          "extra": "2 Gold per Stacked unit, plus Search (X) in the Artifact deck with X = number of Stacked units",
+          "note": "Printed note: the field does not count as a sea field.",
+          "pdf_page": 7
+        },
+        {
+          "creature_bank": "Dragon Fly Hive",
+          "category": "Visitable",
+          "units": [
+            {
+              "count": 4,
+              "unit": "Dragon Flies"
+            }
+          ],
+          "reward": "1 x Dragon Flies unit",
+          "extra": "If 2 or more of the guards were Stacked units: gain Stacked Dragon Flies instead",
+          "note": null,
+          "pdf_page": 7
+        },
+        {
+          "creature_bank": "Medusa Stores",
+          "category": "Visitable",
+          "units": [
+            {
+              "count": 4,
+              "unit": "Medusas"
+            }
+          ],
+          "reward": "6 Gold and 1 Valuable",
+          "extra": "3 Gold or 1 Valuable per Stacked unit",
+          "note": null,
+          "pdf_page": 8
+        },
+        {
+          "creature_bank": "Dwarven Treasury",
+          "category": "Visitable",
+          "units": [
+            {
+              "count": 4,
+              "unit": "Dwarves"
+            }
+          ],
+          "reward": "7 Gold",
+          "extra": "3 Gold per Stacked unit",
+          "note": null,
+          "pdf_page": 8
+        },
+        {
+          "creature_bank": "Griffin Conservatory",
+          "category": "Visitable",
+          "units": [
+            {
+              "count": 4,
+              "unit": "Griffins"
+            }
+          ],
+          "reward": "1 x Griffins unit",
+          "extra": "If 2 or more of the guards were Stacked units: gain Stacked Griffins instead",
+          "note": null,
+          "pdf_page": 8
+        },
+        {
+          "creature_bank": "Naga Bank",
+          "category": "Visitable",
+          "units": [
+            {
+              "count": 4,
+              "unit": "Nagas"
+            }
+          ],
+          "reward": "6 Gold and 2 Valuables",
+          "extra": "6 Gold and 1 Valuable per Stacked unit",
+          "note": null,
+          "pdf_page": 8
+        },
+        {
+          "creature_bank": "Crypt",
+          "category": "Visitable",
+          "units": [
+            {
+              "count": 1,
+              "unit": "Skeletons"
+            },
+            {
+              "count": 1,
+              "unit": "Zombies"
+            },
+            {
+              "count": 1,
+              "unit": "Wraiths"
+            },
+            {
+              "count": 1,
+              "unit": "Vampires"
+            }
+          ],
+          "reward": "6 Gold",
+          "extra": "2 Gold per Stacked unit",
+          "note": null,
+          "pdf_page": 8
+        },
+        {
+          "creature_bank": "Imp Cache",
+          "category": "Visitable",
+          "units": [
+            {
+              "count": 4,
+              "unit": "Familiars"
+            }
+          ],
+          "reward": "3 Gold",
+          "extra": "1 Gold per Stacked unit",
+          "note": null,
+          "pdf_page": 8
+        },
+        {
+          "creature_bank": "Cyclops Stockpile",
+          "category": "Visitable",
+          "units": [
+            {
+              "count": 4,
+              "unit": "Cyclopes"
+            }
+          ],
+          "reward": "8 Building Materials and 2 Valuables",
+          "extra": "2 Building Materials and 1 Valuable per Stacked unit",
+          "note": null,
+          "pdf_page": 9
+        },
+        {
+          "creature_bank": "Dragon Utopia",
+          "category": "Visitable",
+          "units": [
+            {
+              "count": 1,
+              "unit": "Black Dragons"
+            },
+            {
+              "count": 1,
+              "unit": "Gold Dragons"
+            },
+            {
+              "count": 1,
+              "unit": "Crystal Dragons"
+            },
+            {
+              "count": 1,
+              "unit": "Faerie Dragons"
+            }
+          ],
+          "reward": "40 Gold plus Search (3) in the Artifact deck",
+          "extra": "Per Stacked unit: Search (5) in the Artifact deck or the Spell deck",
+          "note": "Not the Dragon Utopia of the Center Map tile named in scenario descriptions: unless stated otherwise it does not meet victory conditions as a Dragon Utopia, but can help with conditions such as visiting every field of a tile.",
+          "pdf_page": 9
+        }
+      ],
+      "note": "Order as printed (p7 left to right, top to bottom; then p8; then p9). Every bank has 4 guards, taken from the Creature Bank Unit deck. 'Reward' is gained for winning the Combat; 'Extra' is added on top - or, for the two unit banks, replaces the Reward - depending on the Stacked units among the guards. All values were checked on the page images. The printed list does not say whether a bank is a Near or a Far token."
+    },
+    {
+      "title": "Creature Bank Combat - Stack tokens by game difficulty level",
+      "pdf_pages": [
+        6
+      ],
+      "data": [
+        {
+          "difficulty": "Easy",
+          "stack_tokens": 1
+        },
+        {
+          "difficulty": "Normal",
+          "stack_tokens": 2
+        },
+        {
+          "difficulty": "Hard",
+          "stack_tokens": 3
+        },
+        {
+          "difficulty": "Impossible",
+          "stack_tokens": 4
+        }
+      ],
+      "note": "Tokens are dealt at random among the 4 guards, at most one per unit, so the number of Stacked guards equals the number of tokens. Consequence: the 'at least 2 Stacked units' upgrade of Dragon Fly Hive and Griffin Conservatory cannot occur on Easy."
+    },
+    {
+      "title": "Stack token effects",
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "data": [
+        {
+          "effect": "+2 Initiative"
+        },
+        {
+          "effect": "+1 Attack"
+        },
+        {
+          "effect": "+1 Defense"
+        },
+        {
+          "effect": "+1 HP"
+        }
+      ],
+      "note": "One effect per token. A Stacked unit that has taken damage equal to or above its maximum HP loses the token and all its damage, and any leftover damage is applied against the new maximum HP. The book gives 9 tokens (Component List) but not how many carry each effect."
+    },
+    {
+      "title": "Creature Bank Combat - deployment diagram",
+      "pdf_pages": [
+        6
+      ],
+      "data": {
+        "legend": {
+          "P": "Player Deployment Zone (green)",
+          "N": "Neutral Units Deployment Zone (red)",
+          ".": "empty space"
+        },
+        "rows": [
+          "N . . . N",
+          ". P P P .",
+          ". P P P .",
+          "N . . . N"
+        ]
+      },
+      "note": "Read from the page image: a board of 5 columns by 4 rows. The player places up to 5 units on the 6 P spaces; the bank's 4 guards are placed randomly on the 4 N corner spaces."
+    },
+    {
+      "title": "Island of Fire - Creature Bank token to place on each discovered tile",
+      "pdf_pages": [
+        16
+      ],
+      "data": [
+        {
+          "tile_discovered": "any Far tile (2 in the scenario)",
+          "creature_bank": "Imp Cache",
+          "guards": "4 x Familiars"
+        },
+        {
+          "tile_discovered": "1st Near tile",
+          "creature_bank": "Griffin Conservatory",
+          "guards": "4 x Griffins"
+        },
+        {
+          "tile_discovered": "2nd Near tile",
+          "creature_bank": "Naga Bank",
+          "guards": "4 x Nagas"
+        },
+        {
+          "tile_discovered": "3rd Near tile",
+          "creature_bank": "Pyramid",
+          "guards": "2 x Gold Golems, 2 x Diamond Golems"
+        },
+        {
+          "tile_discovered": "4th Near tile",
+          "creature_bank": "Dragon Utopia",
+          "guards": "1 x Black Dragons, 1 x Gold Dragons, 1 x Crystal Dragons, 1 x Faerie Dragons"
+        }
+      ],
+      "note": "Placement is mandatory in this scenario. The 'guards' column is added from the List of Creature Banks (p7-9). With all tiles discovered the map holds 6 banks: 2 Imp Caches and one each of the other four."
+    },
+    {
+      "title": "Island of Fire - Story Locations and Special Tiles (trigger -> paragraph)",
+      "pdf_pages": [
+        18
+      ],
+      "data": [
+        {
+          "list": "Story Locations",
+          "location": "Water Wheel",
+          "condition": "first visit",
+          "read_paragraph": 1
+        },
+        {
+          "list": "Story Locations",
+          "location": "Witch Hut",
+          "condition": "first visit",
+          "read_paragraph": 2
+        },
+        {
+          "list": "Story Locations",
+          "location": "Witch Hut",
+          "condition": "visit to another Witch Hut",
+          "read_paragraph": 13
+        },
+        {
+          "list": "Story Locations",
+          "location": "Witch Hut",
+          "condition": "the Witch Hut carries a Defense token",
+          "read_paragraph": 23
+        },
+        {
+          "list": "Story Locations",
+          "location": "Trading Post",
+          "condition": "first visit",
+          "read_paragraph": 3
+        },
+        {
+          "list": "Story Locations",
+          "location": "Trading Post",
+          "condition": "the keyword 'Job' is noted down",
+          "read_paragraph": 8
+        },
+        {
+          "list": "Special Tiles",
+          "location": "Mystical Garden on tile F5",
+          "condition": "first visit",
+          "read_paragraph": 4
+        }
+      ],
+      "note": "In every case the field's normal effect is not resolved and a Black cube is placed on the location afterwards."
+    },
+    {
+      "title": "Paragraphs - structure only (content not reproduced)",
+      "pdf_pages": [
+        19,
+        20,
+        21
+      ],
+      "data": {
+        "numbered_paragraphs": 29,
+        "numbering": "1-29, complete, no duplicates",
+        "by_page": [
+          {
+            "pdf_page": 19,
+            "paragraphs": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "pdf_page": 20,
+            "paragraphs": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ]
+          },
+          {
+            "pdf_page": 21,
+            "paragraphs": [
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ]
+          }
+        ],
+        "entry_paragraphs_from_p18": [
+          1,
+          2,
+          3,
+          4,
+          8,
+          13,
+          23
+        ],
+        "reached_only_from_other_paragraphs": [
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "keywords_used": 4,
+        "used_by_scenario": "Island of Fire (solo)"
+      },
+      "note": "Counts were verified by script on the text layer and by reading the pages. The narrative and the individual outcomes are intentionally left out (the lead analyst asked for structure only)."
+    },
+    {
+      "title": "Barbarian Breakout - map setup by player count",
+      "pdf_pages": [
+        11,
+        12,
+        13
+      ],
+      "data": [
+        {
+          "players": 2,
+          "starting_I": 3,
+          "near_IV-V_with_obelisk": 3,
+          "far_II-III": 4,
+          "layout_pdf_page": 12,
+          "ring_around_enemy_tile": "2 Starting + 4 Far"
+        },
+        {
+          "players": 3,
+          "starting_I": 4,
+          "near_IV-V_with_obelisk": 4,
+          "far_II-III": 6,
+          "layout_pdf_page": 12,
+          "ring_around_enemy_tile": "3 Starting + 3 Far"
+        },
+        {
+          "players": 4,
+          "starting_I": 5,
+          "near_IV-V_with_obelisk": 5,
+          "far_II-III": 8,
+          "layout_pdf_page": 13,
+          "ring_around_enemy_tile": "4 Starting + 2 Far"
+        }
+      ],
+      "note": "Starting tile counts include the enemy's central tile. The 'ring' column is read from the layout pictures."
+    },
+    {
+      "title": "Scenarios - setup at a glance",
+      "pdf_pages": [
+        11,
+        14,
+        16
+      ],
+      "data": [
+        {
+          "scenario": "Barbarian Breakout",
+          "mode": "Cooperative",
+          "players": "2-4",
+          "rounds": 11,
+          "tiles": "3/4/5 Starting, 3/4/5 Near with an Obelisk, 4/6/8 Far",
+          "resources": "10 Gold / 4 Building Materials / 0 Valuables",
+          "income": "10 / 0 / 0",
+          "buildings": "Bronze Dwelling, City Hall",
+          "units": "3 x Few Bronze units"
+        },
+        {
+          "scenario": "Gorlam's Tentacle Swampland",
+          "mode": "Clash",
+          "players": "2",
+          "rounds": 14,
+          "tiles": "2 Starting, 3 Near, 4 Far",
+          "resources": "16 Gold / 4 Building Materials / 1 Valuable",
+          "income": "15 / 0 / 0",
+          "buildings": "Bronze Dwelling",
+          "units": "3 x Few Bronze units"
+        },
+        {
+          "scenario": "Island of Fire",
+          "mode": "Solo",
+          "players": "1",
+          "rounds": 16,
+          "tiles": "1 Starting, 4 Near, 2 Far",
+          "resources": "10 Gold / 4 Building Materials / 0 Valuables",
+          "income": "10 / 0 / 0",
+          "buildings": "Bronze Dwelling",
+          "units": "3 x Few Bronze units"
+        }
+      ],
+      "note": "Compiled by the extractor from the three scenario pages; values are per player and as printed."
+    },
+    {
+      "title": "DERIVED - Naval Battles components used by each scenario, and what is left without them",
+      "pdf_pages": [
+        2,
+        11,
+        14,
+        16,
+        18
+      ],
+      "data": [
+        {
+          "scenario": "Barbarian Breakout",
+          "naval_battles_components_called_for": [
+            "Empowered Ability tokens (gained at every Obelisk visit)",
+            "Empowered Ability cards (what the tokens are spent on)"
+          ],
+          "not_called_for": [
+            "Creature Bank tokens / Unit cards",
+            "Stack tokens",
+            "Naval Combat board",
+            "Attack dice beyond normal play"
+          ],
+          "depends_on_them_for": "a reward only",
+          "playable_without_naval_battles_components": "yes, minus one rule",
+          "assessment": "Map, the lock on the Enemy Town, the defenders and the victory condition use nothing from this box. Without it only the Empowered Ability reward at Obelisks drops out.",
+          "other_needs_stated_in_book": "a Starting tile of a faction nobody plays (Stronghold recommended, any other allowed); Near tiles with an Obelisk (3/4/5)"
+        },
+        {
+          "scenario": "Gorlam's Tentacle Swampland",
+          "naval_battles_components_called_for": [
+            "Naval Combat board (timed event in rounds 4-6 and 10-12)",
+            "Creature Bank tokens, Creature Bank Unit cards, Stack tokens (the special rule rewards wins at Creature Banks)",
+            "Empowered Ability tokens and cards (that reward)"
+          ],
+          "not_called_for": [
+            "Sea tiles"
+          ],
+          "depends_on_them_for": "its only special rule and half of its timed event",
+          "playable_without_naval_battles_components": "only as a stripped-down game",
+          "assessment": "Map (generic tiles) and victory condition (Mines) do not need this box, and the 'no income from edge Mines' half of the timed event still works. Without the box the Naval Combat half of the event and the Creature Bank / Empowered Ability rule cannot be applied.",
+          "other_needs_stated_in_book": "none"
+        },
+        {
+          "scenario": "Island of Fire",
+          "naval_battles_components_called_for": [
+            "Creature Bank tokens: 2 Imp Cache, Griffin Conservatory, Naga Bank, Pyramid, Dragon Utopia",
+            "Creature Bank Unit cards: Familiars, Griffins, Nagas, Gold Golems, Diamond Golems, Black / Gold / Crystal / Faerie Dragons",
+            "Stack tokens (1-4 per bank fight)",
+            "Empowered Ability tokens and cards",
+            "this Mission Book's Story Locations and Paragraphs (p18-21)",
+            "2 Attack dice (some paragraphs)"
+          ],
+          "not_called_for": [
+            "Naval Combat board",
+            "Sea tiles"
+          ],
+          "depends_on_them_for": "the victory condition itself",
+          "playable_without_naval_battles_components": "no",
+          "assessment": "The goal is to win a Combat at every Creature Bank, and placing those banks is mandatory; without the tokens, their Unit cards and the Stack tokens there is no scenario.",
+          "other_needs_stated_in_book": "tiles carrying a Water Wheel, Witch Huts and Trading Posts, and tile F5, for the story layer (not required by the MAP SETUP); a Defense token as a marker"
+        }
+      ],
+      "note": "Extractor-derived assessment, not a printed table. 'called_for' lists only what the scenario texts (and the rules they invoke) name; the yes/no column is my reading of what still functions, not a statement by the publisher. None of the three scenarios lists Sea tiles, and none says which products its generic Starting / Far / Near tiles come from."
+    },
+    {
+      "title": "CROSS-DOCUMENT - component breakdowns from the Naval Battles Content Guide (NOT from this book)",
+      "pdf_pages": [
+        2
+      ],
+      "data": {
+        "creature_bank_tokens_called_location_tile_total_24": {
+          "back_II-III_far": {
+            "Imp Cache": 2,
+            "Crypt": 2,
+            "Shipwreck": 2,
+            "Dragon Fly Hive": 2,
+            "Medusa Stores": 2,
+            "Dwarven Treasury": 2
+          },
+          "back_IV-V_near": {
+            "Griffin Conservatory": 2,
+            "Derelict Ship": 2,
+            "Pyramid": 2,
+            "Naga Bank": 2,
+            "Cyclops Stockpile": 2,
+            "Dragon Utopia": 2
+          }
+        },
+        "creature_bank_cards_total_50": {
+          "Familiars": 4,
+          "Skeletons": 1,
+          "Zombies": 1,
+          "Wraiths": 5,
+          "Vampires": 1,
+          "Dragon Flies": 5,
+          "Medusas": 4,
+          "Dwarves": 4,
+          "Griffins": 5,
+          "Water Elementals": 4,
+          "Gold Golems": 2,
+          "Diamond Golems": 2,
+          "Nagas": 4,
+          "Cyclopes": 4,
+          "Black Dragons": 1,
+          "Gold Dragons": 1,
+          "Crystal Dragons": 1,
+          "Faerie Dragons": 1
+        },
+        "stack_tokens_total_9": {
+          "HP 1": 2,
+          "Initiative 2": 3,
+          "Attack": 2,
+          "Defense": 2
+        },
+        "empowered_ability_tokens": 10,
+        "empowered_ability_cards_total_32": [
+          "Offense",
+          "Armorer",
+          "Sorcery",
+          "Mysticism",
+          "Resistance",
+          "Estates",
+          "Luck",
+          "Intelligence",
+          "Archery",
+          "Leadership",
+          "Logistics",
+          "Tactics",
+          "Diplomacy",
+          "Wisdom",
+          "Necromancy",
+          "Pathfinding",
+          "Scouting",
+          "Fire Magic",
+          "Earth Magic",
+          "Air Magic",
+          "Water Magic",
+          "Artillery",
+          "First Aid",
+          "Eagle Eye",
+          "Learning",
+          "Scholar",
+          "Ballistics",
+          "Interference",
+          "Basic Fire Magic",
+          "Basic Earth Magic",
+          "Basic Air Magic",
+          "Basic Water Magic"
+        ],
+        "combat_boards_total": 1,
+        "attack_dice": 4
+      },
+      "note": "Everything in this table comes from the separate 'Naval Battles Expansion Contents' guide (version 1.0 ENG), not from the Mission Book; it is included because the Mission Book's own list has no breakdowns. The guide lists Wraiths as 1 + 4 (Crypt and Shipwreck sets), shown here as 5. It explains the 48-vs-50 card count (a 5th Griffins and a 5th Dragon Flies card, i.e. the reward units) and tells Near from Far banks. It disagrees with the Mission Book on the boards: 1 Combat Board there, 2 Neoprene Combat boards here."
+    }
+  ],
+  "book_issues": [
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 2,
+      "description": "The introduction announces 'a new type of tiles', but the Component List and the rules contain no tiles. The closest match is the Creature Bank tokens, which this book always calls tokens; the Sea Map tile pictured on p3 is not in the box list and no scenario uses it.",
+      "quote": "including a new type of tiles, new scenarios, including a solo scenario"
+    },
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 2,
+      "description": "One component has two names: 'Stacked Unit token' in the Component List (p2) and 'Stack token' everywhere in the rules (p5-6).",
+      "quote": "9 × Stacked Unit token"
+    },
+    {
+      "kind": "other",
+      "pdf_page": 2,
+      "description": "Card arithmetic is left unexplained: the 12 Creature Banks need 12 x 4 = 48 guard cards, the Component List gives 50 Creature Bank Unit cards. (Two banks reward a unit taken from the same deck, which may account for the difference; the book does not say.)",
+      "quote": "50 × Creature Bank Unit card"
+    },
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 6,
+      "description": "Stack tokens are said to have a 'unique' effect each, but there are 9 tokens and only four effects are listed (+1 Attack, +1 Defense, +1 HP, +2 Initiative).",
+      "quote": "Each token has a unique effect modifying a unit’s statistics the following way"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 6,
+      "description": "Two statements about Stacked reward units do not fit together cleanly: p5 says to place one Stack token on the unit when it is gained, p6 says it gets a random Stack token before every Combat in which it is used. Whether the token stays between Combats is open. The book also gives no rules for how a Creature Bank unit serves in a player's army (tier, Few/Pack, army limits).",
+      "quote": "before the Combat begins, take 1 random Stack token and place it on that unit"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 6,
+      "description": "The number of Stack tokens depends on the 'game difficulty level', a term this book never defines, and none of its three scenarios (cooperative, clash, solo) sets or mentions a difficulty.",
+      "quote": "Based on the game difficulty level, take the following number of Stack tokens"
+    },
+    {
+      "kind": "wrong-cross-reference",
+      "pdf_page": 6,
+      "description": "Creature Bank Combat says the list of guards is 'shown below', but nothing follows on p6; the list is on pp. 7-9 (p5 cites page 7 correctly).",
+      "quote": "look at the list of units guarding each type of Creature Bank, shown below"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 4,
+      "description": "The NOTE on Empowered Ability cards says there is one copy of each 'Ability card' where it must mean each Empowered Ability card. It also leaves open what a player may do with a token when the Empowered version of the card just gained is already taken.",
+      "quote": "There is only 1 copy of each Ability card"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 4,
+      "description": "Empowered Ability tokens are said to come from 'certain locations', but no location in this book grants one by itself - not even the Creature Banks in their list entries. Only scenario rules hand them out, so outside these three scenarios the book gives no source for the tokens.",
+      "quote": "You can obtain these tokens as rewards at certain locations."
+    },
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 3,
+      "description": "Naval Combat is introduced as an optional choice for scenarios that use Sea tiles, yet no scenario in the book uses Sea tiles. The single use of Naval Combat (Gorlam's Tentacle Swampland, p14) applies it through a timed event on edge fields of ordinary tiles.",
+      "quote": "If the scenario you are about to play uses Sea tiles"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 7,
+      "description": "Derelict Ship and Shipwreck are declared 'not considered a sea field', but the book never defines a sea field or says what would depend on it.",
+      "quote": "NOTE: This field is not considered a sea field."
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 5,
+      "description": "Creature Bank token placement leaves gaps: the text never says the token is drawn at random from its pile, gives no case for a tile without a blocked field, and does not say whether the choice ('may') is made by the discovering player alone.",
+      "quote": "you may choose to replace one of its blocked fields with a Creature Bank token"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 6,
+      "description": "Creature Bank Combat does not say who controls the guards, whether the attacker may retreat, or whether a bank can be attacked again after a defeat. It lets the player deploy up to 5 units on a zone of 6 spaces.",
+      "quote": "place up to 5 of your units in the player deployment zone"
+    },
+    {
+      "kind": "other",
+      "pdf_page": 8,
+      "description": "Possible value error that cannot be verified from the book: Naga Bank's Extra per Stacked unit (6 Gold and 1 Valuable) is nearly as large as its whole base Reward (6 Gold and 2 Valuables), whereas at every other resource bank the Extra is a fraction of the Reward. Printed like this on the page image.",
+      "quote": "Extra: 6 [Gold] and 1 [Valuable] for every Stacked unit."
+    },
+    {
+      "kind": "other",
+      "pdf_page": 2,
+      "description": "TOC quirks (all page numbers are correct): 'Island of fire' is lower-cased; chapter 7 'Story locations' (p18) is listed as its own chapter although the page carries the 'SOLO MODE' banner and serves only Island of Fire; the dedication page (p22) is not listed; chapters 4-6 are mode headings without mode rules except Cooperative Mode.",
+      "quote": null
+    },
+    {
+      "kind": "other",
+      "pdf_page": 9,
+      "description": "Possible clash between two of the publisher's own books: the Stronghold Mission Book (p32) describes a map location also called Cyclops Stockpile with different rules (a Neutral Army reinforced by 2 Gold-tier Cyclops, reward 4 Resource dice), while here it is a Creature Bank with 4 Cyclopes paying 8 Building Materials and 2 Valuables. Neither book mentions the other.",
+      "quote": null
+    },
+    {
+      "kind": "other",
+      "pdf_page": 2,
+      "description": "Cross-document note (NOT from this book - taken from other official documents that were only consulted for checking): the Naval Battles Content Guide lists 'Combat Boards - in total: 1', whereas this Mission Book lists 2 Neoprene Combat boards (p2) and speaks of two boards (p3).",
+      "quote": "2 × Neoprene Combat board"
+    },
+    {
+      "kind": "other",
+      "pdf_page": 5,
+      "description": "Cross-document note (NOT from this book - taken from other official documents that were only consulted for checking): the Naval Battles Content Guide calls the Creature Bank tokens 'Location Tile' (24) and sorts them by back - II-III: Imp Cache, Crypt, Shipwreck, Dragon Fly Hive, Medusa Stores, Dwarven Treasury; IV-V: Griffin Conservatory, Derelict Ship, Pyramid, Naga Bank, Cyclops Stockpile, Dragon Utopia; 2 of each. It lists the Stack tokens as HP x2, Initiative x3, Attack x2, Defense x2, and 5 cards each of Griffins and Dragon Flies (which explains 50 rather than 48 Creature Bank cards). See the CROSS-DOCUMENT table.",
+      "quote": null
+    },
+    {
+      "kind": "other",
+      "pdf_page": 10,
+      "description": "Cross-document note (NOT from this book - taken from other official documents that were only consulted for checking): the two Core Rulebook page references on p10 are correct ('AI Combat' on its p33, 'Trade Table' on its p36). In the Core Rulebook's location list Water Wheel, Witch Hut and Mystical Garden are Visitable, Trading Post is Revisitable (so Island of Fire changes its category) and the core Dragon Utopia is a Flaggable location. Sea tiles appear in the Cove Content Guide (W1-W7) and the Stretch Goals Content Guide (N8-N11, C4-C5); tile F5 is a Dungeon Far tile in the Core Game Content Guide.",
+      "quote": null
+    }
+  ],
+  "coverage": {
+    "pages_read": "1-24 (text layer for 1-23; p24 has no text layer and was checked as an image)",
+    "pages_viewed_as_images": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "not_covered": [
+      "p19-21 Paragraphs: read in full and counted, but deliberately not reproduced or summarised paragraph by paragraph (structure only, as instructed).",
+      "p22 dedication page and p23 Credits: read, not extracted.",
+      "p1 front cover and p24 back cover: no rules content."
+    ]
+  }
+}

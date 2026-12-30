@@ -1,0 +1,3611 @@
+{
+  "book_id": "mb-sg2",
+  "source_file": "HoMM-SG2-Mission-Book_EN.pdf",
+  "printed_title": "Additional Content Mission Book",
+  "version": "1.0 ENG",
+  "pdf_page_count": 48,
+  "printed_equals_pdf_page": true,
+  "page_note": "Printed page numbers 2-45 and 47 are identical to the PDF page index. The front cover (PDF p1), the memorial / special-thanks page (PDF p46) and the back cover (PDF p48) carry no printed number. Title as printed on the cover: the game logo 'Heroes of Might and Magic III - The Board Game' with the two lines 'ADDITIONAL CONTENT' and 'MISSION BOOK'; the names 'SG2' / 'Stretch Goals' are not printed as a title anywhere in the book. The version line 'Version: 1.0 ENG' is at the bottom of PDF p2; cover copyright lines say 2024 (Archon, Ubisoft Entertainment).",
+  "component_list": {
+    "pdf_pages": [
+      3
+    ],
+    "printed_pages": [
+      3
+    ],
+    "items": [
+      {
+        "name": "Map tile",
+        "count": 3,
+        "breakdown": [
+          {
+            "name": "Far tile",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "name": "Sea Map tile",
+        "count": 6,
+        "breakdown": [
+          {
+            "name": "Near tile",
+            "count": 4
+          },
+          {
+            "name": "Center tile",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "name": "Subterranean Map tile",
+        "count": 6,
+        "breakdown": [
+          {
+            "name": "Near tile",
+            "count": 4
+          },
+          {
+            "name": "Center tile",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "name": "Mission book",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Hero model",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Hero card (double-sided)",
+        "count": 12,
+        "breakdown": []
+      },
+      {
+        "name": "Manticores card",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "Neutral Unit card",
+        "count": 13,
+        "breakdown": []
+      },
+      {
+        "name": "Astrologers Proclaim card",
+        "count": 8,
+        "breakdown": []
+      },
+      {
+        "name": "Artifact card",
+        "count": 9,
+        "breakdown": []
+      },
+      {
+        "name": "Spell card",
+        "count": 21,
+        "breakdown": []
+      },
+      {
+        "name": "Ability card",
+        "count": 25,
+        "breakdown": []
+      },
+      {
+        "name": "Specialty card",
+        "count": 72,
+        "breakdown": []
+      },
+      {
+        "name": "War Machine card",
+        "count": 18,
+        "breakdown": []
+      },
+      {
+        "name": "Town card",
+        "count": 10,
+        "breakdown": []
+      },
+      {
+        "name": "Pandora’s Box card",
+        "count": 20,
+        "breakdown": []
+      },
+      {
+        "name": "Weakness token",
+        "count": 5,
+        "breakdown": []
+      },
+      {
+        "name": "Time token",
+        "count": 5,
+        "breakdown": []
+      },
+      {
+        "name": "Force Field token",
+        "count": 4,
+        "breakdown": []
+      },
+      {
+        "name": "Attack token",
+        "count": 5,
+        "breakdown": []
+      },
+      {
+        "name": "Land Mine token",
+        "count": 12,
+        "breakdown": []
+      },
+      {
+        "name": "Subterranean Gate model",
+        "count": 4,
+        "breakdown": []
+      },
+      {
+        "name": "Monolith model",
+        "count": 12,
+        "breakdown": []
+      },
+      {
+        "name": "Negative Morale model",
+        "count": 5,
+        "breakdown": []
+      },
+      {
+        "name": "Witch Hut model",
+        "count": 3,
+        "breakdown": []
+      },
+      {
+        "name": "Learning Stone model",
+        "count": 4,
+        "breakdown": []
+      },
+      {
+        "name": "Windmill model",
+        "count": 4,
+        "breakdown": []
+      },
+      {
+        "name": "Obelisk model",
+        "count": 4,
+        "breakdown": []
+      },
+      {
+        "name": "Combat Board",
+        "count": 1,
+        "breakdown": []
+      },
+      {
+        "name": "plastic Damage token",
+        "count": 10,
+        "breakdown": [
+          {
+            "name": "“1 Damage/2 Damage” (double-sided)",
+            "count": 6
+          },
+          {
+            "name": "“3 Damage/5 Damage” (double-sided)",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "name": "plastic Paralyze/Defense token (double-sided)",
+        "count": 8,
+        "breakdown": []
+      },
+      {
+        "name": "plastic Retaliation token (double-sided)",
+        "count": 14,
+        "breakdown": []
+      },
+      {
+        "name": "Unit Leaflet",
+        "count": 7,
+        "breakdown": []
+      },
+      {
+        "name": "Location Leaflet",
+        "count": 1,
+        "breakdown": []
+      }
+    ],
+    "note": "34 printed lines, transcribed in printed order (three columns, read top to bottom). The only breakdowns the book prints are the tile types and the Damage-token faces; all printed sub-totals add up (3 = 3; 4 + 2 = 6 twice; 6 + 4 = 10). Totals below are my own sums, not printed: 15 map tiles; 209 cards (12 + 1 + 13 + 8 + 9 + 21 + 25 + 72 + 18 + 10 + 20); 31 tokens not labelled plastic (5 + 5 + 4 + 5 + 12); 32 plastic tokens (10 + 8 + 14); 37 models (1 + 4 + 12 + 5 + 3 + 4 + 4 + 4). No breakdown is printed for the 12 Monolith models (types/colours), the 12 Hero cards, the Hero model, the 13 Neutral Unit cards, the 10 Town cards (factions) or any other card type. Ship models and cardboard Monolith / Subterranean Gate tokens, which the New Elements chapter shows or mentions, are not on the list (see book_issues)."
+  },
+  "rules_sections": [
+    {
+      "id": "mb-sg2/introduction",
+      "title": "Introduction and Table of Contents",
+      "kind": "other",
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "summary": "A short flavour paragraph followed by the table of contents. The book presents itself as part of an expansion for the board game that adds new kinds of tiles, one campaign, new scenarios and optional rules that may be used in any scenario. The version line ('Version: 1.0 ENG') is printed at the bottom of this page.",
+      "key_points": [
+        "Announced contents: new types of tiles, a campaign, new scenarios, and optional rules usable in every scenario.",
+        "Table of contents, 9 numbered chapters with printed start pages: Introduction 2; Component List 3; New Elements 4 (18 lettered sub-entries a-r); Advanced Settings 9 (a-d); Clash Mode 11 (five scenarios: 11, 13, 15, 18, 20); Campaign Rules 22; Inferno Campaign 25 (three scenarios: 25, 31, 36); Map Locations 43; Credits 47.",
+        "Every page number in the table of contents matches the actual page; only the order of two New Elements sub-entries (Land Mine Spell / Permanent Cards) differs from their order on page 8.",
+        "The page names no required products and does not say which box the book belongs to."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-sg2/component-list",
+      "title": "Component List",
+      "kind": "other",
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "summary": "One page listing the contents of the box in three columns, without pictures. Map tiles are split by kind (regular, Sea, Subterranean) and by type (Far / Near / Center) and the plastic Damage tokens by their face values; nothing else is broken down. The full list is transcribed in the top-level component_list object.",
+      "key_points": [
+        "15 map tiles: 3 regular Far tiles, 6 Sea Map tiles (4 Near + 2 Center) and 6 Subterranean Map tiles (4 Near + 2 Center). No Starting tiles and no regular Near or Center tiles are listed.",
+        "Cards: 12 double-sided Hero, 1 Manticores, 13 Neutral Unit, 8 Astrologers Proclaim, 9 Artifact, 21 Spell, 25 Ability, 72 Specialty, 18 War Machine, 10 Town, 20 Pandora's Box (209 in total by my addition).",
+        "Tokens: 5 Weakness, 5 Time, 4 Force Field, 5 Attack, 12 Land Mine; plastic and double-sided: 10 Damage (6 with faces 1/2 and 4 with faces 3/5), 8 Paralyze/Defense, 14 Retaliation.",
+        "Models: 1 Hero, 4 Subterranean Gate, 12 Monolith, 5 Negative Morale, 3 Witch Hut, 4 Learning Stone, 4 Windmill, 4 Obelisk.",
+        "Also 1 Combat Board, 1 Mission book, 7 Unit Leaflets and 1 Location Leaflet.",
+        "The list contains no faction Unit decks, Town boards or Ship models; the book does not say which heroes the Hero model and Hero cards represent.",
+        "Many listed components (Combat Board, location models, Negative Morale models, leaflets, Hero / Astrologers Proclaim / Artifact / Spell / Ability / Specialty cards, plastic tokens) are not explained anywhere else in the book."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-sg2/new-elements/subterranean-map-tiles",
+      "title": "Subterranean Map Tiles",
+      "kind": "new-element",
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "summary": "Subterranean tiles are handled like ordinary map tiles with one restriction: a Hero cannot pass directly between a Surface tile and a Subterranean tile. The only connections are a Subterranean Gate or the Town Portal spell. The diagram shows a face-down Subterranean tile (back IV-V inside a cave frame) next to a Stronghold map tile, with the shared border marked by a red dashed line and arrows.",
+      "key_points": [
+        "They work like regular map tiles apart from the movement restriction.",
+        "Moving between a Surface tile and a Subterranean tile is only possible through a Subterranean Gate or with the Town Portal spell.",
+        "No other card effect that moves a Hero can take the Hero from one layer to the other.",
+        "Component list (p. 3): 6 Subterranean Map tiles = 4 Near + 2 Center.",
+        "No scenario in this book lists Subterranean tiles in its map setup."
+      ],
+      "modifies_core_rules": "Extends map movement: two tiles lying next to each other are not connected if one is Surface and the other Subterranean."
+    },
+    {
+      "id": "mb-sg2/new-elements/subterranean-gate",
+      "title": "Subterranean Gate",
+      "kind": "new-element",
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "summary": "The Gate is the entry to and exit from a Subterranean tile. A scenario's map layout shows which tiles are linked by a Gate; the player who discovers the tiles decides which exact fields the Gate covers, within a few restrictions. Entering the Gate moves the Hero to its other end at no extra movement cost, and once both ends are down it can be used in both directions.",
+      "key_points": [
+        "Which tiles contain a Subterranean Gate is indicated by each scenario's map layout; the layout only shows which two tiles are connected, not the exact fields.",
+        "When a tile with a Gate is discovered: place the tile normally, pick a field next to the Subterranean tile as the 'entrance' and put the Gate so that one half lies on that field and the other half on an adjacent hex of the Subterranean tile.",
+        "The Gate replaces the original location of the field it covers.",
+        "It cannot be placed on blocked fields, on other tokens, or on fields with locations needed for any victory condition of the scenario; otherwise placement is free.",
+        "When a Hero enters a Gate field: discover the Subterranean tile, place it normally and choose the field the Gate replaces there (the 'exit'); the Hero moves from entrance to exit without spending additional Movement Points.",
+        "Entrance and exit count as a single location; with both ends placed, travel works both ways.",
+        "Map Locations (p. 45) classify the Subterranean Gate as Revisitable.",
+        "The text speaks of a Gate 'token' while the component list has 4 Subterranean Gate models and the picture shows a plastic model lying across two tiles.",
+        "No scenario in this book uses a Subterranean Gate."
+      ],
+      "modifies_core_rules": "Adds a two-field connector location with its own placement procedure during tile discovery."
+    },
+    {
+      "id": "mb-sg2/new-elements/monolith-models",
+      "title": "Monolith Models",
+      "kind": "new-element",
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "summary": "A Monolith marks a field that is linked to another Monolith on a different tile so that Heroes can travel between the two. There are One-way Monoliths (an Entrance leading to an Exit) and Two-way Monoliths. The page shows plastic models in three colours and, separately, hex-shaped cardboard Monolith tokens of the same three kinds.",
+      "key_points": [
+        "When a tile with a Monolith is discovered, place the tile normally; the model then goes on the field that the scenario's layout picture indicates.",
+        "The model replaces the field's original location and may not stand on blocked fields, other tokens, or fields with locations required for a victory condition; within these limits the text also says the model may be placed 'however you wish'.",
+        "One-way Monolith: Heroes can go from the Entrance piece to the Exit piece only, never back.",
+        "Two-way Monolith: travel in both directions between the same pair.",
+        "Models are always paired and colour-coded. Winged portals are Two-way Monoliths; portals without wings are One-way; an empty doorway is always a One-way Exit.",
+        "Pictured: models in red, yellow and black - one row of three open doorways (One-way Exit), one row of three closed portals (One-way Entrance) and one row of three winged portals (Two-way); plus three cardboard tokens each for One-way (Exit), One-way (Entrance) and Two-way.",
+        "The component list has 12 Monolith models without a breakdown; the group photo appears to show 6 winged, 3 open-doorway and 3 closed models (my count from the picture, not a printed figure). The cardboard Monolith tokens are not in this book's component list.",
+        "The section does not say whether using a Monolith costs Movement Points or ends the Hero's movement.",
+        "Used in this book by 'Crimson and Clover' (Two-way, all interconnected) and by campaign scenario 3 (three One-way Monolith tokens)."
+      ],
+      "modifies_core_rules": "Adds teleport-like connections between non-adjacent fields."
+    },
+    {
+      "id": "mb-sg2/new-elements/sea-map-tiles",
+      "title": "Sea Map Tiles",
+      "kind": "new-element",
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "summary": "Sea tiles are discovered and placed like any other tile but have their own movement rule, because a Sea tile can mix land fields and sea fields. Embarking (land to sea) stops the Hero's movement for the turn. The picture shows the front of a 'Sea Near Map tile' and its back (IV-V on a wave pattern).",
+      "key_points": [
+        "Discovery and placement follow the regular rules.",
+        "Movement is normal between fields of one kind (sea-sea or land-land) and when stepping from sea onto land.",
+        "When a Hero enters a sea field from a land field, the Hero's movement for that turn ends: no further movement, not even through card effects.",
+        "Unspent Movement Points are not lost by this and may still be spent on other things (the book's example: extending a Combat caused by resolving the entered field).",
+        "Component list (p. 3): 6 Sea Map tiles = 4 Near + 2 Center.",
+        "Used in this book by 'Emerald Isles' (4 Near Sea + 2 Center Sea tiles)."
+      ],
+      "modifies_core_rules": "Adds a land/sea distinction to fields and a movement stop when embarking."
+    },
+    {
+      "id": "mb-sg2/new-elements/ship",
+      "title": "Ship",
+      "kind": "new-element",
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "summary": "A Ship model can stand in for the Hero model while the Hero is at sea. It is a marker only: the section gives no cost, boarding rule or movement bonus for ships. Two different ship sculpts are pictured.",
+      "key_points": [
+        "Optional ('you can'): right after entering a sea field you may swap your Hero model for a Ship.",
+        "Put one of your faction cubes on the Ship to show whose Hero it replaces.",
+        "When the Hero enters a land field from a sea field, set the Ship model aside (the Hero model returns).",
+        "No Ship model appears in this book's component list (p. 3), and no scenario in this book lists Ship models."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-sg2/new-elements/time-tokens",
+      "title": "Time Tokens",
+      "kind": "new-element",
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "summary": "Time tokens are an optional aid for tracking how long an Ongoing effect still lasts. They sit on the card or token that provides the effect and count down at the end of each round.",
+      "key_points": [
+        "Place Time tokens on the card or token that provides an Ongoing effect to show its remaining duration.",
+        "At the end of the round reduce their total value by 1.",
+        "When no Time tokens are left the effect ends and its card or token is discarded.",
+        "5 Time tokens are in the box. Two token faces are pictured (hourglass images); the book does not explain which value each face stands for."
+      ],
+      "modifies_core_rules": "Bookkeeping aid for Ongoing effects; no rule change is stated."
+    },
+    {
+      "id": "mb-sg2/new-elements/attack-tokens",
+      "title": "Attack Tokens",
+      "kind": "new-element",
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "summary": "A double-sided token that raises a unit's Attack by 1 or by 2, depending on the side shown.",
+      "key_points": [
+        "A unit with the token gains +1 Attack or +2 Attack, as shown on the token's side.",
+        "A unit can hold only one such token; if it would receive another, its controlling player chooses which one stays.",
+        "5 Attack tokens are in the box."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-sg2/new-elements/weakness-tokens",
+      "title": "Weakness Tokens",
+      "kind": "new-element",
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "summary": "The mirror image of the Attack token: a double-sided token that lowers a unit's Attack by 1 or by 2.",
+      "key_points": [
+        "A unit with the token suffers -1 Attack or -2 Attack, as shown on the token's side.",
+        "A unit can hold only one such token; if it would receive another, its controlling player chooses which one stays.",
+        "5 Weakness tokens are in the box."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-sg2/new-elements/elemental-damage",
+      "title": "Elemental Damage",
+      "kind": "new-element",
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "summary": "Explains the unit ability text 'This unit deals elemental damage.' Such a unit attacks in the normal way, but the damage it causes is treated like spell damage and so bypasses the target's Defense. Two example Unit cards (Air Elemental, Water Elemental) are pictured.",
+      "key_points": [
+        "The attack itself is a normal attack; only the resulting damage behaves like damage from spells, i.e. it ignores the target unit's Defense.",
+        "Note 1: abilities that reduce damage taken from spells do not reduce elemental damage.",
+        "Note 2: the 'Immune' ability lets a unit ignore effects from the stated sources, such as particular spells or a whole School of Magic."
+      ],
+      "modifies_core_rules": "Adds a damage type for unit attacks that skips Defense."
+    },
+    {
+      "id": "mb-sg2/new-elements/town-cards",
+      "title": "Town Cards",
+      "kind": "new-element",
+      "pdf_pages": [
+        6,
+        7
+      ],
+      "printed_pages": [
+        6,
+        7
+      ],
+      "summary": "A deck of 10 cards, one per faction of the game, used to randomise things. Its main use is choosing factions at the start of a game, for which two procedures are recommended; it can also decide which faction garrisons a Random Town. A card back and the 'Castle' card are pictured.",
+      "key_points": [
+        "10 cards, each standing for one faction; remove the cards of factions whose Expansion you do not own.",
+        "Recommended method 1: shuffle and deal 2 Town cards to every player; each player picks a faction from those two. If you own too few Expansions for that, deal 1 card each instead.",
+        "Recommended method 2: shuffle and deal 2 cards to the first player, who keeps one and hands the other to the next player; that player draws 1 more card, keeps one of the two and passes the other on; continue until everyone has a faction.",
+        "The deck may also be used to determine the faction defending a Random Town (see that section).",
+        "In this book the scenario 'Realm of Chaos' also uses the Town cards to pick the faction of an AI army.",
+        "The ten factions are not listed by name in the text; only the 'Castle' card is shown."
+      ],
+      "modifies_core_rules": "Optional alternative to freely choosing factions during setup."
+    },
+    {
+      "id": "mb-sg2/new-elements/random-town",
+      "title": "Random Town",
+      "kind": "new-element",
+      "pdf_pages": [
+        7
+      ],
+      "printed_pages": [
+        7
+      ],
+      "summary": "Rules for the Random Town location: when it is revealed, a Town card drawn from the factions not in play decides whose units garrison it, and a Hero who moves onto it must fight a siege Combat against a fixed default garrison. The location's category and income are printed separately in the Map Locations chapter (p. 45).",
+      "key_points": [
+        "Trigger: when the location is discovered on the map.",
+        "Take the Town card deck, set aside the cards of factions already in the game, shuffle the rest and draw one card; from then on that faction's units defend the field.",
+        "Only that faction's Unit cards have to be prepared.",
+        "A Hero moving onto the Random Town field starts a siege Combat against those units.",
+        "Default garrison ('unless stated otherwise'): 1 x Pack of a Bronze unit, 2 x Pack of Silver units, 2 x Few of Gold units.",
+        "Which Bronze unit is used may be chosen by the player who controls the defending units.",
+        "The 'Arrow Tower' card is not used in this siege.",
+        "Map Locations entry (p. 45): category Flaggable; flagging a Random Town that no player owned before gives 10 Gold at once and then 10 Gold income at the start of every Resource round; the tile carrying this location may only be used if at least 1 faction is unused in the game; that entry refers back to page 7.",
+        "Elsewhere in this book: the Dragon Utopia army of 'Realm of Chaos' copies the garrison composition (with the Bronze unit fixed to the one with the highest Recruitment cost), and campaign scenario 2 uses Center tile C5 'with a Random Town', which the player controls from round 1.",
+        "Not stated: who controls the defending units in a solo game, whether the garrison is restored after a failed attack, and whether the Town can be built up or recruited from.",
+        "The book never points to another product's book for this rule (the only cross-reference is p. 45 back to p. 7), so it does not say whether this text repeats, replaces or extends a Random Town rule printed elsewhere; only this book's wording is recorded here."
+      ],
+      "modifies_core_rules": "Adds a neutral, capturable town location defended by a randomly chosen unused faction."
+    },
+    {
+      "id": "mb-sg2/new-elements/force-field-token",
+      "title": "Force Field Token",
+      "kind": "new-element",
+      "pdf_pages": [
+        7
+      ],
+      "printed_pages": [
+        7
+      ],
+      "summary": "A token marking the effect of the 'Force Field' spell on the combat grid, where it acts as an Obstacle.",
+      "key_points": [
+        "The token represents an Obstacle: only Flying units can move through a space containing it.",
+        "On the Combat board the spell puts 1 Force Field token on an empty space.",
+        "Battlefield board: place 2 tokens instead of one, on two empty spaces adjacent to each other.",
+        "4 Force Field tokens are in the box."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-sg2/new-elements/pandoras-box-cards",
+      "title": "Pandora’s Box Cards",
+      "kind": "new-element",
+      "pdf_pages": [
+        7
+      ],
+      "printed_pages": [
+        7
+      ],
+      "summary": "A deck of 20 cards that offers an alternative outcome for the Pandora's Box location. Drawing is optional and replaces the location's normal effect. A card back and one sample card are pictured; the sample's rules text is too small to read reliably.",
+      "key_points": [
+        "When you visit a Pandora's Box location you may choose to draw a Pandora's Box card and resolve it instead of the regular effect of the location.",
+        "If you draw a card you must still mark the location with a Black cube.",
+        "20 cards are in the box."
+      ],
+      "modifies_core_rules": "Optional replacement for the regular effect of the Pandora's Box location."
+    },
+    {
+      "id": "mb-sg2/new-elements/war-machine",
+      "title": "War Machine",
+      "kind": "new-element",
+      "pdf_pages": [
+        7
+      ],
+      "printed_pages": [
+        7
+      ],
+      "summary": "War Machine cards are bought at a War Machine Factory or, at a higher price and with a restriction, at a Trading Post. An annotated sample card ('Ballista') identifies name, effect and the two prices.",
+      "key_points": [
+        "Sources: the War Machine Factory or the Trading Post.",
+        "Buying at a Trading Post: no other Trading Post action may be used during that visit, and the machine costs 3 or 4 Gold more than at a War Machine Factory.",
+        "The War Machine deck is placed within reach of all players.",
+        "Card anatomy: 1 Name, 2 Effect, 3 War Machine Factory cost, 4 Trading Post cost.",
+        "On the pictured Ballista the two costs read 7 (Factory) and 10 (Trading Post); its effect text carries the Permanent symbol but is too small to transcribe reliably.",
+        "18 War Machine cards are in the box. The War Machine Factory location itself is not described in this book."
+      ],
+      "modifies_core_rules": "Adds a purchase option to the Trading Post."
+    },
+    {
+      "id": "mb-sg2/new-elements/manticores-card",
+      "title": "Manticores Card",
+      "kind": "new-element",
+      "pdf_pages": [
+        8
+      ],
+      "printed_pages": [
+        8
+      ],
+      "summary": "A single alternative Manticores Unit card that may be used in place of the Manticores card from the Core Game set.",
+      "key_points": [
+        "Use is optional; it replaces the regular Core Game Manticores card.",
+        "The card is pictured, but its statistics and ability text are too small in the PDF to transcribe reliably."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-sg2/new-elements/permanent-cards",
+      "title": "Permanent Cards",
+      "kind": "new-element",
+      "pdf_pages": [
+        8
+      ],
+      "printed_pages": [
+        8
+      ],
+      "summary": "Defines the Permanent card type, marked by an infinity symbol (shown as the placeholder <Perm> in the text layer). A Permanent card stays on the table in front of its owner and keeps working while it is in play; each Hero is limited to one.",
+      "key_points": [
+        "Permanent cards either give a bonus or wait for a condition to be met.",
+        "When played, the card is placed in front of the player and stays until it is discarded or replaced by another Permanent card.",
+        "A Hero may have only one Permanent card at a time.",
+        "Cards with the Permanent symbol can be played in the same way as cards with the Map or the Activation symbol.",
+        "The effect lasts only while the card is in play.",
+        "While the card is in play either its Basic or its Expert effect may be used, but they do not stack: the Expert effect is not added to the Basic one.",
+        "Icon note: the Permanent symbol is an infinity sign; it is not in the brief's placeholder legend."
+      ],
+      "modifies_core_rules": "Adds a card timing/type alongside Instant, Activation, Map and Ongoing."
+    },
+    {
+      "id": "mb-sg2/new-elements/land-mine-spell",
+      "title": "Land Mine Spell",
+      "kind": "new-element",
+      "pdf_pages": [
+        8
+      ],
+      "printed_pages": [
+        8
+      ],
+      "summary": "Procedure for the Land Mine spell: the caster hides a mix of real and dummy mine tokens on empty spaces of the Combat board, and a unit that walks onto a real one takes damage. Three token faces are pictured (a '2 damage' face, a crossed-out face and a plain face).",
+      "key_points": [
+        "Depending on the Spell Power used, take 2, 4 or 6 Land Mine tokens.",
+        "All tokens must come from the same set; half of them must be empty and half must show the 2-damage symbol.",
+        "The tokens are shuffled face down and laid out one per space on empty Combat board spaces of the caster's choice; tokens that cannot be placed for lack of empty spaces are discarded.",
+        "After placement you may always look at your own tokens.",
+        "A unit entering a space that holds a Land Mine token reveals it: an empty token lets the unit move on; a token with the damage symbol deals 2 damage, and the unit continues its activation if it is still on the board.",
+        "Two Land Mine tokens may share a space only if different players placed them.",
+        "12 Land Mine tokens are in the box; the book does not define what a 'set' of tokens is."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-sg2/new-elements/school-of-magic",
+      "title": "School of Magic",
+      "kind": "new-element",
+      "pdf_pages": [
+        8
+      ],
+      "printed_pages": [
+        8
+      ],
+      "summary": "Explains that Spell cards belong to Schools of Magic, which some cards refer to. There are four Schools, each recognisable by its own decorative border around the card's symbol; the four border motifs are pictured.",
+      "key_points": [
+        "The four Schools: Air, Fire, Earth and Water; every Spell card belongs to one of them.",
+        "Each School has a distinct border around the symbol (pictured: flames for Fire, a shell with a wave for Water, clouds for Air, a green vine for Earth); the enlarged example card is 'View Air'.",
+        "'Magic Arrow' belongs to all Schools but can profit from the bonus of only one School at a time; when casting it, the caster assigns it to one School for the purpose of that bonus.",
+        "Campaign scenarios 1 and 3 in this book use the School of Fire Magic as a search criterion for a starting bonus."
+      ],
+      "modifies_core_rules": "Adds a classification of Spell cards that other card effects can refer to."
+    },
+    {
+      "id": "mb-sg2/advanced-settings/overview",
+      "title": "Advanced Settings (chapter introduction)",
+      "kind": "advanced-setting",
+      "pdf_pages": [
+        9
+      ],
+      "printed_pages": [
+        9
+      ],
+      "summary": "Opening paragraph of the Advanced Settings chapter. It presents four optional rule modules - Chaos Cards, Gold Pool, Draft Start and Neutral Army - as ways to customise a game, and states how widely they may be used.",
+      "key_points": [
+        "The settings are optional customisations; players may apply any one of them or all of them together.",
+        "They may be applied to every existing scenario, whether it comes from the Core Game or from any of the Expansions.",
+        "The book warns that they change the regular balance of the game.",
+        "The four settings: Chaos Cards (p. 9), Gold Pool (p. 9), Draft Start (p. 9-10), Neutral Army (p. 10).",
+        "The Introduction (p. 2) likewise calls them optional rules that can be used in every scenario."
+      ],
+      "modifies_core_rules": "Umbrella for four optional variants; each one changes a different core procedure (discarding, army purchase, starting deck, recruiting)."
+    },
+    {
+      "id": "mb-sg2/advanced-settings/chaos-cards",
+      "title": "Chaos Cards",
+      "kind": "advanced-setting",
+      "pdf_pages": [
+        9
+      ],
+      "printed_pages": [
+        9
+      ],
+      "summary": "A variant that makes decks churn: a card that would be discarded leaves the game and a fresh card of the same kind enters the player's discard pile in its place. Despite the name, the setting uses no dedicated component - there are no 'Chaos cards' in the component list.",
+      "key_points": [
+        "Optional, and usable outside this book: the chapter introduction (p. 9) says any or all of the listed settings may be applied to every existing scenario, whether from the Core Game or from any Expansion.",
+        "Whenever you are about to discard a card, Remove it instead; then take the top card of the deck that corresponds to the Removed card and put it into your discard pile.",
+        "Exception: Statistic cards and Specialty cards are still discarded normally.",
+        "A spell that a Knowledge card would return to your hand is Removed all the same; you get a new card from the top of the Spell deck instead.",
+        "The book does not say whether that replacement spell goes to the hand or to the discard pile."
+      ],
+      "modifies_core_rules": "Replaces the normal discard of Might and Magic deck cards (other than Statistic and Specialty cards) with Remove-and-replace."
+    },
+    {
+      "id": "mb-sg2/advanced-settings/gold-pool",
+      "title": "Gold Pool",
+      "kind": "advanced-setting",
+      "pdf_pages": [
+        9
+      ],
+      "printed_pages": [
+        9
+      ],
+      "summary": "An alternative way of paying for and managing the army, aimed at multiplayer Clash games and especially at games with an odd number of players. Money spent on units is parked instead of being lost and flows back when units die, are sold or are weakened, which softens the cost of early fights.",
+      "key_points": [
+        "Optional, and usable outside this book: the chapter introduction (p. 9) says any or all of the listed settings may be applied to every existing scenario, whether from the Core Game or from any Expansion.",
+        "A player's normal resource supply is renamed the Unspent Pool.",
+        "When the Population token is used to Recruit or Reinforce, the Gold and Valuables paid are not returned to the box but put on a separate pile next to the Unit deck: the Reserved Pool. Resources in the Reserved Pool cannot be spent.",
+        "The next time the Population token is used to expand the army, the player may freely rearrange the recruited units: buy new ones and also sell units already owned.",
+        "When a unit is sold or perishes, its cost in Gold and Valuables moves from the Reserved Pool back to the Unspent Pool.",
+        "Recruiting and Reinforcing are limited only by what you can pay.",
+        "Whenever a unit is flipped from its Pack side to its Few side, the Reinforcement cost is regained.",
+        "A card used to reduce a Recruitment or Reinforcement cost is kept with the unit's card as a reminder of the amount that will come back; when the unit perishes or is sold (or flips to Few, if the card was used for the Reinforcement), that 'discount card' returns to the player's hand.",
+        "Only Gold and Valuables are mentioned; Building Materials are not part of the mechanism."
+      ],
+      "modifies_core_rules": "Changes what happens to Gold and Valuables paid for Recruiting and Reinforcing (per this book they normally go back to the box): they are parked in a Reserved Pool and refunded when the unit is lost, sold or flipped back to Few; it also introduces selling units."
+    },
+    {
+      "id": "mb-sg2/advanced-settings/draft-start",
+      "title": "Draft Start",
+      "kind": "advanced-setting",
+      "pdf_pages": [
+        9,
+        10
+      ],
+      "printed_pages": [
+        9,
+        10
+      ],
+      "summary": "A setup variant in which players draft most of their starting deck from the Artifact, Ability and Spell decks instead of building the Hero's normal starting deck. The book recommends it for 3 or more players. The result is a 9-card starting deck.",
+      "key_points": [
+        "Optional, and usable outside this book: the chapter introduction (p. 9) says any or all of the listed settings may be applied to every existing scenario, whether from the Core Game or from any Expansion.",
+        "Recommended for 3+ players.",
+        "After Heroes are chosen, set aside each Hero's Starting Ability card (taken from the Ability deck) and Level 1 Specialty card.",
+        "Shuffle each of the three decks (Artifact, Ability, Spell) on its own. Every player takes the top 2 cards from each deck (6 cards), keeps 1 and passes the remaining 5 to the player on the left; repeat until all those cards are taken.",
+        "Second pass: everyone again draws the top 2 cards of each of the three decks, keeps one and passes the remaining five, this time to the right; repeat until every player holds 12 drafted cards.",
+        "Each player then adds the Statistic cards matching the icons on the Hero card; at this point a Might Hero's deck should have 18 cards and a Magic Hero's deck 17 cards.",
+        "Each player keeps 7 cards of that deck, discards the rest and adds the 2 cards set aside at the start: the drafted starting deck has 9 cards."
+      ],
+      "modifies_core_rules": "Replaces the normal creation of a Hero's starting Might and Magic deck during setup."
+    },
+    {
+      "id": "mb-sg2/advanced-settings/neutral-army",
+      "title": "Neutral Army",
+      "kind": "advanced-setting",
+      "pdf_pages": [
+        10
+      ],
+      "printed_pages": [
+        10
+      ],
+      "summary": "A variant in which players recruit from the Neutral Unit decks instead of from their own faction's units. The book recommends it for games in which no Hero has a unit-oriented Specialty. The rest of the page is an illustration.",
+      "key_points": [
+        "Optional, and usable outside this book: the chapter introduction (p. 9) says any or all of the listed settings may be applied to every existing scenario, whether from the Core Game or from any Expansion.",
+        "Recommended when there are no Heroes with a unit-oriented Specialty in the game.",
+        "When a Population token is used to Recruit units, do not Recruit normally: for every Dwelling you have, draw 2 Neutral Unit cards of the corresponding tier.",
+        "You may Recruit any number of the drawn units by paying their Recruitment costs; all units not Recruited are discarded.",
+        "Icon note: the sentence uses a 'pay' icon (a hand dropping a coin; text-layer placeholder <Pay>) that is not in the brief's legend.",
+        "The rule does not mention Reinforcing or what happens to the faction's own Unit deck."
+      ],
+      "modifies_core_rules": "Replaces the normal Recruit action from the faction Unit deck."
+    },
+    {
+      "id": "mb-sg2/campaign-rules/overview",
+      "title": "Campaign Rules (chapter introduction)",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        22
+      ],
+      "printed_pages": [
+        22
+      ],
+      "summary": "Defines a campaign as a series of scenarios meant for solo play and explains how each scenario is laid out. It points to the campaign rules in the Core Game's first Mission Book as the basis for the campaign in this book.",
+      "key_points": [
+        "A campaign is a series of scenarios designed for solo play.",
+        "Each scenario has two parts: a game-mechanics section and a story section.",
+        "Campaigns rely on an additional rule set described in the first Mission Book of the Core Game; the book suggests reading it before starting this campaign.",
+        "This chapter therefore only adds clarifications and extra AI handling; it is not a complete set of solo rules."
+      ],
+      "modifies_core_rules": "Builds on the campaign rules of the Core Game Mission Book."
+    },
+    {
+      "id": "mb-sg2/campaign-rules/core-rule-clarifications",
+      "title": "Clarification on Some Rules from the Core Game",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        22
+      ],
+      "printed_pages": [
+        22
+      ],
+      "summary": "Five short clarifications about playing against AI Heroes in campaigns.",
+      "key_points": [
+        "You cannot surrender to AI Heroes.",
+        "AI Heroes move after the player.",
+        "If an AI Hero's Skill card says to draw a card, another AI card is drawn and resolved instead.",
+        "AI cards that raise Defense (or that trigger other cards doing so) stay on the units until they have been used to defend against one attack; apply them the way a human player would.",
+        "The bonus given in a campaign scenario's setup replaces the default starting bonus."
+      ],
+      "modifies_core_rules": "Clarifies Core Game AI / campaign rules (surrender, order of movement, AI Skill cards, AI Defense cards, starting bonus)."
+    },
+    {
+      "id": "mb-sg2/campaign-rules/using-different-heroes",
+      "title": "Using Different Heroes",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        22
+      ],
+      "printed_pages": [
+        22
+      ],
+      "summary": "Says that every campaign is balanced around a recommended Hero, who is also the protagonist of its story, but that any other Hero may be used as long as the faction matches.",
+      "key_points": [
+        "Each campaign has a recommended Hero for whom it is balanced.",
+        "Any other Hero may be played provided it belongs to the same faction as the recommended Hero.",
+        "The three scenarios of this book's campaign name no recommended Hero; their setup only says the faction is Inferno and the Hero is any Inferno Hero."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-sg2/campaign-rules/deck-between-scenarios",
+      "title": "Your Might and Magic Deck Between Scenarios",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        22
+      ],
+      "printed_pages": [
+        22
+      ],
+      "summary": "The carry-over procedure of the campaign. After each scenario the player rebuilds the deck into the Starting deck of the next scenario, keeping only five freely chosen cards on top of the Hero's fixed cards. It also covers losing a scenario and switching to a different Hero.",
+      "key_points": [
+        "Step 1: return the hand and the discard pile to the deck.",
+        "Step 2: set aside every Statistic card together with the level 1 Specialty card.",
+        "Step 3: remove all remaining Specialty cards.",
+        "Step 4: choose 5 of the remaining cards and add them to the cards set aside in step 2 - this is the Starting deck for the next scenario.",
+        "Step 5: write down the cards of the new Starting deck.",
+        "After losing a scenario, reset the deck by removing every card that is not part of the current Starting deck.",
+        "The Hero's Experience Level is reset to 1 at the start of every scenario.",
+        "Spell Scrolls are not part of the deck and cannot be carried over.",
+        "Changing Hero between scenarios (or replaying with another Hero): swap all Statistic cards and the level 1 Specialty card of the old Hero for those of the new Hero (the book attaches this to step 3).",
+        "If the old Hero had Empowered Statistic cards, the same types of Statistic cards of the new Hero may be replaced by Empowered ones.",
+        "In step 4 any card left in the deck may be exchanged for the new Hero's starting Ability card and Magic Arrow(s); no second copy of the Hero's Ability card and never more than 4 Magic Arrow cards. Then choose 5 cards as usual.",
+        "Only the deck is described as carrying over; army, resources and buildings are set by each scenario's Player Setup."
+      ],
+      "modifies_core_rules": "States the between-scenario deck procedure for this campaign (the base campaign rules live in the Core Game Mission Book)."
+    },
+    {
+      "id": "mb-sg2/campaign-rules/setting-the-players-income",
+      "title": "Setting the Player’s Income",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        23
+      ],
+      "printed_pages": [
+        23
+      ],
+      "summary": "Fixes the player's income at the start of every campaign scenario; the scenario pages themselves print no income line.",
+      "key_points": [
+        "At the start of each campaign scenario the income tracker on the Town board is set to 10 Gold, 0 Building Materials, 0 Valuables.",
+        "A scenario's special rules may change these values; none of the three scenarios in this book does so explicitly."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-sg2/campaign-rules/neutral-units-in-ai-armies",
+      "title": "Neutral Units in AI Armies",
+      "kind": "ai-rules",
+      "pdf_pages": [
+        23
+      ],
+      "printed_pages": [
+        23
+      ],
+      "summary": "Explains how Neutral Unit cards are written in the AI Hero setups of the campaign scenarios.",
+      "key_points": [
+        "A unit taken from the Neutral Unit decks is listed in the AI Hero setup with its tier icon (Bronze, Silver, Gold or Azure) and its name.",
+        "Before the scenario starts, find the named cards in the matching Neutral Unit decks.",
+        "By contrast, faction units in the AI setups are written with 'a Few' / 'a Pack' and no tier icon."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-sg2/campaign-rules/ai-deck-sharing",
+      "title": "AI Deck Sharing",
+      "kind": "ai-rules",
+      "pdf_pages": [
+        23
+      ],
+      "printed_pages": [
+        23
+      ],
+      "summary": "Default assumption about AI decks and Skills when a scenario has several AI Enemy Armies.",
+      "key_points": [
+        "Unless the setup says a deck (for example a Spell deck) or a Skill belongs exclusively to one AI Enemy Army, treat it as shared by all of them.",
+        "After each Combat shuffle the used and unused cards of the deck back together."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-sg2/campaign-rules/ai-spell-deck-vs-magic-cards",
+      "title": "Disproportionate Numbers of Cards in the AI Spell Deck and Magic Cards in the AI Deck",
+      "kind": "ai-rules",
+      "pdf_pages": [
+        23
+      ],
+      "printed_pages": [
+        23
+      ],
+      "summary": "Reassures the player that an AI Spell deck may hold more spells than the AI deck has Magic cards, and says how to recycle the Spell deck.",
+      "key_points": [
+        "An AI Spell deck with more Spell cards than the AI Hero's deck has Magic cards is intentional; not every spell has to be cast.",
+        "If the AI Spell deck runs out before the Combat ends, shuffle the AI Spell discard pile into a new Spell deck.",
+        "After the Combat shuffle Spell deck and discard pile together."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-sg2/campaign-rules/not-enough-card-copies",
+      "title": "Not Enough Card Copies During Setup",
+      "kind": "campaign-rules",
+      "pdf_pages": [
+        23
+      ],
+      "printed_pages": [
+        23
+      ],
+      "summary": "Substitution rules for cards that a scenario setup calls for but that are already in use or not available.",
+      "key_points": [
+        "Cards named in the setup that cannot be supplied because your Hero's Starting deck already contains them may be replaced by other cards.",
+        "If several AI Heroes use the same unit and there are too few copies of its card, they share it: set up without the card and add it to an AI Hero's Army at the moment you trigger Combat with that Hero.",
+        "AI Skill cards cannot be replaced: if the setup gives the AI Hero a card your Hero holds, take it from your Hero's deck and Search (3) the corresponding deck as compensation.",
+        "An unavailable Spell card assigned to an AI Hero is replaced by a Magic Arrow card.",
+        "If your own Hero is assigned an unavailable Spell, Artifact or Ability card, Search (3) the corresponding deck for a substitute."
+      ],
+      "modifies_core_rules": null
+    },
+    {
+      "id": "mb-sg2/campaign-rules/ai-under-siege",
+      "title": "AI Under Siege - Arrow Tower, Gate, and Walls",
+      "kind": "ai-rules",
+      "pdf_pages": [
+        23
+      ],
+      "printed_pages": [
+        23
+      ],
+      "summary": "How an AI-controlled defender uses siege elements. The Arrow Tower gets a target-priority list, and default placement and behaviour are given for the Gate and Walls. In this book it matters for General Kendal's Army in campaign scenario 2.",
+      "key_points": [
+        "The Arrow Tower counts as a Ranged unit of the Silver tier.",
+        "Target priority of the Arrow Tower: Ranged units of the same (Silver) tier first; then lower-tier Ranged units in descending tier order; then higher-tier Ranged units in ascending tier order.",
+        "If the enemy has no Ranged units, it attacks Ground and Flying units using the same tier order.",
+        "Tie-break: the unit closest to perishing, i.e. with the smallest difference between its HP and its current damage; if still tied, the player chooses.",
+        "If Walls and Gate are named in the Combat preparation without placement instructions, set them up as a human would: the Gate goes in front of the Ground unit with the highest Initiative.",
+        "By default units do not attack the Walls; they fly over them or move toward their target through the Gate, and if neither is possible they take a Defense Action."
+      ],
+      "modifies_core_rules": "Adds AI behaviour for siege Combat (Arrow Tower targeting, Gate placement, Walls)."
+    },
+    {
+      "id": "mb-sg2/campaign-rules/complex-spells",
+      "title": "Rules for More Complex Spells",
+      "kind": "ai-rules",
+      "pdf_pages": [
+        23,
+        24
+      ],
+      "printed_pages": [
+        23,
+        24
+      ],
+      "summary": "Extended instructions for how AI Heroes cast five families of spells that do not fit the standard handling of AI Magic cards: multi-target attack spells, instant Defense spells, healing spells, single-round buffs and attack-weakening spells. The lower half of page 24 is an illustration.",
+      "key_points": [
+        "Multi-target attack spells (examples: Fireball, Chain Lightning): target a player unit that has one or two adjacent player units, preferring the group with more higher-tier units; among equal groups choose the one closest to perishing (smallest HP minus current damage); remaining ties are the player's choice.",
+        "If no player units are adjacent to each other, target units that are not adjacent to any AI unit; if that is impossible too, the spell is not cast: skip the AI card that triggered it, put that card on the bottom of the Enemy AI deck and shuffle the spell back into the Enemy Spell deck.",
+        "Instant Defense spells (example: Stone Skin): put the card beside the Combat board and give a Defense token to the unit whose Defense is highest; it stays until that defense is resolved. If that unit already has a Defense token, go down in order of Defense; ties go to the highest tier, then to the unit with the most damage.",
+        "Healing spells (example: Cure): remove the damage from the AI unit carrying the most damage tokens, checking the highest tier first. If no AI unit is damaged, the triggering AI card goes to the bottom of the Enemy AI deck and 'Cure' is shuffled back into the Enemy Spell deck.",
+        "Single-round buffs (example: Fire Shield): look at the tier of the intended target and count the units of the same or a higher tier on the board. If over half of those units have already activated this turn, the spell is not cast now: it waits beside the Combat board and is played at the first AI unit activation of the next combat round, replacing the AI card draw for that activation.",
+        "Attack-weakening spells (example: Weakness): if the activated AI unit is about to make an attack that will provoke a Retaliation, cast the spell on the retaliating enemy to lower its Attack; otherwise do not cast - ignore the triggering AI card, put it on the bottom of the Enemy AI deck and shuffle the Spell card back into the Enemy Spell deck.",
+        "The campaign in this book uses Weakness (scenarios 1 and 2), Cure (scenarios 2 and 3) and Chain Lightning (scenario 3) in its Enemy Spell decks; Fireball, Stone Skin and Fire Shield are given as examples only."
+      ],
+      "modifies_core_rules": "Extends the AI Magic card procedure with spell-specific casting rules."
+    },
+    {
+      "id": "mb-sg2/map-locations",
+      "title": "Map Locations",
+      "kind": "map-locations",
+      "pdf_pages": [
+        43,
+        44,
+        45
+      ],
+      "printed_pages": [
+        43,
+        44,
+        45
+      ],
+      "summary": "Reference chapter with 17 locations, each with a name, an illustration, a category and an effect. Pages 43-44 hold twelve locations whose illustrations show open water; page 45 holds five locations illustrated on land. All entries are transcribed in the top-level map_locations list.",
+      "key_points": [
+        "Categories used: Visitable (14 locations), Flaggable (2: Mine: Sawmill, Random Town) and Revisitable (1: Subterranean Gate).",
+        "Page 43: Flotsam, Sea Barrel, Shipwreck Survivor, Buoy, Shrine of Magic Gesture, Temple of the Sea.",
+        "Page 44: Shipwreck, Shrine of Magic Incantation, Sea Chest, Jetsam, Derelict Ship, Mermaid.",
+        "Page 45: Grave, Mine: Sawmill, Subterranean Gate, Random Town, Cyclops Stockpile.",
+        "Sea Chest and Jetsam use an Attack die with the three results +1, 0 and -1 (shown as die-face icons; text-layer placeholders <AttackPlus1>, <Attack0>, <AttackMinus1>, which are not in the brief's legend).",
+        "The Random Town entry refers back to page 7 for details, and the page reference is correct.",
+        "The chapter does not say on which tiles the locations appear, nor which of them are new compared with other books."
+      ],
+      "modifies_core_rules": null
+    }
+  ],
+  "map_locations": [
+    {
+      "name": "Flotsam",
+      "category": "Visitable",
+      "effect": "Gain 2 Building Materials.",
+      "pdf_page": 43,
+      "printed_page": 43,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Sea Barrel",
+      "category": "Visitable",
+      "effect": "Roll 1 Resource die and resolve it.",
+      "pdf_page": 43,
+      "printed_page": 43,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Shipwreck Survivor",
+      "category": "Visitable",
+      "effect": "Search (2) the Artifact deck.",
+      "pdf_page": 43,
+      "printed_page": 43,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Buoy",
+      "category": "Visitable",
+      "effect": "Gain a Positive Morale token.",
+      "pdf_page": 43,
+      "printed_page": 43,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Shrine of Magic Gesture",
+      "category": "Visitable",
+      "effect": "Optional: Search (2) the Spell deck.",
+      "pdf_page": 43,
+      "printed_page": 43,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Temple of the Sea",
+      "category": "Visitable",
+      "effect": "Gain 10 Gold and perform Search (2) on the Artifact deck twice.",
+      "pdf_page": 43,
+      "printed_page": 43,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Shipwreck",
+      "category": "Visitable",
+      "effect": "Roll 2 Resource dice and resolve them.",
+      "pdf_page": 44,
+      "printed_page": 44,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Shrine of Magic Incantation",
+      "category": "Visitable",
+      "effect": "Optional: pay 3 Gold to Search (2) the Spell deck.",
+      "pdf_page": 44,
+      "printed_page": 44,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Sea Chest",
+      "category": "Visitable",
+      "effect": "Roll 1 Attack die: on +1 Search (1) the Artifact deck; on 0 gain 5 Gold; on -1 gain nothing.",
+      "pdf_page": 44,
+      "printed_page": 44,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Jetsam",
+      "category": "Visitable",
+      "effect": "Roll 1 Attack die: on +1 roll and resolve 2 Resource dice; on 0 roll and resolve 1 Resource die; on -1 gain nothing.",
+      "pdf_page": 44,
+      "printed_page": 44,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Derelict Ship",
+      "category": "Visitable",
+      "effect": "Optional: Search (2) the Artifact deck; if you do, also gain 2 Gold.",
+      "pdf_page": 44,
+      "printed_page": 44,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Mermaid",
+      "category": "Visitable",
+      "effect": "The Hero who entered the field gets 1 additional Movement Point this turn, and you gain a Positive Morale token.",
+      "pdf_page": 44,
+      "printed_page": 44,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Grave",
+      "category": "Visitable",
+      "effect": "Gain a Negative Morale token and 3 Gold, and Search (1) the Artifact deck.",
+      "pdf_page": 45,
+      "printed_page": 45,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Mine: Sawmill",
+      "category": "Flaggable",
+      "effect": "Behaves like any other mine: capturing one that no player owned before gives its income immediately, and afterwards it produces 2 Building Materials at the beginning of each Resource round.",
+      "pdf_page": 45,
+      "printed_page": 45,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Subterranean Gate",
+      "category": "Revisitable",
+      "effect": "Entering it moves you to the connected location on the adjacent tile; it is the way into and out of Subterranean tiles (placement rules on p. 4).",
+      "pdf_page": 45,
+      "printed_page": 45,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Random Town",
+      "category": "Flaggable",
+      "effect": "Flagging a Random Town that no player owned before gives 10 Gold at once; afterwards it yields 10 Gold at the beginning of each Resource round. The tile with this location may be used only if at least 1 faction is unused in the game. Garrison and siege rules are on p. 7.",
+      "pdf_page": 45,
+      "printed_page": 45,
+      "new_in_this_book": false
+    },
+    {
+      "name": "Cyclops Stockpile",
+      "category": "Visitable",
+      "effect": "When building the Neutral Army that guards it, replace the 1 Azure unit you would draw by 2 Gold-tier Cyclops cards (search the Gold discard pile first, then the Gold Neutral Unit deck). Winning the Combat lets you roll and resolve 4 Resource dice; any further effect depends on the scenario.",
+      "pdf_page": 45,
+      "printed_page": 45,
+      "new_in_this_book": false
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "mb-sg2/ascension",
+      "title": "Ascension",
+      "mode": "clash",
+      "mode_as_printed": "CLASH MODE",
+      "campaign": null,
+      "players": {
+        "min": 4,
+        "max": 4,
+        "as_printed": "A scenario for 4 players."
+      },
+      "teams": "Fixed teams: two teams of two (2 vs 2), formed before the start. Both members of a team start on the same half of the map (Area A or Area B) and decide together who takes which Starting tile. Teammates are allies: they cannot attack each other and may pass resources to each other. The winner is decided only by two end-of-game duels between the teams.",
+      "length_rounds": 10,
+      "length_as_printed": "This scenario plays out over 10 rounds.",
+      "pdf_pages": [
+        11,
+        12
+      ],
+      "printed_pages": [
+        11,
+        12
+      ],
+      "factions_and_heroes": {
+        "restriction": "No faction or hero restriction is printed. No player may have a Secondary Hero.",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 4,
+            "ids": [],
+            "note": "2 in each area; dashed outline, red in Area B and blue in Area A"
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 6,
+            "ids": [],
+            "note": "3 in each area"
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": null,
+            "count": 2,
+            "ids": [],
+            "note": "1 in each area"
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 8,
+            "ids": [],
+            "note": "4 in each area"
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 12,
+        "layout_description": "All 20 tiles are printed face-down in two separate, mirror-image groups labelled AREA B (upper half of the page) and AREA A (lower half). Each group is a triangle of 10 tiles: an outer row of four (Starting - Far - Far - Starting), a row of three (Far - Near - Far), a row of two Near tiles and one Center tile at the tip. The tips point at each other, but the two Center tiles do not touch: a visible gap separates the two areas. Starting tiles carry a dashed outline (red in Area B, blue in Area A). The tile counts in the picture match the MAP SETUP list.",
+        "layout_grid": "AREA B (top, Starting tiles outlined red)\n S   F   F   S\n   F   N   F\n     N   N\n       C\n   ( gap - the areas do not touch )\n       C\n     N   N\n   F   N   F\n S   F   F   S\nAREA A (bottom, Starting tiles outlined blue)\nS = Starting (I), F = Far (II-III), N = Near (IV-V), C = Center (VI-VII)"
+      },
+      "starting_resources": {
+        "gold": 10,
+        "building_materials": 4,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Citadel"
+      ],
+      "starting_units": [
+        "3 x Few Bronze units"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "The players split into two teams of two. Both members of a team start on the same half of the map and choose their individual Starting tiles together.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "No player may have a Secondary Hero.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Players of the same team are allies and cannot attack each other.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Allies may transfer resources to each other through the Trading Post.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "The game ends when all duels have been resolved; the team that wins all of them wins the scenario.",
+        "If both teams have won the same number of duels, the game is a draw."
+      ],
+      "loss_conditions": [],
+      "round_limit_rule": "When every player has finished their turn in round 10, the teams fight a series of two battles (duels). Each team rolls an Attack die, repeating until one team rolls higher. That team unanimously names the first pair of duelists - one of its own members and one member of the opposing team; the two remaining players form the second pair.",
+      "timed_events": [
+        {
+          "trigger": "rounds 3, 6 and 9",
+          "effect": "Resources may be handed to other players without a visit to the Trading Post.",
+          "spoiler": false
+        }
+      ],
+      "special_components": [],
+      "required_products_as_stated": null,
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "The book does not explain how a duel is fought (which Heroes and armies take part, on which board, under which Combat rules) - only how the pairs are formed.",
+        "The layout shows Area A and Area B as two separate tile groups; the text never says whether the halves are connected, how they should be placed relative to each other, or which team gets which area.",
+        "Nothing is said about lost Towns, defeated Heroes or player elimination in this scenario.",
+        "'3 x A Few Bronze units' does not say which Bronze units of the faction are meant.",
+        "No tile IDs are given (all tiles are shown by their backs), and the book does not say which products supply 4 Starting, 8 Far, 6 Near and 2 Center tiles."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 12,
+          "description": "The map layout draws the two halves with a gap between the two Center tiles and labels them as separate areas, so on the printed map the two teams cannot reach each other; the rules text neither confirms nor denies that the halves are disconnected. Combined with a victory decided purely by end-game duels, the intended interaction between teams during the 10 rounds is unclear. (The quoted rule is on p. 11; the layout is on p. 12.)",
+          "quote": "All members of one team start on the same half of the map"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 11,
+          "description": "The scenario decides the winner through 'duels' / 'battles' but never defines them; only the way duelists are paired is described.",
+          "quote": "both teams engage in a series of two battles with each other"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 11,
+          "description": "The timed event allows transfers to 'other players' in general, while the standing rule limits Trading Post transfers to allies; it is not clear whether the timed transfers are also meant for allies only.",
+          "quote": "players can transfer resources to other players without visiting the Trading Post"
+        },
+        {
+          "kind": "other",
+          "pdf_page": 11,
+          "description": "Printed under the Clash Mode header although it is a fixed 2 vs 2 team scenario decided by end-game duels; the book gives no rules for team play beyond the bullet points of this scenario.",
+          "quote": null
+        }
+      ]
+    },
+    {
+      "id": "mb-sg2/emerald-isles",
+      "title": "Emerald Isles",
+      "mode": "clash",
+      "mode_as_printed": "CLASH MODE",
+      "campaign": null,
+      "players": {
+        "min": 4,
+        "max": 4,
+        "as_printed": "A scenario for 4 players."
+      },
+      "teams": "None - free-for-all for exactly 4 players with player elimination: a player who loses their Town is out, and the player who defeats all the others wins. If more than one player is left after round 16 the game is a draw.",
+      "length_rounds": 16,
+      "length_as_printed": "This scenario plays out over 16 rounds.",
+      "pdf_pages": [
+        13,
+        14
+      ],
+      "printed_pages": [
+        13,
+        14
+      ],
+      "factions_and_heroes": {
+        "restriction": null,
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 4,
+            "ids": [],
+            "note": null
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 2,
+            "ids": [],
+            "note": "regular (land) Near tiles"
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": "sea",
+            "count": 4,
+            "ids": [],
+            "note": "Sea Map tiles"
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": "sea",
+            "count": 2,
+            "ids": [],
+            "note": "Sea Map tiles"
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 8,
+            "ids": [],
+            "note": null
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 14,
+        "layout_description": "All 20 tiles are printed face-down as one connected, point-symmetric map; Sea tiles are recognisable by the wave pattern on their backs. The tiles form five slanted rows. The middle row is the two Sea Center tiles side by side. The rows directly above and below it each read Starting - Sea Near - Near - Sea Near - Starting. The two outermost rows are arcs of four Far tiles each. Every Starting tile touches exactly one Far tile and one Sea Near tile. Two Starting tiles are joined overland by each Far arc, but the upper and lower halves of the map connect only through the two Sea Center tiles (each Center tile touches one Sea Near and the regular Near tile of both neighbouring rows). The tile counts in the picture match the MAP SETUP list.",
+        "layout_grid": "Five slanted rows (each row rises from lower left to upper right in the picture):\nrow 1:      F   F   F   F\nrow 2:    S   Ns  N   Ns  S\nrow 3:          Cs  Cs\nrow 4:    S   Ns  N   Ns  S\nrow 5:      F   F   F   F\nS = Starting (I), F = Far (II-III), N = Near (IV-V), C = Center (VI-VII), Ns = Near Sea tile, Cs = Center Sea tile"
+      },
+      "starting_resources": {
+        "gold": 13,
+        "building_materials": 4,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Mage Guild"
+      ],
+      "starting_units": [
+        "3 x Few Bronze units"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "A Hero who begins the turn on a Sea tile rolls the Attack die before moving and gains Movement Points equal to the result.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player who loses their Town immediately removes their Heroes from the game and has lost.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Defeat all the other players."
+      ],
+      "loss_conditions": [
+        "Losing your Town: your Heroes are removed and you are out of the game."
+      ],
+      "round_limit_rule": "If no one has won by the end of round 16, the players still in the game finish in a draw.",
+      "timed_events": [],
+      "special_components": [
+        "Sea Map tiles: 4 Near (IV-V) and 2 Center (VI-VII) - the same numbers as in this book's component list",
+        "Ship models - not mentioned by the scenario; optional Hero markers under the Ship rule (p. 6), and not in this book's component list"
+      ],
+      "required_products_as_stated": null,
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "The book does not define what 'defeating' another player means here; the only elimination rule printed is the loss of one's Town.",
+        "The consequence of a Hero being defeated in Combat (without losing the Town) is not addressed.",
+        "'3 x A Few Bronze units' does not say which Bronze units are meant.",
+        "No tile IDs are given; the book does not say which products supply the 4 Starting, 8 Far and 2 regular Near tiles."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 13,
+          "description": "The bonus movement at sea equals the Attack die result, but the Attack die also has a -1 face (see p. 16 and p. 44 of this book); the scenario does not say whether a -1 costs a Movement Point or counts as nothing.",
+          "quote": "That Hero gains a number of Movement Points equal to the result on the die."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 13,
+          "description": "The trigger is starting the turn 'on a Sea tile', whereas the Sea tile rules (p. 5) distinguish land fields and sea fields on such tiles; it is unclear whether a Hero standing on a land field of a Sea tile also rolls.",
+          "quote": "If your Hero begins their turn on a Sea tile, roll the Attack die before moving."
+        },
+        {
+          "kind": "typo",
+          "pdf_page": 13,
+          "description": "The second additional rule ends without a full stop.",
+          "quote": "That player loses the game"
+        }
+      ]
+    },
+    {
+      "id": "mb-sg2/realm-of-chaos",
+      "title": "Realm of Chaos",
+      "mode": "clash",
+      "mode_as_printed": "CLASH MODE",
+      "campaign": null,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "as_printed": "A scenario for 2 or 4 players."
+      },
+      "teams": "No teams are defined, and the objective is not player-versus-player: every player races to defeat the same AI-controlled army guarding the Dragon Utopia. The wording allows several winners (each faction that beats the army marks it with a cube, and 'the players' who defeat it win), and all players lose together if nobody has done so by the end of round 14. Only 2 or 4 players are supported; there is no 3-player setup.",
+      "length_rounds": 14,
+      "length_as_printed": "This scenario plays out over 14 rounds.",
+      "pdf_pages": [
+        15,
+        16,
+        17
+      ],
+      "printed_pages": [
+        15,
+        16,
+        17
+      ],
+      "factions_and_heroes": {
+        "restriction": "No restriction for the players. One additional faction that is 'available' is drawn at random with the Town cards to supply the units of the AI army defending the Dragon Utopia.",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": {
+              "2_players": 2,
+              "4_players": 4
+            },
+            "ids": [],
+            "note": null
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": {
+              "2_players": 4,
+              "4_players": 6
+            },
+            "ids": [],
+            "note": null
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": {
+              "2_players": 6,
+              "4_players": 4
+            },
+            "ids": [],
+            "note": null
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "C1"
+            ],
+            "note": "the Center tile with the Dragon Utopia field; same for both player counts"
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 17,
+        "layout_description": "Two layouts on one page, all tiles face-down. 2-PLAYER SCENARIO (upper half, 13 tiles): a point-symmetric band with the Center tile in the middle; on each side come three Near tiles (two of them touching the Center), then two Far tiles, and a Starting tile at the far left / far right end. On each side a one-hex hole is enclosed by the Starting tile, the two Far tiles and the middle Near tile. 4-PLAYER SCENARIO (lower half, 15 tiles): the Center tile in the middle with one wing on its left and one on its right; each wing consists of two Near tiles stacked next to the Center, a column of three Far tiles on the outside and one Starting tile at the top end and one at the bottom end, so every Starting tile touches one Far and one Near tile. Tile counts in both pictures match the MAP SETUP lists.",
+        "layout_grid": "2 players (left to right):\n        F   N           N   F\n    S     N    C    N      S\n        F   N           N   F\n  (S - two F - three N - C - three N - two F - S)\n4 players:\n       S             S\n   F   N             N   F\n   F         C           F\n   F   N             N   F\n       S             S\nS = Starting (I), F = Far (II-III), N = Near (IV-V), C = Center (VI-VII); C = tile C1 (Dragon Utopia)"
+      },
+      "starting_resources": {
+        "gold": 10,
+        "building_materials": 4,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "City Hall"
+      ],
+      "starting_units": [
+        "3 x Few Bronze units"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": "Not an AI Hero on the map but an AI-run garrison of the Dragon Utopia. Faction: drawn at random with the Town cards from the available factions. Army: 1 Pack of that faction's Bronze unit with the highest Recruitment cost, 2 Packs of Silver units, 2 Few Gold units. AI Spell deck: 2 Magic Arrow, 1 Lightning Bolt, 1 Haste, 1 Disrupting Ray. AI deck: 3 Might cards, 2 Magic cards. The same AI Spell deck doubles as an event deck for the start-of-turn Attack die roll.",
+      "additional_rules": [
+        {
+          "text": "Use the Town cards to pick an available faction at random and build from its units the AI army that defends the Dragon Utopia: 1 Pack of the Bronze unit with the highest Recruitment cost, 2 Packs of Silver units, 2 Few Gold units.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Prepare the AI Spell deck: 2 Magic Arrow, 1 Lightning Bolt, 1 Haste, 1 Disrupting Ray.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Prepare the AI deck: 3 Might cards and 2 Magic cards.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "A Hero entering the Dragon Utopia field triggers Combat. A Hero who wins marks the location as visited with a faction cube. The Dragon Utopia can be visited several times, each time by a different faction, so several cubes may lie on it.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "When the AI army has been defeated (the book phrases this for the starting player), every player still takes a turn so that all have played the same number of turns; then the game ends.",
+          "timing": "end",
+          "spoiler": false
+        },
+        {
+          "text": "At the start of each turn - after income and the Astrologers Proclaim card - the active player rolls an Attack die. On a result of -1 that player shuffles the AI Spell deck, draws the top card, resolves the effect listed for that card and shuffles it back.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Magic Arrow drawn: choose one of your units, on its Pack or Few side, and dismiss it from your unit deck.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Lightning Bolt drawn: choose a Few Silver unit or a Pack of Bronze among your units and dismiss it from your unit deck.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Haste drawn: your Main Hero gains +1 Movement Point.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Disrupting Ray drawn: during your first Combat this turn against Neutral Units of level I-V, those units cannot use their special abilities.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Victory goes to the players who beat the AI army that defends the Dragon Utopia (the wording allows more than one winner)."
+      ],
+      "loss_conditions": [
+        "If the AI army has not been defeated by the end of round 14, all players lose."
+      ],
+      "round_limit_rule": "If the victory condition has not been met by the end of round 14, every player loses.",
+      "timed_events": [],
+      "special_components": [
+        "Town cards (to draw the faction of the AI army)",
+        "Center tile C1 with the Dragon Utopia field",
+        "Unit cards of one faction not played by anyone (1 Bronze, 2 Silver and 2 Gold units)",
+        "AI deck cards: 3 Might, 2 Magic",
+        "Spell cards for the AI Spell deck: 2 Magic Arrow, 1 Lightning Bolt, 1 Haste, 1 Disrupting Ray"
+      ],
+      "required_products_as_stated": null,
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "No setup for 3 players is given (printed: 2 or 4 players).",
+        "'Available faction' is not defined; presumably a faction no player is using and whose Expansion is owned (compare Town Cards and Random Town, p. 6-7).",
+        "The book does not say whether the AI army (and the damage it has taken) is reset after a failed attack or after a player has beaten it, although several factions may defeat it in turn.",
+        "Who controls the AI army's choices and whether the Dragon Utopia gives any reward besides victory is not stated.",
+        "No tile IDs other than C1 are given, and the book does not name the products supplying the tiles."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 16,
+          "description": "The equal-turns rule is tied to the starting player winning, which is the one case in which the other players have not yet had their turn of the round; it is not said what happens when a later player wins (presumably the round is simply finished). The sentence also mixes 'turns' and 'rounds'.",
+          "quote": "If the starting player defeats the AI army in the Dragon Utopia, each player takes their turn"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 16,
+          "description": "On a -1 the player 'can' draw from the AI Spell deck, which reads as optional, yet two of the four outcomes are penalties (losing a unit); whether the draw is mandatory is unclear.",
+          "quote": "On a “−1”, the player can shuffle the AI Spell deck, draw the top card"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 16,
+          "description": "The Lightning Bolt outcome does not say what happens if the player has neither a Few Silver unit nor a Pack of Bronze.",
+          "quote": "choose a Few [Silver] or a Pack of [Bronze]. Dismiss this unit from your unit deck."
+        },
+        {
+          "kind": "other",
+          "pdf_page": 15,
+          "description": "Printed under the Clash Mode header, but the win condition is beating an AI army, several players can win and all can lose together; players never have to fight each other. The introduction's Good / Neutral / Evil theme has no matching rule.",
+          "quote": null
+        }
+      ]
+    },
+    {
+      "id": "mb-sg2/loss-of-innocence",
+      "title": "Loss of Innocence",
+      "mode": "clash",
+      "mode_as_printed": "CLASH MODE",
+      "campaign": null,
+      "players": {
+        "min": 3,
+        "max": 3,
+        "as_printed": "A scenario for 3 players."
+      },
+      "teams": "None defined - three players, each playing for themselves, with elimination; exactly one player wins (last one standing, or the one who brings the Grail home). The introductory flavour text talks about 'you and your ally', but no alliance rule is printed.",
+      "length_rounds": 11,
+      "length_as_printed": "This scenario plays out over 11 rounds.",
+      "pdf_pages": [
+        18,
+        19
+      ],
+      "printed_pages": [
+        18,
+        19
+      ],
+      "factions_and_heroes": {
+        "restriction": null,
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 3,
+            "ids": [],
+            "note": null
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 3,
+            "ids": [],
+            "note": null
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 3,
+            "ids": [],
+            "note": null
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "C2"
+            ],
+            "note": "the Center tile with the Grail field"
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 19,
+        "layout_description": "All 10 tiles are printed face-down as a three-armed star. The Center tile sits in the middle and three straight arms leave it - one to the left, one upward and one down to the right. Every arm is a chain Near - Far - Starting, with the Starting tile at the outer end, so each player is three tiles away from the Center and the arms touch one another only at the Center. The tile counts match the MAP SETUP list.",
+        "layout_grid": "                 S\n                 F\n                 N\n  S - F - N - C\n                 N\n                   F\n                     S\nS = Starting (I), F = Far (II-III), N = Near (IV-V), C = Center (VI-VII); C = tile C2 (Grail field)"
+      },
+      "starting_resources": {
+        "gold": 10,
+        "building_materials": 2,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 15,
+        "building_materials": 2,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Mage Guild"
+      ],
+      "starting_units": [
+        "1 x Pack of Bronze units with the highest Recruitment cost"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "Players may use their Might and Magic deck when they pay gold to defend their Faction Town.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Hero carrying the Grail has 1 Movement Point less.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player whose Main Hero is defeated in a fight against an enemy Hero loses the scenario and is eliminated.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player who defeats a Main Hero gains 15 Gold.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A Hero who defeats the Hero holding the Grail token also takes the token.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "If the Hero holding the Grail token surrenders during Combat, the token is left on the hex where the surrender happened.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "If a Neutral Army defeats the Hero holding the Grail token, the token is left on the field where that Hero was defeated.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Be the only player left in the game.",
+        "Or transport the Grail to your own Town - the game ends and that player wins."
+      ],
+      "loss_conditions": [
+        "Your Main Hero is defeated in Combat against an enemy Hero: you are eliminated.",
+        "Nobody has won by the end of round 11: all players lose."
+      ],
+      "round_limit_rule": "If neither victory condition has been met by the end of round 11, all players lose.",
+      "timed_events": [],
+      "special_components": [
+        "Center tile C2 with the Grail field",
+        "Grail token"
+      ],
+      "required_products_as_stated": null,
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "This book does not describe how a Hero picks up the Grail token on the Grail field of tile C2, or what exactly counts as transporting it to one's Town.",
+        "The rule about using the Might and Magic deck 'when paying gold to defend' a Town points to a town-defence procedure that is not explained in this book.",
+        "The book does not say which product contains tile C2 and the Grail token; no other tile IDs are given.",
+        "What happens to the Grail token when its carrier loses to a Neutral Army is covered, but not what happens to that Hero or to an eliminated player's Town."
+      ],
+      "issues": [
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 18,
+          "description": "The introduction describes two pairs of allied lords and addresses 'you and your ally', but the scenario is for 3 players, contains no alliance rule and lets a single player win.",
+          "quote": "You and your ally must stop the other lords from ever thinking about conquering this land again."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 18,
+          "description": "The first additional rule refers to paying gold to defend a Faction Town without saying when or how that payment happens.",
+          "quote": "Players can use their deck of Might and Magic when paying gold to defend their Faction Town."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 18,
+          "description": "Two neighbouring rules use different words for the place where the Grail token is dropped ('hex' after a surrender, 'field' after a defeat by a Neutral Army); probably the same thing is meant.",
+          "quote": "the Grail token is placed on the hex where the Hero surrendered"
+        }
+      ]
+    },
+    {
+      "id": "mb-sg2/crimson-and-clover",
+      "title": "Crimson and Clover",
+      "mode": "clash",
+      "mode_as_printed": "CLASH MODE",
+      "campaign": null,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "as_printed": "A scenario for 2-4 players."
+      },
+      "teams": "None - free-for-all for 2 to 4 players. Each player starts on a separate three-tile island; the islands are linked only through the interconnected Two-way Monoliths. A player is knocked out by losing control of their Faction Town or by having their Hero defeated in any Combat; the player who has defeated the most other players at the end of round 14 wins.",
+      "length_rounds": 14,
+      "length_as_printed": "This scenario plays out over 14 rounds.",
+      "pdf_pages": [
+        20,
+        21
+      ],
+      "printed_pages": [
+        20,
+        21
+      ],
+      "factions_and_heroes": {
+        "restriction": null,
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": {
+              "per_player": 1,
+              "2_players": 2,
+              "3_players": 3,
+              "4_players": 4
+            },
+            "ids": [],
+            "note": "printed as 1 per player; the totals are my multiplication"
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": {
+              "per_player": 2,
+              "2_players": 4,
+              "3_players": 6,
+              "4_players": 8
+            },
+            "ids": [],
+            "note": "printed as 2 per player; the totals are my multiplication"
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 3,
+            "ids": [],
+            "note": "fixed number; they form the shared central island"
+          },
+          {
+            "type": "other",
+            "back": null,
+            "variant": "two-way-monolith",
+            "count": {
+              "per_player": 1,
+              "additional": 1,
+              "2_players": 3,
+              "3_players": 4,
+              "4_players": 5
+            },
+            "ids": [],
+            "note": "Two-way Monolith tokens or models, not tiles - printed in the MAP SETUP list as 1 per player + 1 additional; the totals are my addition"
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 21,
+        "layout_description": "All tiles are printed face-down. Each player has a separate island of three mutually touching tiles - one Starting tile and two Far tiles. The islands of Player 1 and Player 2 are drawn in full colour in the upper half of the picture; those of Player 3 and Player 4 are drawn faded at the lower left and lower right (they are added only for a third and fourth player). At the bottom centre lies a fifth island made of the three Near tiles set in a triangle. No island touches another. Every Two-way Monolith is drawn as a single highlighted hex outside the tiles: in the notch between the two Far tiles of each player island, and in the one-hex hole enclosed by the three Near tiles.",
+        "layout_grid": "Player 1 island        Player 2 island\n   F  [M]                 F  [M]\n  S   F                  S   F\n\nPlayer 3 island   central island   Player 4 island\n   F  [M]              N              F  [M]\n  S   F             N [M] N          S   F\n(islands are not connected; Player 3 and 4 islands printed faded)\nS = Starting (I), F = Far (II-III), N = Near (IV-V), C = Center (VI-VII), [M] = Two-way Monolith hex drawn between the tiles"
+      },
+      "starting_resources": {
+        "gold": 17,
+        "building_materials": 3,
+        "valuables": 3,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 2,
+        "valuables": 0,
+        "note": null
+      },
+      "starting_buildings": [
+        "Bronze Dwelling"
+      ],
+      "starting_units": [
+        "3 x Few Bronze units"
+      ],
+      "starting_bonus_or_difficulty": null,
+      "ai_setup": null,
+      "additional_rules": [
+        {
+          "text": "Place the Two-way Monolith tokens as shown in the layout. If the number of players needs more Two-way Monoliths than you have tokens (or models), stand in any other kind of token for the missing ones and treat them as Two-way Monoliths.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "All Two-way Monoliths are connected with one another.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Losing control of the Faction Town, or having one's Hero defeated in any Combat, means losing the game.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Players cannot surrender.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A player who defeats a Main Hero gains 20 Gold.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "The player who has defeated the greatest number of other players by the end of round 14 wins."
+      ],
+      "loss_conditions": [
+        "Losing control of your Faction Town.",
+        "Having your Hero defeated in any Combat."
+      ],
+      "round_limit_rule": "Printed rule: if 'the above condition' is not met by the end of round 14, all players lose. This clashes with the victory condition, which is itself decided at the end of round 14 (see issues).",
+      "timed_events": [],
+      "special_components": [
+        "Two-way Monolith tokens or models: 1 per player + 1 (3 for 2 players, 4 for 3, 5 for 4); substitutes are allowed if you have too few"
+      ],
+      "required_products_as_stated": null,
+      "campaign_carry_over": null,
+      "extraction_confidence": "high",
+      "gaps": [
+        "No tie-breaker is given when several players have defeated the same number of opponents (including the case that nobody has defeated anyone).",
+        "The book does not say how many Two-way Monolith tokens or models exist; the setup note expects that there may be too few.",
+        "Neither this scenario nor the Monolith section (p. 5) says whether travelling through a Monolith costs Movement Points, or how the destination is chosen when all Two-way Monoliths are interconnected.",
+        "It is not stated whether the game ends early when only one player is left.",
+        "No tile IDs are given, and the book does not name the products supplying the tiles."
+      ],
+      "issues": [
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 20,
+          "description": "The Victory Condition names a winner at the end of round 14 (most players defeated), while the Round Tracker paragraph says that all players lose if 'the above condition' is not met by the end of round 14. The two cannot both apply as written; the Round Tracker text looks like boilerplate copied from other scenarios.",
+          "quote": "If the above condition is not met by the end of the 14th round, all players lose the game."
+        },
+        {
+          "kind": "layout-mismatch",
+          "pdf_page": 21,
+          "description": "The Monolith rules (p. 5) say a Monolith is placed on a field of a tile and replaces that field's location, but this layout draws every Two-way Monolith as a separate hex in a gap between tiles (the notch between two Far tiles, the hole between three Near tiles). The book does not explain which reading applies; the hex-shaped cardboard Monolith tokens pictured on p. 5 would fit such gaps. (The quoted setup note is on p. 20; the layout is on p. 21.)",
+          "quote": "Place the Two-way Monolith tokens as shown in the map layout."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 20,
+          "description": "Elimination is triggered when 'their Hero' is defeated in any Combat, while the Gold reward is tied to defeating a 'Main Hero'; whether losing a Secondary Hero or losing to a Neutral Army also knocks a player out is not spelled out (as written, any Combat counts).",
+          "quote": "whose Hero is defeated in any Combat loses the game"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 20,
+          "description": "The setup note covers the case of having fewer Monolith tokens than players require, but the book's component list has only Monolith models (12, types not broken down) and no tokens, so the number of Two-way pieces actually available cannot be checked from the book.",
+          "quote": "If you add more players than there are tokens available, substitute the missing Monoliths"
+        }
+      ]
+    },
+    {
+      "id": "mb-sg2/a-devilish-plan",
+      "title": "A Devilish Plan",
+      "mode": "campaign",
+      "mode_as_printed": "INFERNO CAMPAIGN—MAKERS OF SORROWS",
+      "campaign": {
+        "name": "Inferno Campaign - Makers of Sorrows",
+        "faction": "Inferno",
+        "index": 1,
+        "of": 3
+      },
+      "players": {
+        "min": 1,
+        "max": 1,
+        "as_printed": null
+      },
+      "teams": null,
+      "length_rounds": 12,
+      "length_as_printed": "This scenario plays out over 12 rounds.",
+      "pdf_pages": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "printed_pages": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "factions_and_heroes": {
+        "restriction": "Player: Inferno faction with any Inferno Hero (no specific Hero is named). AI opponents: the Gold Dragon Queen - a stationary army on the Dragon Utopia field of the Center tile, represented by the Rampart 'Gold Dragons' unit model - and the Rampart Scouts, represented by three Rampart / Castle Hero models that enter the map through timed events.",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 3,
+            "ids": [
+              "S3",
+              "S4",
+              "S6"
+            ],
+            "note": "S3 Castle, S4 Rampart, S6 Inferno (the player's tile; face-up and already discovered)"
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 3,
+            "ids": [
+              "F3",
+              "F6",
+              "F9",
+              "F10",
+              "F11",
+              "F12"
+            ],
+            "note": "3 tiles drawn at random from this pool of six: Castle F3, F6, F9 and Rampart F10-F12"
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "N3",
+              "N7"
+            ],
+            "note": "N3 = Castle tile with an Obelisk, N7 = Rampart tile with an Obelisk"
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "C1"
+            ],
+            "note": "Center tile with a Dragon Utopia"
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 27,
+        "layout_description": "Nine tiles; all are face-down except the Inferno Starting tile, which lies face-up at the right end with a Hero portrait marker on it. Lower band from left to right: the Center tile at the far left, a Near tile, a Far tile in the middle (set slightly higher), a second Near tile, and the Inferno Starting tile. Above each Near tile lies a Far tile: the left one also touches the Center tile and the middle Far tile, the right one touches the middle Far tile and the Inferno Starting tile. The Castle Starting tile (blue outline, caption misspelt 'Casle Starting tile') is placed directly above the left Far tile and the Rampart Starting tile (green outline) directly above the right Far tile; each of these two touches only that Far tile. The picture does not show which Near position holds N3 and which N7, or where the randomly drawn Far tiles go. Tile counts match the MAP SETUP list.",
+        "layout_grid": "            [S Castle]          [S Rampart]\n                F                    F\n   C                      F                    [S Inferno - face-up, Hero start]\n                N                    N\nS = Starting (I), F = Far (II-III), N = Near (IV-V), C = Center (VI-VII) = tile C1 with the Dragon Utopia"
+      },
+      "starting_resources": {
+        "gold": 10,
+        "building_materials": 2,
+        "valuables": 1,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": "Not printed on the scenario pages. Value taken from the Campaign Rules (p. 23, 'Setting the Player's Income'), which apply at the start of every campaign scenario unless a scenario's special rules change them; this scenario changes nothing."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Citadel"
+      ],
+      "starting_units": [
+        "Few Magogs",
+        "Few Cerberi"
+      ],
+      "starting_bonus_or_difficulty": "Choose one bonus: (a) Search (4) the Artifact deck; (b) draw cards from the Spell deck until two School of Fire Magic spells have turned up, take one of them into your hand, discard everything else drawn and shuffle the Spell deck; (c) +7 Gold. Per the Campaign Rules (p. 22) this replaces the default starting bonus. No difficulty levels are printed.",
+      "ai_setup": "Enemy Heroes: Gold Dragon Queen and Rampart Scouts. Gold Dragon Queen's Army: Pack of Gold Dragons, Pack of Unicorns, Black Dragons (Gold-tier Neutral Unit card), Faerie Dragons (Azure-tier Neutral Unit card); AI deck 3 Might + 3 Magic. Rampart Scouts: a Neutral Army whose level is half the current round number, rounded up; an army of fewer than 5 units additionally gets a Pack of Elves; AI deck 2 Might + 1 Magic. Enemy Spell Deck: 1 Weakness. Special targeting: the abilities of the Gold Dragons and Black Dragons make them look for groups of adjacent player units so as to damage more than one target - preferring the group with more higher-tier units, then the group containing the unit closest to perishing (smallest HP minus current damage), then the player's choice; if no player units stand next to each other they target units that are not adjacent to any AI unit. The Faerie Dragons' special ability is aimed at the highest-tier unit, ties broken by closeness to perishing. Movement: the Queen's army never moves; the Scouts have 2 MP and walk the shortest path to the Queen's army, ignoring the AI movement priority list.",
+      "additional_rules": [
+        {
+          "text": "Model setup: your Hero starts on the Town field of the Inferno Starting tile, which is already discovered. Put the Rampart 'Gold Dragons' unit model on the Dragon Utopia field of the Center tile for the Queen's army. Keep three Rampart / Castle Hero models at hand as Rampart Scouts.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "The borders on the Starting Map tiles are ignored.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Rampart Scouts have only 2 MP; they ignore the AI Movement priority list and go straight to the Gold Dragon Queen's Army by the shortest path.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The Gold Dragon Queen's Army does not move.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Each time you defeat an Enemy AI Hero you gain 8 Gold.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Obelisk fields trigger a story event when entered (see timed_events).",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "You may still retreat from Combat against Neutral Armies that are not of the Azure tier.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Obelisk story event 'Seer's Hut' (printed in the story section, p. 28): choose one of two options, resolve it, then put your faction cube on the field.",
+          "timing": "during",
+          "spoiler": true
+        },
+        {
+          "text": "Seer's Hut option 'Shaman's Advice': discover one Far Map tile and put a faction cube on every location that provides resources; when you later resolve such a location, take the cube back and double the resources gained. For Mines and Settlements only the one-time bonus is doubled, not the income.",
+          "timing": "during",
+          "spoiler": true
+        },
+        {
+          "text": "Seer's Hut option 'Rummaging through the Ruins': spend 1 Movement Point to roll 2 Resource dice; results that give Valuables are resolved normally, and every other result gives 1 Building Material instead.",
+          "timing": "during",
+          "spoiler": true
+        }
+      ],
+      "victory_conditions": [
+        "Defeat the Gold Dragon Queen's Army."
+      ],
+      "loss_conditions": [
+        "A Rampart Scouts model reaches the field on which the Gold Dragon Queen's Army model stands.",
+        "Your Hero is defeated in any Combat.",
+        "You lose control of your Faction Town.",
+        "You have not secured victory by the end of round 12."
+      ],
+      "round_limit_rule": "If victory is not secured by the end of round 12, the scenario is lost.",
+      "timed_events": [
+        {
+          "trigger": "round 1",
+          "effect": "The Main Hero loses one Movement Point. Read the story section 'Xex Loyalty'.",
+          "spoiler": false
+        },
+        {
+          "trigger": "round 4",
+          "effect": "Read the story section 'Report on AvLee Forces'. A Rampart Scouts model goes onto the Town field of the Castle Starting tile.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 6",
+          "effect": "Read the story section 'Warships on the Southern Coast'. A Rampart Scouts model goes onto the Town field of the Rampart Starting tile.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 8",
+          "effect": "A Rampart Scouts model goes onto the Town field of the Castle Starting tile.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 12",
+          "effect": "Last round: if victory is not secured by its end, you are defeated.",
+          "spoiler": false
+        },
+        {
+          "trigger": "entering a field with an Obelisk that does not hold your faction cube",
+          "effect": "Resolve the story event 'Seer's Hut': pick one of its two options (see additional_rules), then put your faction cube on the field.",
+          "spoiler": true
+        },
+        {
+          "trigger": "completing the scenario",
+          "effect": "Read the story section 'The Iron Approach'.",
+          "spoiler": true
+        }
+      ],
+      "special_components": [
+        "Inferno faction components (town, units, any Inferno Hero)",
+        "Rampart 'Gold Dragons' unit model (marks the Gold Dragon Queen's Army)",
+        "Rampart and Castle Hero models - three in total, used as Rampart Scouts",
+        "Unit cards listed in Few / Pack notation for the enemy armies: Gold Dragons, Unicorns, Elves (the book does not name the decks they come from)",
+        "Neutral Unit cards: Black Dragons (Gold tier) and Faerie Dragons (Azure tier), plus the Neutral Unit decks for the Scouts' Neutral Armies",
+        "AI deck cards (Might, Magic) and a 'Weakness' Spell card",
+        "Map tiles S3, S4, S6; three of F3, F6, F9, F10, F11, F12; N3 and N7 (both with an Obelisk); C1 (Dragon Utopia)"
+      ],
+      "required_products_as_stated": "Printed at the top of the scenario: 'The scenario is playable with the Rampart and Inferno Expansions.' Nothing else is said. The Core Game is implied (the Campaign Rules point to its first Mission Book, and scenarios 2 and 3 cite the Core Rulebook), and the setup also uses Castle tiles and Castle Hero models whose source the book does not name. This book's own component list (p. 3) contains no faction unit decks or Town boards, so the Inferno faction required here is not supplied by this box.",
+      "campaign_carry_over": "Nothing scenario-specific is printed. General rule (Campaign Rules, p. 22): after the scenario the deck is rebuilt into the Starting deck of the next one - all Statistic cards and the level 1 Specialty card plus 5 freely chosen cards from the rest of the deck (every other Specialty card is removed). The Hero's Experience Level restarts at 1 in each scenario and Spell Scrolls are not kept. If the scenario is lost, the deck is reset to the current Starting deck before retrying. Army, resources and buildings for scenario 2 are set by its own Player Setup.",
+      "extraction_confidence": "high",
+      "gaps": [
+        "No player count is printed on the scenario pages; min/max 1 follows from the Campaign Rules (p. 22), which define a campaign as a series of scenarios designed for solo play.",
+        "Income is not printed in the scenario; 10 / 0 / 0 comes from the Campaign Rules (p. 23).",
+        "The Campaign Rules (p. 22) speak of a recommended Hero for each campaign, but the setup only says 'Any Inferno Hero' and names none.",
+        "The layout does not show which Near position holds N3 and which N7, nor where the three randomly drawn Far tiles go.",
+        "It is not stated when the level of a Rampart Scouts army is fixed (when its model is placed or when Combat with it starts).",
+        "The scenario does not say whether the face-down Castle and Rampart Starting tiles are revealed when a Scouts model is placed on their Town field, or how the Scouts move across tiles that are still undiscovered.",
+        "The duration of the round-1 penalty of one Movement Point is not stated (presumably that round only).",
+        "'Shaman's Advice' does not say whether cubes go on the resource locations of the newly discovered tile only or of the whole map.",
+        "With an Obelisk on both N3 and N7 the 'Seer's Hut' event can apparently be resolved twice; the book does not comment on this.",
+        "The narrative text of the story section is deliberately not reproduced; only rule text embedded in it was extracted."
+      ],
+      "issues": [
+        {
+          "kind": "typo",
+          "pdf_page": 27,
+          "description": "The caption of the Castle Starting tile in the map layout is misspelt.",
+          "quote": "Casle Starting tile"
+        },
+        {
+          "kind": "other",
+          "pdf_page": 25,
+          "description": "The requirement line names only the Rampart and Inferno Expansions, while the setup also needs Castle tiles (S3; F3, F6, F9; N3), Center tile C1 and Castle Hero models. The book does not say where these come from (presumably the Core Game).",
+          "quote": "The scenario is playable with the Rampart and Inferno Expansions."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 25,
+          "description": "The strength of a Rampart Scouts army depends on 'the current round number', but with three Scouts entering in rounds 4, 6 and 8 it is not said whether the level is fixed on arrival or recalculated when the fight happens.",
+          "quote": "Neutral Army of a level equal to the current round number divided by two (rounded up)"
+        }
+      ]
+    },
+    {
+      "id": "mb-sg2/strike-the-iron-while-its-cold",
+      "title": "Strike the Iron While It’s Cold",
+      "mode": "campaign",
+      "mode_as_printed": "INFERNO CAMPAIGN—MAKERS OF SORROWS",
+      "campaign": {
+        "name": "Inferno Campaign - Makers of Sorrows",
+        "faction": "Inferno",
+        "index": 2,
+        "of": 3
+      },
+      "players": {
+        "min": 1,
+        "max": 1,
+        "as_printed": null
+      },
+      "teams": null,
+      "length_rounds": 13,
+      "length_as_printed": "This scenario plays out over 13 rounds.",
+      "pdf_pages": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "printed_pages": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "factions_and_heroes": {
+        "restriction": "Player: Inferno faction with any Inferno Hero; a Secondary Hero is available only through the first bonus option (recruiting one is forbidden). AI opponents: General Kendal, who has no model and never appears on the map - his army is fought when the player's Hero enters the Town field of the Castle Starting tile - and the Ironfist Vanguard, which arrives through timed events and is shown by Rampart and Castle models.",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "S3",
+              "S6"
+            ],
+            "note": "S3 Castle (face-down in the top-left corner; holds the Castle Town to be captured), S6 Inferno (face-up, player start, already discovered)"
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "F16",
+              "F17",
+              "F18",
+              "F1",
+              "F4",
+              "F7",
+              "F2",
+              "F5",
+              "F8"
+            ],
+            "note": "'for the top of the map': 2 tiles drawn at random from Inferno (F16-F18), Necropolis (F1, F4, F7) and Dungeon (F2, F5, F8)"
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 6,
+            "ids": [
+              "F3",
+              "F6",
+              "F9",
+              "F10",
+              "F11",
+              "F12"
+            ],
+            "note": "'for the bottom of the map': all Far tiles of Castle (F3, F6, F9) and Rampart (F10-F12)"
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 4,
+            "ids": [
+              "N1",
+              "N4",
+              "N11",
+              "N12"
+            ],
+            "note": "2 Necropolis (N1, N4) and 2 Inferno (N11, N12)"
+          },
+          {
+            "type": "center",
+            "back": "VI-VII",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "C5"
+            ],
+            "note": "Center tile with a Random Town"
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 33,
+        "layout_description": "Fifteen tiles on the lower half of p. 33, all face-down except the Inferno Starting tile (face-up, with a Hero portrait marker). The Center tile lies in the middle with the Inferno Starting tile directly to its right. Above this pair the two 'top' Far tiles sit side by side, leaving a one-hex hole between themselves and the pair below. A chain of four Near tiles starts at the Castle Starting tile in the top-left corner (blue outline, captioned 'Castle Starting tile') and runs to the right; its last two tiles lie side by side directly above the two top Far tiles. Below, two arms of three Far tiles each hang down: one Far tile at the lower left of the Center tile and one at the lower right of the Inferno Starting tile, each followed by a pair of Far tiles at the bottom edge. In both pairs the inner tile reaches lowest on the page. The picture does not show which Near or Far tile goes where. Tile counts match the MAP SETUP list.",
+        "layout_grid": "[S Castle]              N      N\n       N        N\n                        F      F        <- the 2 'top' Far tiles\n                           C    [S Inferno - face-up, Hero start]\n                      F                F        <- the 6 'bottom' Far tiles, two arms of three\n                   F                      F\n                        F            F          <- lowest tiles of the map\nS = Starting (I), F = Far (II-III), N = Near (IV-V), C = Center (VI-VII) = tile C5 with a Random Town"
+      },
+      "starting_resources": {
+        "gold": 25,
+        "building_materials": 2,
+        "valuables": 2,
+        "note": null
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": "Not printed on the scenario pages. Value taken from the Campaign Rules (p. 23, 'Setting the Player's Income'), which apply at the start of every campaign scenario unless a scenario's special rules change them; this scenario changes nothing."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Silver Dwelling",
+        "Citadel",
+        "Castle Gate"
+      ],
+      "starting_units": [
+        "Few Cerberi"
+      ],
+      "starting_bonus_or_difficulty": "Choose one bonus: (a) gain a Secondary Hero and add a Few Demons to your army; (b) +20 Gold; (c) your army gains a Few Evil Eyes, a Few Medusas and a Few Minotaurs. Per the Campaign Rules (p. 22) this replaces the default starting bonus. No difficulty levels are printed.",
+      "ai_setup": "Enemy Heroes: General Kendal, First Wave of the Ironfist Vanguard, Second Wave of the Ironfist Vanguard. General Kendal's Army: Pack of Elves, Pack of Zealots, Pack of Unicorns, Few Pegasi, Few Archangels, plus the Wall, Gate and Arrow Tower cards; AI deck 2 Might + 4 Magic. First Wave: Pack of Marksmen + a Level IV Neutral Army; AI deck 1 Might + 1 Magic. Second Wave: Pack of Crusaders + a Level V Neutral Army; AI deck 3 Might + 1 Magic. Enemy Spell Deck: 1 Cure, 1 Weakness. The number of Neutral Units to draw follows the Field Difficulty Level Table on page 35 of the Core Rulebook. Movement: Enemy Heroes ignore the AI Movement rules, keep 3 MP and take the shortest path to the nearest player Hero model or Town. General rules that apply here: siege behaviour of the Arrow Tower, Gate and Walls (Campaign Rules, p. 23) and the handling of Cure and Weakness ('Rules for More Complex Spells', p. 24).",
+      "additional_rules": [
+        {
+          "text": "Model setup: your Hero starts on the Town field of the Inferno Starting tile, which is already discovered. Keep Rampart and Castle models at hand for the Ironfist Vanguard. General Kendal has no model and does not appear on the map.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Build a deck called Delaying Troops Reinforcements from these cards (the book says to find them in the Neutral Unit decks): Bronze - Harpies, Evil Eyes, Troglodytes, Familiars, Magogs, Cerberi; Silver - Medusas, Minotaurs, Demons, Pit Lords; Gold - Manticores, Black Dragons, Efreet, Arch Devils.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "You cannot Recruit a Secondary Hero.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Ignore any Astrologers Proclaim card that would change how many Movement Points are available or take Black cubes off the map, and draw a replacement.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The borders on the Starting Map tiles are ignored.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "The AI Movement rules do not apply to Enemy Heroes, who keep their 3 MP and go straight to the nearest player Hero model or Town by the shortest path.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Each time you defeat an Enemy AI Hero you gain 10 Gold.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "A Town of yours that is defeated gets a Black cube, and the AI army model responsible is taken off the map; afterwards AI Heroes regard that Town as an empty field.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Delaying Troops: a stack of unit cards, separate from your Hero's Army, that defends your Towns while your Hero is away. It starts empty; you get a first chance to recruit into it at the start of the game, and later, whenever you use the Population token to Recruit, you may recruit into the Delaying Troops instead of your Army - taking the units from the Delaying Troops Reinforcements deck, not from your faction units.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Both of your Heroes and the Delaying Troops may use your Might and Magic deck and Expert effects.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "After a Combat, if your hand is at least 2 cards below your hand limit, draw 2 cards.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "You may still retreat from Combat against Neutral Armies that are not of the Azure tier.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Instruction printed inside the story section 'Final Connection' (p. 35): when General Kendal's Army is set up on the Combat board, its Pack of Unicorns is placed in front of the Gate card, on Kendal's side of the board.",
+          "timing": "during",
+          "spoiler": true
+        }
+      ],
+      "victory_conditions": [
+        "Flag all Obelisks on the map, then take the Castle Town (entering the Town field of the Castle Starting tile starts the Combat with General Kendal's Army)."
+      ],
+      "loss_conditions": [
+        "Your Hero is defeated in any Combat.",
+        "Probably also: you lose control of any of your Towns - the printed Lose paragraph is garbled at this point and clashes with the Black-cube rules (see issues).",
+        "You have not secured victory by the end of round 13.",
+        "Further defeat triggers come into force through timed events during play (see the timed_events entries flagged as spoilers)."
+      ],
+      "round_limit_rule": "If victory is not secured by the end of round 13, the scenario is lost.",
+      "timed_events": [
+        {
+          "trigger": "round 1",
+          "effect": "Read the story section 'Marching Through Hell to Create Hell'. Your Hero immediately gains one level of Experience, but instead of Searching (2) the Ability deck you take a 'Logistics' Ability card into your starting hand. Recruit units into your Delaying Troops (this is not a town action and does not flip the Population token). Mark the Random Town on the Center tile with your faction cube - it is under your control. Discover the 2 bottommost Far tiles of the map, rotating them if possible so that their empty fields are at the very bottom, then put 2 Castle (blue) faction cubes on one of those empty fields and 3 on the other.",
+          "spoiler": false
+        },
+        {
+          "trigger": "round 2",
+          "effect": "An Ironfist Vanguard model goes onto the field that holds 2 Castle faction cubes. Until round 8 every Ironfist Vanguard model on the map is the First Wave.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 3",
+          "effect": "An Ironfist Vanguard model goes onto the field that holds 3 Castle faction cubes.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 5",
+          "effect": "An Ironfist Vanguard model goes onto the field that holds 2 Castle faction cubes.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 6",
+          "effect": "An Ironfist Vanguard model goes onto the field that holds 3 Castle faction cubes.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 6 (lasting rule)",
+          "effect": "From this round on, as soon as 2 of your Towns carry a Black cube a countdown starts: you must win before the end of the following round or you lose the scenario.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 8",
+          "effect": "Read the story section 'We Are Surrounded'. From now on every Ironfist Vanguard model on the map is the Second Wave.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 10 (lasting rule)",
+          "effect": "From now on a single Town marked with a Black cube is enough to start the countdown: win before the end of the next round or lose the scenario.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 13",
+          "effect": "Last round: if victory is not secured by its end, you lose.",
+          "spoiler": false
+        },
+        {
+          "trigger": "entering a field with an Obelisk that does not hold your faction cube",
+          "effect": "Pay 5 Gold and 1 Valuable and put your faction cube on the Obelisk (if you cannot pay, skip this step). Gain 1 Movement Point.",
+          "spoiler": false
+        },
+        {
+          "trigger": "your Hero enters the Town field of the Castle Starting tile",
+          "effect": "Read the story section 'Final Connection' and start Combat with General Kendal's Army.",
+          "spoiler": false
+        },
+        {
+          "trigger": "completing the scenario",
+          "effect": "Read the story section 'A Victory Nobody Needed'.",
+          "spoiler": true
+        }
+      ],
+      "special_components": [
+        "Inferno faction components (town with the Castle Gate building, units, any Inferno Hero)",
+        "Center tile C5 with a Random Town",
+        "Map tiles S3 and S6; two of F16-F18 / F1, F4, F7 / F2, F5, F8; all of F3, F6, F9, F10-F12; N1, N4, N11, N12",
+        "Castle faction cubes (5, as markers of the two spawn fields) and Black cubes",
+        "Rampart and Castle models for the Ironfist Vanguard (four placements are scheduled)",
+        "Wall, Gate and Arrow Tower cards",
+        "Unit cards listed in Few / Pack notation for the enemy armies: Elves, Zealots, Unicorns, Pegasi, Archangels, Marksmen, Crusaders (the book does not name the decks they come from)",
+        "Unit cards for the bonus options: Demons; Evil Eyes, Medusas, Minotaurs",
+        "Neutral Unit decks (Level IV and Level V Neutral Armies)",
+        "Unit cards for the Delaying Troops Reinforcements deck, to be taken from the Neutral Unit decks: Harpies, Evil Eyes, Troglodytes, Familiars, Magogs, Cerberi, Medusas, Minotaurs, Demons, Pit Lords, Manticores, Black Dragons, Efreet, Arch Devils",
+        "'Logistics' Ability card; 'Cure' and 'Weakness' Spell cards; AI deck cards (Might, Magic)",
+        "A Secondary Hero (only if the first bonus option is chosen)"
+      ],
+      "required_products_as_stated": "Printed at the top of the scenario: 'The scenario is playable with the Rampart and Inferno Expansions.' Nothing else is said. The setup also calls for Castle, Necropolis and Dungeon tiles and for many unit cards whose source the book does not name (it does place the Near tiles N1-N6 in the Core Game, p. 37, and cites the Core Rulebook). This box does not supply the Inferno faction.",
+      "campaign_carry_over": "Nothing scenario-specific is printed. General rule (Campaign Rules, p. 22): after the scenario the deck is rebuilt into the Starting deck of the next one - all Statistic cards and the level 1 Specialty card plus 5 freely chosen cards from the rest of the deck (every other Specialty card is removed). The Hero's Experience Level restarts at 1 in each scenario and Spell Scrolls are not kept. If the scenario is lost, the deck is reset to the current Starting deck before retrying. Army, resources and buildings for scenario 3 are set by its own Player Setup.",
+      "extraction_confidence": "high",
+      "gaps": [
+        "No player count is printed on the scenario pages; min/max 1 follows from the Campaign Rules (p. 22), which define a campaign as a series of scenarios designed for solo play.",
+        "Income is not printed in the scenario; 10 / 0 / 0 comes from the Campaign Rules (p. 23).",
+        "The Campaign Rules (p. 22) speak of a recommended Hero for each campaign, but the setup only says 'Any Inferno Hero' and names none.",
+        "The number and positions of the Obelisks that must be flagged are not stated; they depend on the faces of the tiles in play.",
+        "'Your Towns' are never listed; from the setup they appear to be the Inferno Faction Town and the Random Town on C5 that you control from round 1.",
+        "The scenario does not say whether a Town card is drawn or a garrison set up for the Random Town on C5 (see p. 7); the player simply controls it from round 1.",
+        "How a Town is 'defeated' is not spelled out (which Combat is fought when an Enemy Hero reaches a Town, and what happens if the Delaying Troops stack is empty).",
+        "Recruiting into the Delaying Troops is not detailed: costs, required Dwellings, the number of units allowed and how one stack serves more than one Town are left open.",
+        "It is not stated how many Vanguard models are needed (four placements are scheduled) or how the Level IV / V Neutral Armies are drawn for several Vanguard models at once.",
+        "Which Hero is gained as Secondary Hero with the first bonus option, and where it starts, is not specified.",
+        "The picture does not show which Near tile takes which position in the chain, nor which Far tiles go where.",
+        "It is unclear whether the Movement Point for entering an Obelisk is also gained when the payment step is skipped.",
+        "The narrative text of the story section is deliberately not reproduced; only rule text embedded in it was extracted."
+      ],
+      "issues": [
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 32,
+          "description": "The Lose paragraph is garbled: the clause about losing control of a Town is attached to the sentence about retreating instead of to the list of loss conditions.",
+          "quote": "You can still retreat from Combat with non-Azure tier Neutral Armies or lose control of any of your Towns."
+        },
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 33,
+          "description": "If the Lose paragraph (p. 32) means that losing control of any Town loses the scenario, it conflicts with the additional rules and timed events, which let Towns fall (Black cube) and only start a one-round countdown once 2 Towns are marked from round 6, or 1 Town from round 10. What a fallen Town means before round 6 is not stated.",
+          "quote": "the moment 2 of your Towns are marked with a Black cube, you start running out of time"
+        },
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 32,
+          "description": "The first bonus option (p. 31) grants a Secondary Hero and another rule on this page refers to 'both of your Heroes', yet the first additional rule forbids recruiting a Secondary Hero. Presumably the ban only concerns recruiting one during play, but the book does not say so.",
+          "quote": "You cannot Recruit a Secondary Hero."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 32,
+          "description": "The fourteen Delaying Troops Reinforcements cards are to be taken from 'the Neutral Unit decks'. Three of the names (Familiars, Magogs, Cerberi) are also listed as the player's own Faction Army in the campaign's setups, and Demons is one of the bonus units. The book does not say which product's Neutral Unit decks hold all fourteen cards or what to do if one is missing; the substitution rule on p. 23 only covers cards that are already in the Hero's Starting deck.",
+          "quote": "Find the following cards in the Neutral Unit decks and use them to form a new deck"
+        },
+        {
+          "kind": "other",
+          "pdf_page": 31,
+          "description": "The requirement line names only the Rampart and Inferno Expansions, while the setup uses Castle (S3; F3, F6, F9), Necropolis (F1, F4, F7; N1, N4) and Dungeon (F2, F5, F8) tiles, Center tile C5 and a long list of unit cards (enemy armies, bonus units, reinforcements deck). The book does not say where these come from.",
+          "quote": "The scenario is playable with the Rampart and Inferno Expansions."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 33,
+          "description": "The Obelisk event has two bullets: pay to flag (skipped if you cannot pay) and gain 1 Movement Point. As written the Movement Point is gained on every entry to an unflagged Obelisk, even without paying.",
+          "quote": "If you cannot pay, skip this point."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 32,
+          "description": "The round-1 instruction relies on 'the 2 bottommost Far Map tiles' and on each of them having an empty field that can be turned to the bottom edge. In the layout each bottom arm ends in a pair of Far tiles, and with randomly placed face-down tiles a suitable empty field may not exist; the fallback behind 'if possible' is not explained.",
+          "quote": "Rotate them so that the empty fields are at the very bottom of the map (if possible)"
+        }
+      ]
+    },
+    {
+      "id": "mb-sg2/keepers-of-sorrows",
+      "title": "Keepers of Sorrows",
+      "mode": "campaign",
+      "mode_as_printed": "INFERNO CAMPAIGN—MAKERS OF SORROWS",
+      "campaign": {
+        "name": "Inferno Campaign - Makers of Sorrows",
+        "faction": "Inferno",
+        "index": 3,
+        "of": 3
+      },
+      "players": {
+        "min": 1,
+        "max": 1,
+        "as_printed": null
+      },
+      "teams": null,
+      "length_rounds": 13,
+      "length_as_printed": "This scenario plays out over 13 rounds.",
+      "pdf_pages": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "printed_pages": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "factions_and_heroes": {
+        "restriction": "Player: Inferno faction with any Inferno Hero as Main Hero; a Secondary Hero is placed on the Inferno Starting tile in round 1 (it may not enter Obelisk fields). AI opponents: three Enemy Heroes - Eternal Ocean, Crystal Guards and Fire Keepers - that have no models and never appear on the map; each is fought on its own Elemental Near tile.",
+        "fixed_heroes": []
+      },
+      "map": {
+        "tiles": [
+          {
+            "type": "starting",
+            "back": "I",
+            "variant": null,
+            "count": 1,
+            "ids": [
+              "S6"
+            ],
+            "note": "Inferno; face-up and already discovered"
+          },
+          {
+            "type": "far",
+            "back": "II-III",
+            "variant": null,
+            "count": 2,
+            "ids": [
+              "F16",
+              "F17",
+              "F18"
+            ],
+            "note": "2 tiles drawn at random from the Inferno Far tiles F16-F18"
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": null,
+            "count": 6,
+            "ids": [
+              "N1",
+              "N2",
+              "N3",
+              "N4",
+              "N5",
+              "N6"
+            ],
+            "note": "all Near tiles from the Core Game (N1-N6)"
+          },
+          {
+            "type": "near",
+            "back": "IV-V",
+            "variant": "elemental",
+            "count": 3,
+            "ids": [
+              "N14",
+              "N15",
+              "N16",
+              "N17",
+              "N20",
+              "N21"
+            ],
+            "note": "1 random Elemental Fire tile (N14 or N15), 1 random Elemental Water tile (N16 or N17) and 1 random Elemental Earth tile (N20 or N21); each lies apart from the main map"
+          },
+          {
+            "type": "other",
+            "back": null,
+            "variant": "one-way-monolith",
+            "count": 3,
+            "ids": [],
+            "note": "One-way Monolith tokens, not tiles - printed as a NOTE under the MAP SETUP list: place 3 of them as shown in the layout (one at each Elemental tile)"
+          }
+        ],
+        "per_player_tile_pool": null,
+        "layout_pdf_page": 38,
+        "layout_description": "Twelve tiles on the lower part of p. 38. Main map on the right: the Inferno Starting tile lies face-up near the bottom with a Hero portrait marker; one Far tile touches it at the lower left and another at the upper right. These three tiles share one dark-red outline and the caption 'Inferno Map tile'. Above them is a compact cluster of the six face-down Near tiles with a one-hex hole inside it; the lower-left Far tile touches the bottom Near tile of the cluster and the upper-right Far tile touches its right-hand Near tile, while the Starting tile itself touches no Near tile. On the left, the three Elemental Near tiles are drawn one below the other, each isolated from everything else: Elemental Earth (brown outline) at the top, Elemental Fire (red outline) in the middle and Elemental Water (blue outline) at the bottom. Each has a pale-yellow hex sitting in its top notch, outside the tile - the place of its One-way Monolith token. Tile counts match the MAP SETUP list.",
+        "layout_grid": "left column (isolated tiles)        main map\n [M]                                  N\n Ne  Elemental Earth                       N\n                                    N  (hole)    N\n [M]                                     N\n Ne  Elemental Fire                   N              F\n                                              [S Inferno - face-up, Hero start]\n [M]                                      F\n Ne  Elemental Water\nS = Starting (I) tile S6, F = Far (II-III), N = Near (IV-V), Ne = Elemental Near (IV-V), [M] = One-way Monolith token hex"
+      },
+      "starting_resources": {
+        "gold": 8,
+        "building_materials": null,
+        "valuables": 1,
+        "note": "Only Gold and Valuables are printed; the line gives no Building Materials value (the other two campaign scenarios list all three resources)."
+      },
+      "starting_income": {
+        "gold": 10,
+        "building_materials": 0,
+        "valuables": 0,
+        "note": "Not printed on the scenario pages. Value taken from the Campaign Rules (p. 23, 'Setting the Player's Income'), which apply at the start of every campaign scenario unless a scenario's special rules change them; this scenario changes nothing."
+      },
+      "starting_buildings": [
+        "Bronze Dwelling",
+        "Silver Dwelling",
+        "Citadel",
+        "Castle Gate",
+        "Brimstone Stormclouds"
+      ],
+      "starting_units": [
+        "Few Familiars",
+        "Few Magogs",
+        "Few Cerberi"
+      ],
+      "starting_bonus_or_difficulty": "Choose one bonus: (a) Search (5) the Artifact deck; (b) draw cards from the Spell deck until three School of Fire Magic spells have turned up, take one of them into your hand, discard everything else drawn and shuffle the Spell deck; (c) Reinforce the Few Cerberi to a Pack. Per the Campaign Rules (p. 22) this replaces the default starting bonus. No difficulty levels are printed.",
+      "ai_setup": "Enemy Heroes: Eternal Ocean, Crystal Guards, Fire Keepers (no models; never on the map). Eternal Ocean's Army: Pack of Storm Elementals, Pack of Ice Elementals, Pack of Magic Elementals, Enchanters (Gold-tier Neutral Unit card); AI deck 1 Might + 2 Magic + 3 Skill; Skill = 'Summon Water Elemental' Spell card. Crystal Guards' Army: Pack of Magma Elementals, Diamond Golems (Gold-tier Neutral Unit card), Crystal Dragons (Azure-tier Neutral Unit card); AI deck 4 Might + 2 Skill; Skill = 'Summon Earth Elemental' Spell card. Fire Keepers' Army: Pack of Energy Elementals, Pack of Phoenixes, and 'Phoenixes' printed once more with the Azure tier icon of a Neutral Unit card; AI deck 1 Might + 3 Magic + 2 Skill; Skill = 'Summon Fire Elemental' Spell card. Enemy Spell Deck: 1 Chain Lightning, 1 Cure. Skill handling: every time the Skill card is activated, put one Conflux faction cube on the Summon spell card. Whenever two cubes are on it and the AI Army in the Combat has fewer than 2 Fire, Earth or Water Elementals, remove the cubes and cast Summon Elemental with Spell Power 4; the summoned unit goes on the first empty frontline space counted from the AI player's leftmost side. If the AI deck runs out while a cube is still on the card, cast Summon Elemental with Spell Power 2. General rule that applies here: the handling of Chain Lightning and Cure ('Rules for More Complex Spells', p. 24).",
+      "additional_rules": [
+        {
+          "text": "Model setup: your Hero starts on the Town field of the Inferno Starting tile, which is already discovered. The AI Heroes have no models and do not appear on the map. Place 3 One-way Monolith tokens as shown in the layout, one at each Elemental tile.",
+          "timing": "before-start",
+          "spoiler": false
+        },
+        {
+          "text": "Each time you defeat an Enemy AI Hero you gain 5 Gold.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Your Secondary Hero cannot enter fields with an Obelisk.",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "Obelisk fields trigger an event when entered (see timed_events).",
+          "timing": "during",
+          "spoiler": false
+        },
+        {
+          "text": "You may still retreat from Combat against Neutral Armies that are not of the Azure tier.",
+          "timing": "during",
+          "spoiler": false
+        }
+      ],
+      "victory_conditions": [
+        "Defeat all three Enemy Heroes (Eternal Ocean, Crystal Guards, Fire Keepers)."
+      ],
+      "loss_conditions": [
+        "Your Hero is defeated in any Combat.",
+        "You have not secured victory by the end of round 13.",
+        "Further defeat triggers come into force through timed events during play (see the timed_events entries flagged as spoilers)."
+      ],
+      "round_limit_rule": "If victory is not secured by the end of round 13, the scenario is lost. Earlier interim deadlines are set by timed events (see the timed_events entries flagged as spoilers).",
+      "timed_events": [
+        {
+          "trigger": "round 1",
+          "effect": "Read the story section 'Changes, Changes'. Your Hero immediately gains one level of Experience, with Search (4) of the Ability deck instead of the usual Search (2). The Secondary Hero enters play on the Inferno Starting tile's empty field. From now until the end of the scenario all Near tiles except the Elemental ones have their Combat difficulty lowered by one level (IV becomes III, V becomes IV; the book refers to the Field Difficulty Level Table on page 35 of the Core Rulebook).",
+          "spoiler": false
+        },
+        {
+          "trigger": "round 3",
+          "effect": "Read the story section 'The Truth Will Set You Free'.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 6",
+          "effect": "Read the story section 'Patience Is Not Devils' Strong Suit'.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 9",
+          "effect": "Read the story section 'Plans in the Plans'.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 9 (deadline)",
+          "effect": "Deadline: unless at least one AI Hero has been defeated by the time this round ends, the scenario is lost.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 9 (lasting rule)",
+          "effect": "From now until the end of the scenario all Elemental Near tiles have their Combat difficulty raised by one level (IV becomes V, V becomes VI).",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 11",
+          "effect": "Read the story section 'About Your Mother'.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 11 (deadline)",
+          "effect": "Deadline: unless at least two AI Heroes have been defeated by the time this round ends, the scenario is lost.",
+          "spoiler": true
+        },
+        {
+          "trigger": "round 13",
+          "effect": "Last round: if victory is not secured by its end, you are defeated.",
+          "spoiler": false
+        },
+        {
+          "trigger": "visiting an Obelisk that has no Black cube",
+          "effect": "Mark the Obelisk with your faction cube and gain 1 Movement Point; your Main Hero is then moved onto the Monolith token next to an undiscovered tile.",
+          "spoiler": false
+        },
+        {
+          "trigger": "your Hero enters the last non-Flagged, non-empty field of the Elemental Earth tile",
+          "effect": "If a Neutral Army guards the field, skip that regular Combat and fight the Crystal Guards instead. After defeating them move your Main Hero to the Obelisk that holds your faction cube and replace that cube with a Black cube.",
+          "spoiler": false
+        },
+        {
+          "trigger": "your Hero enters the last non-Flagged, non-empty field of the Elemental Fire tile",
+          "effect": "If a Neutral Army guards the field, skip that regular Combat and fight the Fire Keepers instead. After defeating them move your Hero to the Obelisk that holds your faction cube and replace that cube with a Black cube.",
+          "spoiler": false
+        },
+        {
+          "trigger": "your Hero enters the last non-Flagged, non-empty field of the Elemental Water tile",
+          "effect": "If a Neutral Army guards the field, skip that regular Combat and fight the Eternal Ocean instead. After defeating it move your Hero to the Obelisk that holds your faction cube and replace that cube with a Black cube.",
+          "spoiler": false
+        },
+        {
+          "trigger": "completing the scenario",
+          "effect": "Read the story section 'All's Well That Ends Bad'.",
+          "spoiler": true
+        }
+      ],
+      "special_components": [
+        "Inferno faction components (town with the Castle Gate and Brimstone Stormclouds buildings, units, any Inferno Hero and a Secondary Hero)",
+        "Elemental Near tiles: one of N14 / N15 (Fire), one of N16 / N17 (Water), one of N20 / N21 (Earth)",
+        "One-way Monolith tokens x 3",
+        "Core Game Near tiles N1-N6; Inferno tiles S6 and two of F16-F18",
+        "Unit cards listed in Pack notation for the enemy armies: Storm, Ice, Magic, Magma and Energy Elementals, Phoenixes (the book does not name the decks; the requirement line names the Conflux Expansion)",
+        "Units summoned by the Skill cards: Fire, Earth and Water Elementals",
+        "Neutral Unit cards: Enchanters and Diamond Golems (Gold tier), Crystal Dragons and - as printed - Phoenixes (Azure tier)",
+        "Spell cards: Summon Water Elemental, Summon Earth Elemental, Summon Fire Elemental, Chain Lightning, Cure",
+        "AI deck cards: Might, Magic and Skill cards",
+        "Conflux faction cubes (counters on the Summon spell cards) and Black cubes"
+      ],
+      "required_products_as_stated": "Printed at the top of the scenario: 'The scenario is playable with the Conflux and Inferno Expansions.' The map setup also names 'all Near tiles from the Core Game (N1-N6)'. The source of the One-way Monolith tokens is not stated (this book's component list has Monolith models only). This box does not supply the Inferno faction.",
+      "campaign_carry_over": "Last scenario of the campaign; nothing is printed about anything following it. General rule (Campaign Rules, p. 22): after the scenario the deck is rebuilt into the Starting deck of the next one - all Statistic cards and the level 1 Specialty card plus 5 freely chosen cards from the rest of the deck (every other Specialty card is removed). The Hero's Experience Level restarts at 1 in each scenario and Spell Scrolls are not kept. If the scenario is lost, the deck is reset to the current Starting deck before retrying.",
+      "extraction_confidence": "high",
+      "gaps": [
+        "No player count is printed on the scenario pages; min/max 1 follows from the Campaign Rules (p. 22), which define a campaign as a series of scenarios designed for solo play.",
+        "Income is not printed in the scenario; 10 / 0 / 0 comes from the Campaign Rules (p. 23).",
+        "The Campaign Rules (p. 22) speak of a recommended Hero for each campaign, but the setup only says 'Any Inferno Hero' and names none.",
+        "No Building Materials value is printed in the Starting Resources line.",
+        "The number of Obelisks on the tiles in play is not stated. Each Obelisk is used up (Black cube) after its Elemental fight, so three are needed to reach all three Elemental tiles; the book does not say what an Obelisk visit does once no undiscovered Elemental tile is left.",
+        "The One-way Monolith tokens are not specified as Entrance or Exit pieces and have no counterpart on the main map; the Main Hero is simply placed on one by the Obelisk event and moved back to the Obelisk by the Elemental-tile events. Whether the Elemental tile is discovered on arrival is not said.",
+        "If several Elemental tiles are still undiscovered, it is not said who chooses the Monolith the Main Hero is placed on (presumably the player).",
+        "Which Hero serves as the Secondary Hero placed in round 1 is not specified.",
+        "'Last non-Flagged and non-empty field' depends on the faces of the Elemental tiles, which this book does not describe.",
+        "The skill footnote says 'Summon Elemental' generically; presumably each Enemy Hero summons the elemental named on its own Skill card.",
+        "The positions of the six Core Near tiles within the cluster and of the two random Far tiles are not specified beyond the face-down picture.",
+        "The narrative text of the story section is deliberately not reproduced; only rule text embedded in it was extracted."
+      ],
+      "issues": [
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 36,
+          "description": "The Fire Keepers' Army lists Phoenixes twice: once as 'a Pack of Phoenixes' (faction-unit notation) and once with the Azure tier icon that the Campaign Rules (p. 23) reserve for cards from the Neutral Unit decks; the icon is shown here as [Azure]. Whether two different cards are meant or one entry is a mistake cannot be decided from this book.",
+          "quote": "A Pack of Energy Elementals, a Pack of Phoenixes, [Azure] Phoenixes"
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 36,
+          "description": "The Starting Resources line gives only Gold (8) and Valuables (1); Building Materials are missing, unlike in scenarios 1 and 2. Probably 0 is meant, but the book does not say so.",
+          "quote": null
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 36,
+          "description": "The summoning footnote is hard to parse: it is one shared footnote for three different Skill cards, speaks of 'fewer than 2 Fire, Earth, or Water Elementals' without saying whether the three kinds are counted together or only the kind being summoned, and calls the spell just 'Summon Elemental'.",
+          "quote": "fewer than 2 Fire, Earth, or Water Elementals in the AI Army in Combat"
+        },
+        {
+          "kind": "internal-inconsistency",
+          "pdf_page": 37,
+          "description": "The additional rules announce a 'story event' for Obelisks, but the matching timed-events entry ('When you visit an Obelisk without a Black cube') is purely mechanical and points to no story section.",
+          "quote": "Entering a field with an Obelisk triggers a story event listed in the timed events section."
+        },
+        {
+          "kind": "unclear-rule",
+          "pdf_page": 38,
+          "description": "The three Elemental-tile blocks are worded inconsistently ('your Main Hero' for Earth, 'your Hero' for Fire and Water). Since a Secondary Hero exists in this scenario, it is not fully clear whether only the Main Hero can trigger and finish these fights.",
+          "quote": "After defeating them, move your Main Hero to the Obelisk with your faction cube."
+        },
+        {
+          "kind": "layout-mismatch",
+          "pdf_page": 38,
+          "description": "The Monolith rules (p. 5) describe Monoliths as paired, colour-coded pieces placed on a field of a tile. Here three One-way Monolith tokens are drawn as hexes in the top notch of the isolated Elemental tiles, outside the tiles and without any paired counterpart; the setup note (p. 37) does not say whether Entrance or Exit tokens are meant.",
+          "quote": "Place 3 One-way Monolith tokens as shown in the map layout."
+        },
+        {
+          "kind": "other",
+          "pdf_page": 36,
+          "description": "The requirement line names the Conflux and Inferno Expansions; the scenario additionally needs the Core Game Near tiles (stated in the map setup, p. 37), Neutral Unit cards and One-way Monolith tokens, whose source is not given.",
+          "quote": "The scenario is playable with the Conflux and Inferno Expansions."
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Random Town - default garrison",
+      "pdf_pages": [
+        7
+      ],
+      "data": [
+        {
+          "quantity": 1,
+          "strength": "Pack",
+          "tier": "Bronze",
+          "note": "which Bronze unit: chosen by the player controlling the defenders"
+        },
+        {
+          "quantity": 2,
+          "strength": "Pack",
+          "tier": "Silver",
+          "note": null
+        },
+        {
+          "quantity": 2,
+          "strength": "Few",
+          "tier": "Gold",
+          "note": null
+        }
+      ],
+      "note": "Applies 'unless stated otherwise'; faction = one Town card drawn from the factions not in the game; fought as a siege Combat without the 'Arrow Tower' card."
+    },
+    {
+      "title": "Draft Start - deck sizes at each step",
+      "pdf_pages": [
+        9,
+        10
+      ],
+      "data": [
+        {
+          "step": "Set aside before drafting",
+          "cards": 2,
+          "detail": "Hero's Starting Ability card + Level 1 Specialty card"
+        },
+        {
+          "step": "Each draft pick",
+          "cards": 1,
+          "detail": "draw top 2 of each of the Artifact, Ability and Spell decks (6), keep 1, pass 5 (first pass to the left, second pass to the right)"
+        },
+        {
+          "step": "After both draft passes",
+          "cards": 12,
+          "detail": "drafted cards per player"
+        },
+        {
+          "step": "After adding Statistic cards - Might Hero",
+          "cards": 18,
+          "detail": null
+        },
+        {
+          "step": "After adding Statistic cards - Magic Hero",
+          "cards": 17,
+          "detail": null
+        },
+        {
+          "step": "Kept from that deck",
+          "cards": 7,
+          "detail": "the rest is discarded"
+        },
+        {
+          "step": "Final drafted starting deck",
+          "cards": 9,
+          "detail": "7 kept + the 2 set aside"
+        }
+      ],
+      "note": "Recommended for 3+ players."
+    },
+    {
+      "title": "Realm of Chaos - AI defender of the Dragon Utopia",
+      "pdf_pages": [
+        15
+      ],
+      "data": {
+        "faction": "chosen at random with the Town cards from the available factions",
+        "army": [
+          {
+            "quantity": 1,
+            "strength": "Pack",
+            "tier": "Bronze",
+            "note": "the Bronze unit with the highest Recruitment cost"
+          },
+          {
+            "quantity": 2,
+            "strength": "Pack",
+            "tier": "Silver",
+            "note": null
+          },
+          {
+            "quantity": 2,
+            "strength": "Few",
+            "tier": "Gold",
+            "note": null
+          }
+        ],
+        "ai_spell_deck": [
+          {
+            "card": "Magic Arrow",
+            "count": 2
+          },
+          {
+            "card": "Lightning Bolt",
+            "count": 1
+          },
+          {
+            "card": "Haste",
+            "count": 1
+          },
+          {
+            "card": "Disrupting Ray",
+            "count": 1
+          }
+        ],
+        "ai_deck": [
+          {
+            "card": "Might card",
+            "count": 3
+          },
+          {
+            "card": "Magic card",
+            "count": 2
+          }
+        ]
+      },
+      "note": "Same composition for the 2-player and the 4-player setup."
+    },
+    {
+      "title": "Realm of Chaos - start-of-turn Attack die event (on a result of -1)",
+      "pdf_pages": [
+        16
+      ],
+      "data": [
+        {
+          "card_drawn": "Magic Arrow",
+          "copies_in_deck": 2,
+          "effect": "Pick one of your units (Pack or Few side) and dismiss it from your unit deck."
+        },
+        {
+          "card_drawn": "Lightning Bolt",
+          "copies_in_deck": 1,
+          "effect": "Pick a Few Silver unit or a Pack of Bronze among your units and dismiss it from your unit deck."
+        },
+        {
+          "card_drawn": "Haste",
+          "copies_in_deck": 1,
+          "effect": "Your Main Hero gains +1 Movement Point."
+        },
+        {
+          "card_drawn": "Disrupting Ray",
+          "copies_in_deck": 1,
+          "effect": "In your first Combat this turn against Neutral Units of level I-V, those Neutral Units cannot use their special abilities."
+        }
+      ],
+      "note": "Every player rolls an Attack die at the start of their turn, after income and the Astrologers Proclaim card. On -1 the player shuffles the AI Spell deck, draws the top card, applies the matching effect and shuffles the card back (the book words the draw as something the player 'can' do). No effect is printed for the other die results."
+    },
+    {
+      "title": "Inferno Campaign - player setup per scenario",
+      "pdf_pages": [
+        25,
+        31,
+        36
+      ],
+      "data": [
+        {
+          "scenario": "1. A Devilish Plan",
+          "rounds": 12,
+          "faction": "Inferno",
+          "hero": "Any Inferno Hero",
+          "army": [
+            "a Few Magogs",
+            "a Few Cerberi"
+          ],
+          "resources": {
+            "gold": 10,
+            "building_materials": 2,
+            "valuables": 1
+          },
+          "town_buildings": [
+            "Bronze Dwelling",
+            "Citadel"
+          ],
+          "bonus_choose_one": [
+            "Search (4) the Artifact deck",
+            "draw from the Spell deck until 2 School of Fire Magic spells are found; keep 1, discard the rest, shuffle the Spell deck",
+            "+7 Gold"
+          ]
+        },
+        {
+          "scenario": "2. Strike the Iron While It's Cold",
+          "rounds": 13,
+          "faction": "Inferno",
+          "hero": "Any Inferno Hero",
+          "army": [
+            "a Few Cerberi"
+          ],
+          "resources": {
+            "gold": 25,
+            "building_materials": 2,
+            "valuables": 2
+          },
+          "town_buildings": [
+            "Bronze Dwelling",
+            "Silver Dwelling",
+            "Citadel",
+            "Castle Gate"
+          ],
+          "bonus_choose_one": [
+            "gain a Secondary Hero and add a Few Demons to the army",
+            "+20 Gold",
+            "the army gains a Few Evil Eyes, a Few Medusas and a Few Minotaurs"
+          ]
+        },
+        {
+          "scenario": "3. Keepers of Sorrows",
+          "rounds": 13,
+          "faction": "Inferno",
+          "hero": "Any Inferno Hero",
+          "army": [
+            "a Few Familiars",
+            "a Few Magogs",
+            "a Few Cerberi"
+          ],
+          "resources": {
+            "gold": 8,
+            "building_materials": null,
+            "valuables": 1
+          },
+          "town_buildings": [
+            "Bronze Dwelling",
+            "Silver Dwelling",
+            "Citadel",
+            "Castle Gate",
+            "Brimstone Stormclouds"
+          ],
+          "bonus_choose_one": [
+            "Search (5) the Artifact deck",
+            "draw from the Spell deck until 3 School of Fire Magic spells are found; keep 1, discard the rest, shuffle the Spell deck",
+            "Reinforce the Few Cerberi to a Pack"
+          ]
+        }
+      ],
+      "note": "Income for every campaign scenario is 10 Gold / 0 Building Materials / 0 Valuables (Campaign Rules, p. 23). Scenario 3 prints no Building Materials value."
+    },
+    {
+      "title": "Inferno Campaign - AI Hero setup per scenario (armies, AI decks, spell decks, skills)",
+      "pdf_pages": [
+        25,
+        31,
+        36
+      ],
+      "data": [
+        {
+          "scenario": "1. A Devilish Plan",
+          "enemies": [
+            {
+              "name": "Gold Dragon Queen",
+              "army": [
+                "Pack of Gold Dragons",
+                "Pack of Unicorns",
+                "Black Dragons (Gold-tier Neutral Unit card)",
+                "Faerie Dragons (Azure-tier Neutral Unit card)"
+              ],
+              "ai_deck": {
+                "Might": 3,
+                "Magic": 3,
+                "Skill": 0
+              },
+              "skill": null
+            },
+            {
+              "name": "Rampart Scouts",
+              "army": [
+                "Neutral Army of level = current round number / 2, rounded up",
+                "plus a Pack of Elves if that army has fewer than 5 units"
+              ],
+              "ai_deck": {
+                "Might": 2,
+                "Magic": 1,
+                "Skill": 0
+              },
+              "skill": null
+            }
+          ],
+          "enemy_spell_deck": [
+            {
+              "card": "Weakness",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "scenario": "2. Strike the Iron While It's Cold",
+          "enemies": [
+            {
+              "name": "General Kendal",
+              "army": [
+                "Pack of Elves",
+                "Pack of Zealots",
+                "Pack of Unicorns",
+                "Few Pegasi",
+                "Few Archangels",
+                "Wall, Gate and Arrow Tower cards"
+              ],
+              "ai_deck": {
+                "Might": 2,
+                "Magic": 4,
+                "Skill": 0
+              },
+              "skill": null
+            },
+            {
+              "name": "First Wave of the Ironfist Vanguard",
+              "army": [
+                "Pack of Marksmen",
+                "Level IV Neutral Army"
+              ],
+              "ai_deck": {
+                "Might": 1,
+                "Magic": 1,
+                "Skill": 0
+              },
+              "skill": null
+            },
+            {
+              "name": "Second Wave of the Ironfist Vanguard",
+              "army": [
+                "Pack of Crusaders",
+                "Level V Neutral Army"
+              ],
+              "ai_deck": {
+                "Might": 3,
+                "Magic": 1,
+                "Skill": 0
+              },
+              "skill": null
+            }
+          ],
+          "enemy_spell_deck": [
+            {
+              "card": "Cure",
+              "count": 1
+            },
+            {
+              "card": "Weakness",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "scenario": "3. Keepers of Sorrows",
+          "enemies": [
+            {
+              "name": "Eternal Ocean",
+              "army": [
+                "Pack of Storm Elementals",
+                "Pack of Ice Elementals",
+                "Pack of Magic Elementals",
+                "Enchanters (Gold-tier Neutral Unit card)"
+              ],
+              "ai_deck": {
+                "Might": 1,
+                "Magic": 2,
+                "Skill": 3
+              },
+              "skill": "'Summon Water Elemental' Spell card"
+            },
+            {
+              "name": "Crystal Guards",
+              "army": [
+                "Pack of Magma Elementals",
+                "Diamond Golems (Gold-tier Neutral Unit card)",
+                "Crystal Dragons (Azure-tier Neutral Unit card)"
+              ],
+              "ai_deck": {
+                "Might": 4,
+                "Magic": 0,
+                "Skill": 2
+              },
+              "skill": "'Summon Earth Elemental' Spell card"
+            },
+            {
+              "name": "Fire Keepers",
+              "army": [
+                "Pack of Energy Elementals",
+                "Pack of Phoenixes",
+                "Phoenixes (printed with the Azure tier icon of a Neutral Unit card)"
+              ],
+              "ai_deck": {
+                "Might": 1,
+                "Magic": 3,
+                "Skill": 2
+              },
+              "skill": "'Summon Fire Elemental' Spell card"
+            }
+          ],
+          "enemy_spell_deck": [
+            {
+              "card": "Chain Lightning",
+              "count": 1
+            },
+            {
+              "card": "Cure",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "note": "Spell decks are shared between the AI armies of a scenario unless stated otherwise (AI Deck Sharing, p. 23). Neutral Army sizes for the Ironfist Vanguard follow the Field Difficulty Level Table on page 35 of the Core Rulebook (reference printed on p. 31). A zero in ai_deck means that card type is simply not listed for that enemy."
+    },
+    {
+      "title": "Strike the Iron While It's Cold - Delaying Troops Reinforcements deck",
+      "pdf_pages": [
+        32
+      ],
+      "data": [
+        {
+          "tier": "Bronze",
+          "units": [
+            "Harpies",
+            "Evil Eyes",
+            "Troglodytes",
+            "Familiars",
+            "Magogs",
+            "Cerberi"
+          ]
+        },
+        {
+          "tier": "Silver",
+          "units": [
+            "Medusas",
+            "Minotaurs",
+            "Demons",
+            "Pit Lords"
+          ]
+        },
+        {
+          "tier": "Gold",
+          "units": [
+            "Manticores",
+            "Black Dragons",
+            "Efreet",
+            "Arch Devils"
+          ]
+        }
+      ],
+      "note": "14 unit cards. The book tells the player to find these cards 'in the Neutral Unit decks'. Units for the Delaying Troops (the separate town-defence stack) are recruited from this deck, not from the player's faction units."
+    },
+    {
+      "title": "Strike the Iron While It's Cold - Ironfist Vanguard schedule",
+      "pdf_pages": [
+        32,
+        33
+      ],
+      "data": [
+        {
+          "round": 1,
+          "event": "Two spawn fields are marked on the 2 bottommost Far tiles: one with 2 Castle faction cubes, one with 3."
+        },
+        {
+          "round": 2,
+          "event": "Vanguard model placed on the 2-cube field. Until round 8 every Vanguard model is the First Wave."
+        },
+        {
+          "round": 3,
+          "event": "Vanguard model placed on the 3-cube field."
+        },
+        {
+          "round": 5,
+          "event": "Vanguard model placed on the 2-cube field."
+        },
+        {
+          "round": 6,
+          "event": "Vanguard model placed on the 3-cube field. From now on: once 2 of your Towns carry a Black cube you must win before the end of the following round or lose."
+        },
+        {
+          "round": 8,
+          "event": "From now on every Vanguard model on the map is the Second Wave."
+        },
+        {
+          "round": 10,
+          "event": "From now on a single Town with a Black cube starts the same one-round countdown."
+        },
+        {
+          "round": 13,
+          "event": "Last round: no victory by its end means defeat."
+        }
+      ],
+      "note": "First Wave = Pack of Marksmen + Level IV Neutral Army (AI deck 1 Might, 1 Magic); Second Wave = Pack of Crusaders + Level V Neutral Army (AI deck 3 Might, 1 Magic). Enemy Heroes have 3 MP and head straight for the nearest player Hero model or Town. Spoiler notice: this table lists scripted timed events of a campaign scenario; the same facts are flagged spoiler in that scenario's timed_events."
+    },
+    {
+      "title": "Keepers of Sorrows - Combat difficulty shifts of Near tiles",
+      "pdf_pages": [
+        37
+      ],
+      "data": [
+        {
+          "from_round": 1,
+          "tiles": "all Near tiles except the Elemental ones",
+          "change": "-1 level until the end of the scenario",
+          "printed_example": "level IV becomes III, level V becomes IV"
+        },
+        {
+          "from_round": 9,
+          "tiles": "all Elemental Near tiles",
+          "change": "+1 level until the end of the scenario",
+          "printed_example": "level IV becomes V, level V becomes VI"
+        }
+      ],
+      "note": "Both entries refer to the Field Difficulty Level Table on page 35 of the Core Rulebook. Spoiler notice: the round-9 shift is a scripted timed event of a campaign scenario and is flagged spoiler in that scenario's timed_events."
+    },
+    {
+      "title": "Sea Chest and Jetsam - Attack die outcomes",
+      "pdf_pages": [
+        44
+      ],
+      "data": [
+        {
+          "location": "Sea Chest",
+          "+1": "Search (1) the Artifact deck",
+          "0": "Gain 5 Gold",
+          "-1": "Gain nothing"
+        },
+        {
+          "location": "Jetsam",
+          "+1": "Roll and resolve 2 Resource dice",
+          "0": "Roll and resolve 1 Resource die",
+          "-1": "Gain nothing"
+        }
+      ],
+      "note": "Each is resolved with 1 Attack die."
+    }
+  ],
+  "book_issues": [
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 2,
+      "description": "Table of contents: every page number is correct, but the New Elements sub-entries are listed as p) Land Mine Spell, q) Permanent Cards, while on page 8 Permanent Cards comes before Land Mine Spell. Minor differences in naming: the contents call chapter 7 just 'Inferno Campaign' although the page headers add the subtitle 'Makers of Sorrows', and write 'Elemental damage' in lower case.",
+      "quote": "p) Land Mine Spell"
+    },
+    {
+      "kind": "other",
+      "pdf_page": 3,
+      "description": "Extraction note on the component list: the printed sub-totals all add up (3 = 3 Far; 4 + 2 = 6 Sea; 4 + 2 = 6 Subterranean; 6 + 4 = 10 Damage tokens), and the '10 x Town card' line agrees with the Town Cards section (p. 6, a set of 10 cards). What cannot be checked from the book: the 12 Monolith models, 12 Hero cards, 13 Neutral Unit cards, 10 Town cards and all other card types are listed without any breakdown, and the single Hero model is not named.",
+      "quote": null
+    },
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 4,
+      "description": "The Subterranean Gate section calls the piece a 'token' throughout and describes its two halves lying on two different tiles, whereas the component list (p. 3) has '4 x Subterranean Gate model' and no Gate token. The book does not say whether the model and the token are the same thing or alternatives.",
+      "quote": "each half of the token is placed on a different tile"
+    },
+    {
+      "kind": "other",
+      "pdf_page": 4,
+      "description": "Subterranean Map tiles (6 in the component list) and Subterranean Gates (4 models) are explained in New Elements and again in the Map Locations chapter (p. 45), but none of the eight scenarios in this book uses them. The explanatory pictures pair a Subterranean tile with a tile captioned 'Stronghold Map tile'.",
+      "quote": null
+    },
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 5,
+      "description": "The Monolith section is headed and worded for models, yet its pictures also show hex-shaped One-way (Exit / Entrance) and Two-way Monolith tokens, and both scenarios that use Monoliths ask for tokens (p. 20, p. 37). The component list (p. 3) has only '12 x Monolith model' - no tokens, and no split into One-way Entrance, One-way Exit and Two-way pieces - so the number of pieces of each kind cannot be confirmed; 'Crimson and Clover' itself expects shortages and allows substitutes.",
+      "quote": "12 × Monolith model"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 5,
+      "description": "The Monolith rules do not say whether travelling through a Monolith costs Movement Points, ends the move or is optional, nor how the destination is picked when more than two Monoliths are linked (in 'Crimson and Clover' all Two-way Monoliths are interconnected). The neighbouring Subterranean Gate section, by contrast, states that its passage costs no additional Movement Points.",
+      "quote": "allowing Heroes to travel between them"
+    },
+    {
+      "kind": "other",
+      "pdf_page": 6,
+      "description": "The Ship rule works with a 'Ship model' and the page pictures ships, but the component list (p. 3) contains no Ship and the book does not say which product provides one. No scenario mentions Ships either - not even 'Emerald Isles' (p. 13-14), the only scenario that uses Sea Map tiles. As written the Ship is an optional marker without any rules effect.",
+      "quote": "from a sea field, put the Ship model aside"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 6,
+      "description": "Time tokens are said to have a 'total value' that goes down by 1 at the end of each round, but the book never states which values the 5 tokens carry or how many to place for a given duration.",
+      "quote": "reduce their total value by 1 at the end of the round"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 8,
+      "description": "The Land Mine Spell requires all tokens to be taken from 'the same set' and lets two tokens share a space only if different players placed them, which implies separate sets per player. No set is defined anywhere: the component list (p. 3) simply has '12 x Land Mine token'.",
+      "quote": "Make sure that all of them are taken from the same set"
+    },
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 8,
+      "description": "The School of Magic section first says that every Spell card belongs to one of the four Schools and then, in a note, that 'Magic Arrow' belongs to all of them. A wording slip only - the note itself is clear (Magic Arrow counts for one School at a time when a bonus is determined).",
+      "quote": "every Spell card belongs to one of the following four of them"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 9,
+      "description": "'Chaos Cards' is the name of a rule, not of a card set - the component list has no such cards. Its note on Knowledge cards does not say whether the replacement spell goes to the hand (where the returned spell would have gone) or to the discard pile like every other replacement under this setting.",
+      "quote": "you receive a new one from the top of the Spell deck instead"
+    },
+    {
+      "kind": "layout-mismatch",
+      "pdf_page": 21,
+      "description": "Page 5 says a Monolith is placed on a field of a tile, as indicated by the scenario's map layout, and replaces that field's location. The two layouts in this book that show Monoliths (p. 21 'Crimson and Clover', p. 38 'Keepers of Sorrows') instead draw them as separate hexes in gaps or notches outside the tiles and point to no field on any tile.",
+      "quote": "place the model on the field indicated by the scenario’s map layout"
+    },
+    {
+      "kind": "internal-inconsistency",
+      "pdf_page": 22,
+      "description": "The Campaign Rules say that each campaign has a recommended Hero who is also the main character of its story, and they tie the choice of other Heroes to that Hero's faction. The Inferno Campaign names no recommended Hero: all three setups (p. 25, 31, 36) only say 'Any Inferno Hero'.",
+      "quote": "each campaign has its own recommended Hero for whom it is balanced"
+    },
+    {
+      "kind": "unclear-rule",
+      "pdf_page": 22,
+      "description": "When changing Heroes between scenarios the text says to swap the old Hero's Statistic cards and level 1 Specialty card for the new Hero's 'in step 3', although those cards are taken out and set aside in step 2 and step 3 is the removal of the remaining Specialty cards. The intent is recognisable; the step reference is loose.",
+      "quote": "in step 3 replace all of the previous Hero’s Statistic cards and the level 1 Specialty card"
+    },
+    {
+      "kind": "other",
+      "pdf_page": 25,
+      "description": "What is needed to play the Inferno Campaign is never stated in one place. Scenarios 1 and 2 (p. 25, 31) are 'playable with the Rampart and Inferno Expansions', scenario 3 (p. 36) 'with the Conflux and Inferno Expansions', so the whole campaign calls for Inferno, Rampart and Conflux. Beyond that the setups use Castle, Necropolis and Dungeon tiles, Center tiles C1 and C5, the Core Game Near tiles N1-N6, Neutral Unit decks, One-way Monolith tokens and rules from the Core Rulebook and the first Mission Book, mostly without naming their source. This book's own component list (p. 3) shows no faction unit decks or Town boards, so the player's Inferno faction has to come from another product, in line with the requirement lines.",
+      "quote": "The scenario is playable with the Rampart and Inferno Expansions."
+    },
+    {
+      "kind": "other",
+      "pdf_page": 43,
+      "description": "Extraction note, not a fault of the book: the Map Locations chapter does not mark any location as new, so the flag new_in_this_book cannot be derived from this book alone. It is set to false for all 17 entries because every name is also a location heading in at least one other official book text (checked by text search only; effects were not compared): the twelve locations of p. 43-44 and Grave in the Cove Mission Book (both Shrines also in the Core Rulebook; Shipwreck and Derelict Ship also in the Naval Battles Mission Book), Mine: Sawmill in the Rampart Mission Book and the first Stretch Goals Mission Book, Subterranean Gate in the Stronghold Mission Book, Random Town in the Inferno Mission Book, and Cyclops Stockpile in the Stronghold and Naval Battles Mission Books.",
+      "quote": null
+    }
+  ],
+  "coverage": {
+    "pages_read": "1-48",
+    "pages_viewed_as_images": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "not_covered": [
+      "Story sections of the campaign (p. 28-30, 34-35, 39-42) were read but their narrative is intentionally not extracted; only the rule text embedded in them (Seer's Hut options on p. 28, the Combat setup note on p. 35) is recorded, flagged as spoiler.",
+      "p. 46 (memorial and special thanks) and p. 47 (credits) contain no rules and are not summarised; p. 1 and p. 48 are the covers (p. 48 has no text layer).",
+      "Small print on pictured sample cards (Manticores card on p. 8, Pandora's Box and most of the War Machine sample card on p. 7) is not legible even in high-resolution renders because the embedded pictures are low-resolution; those values were not recorded.",
+      "All map layouts show tiles by their backs only (apart from the face-up Inferno Starting tile in the campaign), so tile IDs come solely from the MAP SETUP lists; the Clash scenarios print no tile IDs except C1 and C2."
+    ]
+  }
+}
