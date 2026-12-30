@@ -1,0 +1,75 @@
+# Group K - campaign rules added by the second-wave Mission Books
+
+=== rules/solo/campaign-deck
+group: K
+title: Campaign: your deck between two scenarios
+title.cs: Kampaň: váš balíček mezi dvěma scénáři
+cites: MC19 MH14 MX16 MV13-14 M222
+aliases: carry over, starting deck, přenos balíčku
+related: rules/solo/campaign rules/setup/starting-deck
+s You keep your first deck and five more cards.
+~ Necháte si základ balíčku a pět dalších karet.
+1 Put the cards from your hand and your discard pile back into the deck. @@ MX16 MH14
+~ Karty z ruky a z odhazovací hromádky vraťte do balíčku.
+2 Set aside all Statistic cards and the level 1 Specialty card. @@ MX16 MH14
+~ Odložte stranou všechny základní karty a kartu zaměření úrovně 1.
+3 Take out the other Specialty cards. @@ MX16 MH14
+~ Ostatní karty zaměření vyndejte.
+4 Choose 5 of the remaining cards and add them to the cards you set aside. @@ MX16 MH14
+~ Ze zbylých karet vyberte 5 a přidejte je k odloženým.
+5 Write this new starting deck down. After a defeat you go back to it. @@ MX16 MH14
+~ Nový startovní balíček si zapište. Po porážce se k němu vrátíte.
+- The Hero starts every scenario at level 1. @@ MX16
+~ Hrdina začíná každý scénář na úrovni 1.
+- Playing on with another Hero of the same faction: swap the Statistic cards and the level 1 Specialty card. In step 4 you may take the new Hero's starting Ability and Magic Arrow cards instead. @@ MX16 MH14
+~ Pokračujete s jiným hrdinou téže frakce: vyměňte základní karty a kartu zaměření úrovně 1. V kroku 4 smíte vzít startovní dovednost a karty Magický šíp nového hrdiny.
+! These are the rules of the Stronghold, Conflux, Cove and Additional Content campaigns. The older books say it more briefly. @@ MC19
+~ Takto to popisují kampaně Stronghold, Conflux, Cove a Additional Content. Starší knihy to říkají stručněji.
+
+=== rules/solo/campaign-ai-extra
+group: K
+title: Campaign: more rules for AI Heroes
+title.cs: Kampaň: další pravidla pro hrdiny AI
+cites: MH14-16 MX16-18 MV13-15 M222-24
+aliases: ai deck, spell deck, arrow tower, shared deck
+related: rules/solo/ai-hero rules/solo/ai-combat rules/combat/siege
+s Clarifications that the newer campaigns print for all their scenarios.
+~ Upřesnění, která novější kampaně uvádějí pro všechny své scénáře.
+- AI Heroes move after you. You cannot surrender to them. @@ MX16 MH14
+~ Hrdinové AI hrají po vás. Nemůžete se jim vzdát.
+- An AI Skill that says "draw a card" means the next AI card. @@ MX16 MH14
+~ Když dovednost AI říká „dober kartu“, myslí se další karta AI.
+- AI cards that raise Defense stay until the unit has defended once. @@ MX16 MH14
+~ Karty AI, které zvyšují obranu, zůstávají, dokud se jednotka jednou neubrání.
+- AI Heroes share a deck unless the setup reserves it for one of them. Shuffle everything together again after each Combat. @@ MX17 MH15
+~ Hrdinové AI sdílejí balíček, pokud ho příprava nevyhradí jednomu z nich. Po každém souboji vše znovu zamíchejte.
+- If the AI Spell deck runs out, shuffle its discard pile. @@ MX17 MH15
+~ Když AI dojde balíček kouzel, zamíchejte jeho odhazovací hromádku.
+- **Arrow Tower of the AI**: it counts as a Silver Ranged unit and prefers your Ranged units of the same tier, then lower, then higher tiers. @@ MX17 MH15
+~ **Střílna AI**: počítá se jako stříbrná střílející jednotka a dává přednost vašim střílejícím jednotkám stejného stupně, pak nižšího, pak vyššího.
+- **Walls and Gate of the AI**: place them as a human player would. AI units go through the Gate or fly over and do not attack the Walls. @@ MX17 MH15
+~ **Hradby a brána AI**: rozmístěte je jako lidský hráč. Jednotky AI procházejí branou nebo přelétají a na hradby neútočí.
+- **Missing cards**: a missing AI spell becomes Magic Arrow. For a missing card of yours Search (3) the same deck. @@ MX17 MH15
+~ **Chybějící karty**: chybějící kouzlo AI nahradí Magický šíp. Za vaši chybějící kartu Nahlédni (3) do stejného balíčku.
+
+=== rules/solo/campaign-ai-spells
+group: K
+title: Campaign: how the AI casts special spells
+title.cs: Kampaň: jak AI sesílá zvláštní kouzla
+cites: MH15-16 MX17-18 MV15 M223-24
+aliases: fireball, chain lightning, stone skin, cure, fire shield, weakness
+related: rules/solo/campaign-ai-extra rules/cards/spells
+s Four kinds of spells need a decision that the AI cannot make alone.
+~ Čtyři druhy kouzel potřebují rozhodnutí, které AI sama neudělá.
+- **Several targets** (Fireball, Chain Lightning): the AI aims at your units that stand next to each other, higher tiers first. If that is not possible, it skips the card. @@ MX17-18
+~ **Více cílů** (Fireball, Chain Lightning): AI míří na vaše jednotky, které stojí vedle sebe, přednost mají vyšší stupně. Když to nejde, kartu přeskočí.
+- **Defense** (Stone Skin): the AI unit with the highest Defense gets a Defense token. @@ MX18
+~ **Obrana** (Stone Skin): jednotka AI s nejvyšší obranou dostane žeton obrany.
+- **Healing** (Cure): it heals the AI unit with the most damage, higher tiers first. Without a damaged unit the card is skipped. @@ MX18
+~ **Léčení** (Cure): vyléčí nejvíc zraněnou jednotku AI, přednost mají vyšší stupně. Není-li žádná zraněná, karta se přeskočí.
+- **One round only** (Fire Shield): if more than half of the suitable units have already acted, the AI saves the spell for the next Combat round. @@ MX18
+~ **Jen na jedno klání** (Fire Shield): pokud víc než polovina vhodných jednotek už jednala, AI si kouzlo nechá na další klání.
+- **Weakness**: cast on the unit that is about to retaliate. Without a Retaliation the card is skipped. @@ MX18
+~ **Weakness**: sešle se na jednotku, která se chystá k odvetnému útoku. Bez odvety se karta přeskočí.
+! Ties are yours to decide. @@ MX17-18
+~ O rovnosti rozhodujete vy.

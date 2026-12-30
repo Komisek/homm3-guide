@@ -1,0 +1,590 @@
+# Open rulings and later clarifications. The texts follow analysis/REVIEW.md part A.
+# Blocks: s = short answer, c = what one text says, @ = option of a table ruling, n = note.
+# "default: <option>" is the recommendation of this project, never an official ruling.
+
+=== R-01
+title: Paralysis: when does the token come off?
+title.cs: Ochromení: kdy žeton zmizí?
+status: official-later-text
+cites: AA7 AA6 IS25 RB30
+related: rules/combat/paralysis faq/AA-p07-02
+s Only when the unit takes 1 or more damage, or when its turn to act comes.
+~ Jen když jednotka utrpí aspoň 1 poškození, nebo když na ni přijde řada.
+c RB30 The token also falls after an attack that does no damage, and the unit may strike back.
+~ Žeton padá i po útoku bez poškození a jednotka smí vrátit úder.
+c AA7 At least 1 damage must be taken. The unit strikes back only against an attacker next to it.
+~ Jednotka musí utrpět aspoň 1 poškození. Úder vrací jen útočníkovi, který stojí vedle ní.
+c IS25 At least 1 damage from any source. After an attack by a neighbour the unit strikes back as usual.
+~ Aspoň 1 poškození z čehokoli. Po útoku souseda jednotka normálně vrací úder.
+n Two later official texts agree, so this guide follows them.
+~ Dva pozdější oficiální texty se shodují, průvodce se řídí jimi.
+
+=== R-02
+title: "Ignores Retaliation": every attack or only the first?
+title.cs: „Ignoruje odvetný útok“: každý útok, nebo jen první?
+status: official-conflict
+cites: AA6 RB27 IS25
+related: rules/combat/retaliation rules/units/abilities faq/AA-p06-02
+default: every-attack
+s Official texts differ. The designers' answer about exactly this ability says: every attack.
+~ Oficiální texty se liší. Odpověď autorů přímo na tuto schopnost říká: každý útok.
+c AA6 Asked about this ability, the designers say it covers all attacks of the unit.
+~ Na otázku k této schopnosti autoři odpovídají, že platí pro všechny útoky jednotky.
+c RB27 Attack Action abilities work only with the first attack when a unit attacks more than once.
+~ Schopnosti typu útočná akce působí jen při prvním útoku, když jednotka útočí víckrát.
+c IS25 Repeats the general rule of the Rulebook and names no exception.
+~ Opakuje obecné pravidlo z pravidel a neuvádí výjimku.
+@ every-attack AA6
+The unit never suffers a Retaliation, however often it attacks.
+~ Jednotka nikdy neutrpí odvetný útok, ať útočí kolikrát chce.
+@ first-attack RB27 IS25
+Only the first attack in an activation is safe. Later attacks can be answered.
+~ Bez odvety je jen první útok v aktivaci. Na další už lze odpovědět.
+n This matters only for units that attack more than once.
+~ Záleží na tom jen u jednotek, které útočí víckrát.
+
+=== R-03
+title: All units lost against Neutral Units: where does the Hero go?
+title.cs: Ztráta všech jednotek proti neutrálním: kam jde hrdina?
+status: official-conflict
+cites: AA6 IS24 RB26 RB32
+related: rules/combat/defeat faq/AA-p06-13
+default: combined
+s The two later booklets differ, and the Rulebook is silent about the place.
+~ Obě pozdější knížky se liší a pravidla o místě mlčí.
+c AA6 The Hero goes to a Town or Settlement you control and you take the starting units.
+~ Hrdina jde do města nebo osady, kterou ovládáte, a vy si vezmete výchozí jednotky.
+c IS24 Without units you must retreat, so the Hero goes back one field. An empty unit deck is refilled with the starting units.
+~ Bez jednotek musíte ustoupit, hrdina se tedy vrací o políčko zpět. Prázdný balíček jednotek se doplní výchozími.
+c RB26 Lost units are replaced by the starting units. Nothing is said about the Hero.
+~ Ztracené jednotky nahradí výchozí. O hrdinovi se nic neříká.
+@ combined IS24 AA6
+You still own other units: the Hero goes back to the field it came from. You own no unit at all: the Hero goes to an own Town or Settlement and you take the starting units.
+~ Máte ještě jiné jednotky: hrdina se vrátí na políčko, odkud přišel. Nemáte už žádnou: hrdina jde do vlastního města nebo osady a vezmete si výchozí jednotky.
+@ faq-literal AA6
+The Hero always goes to an own Town or Settlement. Take the starting units.
+~ Hrdina jde vždy do vlastního města nebo osady. Vezměte si výchozí jednotky.
+@ tutorial-literal IS24
+The Hero always goes back to the field it came from.
+~ Hrdina se vždy vrátí na políčko, odkud přišel.
+n In the Introduction Scenario use its own text (last option).
+~ V úvodním scénáři použijte jeho vlastní text (poslední možnost).
+
+=== R-04
+title: Specialty cards of levels IV and VI: hand or deck?
+title.cs: Karty zaměření IV a VI: do ruky, nebo do balíčku?
+status: official-later-text
+cites: IS22 RB12 RB13 AA3 AA4
+related: rules/heroes/levels rules/cards/specialty
+s Into your hand.
+~ Do ruky.
+c IS22 The Specialty card gained with a level goes to the hand.
+~ Karta zaměření získaná s úrovní jde do ruky.
+c RB12 Says the card is added to your deck. The general rule on the next page sends gained cards to the hand.
+~ Říká, že kartu přidáte do balíčku. Obecné pravidlo na další straně posílá získané karty do ruky.
+n "Deck" is best read as all your Might and Magic cards, not as the draw pile.
+~ „Balíček“ je nejlépe chápat jako všechny vaše karty Might & Magic, ne jako dobírací balíček.
+
+=== R-05
+title: Round 1 has no income
+title.cs: V 1. kole není příjem
+status: official-later-text
+cites: AA3 IS19 RB9
+related: rules/rounds/round-types faq/AA-p03-02
+s No income in round 1. Even rounds are Astrologers' rounds, odd rounds from round 3 on pay income.
+~ V 1. kole žádný příjem. Sudá kola jsou Hvězdářská, lichá od 3. kola přinášejí příjem.
+c RB9 The two round types alternate. Nothing is said about round 1.
+~ Oba typy kol se střídají. O 1. kole se nic neříká.
+c AA3 No income in the first round, only the starting resources of the scenario.
+~ V prvním kole žádný příjem, jen výchozí suroviny scénáře.
+c IS19 Round 2 is an Astrologers' round, round 3 a Resource round, and so on.
+~ 2. kolo je Hvězdářské, 3. kolo Výrobní a tak dál.
+
+=== R-06
+title: Fire Wall does not block the way
+title.cs: Ohnivá stěna nebrání v cestě
+status: official-later-text
+cites: AA6 RB30
+related: rules/combat/obstacles faq/AA-p06-09
+s Units may enter the space of an Effect Obstacle such as Fire Wall.
+~ Na pole s překážkou s efektem, jako je Ohnivá stěna (Fire Wall), jednotky vstoupit smějí.
+c RB30 Every card on the board blocks units that do not fly.
+~ Každá karta na desce brání jednotkám, které nelétají.
+c AA6 Effect Obstacles are the exception, because card text beats the Rulebook.
+~ Překážky s efektem jsou výjimka, protože text karty má přednost před pravidly.
+
+=== R-07
+title: Experience for beating an AI Hero
+title.cs: Zkušenosti za porážku AI hrdiny
+status: official-later-text
+cites: AA10 RB32
+related: rules/heroes/experience rules/solo/ai-hero faq/AA-p10-09
+s Only what the scenario says. If it says nothing, nothing.
+~ Jen to, co říká scénář. Když neříká nic, tak nic.
+c RB32 Compares levels, but AI Heroes have no level.
+~ Porovnává úrovně, ale AI hrdinové žádnou úroveň nemají.
+c AA10 Every reward for beating an AI Hero is written in the scenario.
+~ Každá odměna za porážku AI hrdiny je uvedená ve scénáři.
+
+=== R-08
+title: Solo campaign: no surrender, retreat counts as lost
+title.cs: Sólová kampaň: nelze se vzdát, ústup je prohra
+status: official-later-text
+cites: AA10 MH14 RB32
+related: rules/solo/campaign faq/AA-p10-12
+s You cannot surrender to an AI Hero. Retreating from Neutral Units counts as a lost fight for the scenario.
+~ AI hrdinovi se nelze vzdát. Ústup před neutrálními jednotkami se pro scénář počítá jako prohraný souboj.
+c RB32 A retreat is not a defeat. This stays true outside the solo campaign.
+~ Ústup není porážka. Mimo sólovou kampaň to platí dál.
+c AA10 In the solo campaign a retreat is a lost fight with an Enemy Army.
+~ V sólové kampani je ústup prohraný souboj s nepřátelskou armádou.
+
+=== R-09
+title: The Combat board has five rows
+title.cs: Deska bojiště má pět řad
+status: official-later-text
+cites: IS12 IS13 AA6 RB29 RB30
+related: rules/combat/board
+s Backline, frontline, middle row, frontline, backline. You move and attack only up, down, left and right.
+~ Zadní linie, přední linie, prostřední řada, přední linie, zadní linie. Pohyb i útok jen nahoru, dolů, doleva a doprava.
+c RB29 Calls the board 4 x 5 and names only the two rows of each side.
+~ Popisuje desku jako 4 × 5 a jmenuje jen dvě řady na každé straně.
+c IS12 Names the middle row and forbids deploying there.
+~ Pojmenovává prostřední řadu a zakazuje na ni rozmisťovat.
+
+=== R-10
+title: Cards in another player's turn
+title.cs: Karty v tahu jiného hráče
+status: official-later-text
+cites: AA3 IS23 RB10
+related: rules/cards/when faq/AA-p03-08
+s Only during a Combat in which your Main Hero takes part.
+~ Jen během souboje, kterého se účastní váš hlavní hrdina.
+c AA3 The Main Hero must be in the Combat, or the Secondary Hero if the scenario allows cards there.
+~ V souboji musí být hlavní hrdina, nebo sekundární, pokud mu scénář karty dovoluje.
+c IS23 Your own turn, or a Combat started against your Hero.
+~ Vlastní tah, nebo souboj zahájený proti vašemu hrdinovi.
+
+=== R-11
+title: Entering a field, and using it again
+title.cs: Vstup na políčko a jeho opakované použití
+status: official-later-text
+cites: AA3 IS27 RB19
+related: rules/map/fields rules/rounds/movement-points faq/AA-p03-05 faq/AA-p03-06
+s A field you enter must be resolved. Using it again while you stand there costs 1 Movement Point.
+~ Políčko, na které vstoupíte, musíte vyhodnotit. Použít ho znovu, když na něm stojíte, stojí 1 bod pohybu.
+c AA3 Resolving is not optional, and Combat comes first. Re-use costs 1 Movement Point.
+~ Vyhodnocení není volitelné a souboj je na prvním místě. Další použití stojí 1 bod pohybu.
+c IS27 A Visitable field gets its black cube even if you decline what it offers.
+~ Políčko k objevení dostane černou kostičku, i když nabídku odmítnete.
+
+=== R-12
+title: Neutral Units always attack
+title.cs: Neutrální jednotky vždy útočí
+status: official-later-text
+cites: AA6 IS23 IS25 RB29 RB30
+related: rules/units/neutral rules/combat/neutral-setup faq/AA-p06-07
+s They must attack if they can, never defend and cannot be reinforced. The player who has just ended their turn controls them.
+~ Musí útočit, když mohou, nikdy se nebrání a nelze je posílit. Ovládá je hráč, který právě skončil svůj tah.
+c RB29 Clash and Alliance: control goes to the player who has just finished. Solo and cooperative games use a fixed procedure.
+~ Střet a Aliance: ovládá je hráč, který právě dohrál. Sólo a kooperativní hry mají pevný postup.
+c IS23 Speaks of "the opposing player". With two players that is the same person.
+~ Mluví o „soupeři“. Ve dvou hráčích je to tentýž člověk.
+
+=== R-13
+title: Siege: where the cards go and how they fall
+title.cs: Obléhání: kam patří karty a jak padnou
+status: official-later-text
+cites: IS25 IS26 AA5 RB17 RB27 RB30
+related: rules/combat/siege faq/AA-p05-11
+s The Rulebook gives no placement. The Introduction Scenario has the only complete description.
+~ Pravidla umístění neuvádějí. Jediný úplný popis má úvodní scénář.
+c AA5 Walls and Gate go on the four marked spaces of the middle row. The defender chooses the space of the Gate.
+~ Hradby a brána patří na čtyři označená pole prostřední řady. Pole pro bránu vybírá obránce.
+c IS25 The Arrow Tower stays off the board. A Wall or Gate falls to any attack by an adjacent Ground or Flying unit.
+~ Střílna zůstává mimo desku. Hradba nebo brána padne po každém útoku sousední pozemní nebo létající jednotky.
+c IS26 The Arrow Tower can be hurt only by spells and shots, and falls with the last Wall and Gate.
+~ Střílnu zraní jen kouzla a střelba a padne s poslední hradbou a bránou.
+n Cover behind Walls: the Rulebook says -1 Attack, the booklet 1 damage less. The number is the same.
+~ Kryt za hradbami: pravidla říkají -1 k útoku, knížka o 1 poškození méně. Číslo je stejné.
+
+=== R-14
+title: Ranged unit next to an enemy
+title.cs: Střílející jednotka vedle nepřítele
+status: official-later-text
+cites: IS24 RB27 AA7 AA11
+related: rules/combat/ranged faq/AA-p07-06
+s It may attack only an adjacent enemy, with the combat penalty, or just move. After the attack it may still move 1 space.
+~ Smí zaútočit jen na sousedního nepřítele, a to s bojovým postihem, nebo se jen pohnout. Po útoku se ještě smí pohnout o 1 pole.
+c AA7 Names two options: attack an adjacent unit, or move.
+~ Uvádí dvě možnosti: zaútočit na sousední jednotku, nebo se pohnout.
+c IS24 The combat penalty applies to its Retaliation too.
+~ Bojový postih platí i pro její odvetný útok.
+n Moving 1 space after the attack is our reading of the Rulebook. The strict "attack or move" belongs to the Battlefield board.
+~ Pohyb o 1 pole po útoku je naše čtení pravidel. Přísné „útok, nebo pohyb“ patří k desce Battlefield.
+
+=== R-15
+title: Morale and Defense tokens: details
+title.cs: Žetony morálky a obrany: podrobnosti
+status: official-later-text
+cites: IS21 IS25 RB10 RB30
+related: rules/rounds/morale rules/combat/defend
+s The later booklet words both more clearly. Nothing changes.
+~ Pozdější knížka popisuje obojí jasněji. Nic se nemění.
+c IS21 You may spend a Positive token on the spot to take a second one. A reroll is for a die you have just rolled.
+~ Pozitivní žeton smíte hned utratit a vzít si druhý. Přehodit lze kostku, kterou jste právě hodili.
+c IS25 A unit cannot defend in two activations in a row.
+~ Jednotka se nemůže bránit ve dvou aktivacích po sobě.
+n Nobody says whether you may reroll a die thrown by an opponent.
+~ Nikde se neříká, zda smíte přehodit kostku hozenou soupeřem.
+
+=== R-16
+title: Quick Combat gives no Experience
+title.cs: Rychlý souboj nedává zkušenosti
+status: official-later-text
+cites: IS15 AA5 RB32
+related: rules/combat/quick-combat faq/AA-p05-12
+s You win at once, but gain no Experience. A Secondary Hero uses the level of the Main Hero.
+~ Vyhrajete hned, ale zkušenosti nezískáte. Sekundární hrdina používá úroveň hlavního hrdiny.
+
+=== R-17
+title: Trading Post: one service per visit
+title.cs: Tržiště: jedna služba za návštěvu
+status: official-later-text
+cites: IS29 RB23 RB36 MR3
+related: rules/resources/trade
+s Trade resources or remove one card. Buying a War Machine there also uses up the visit.
+~ Směňte suroviny, nebo vyřaďte jednu kartu. I koupě válečného stroje návštěvu vyčerpá.
+
+=== R-18
+title: Population token: units and a Secondary Hero together?
+title.cs: Žeton populace: jednotky i sekundární hrdina najednou?
+status: official-conflict
+cites: RB11 IS21 AA5
+related: rules/rounds/town-actions rules/heroes/secondary-hero faq/AA-p05-04
+default: either-or
+s The later texts read as "one or the other".
+~ Pozdější texty se čtou jako „jedno, nebo druhé“.
+c RB11 You hire the Secondary Hero while you expand your army with the token.
+~ Sekundárního hrdinu najímáte, když žetonem rozšiřujete armádu.
+c IS21 Hiring happens instead of recruiting or reinforcing.
+~ Najmutí se dělá místo verbování nebo posilování.
+c AA5 Recruit a Secondary Hero, or recruit and reinforce units.
+~ Buď najmout sekundárního hrdinu, nebo verbovat a posilovat jednotky.
+@ either-or IS21 AA5
+One use of the token: units, or a Secondary Hero.
+~ Jedno použití žetonu: jednotky, nebo sekundární hrdina.
+@ both RB11
+One use of the token: units and a Secondary Hero.
+~ Jedno použití žetonu: jednotky i sekundární hrdina.
+
+=== R-19
+title: Activation and Ongoing cards: before or after moving?
+title.cs: Aktivační a dlouhodobé karty: před pohybem, nebo i po něm?
+status: official-conflict
+cites: RB30 RB31 IS17 IS23
+related: rules/combat/cards rules/cards/effect-types
+default: start-of-activation
+s Play the card first, then move, then attack. That order is legal under both texts.
+~ Nejdřív karta, pak pohyb, pak útok. Toto pořadí dovolují oba texty.
+c RB31 The decision about such cards comes after the unit's movement and before its attack.
+~ Rozhodnutí o těchto kartách přichází po pohybu jednotky a před jejím útokem.
+c IS23 Such a card must be played at the very start of the activation.
+~ Takovou kartu je nutné zahrát hned na začátku aktivace.
+@ start-of-activation IS23
+Only at the start of the activation, before the unit moves.
+~ Jen na začátku aktivace, než se jednotka pohne.
+@ rulebook-window RB30 RB31
+Any time in the activation before the attack, also after moving.
+~ Kdykoli v aktivaci před útokem, i po pohybu.
+
+=== R-19c
+title: How long does an Ongoing card from Combat last?
+title.cs: Jak dlouho trvá dlouhodobá karta ze souboje?
+status: official-conflict
+cites: RB13 RB30 RB40 IS23
+related: rules/combat/cards rules/cards/effect-types
+default: until-combat-ends
+s The Rulebook gives two answers. They differ only when a Combat ends before your next turn begins.
+~ Pravidla dávají dvě odpovědi. Liší se jen tehdy, když souboj skončí dřív, než začne váš další tah.
+c RB13 Until it is used up or until your next turn starts.
+~ Dokud se nevyčerpá, nebo dokud nezačne váš další tah.
+c RB30 Until the end of the Combat or until it is used up.
+~ Do konce souboje, nebo dokud se nevyčerpá.
+@ until-combat-ends RB30
+A card played in a Combat ends with that Combat.
+~ Karta zahraná v souboji končí s tímto soubojem.
+@ until-next-turn RB13 IS23
+It lasts until your next turn, so it can also work in a second Combat.
+~ Trvá do vašeho dalšího tahu, může tedy působit i v dalším souboji.
+
+=== R-22
+title: Alliance: may allies swap Spell cards?
+title.cs: Aliance: smějí si spojenci vyměnit karty kouzel?
+status: official-conflict
+cites: RB36 MR4 MF5 MI5 MH6 MX7 MV6
+related: rules/team/exchange
+default: artifacts-only
+s The Mission Books mention only artifacts and resources. The Rulebook also names spells.
+~ Knihy misí mluví jen o artefaktech a surovinách. Pravidla uvádějí i kouzla.
+c RB36 Allies on adjacent fields may swap Artifact or Spell cards from the hand, one for one.
+~ Spojenci na sousedních políčkách si smějí vyměnit karty artefaktů nebo kouzel z ruky, jednu za jednu.
+c MR4 Artifacts between adjacent Heroes, resources freely in the turn of either ally. Five later books repeat this.
+~ Artefakty mezi hrdiny vedle sebe, suroviny volně v tahu kteréhokoli spojence. Pět dalších knih to opakuje.
+@ artifacts-only MR4 MF5 MI5 MH6 MX7 MV6
+Only artifacts and resources.
+~ Jen artefakty a suroviny.
+@ spells-too RB36
+Spell cards too, one card for one card from the hand.
+~ I karty kouzel, jedna za jednu z ruky.
+
+=== R-24
+title: Conflux: do summoned units stay after Combat?
+title.cs: Conflux: zůstávají přivolané jednotky i po souboji?
+status: official-conflict
+cites: MX5 MX6
+products: conflux
+related: rules/modules/summon
+default: spell-leaves
+s The book gives a general rule and a rule for spells. They do not agree.
+~ Kniha uvádí obecné pravidlo a zvláštní pravidlo pro kouzla. Neshodují se.
+c MX5 In general a summoned unit joins your unit deck. A unit summoned by a spell is not added to it.
+~ Obecně se přivolaná jednotka přidá do balíčku jednotek. Jednotka přivolaná kouzlem se do něj nepřidává.
+c MX6 Words it a third way for units summoned by other effects.
+~ Pro jednotky přivolané jinými efekty to popisuje ještě třetím způsobem.
+@ spell-leaves MX5
+Units summoned by a spell leave after the Combat. Others stay, unless their card says otherwise.
+~ Jednotky přivolané kouzlem po souboji odejdou. Ostatní zůstanou, pokud jejich karta neříká jinak.
+@ all-stay MX5
+All summoned units join your unit deck.
+~ Všechny přivolané jednotky se přidají do balíčku jednotek.
+@ all-leave MX5
+All summoned units leave after the Combat.
+~ Všechny přivolané jednotky po souboji odejdou.
+
+=== R-25
+title: War Machines: price and the limit of Permanent cards
+title.cs: Válečné stroje: cena a limit trvalých karet
+status: undefined
+cites: MR3 MV5 M27
+products: rampart cove sg-regular
+related: rules/modules/war-machines rules/resources/trade
+default: none
+s Pay the price printed on the card for the place where you buy. How many machines you may own is not defined.
+~ Zaplaťte cenu uvedenou na kartě pro místo, kde kupujete. Kolik strojů smíte mít, není určeno.
+c MR3 At a Trading Post a War Machine costs 3 Gold more. A Hero may have one Permanent card.
+~ Na Tržišti stojí válečný stroj o 3 zlaťáky víc. Hrdina smí mít jednu trvalou kartu.
+c MV5 The difference is 3 or 4 Gold.
+~ Rozdíl je 3 nebo 4 zlaťáky.
+@ machines-count MR3
+A War Machine with the Permanent symbol counts toward the limit of one Permanent card.
+~ Válečný stroj se symbolem trvalé karty se počítá do limitu jedné trvalé karty.
+@ machines-free MR3
+War Machines do not count toward the limit.
+~ Válečné stroje se do limitu nepočítají.
+
+=== R-26
+title: Random Town: two official ways to choose the faction
+title.cs: Náhodné město: dva oficiální způsoby výběru frakce
+status: official-later-text
+cites: MI3 M27
+products: inferno sg-regular
+related: rules/modules/random-town
+s With the Town cards of the Additional Content set draw a card. Without them roll dice.
+~ S kartami měst ze sady Additional Content lízněte kartu. Bez nich házejte kostkami.
+c MI3 Every player rolls 2 Resource dice. The highest amount of resources chooses a faction that is not in the game.
+~ Každý hráč hodí 2 kostkami surovin. Nejvyšší množství surovin vybírá frakci, která není ve hře.
+c M27 Remove the factions in play from the Town cards and draw one.
+~ Z karet měst odeberte frakce ve hře a jednu lízněte.
+
+=== R-27
+title: Time tokens: how many rounds is one worth?
+title.cs: Žetony času: kolik kol má jeden hodnotu?
+status: undefined
+cites: MH4 MX4 MV4 M26
+products: stronghold conflux cove sg-regular
+related: rules/modules/time-tokens
+default: countdown
+s No book says it. The token is only an aid, so this app offers a countdown in rounds.
+~ Neříká to žádná kniha. Žeton je jen pomůcka, aplikace proto nabízí odpočet v kolech.
+c MH4 The rule counts down the total value of the tokens, but never gives the value of one token.
+~ Pravidlo odpočítává celkovou hodnotu žetonů, ale hodnotu jednoho žetonu neuvádí.
+@ countdown
+Use the countdown of the app with the number of rounds from the scenario.
+~ Použijte odpočet v aplikaci s počtem kol ze scénáře.
+@ one-round
+Our table counts one token as one round.
+~ U našeho stolu má jeden žeton hodnotu jednoho kola.
+
+=== R-27b
+title: Monoliths: does travelling cost Movement Points?
+title.cs: Monolity: stojí cestování body pohybu?
+status: undefined
+cites: MX3 MX4 M25
+products: conflux sg-regular
+related: rules/modules/monoliths
+default: none
+s Not defined. The books do not say whether the journey costs a point, ends the move or is optional.
+~ Neurčeno. Knihy neříkají, zda cesta stojí bod, ukončí pohyb nebo je dobrovolná.
+@ free-journey
+Our table: you pay for entering the first Monolith, the journey itself is free.
+~ U našeho stolu: platíte vstup na první monolit, samotná cesta je zdarma.
+@ one-more-point
+Our table: the journey costs 1 more Movement Point.
+~ U našeho stolu: cesta stojí další 1 bod pohybu.
+n Place the markers as the scenario layout shows.
+~ Značky umístěte podle nákresu scénáře.
+
+=== R-28
+title: Which difficulty in a campaign?
+title.cs: Jakou obtížnost v kampani?
+status: undefined
+cites: RB9 RB35 MC18-20 MH12
+related: rules/setup/difficulty rules/solo/campaign
+s The campaign books do not name one. Choose before you start and keep it.
+~ Knihy kampaní žádnou neurčují. Zvolte ji před začátkem a držte se jí.
+c RB9 Players choose a difficulty during setup. That general rule is the only one there is.
+~ Hráči volí obtížnost během přípravy. Jiné než toto obecné pravidlo neexistuje.
+c MC18-20 The campaign chapter never mentions difficulty and prints its own bonuses.
+~ Kapitola o kampani obtížnost nezmiňuje a uvádí vlastní bonusy.
+n The bonus list of the scenario replaces the Starting Bonus.
+~ Seznam bonusů ve scénáři nahrazuje počáteční bonus.
+
+=== R-29
+title: Changing the Hero between campaign scenarios
+title.cs: Výměna hrdiny mezi scénáři kampaně
+status: scenario-slip
+cites: MH14 MV13 M222
+products: stronghold cove sg-regular
+related: rules/solo/campaign
+s Three books point to "step 3" where they mean step 2: that is where the Statistic cards and the level I Specialty card are set aside.
+~ Tři knihy odkazují na „krok 3“, ale myslí krok 2: tam se odkládají základní karty a karta zaměření I.
+
+=== R-30
+title: Two different places called "Cyclops Stockpile"
+title.cs: Dvě různá místa jménem „Cyclops Stockpile“
+status: scenario-slip
+cites: MH32 MN9
+products: stronghold naval-battles
+related: locations
+s Use the text of the book that the tile or token comes from.
+~ Použijte text z knihy, ke které patří daný dílek nebo žeton.
+c MH32 A field with a Neutral Army and 2 Cyclopes. The reward is 4 Resource dice.
+~ Políčko s neutrální armádou a 2 kyklopy (Cyclopes). Odměnou jsou 4 kostky surovin.
+c MN9 A Creature Bank with 4 Cyclopes. It pays 8 Building Materials and 2 Valuables.
+~ Banka tvorů (Creature Bank) se 4 kyklopy. Dává 8 stavebních materiálů a 2 cennosti.
+
+=== R-31
+title: Whirlpools when only two are on the map
+title.cs: Víry, když jsou na mapě jen dva
+status: our-reading
+cites: MV3 MV7 MV29
+products: cove
+related: rules/modules/sea
+s The book explains travel only for three Whirlpools. With two, a Hero who enters one comes out at the other.
+~ Kniha popisuje cestu jen pro tři víry (Whirlpools). Jsou-li dva, hrdina, který do jednoho vstoupí, vyjde druhým.
+n This is our reading, not an official rule.
+~ To je naše čtení, ne oficiální pravidlo.
+
+=== R-32
+title: Naval Battles: open points
+title.cs: Naval Battles: otevřené body
+status: undefined
+cites: MN3 MN5 MN6 CGNV7
+products: naval-battles
+related: rules/modules/naval
+s The number of Stack tokens depends on a difficulty the book never defines, and some placements have no rule.
+~ Počet žetonů Stack závisí na obtížnosti, kterou kniha nikde neurčuje, a pro některá umístění chybí pravidlo.
+c MN3 Naval Combat is optional for scenarios with Sea tiles, but none of the three scenarios uses Sea tiles.
+~ Námořní souboj je volitelný pro scénáře s mořskými dílky, ale žádný ze tří scénářů je nepoužívá.
+c MN5 There is no rule for placing a Creature Bank on a tile without a Blocked field.
+~ Chybí pravidlo, kam dát banku tvorů na dílku bez blokovaného políčka.
+
+=== R-33
+title: Schools of Magic and Magic Arrow
+title.cs: Školy magie a Magický šíp
+status: official-later-text
+cites: MF4 MI4 M28 AA10
+products: fortress inferno sg-regular
+related: rules/modules/schools faq/AA-p09-08
+s Every spell belongs to one School. Magic Arrow is the exception and belongs to all four, but uses only one at a time.
+~ Každé kouzlo patří do jedné školy. Výjimkou je Magický šíp: patří do všech čtyř, ale najednou využije jen jednu.
+
+=== R-34
+title: Battlefield: how do Expert uses come back?
+title.cs: Battlefield: jak se obnovují pokročilé efekty?
+status: official-conflict
+cites: BF9 BF6 BF12
+products: battlefield
+related: rules/battlefield/combat
+default: recover-one
+s One page gives two answers: a limit for each Combat round, or one use back at its end.
+~ Jedna stránka dává dvě odpovědi: limit pro každé klání, nebo jedno využití zpět na jeho konci.
+c BF9 The limit counts for a Combat round. At the end of each Combat round you recover 1 use, up to the limit.
+~ Limit platí pro klání. Na konci každého klání se obnoví 1 využití až do limitu.
+@ recover-one BF9
+Start with the full limit and get 1 use back at the end of each Combat round.
+~ Začínáte s plným limitem a na konci každého klání se vám vrátí 1 využití.
+@ full-refresh BF9
+The full limit is back in every Combat round.
+~ V každém klání máte znovu plný limit.
+n Only for the big Combat of the Adventure and Skirmish modes. In regular games the limit per game round stays.
+~ Platí jen pro velký souboj módů Adventure a Skirmish. V běžné hře zůstává limit na herní kolo.
+
+=== R-35
+title: Battlefield board: what the book leaves open
+title.cs: Deska Battlefield: co kniha neříká
+status: undefined
+cites: BF4 BF8 BF9 BF10 BF11 BF12 AA6
+products: battlefield
+related: rules/battlefield/combat
+s Agree before the game on the number of obstacles, on who controls Neutral Units and on ties.
+~ Před hrou se domluvte na počtu překážek, na tom, kdo ovládá neutrální jednotky, a na shodách.
+c BF8 Players place obstacles, but the number is not printed.
+~ Hráči umisťují překážky, ale jejich počet uveden není.
+c BF11 Neutral Units may fight on this board. Who controls them is not said.
+~ Neutrální jednotky smějí na této desce bojovat. Kdo je ovládá, se neříká.
+c BF4 The higher result on 2 Resource dice starts. There is no rule for a tie.
+~ Začíná vyšší výsledek na 2 kostkách surovin. Pro shodu pravidlo chybí.
+
+=== R-36
+title: Tournament: when is the free redraw?
+title.cs: Turnaj: kdy lze vyměnit výchozí ruku?
+status: undefined
+cites: TB4 RB9 RB10 RB12
+related: rules/tournament/format
+default: first-draw
+s The book offers a new starting hand at the start of round 1. At that moment nobody has a hand yet.
+~ Kniha nabízí výměnu výchozí ruky na začátku 1. kola. V tu chvíli ale ještě nikdo žádnou ruku nemá.
+c TB4 At the start of the first round each player may once shuffle the hand back and draw a new one.
+~ Na začátku prvního kola smí každý jednou zamíchat ruku zpět a líznout si novou.
+c RB10 Cards are drawn for the first time at the start of a player's own turn.
+~ Karty se poprvé lízají na začátku vlastního tahu.
+@ first-draw TB4 RB10
+Once per player, right after the first draw in the first turn.
+~ Jednou na hráče, hned po prvním líznutí v prvním tahu.
+@ before-round TB4
+All players draw their first hand before round 1 and may redraw then.
+~ Všichni si líznou první ruku před 1. kolem a smějí ji vyměnit tehdy.
+
+=== R-37
+title: Tournament: what the organiser has to announce
+title.cs: Turnaj: co musí určit pořadatel
+status: undefined
+cites: TB3 TB4 TB5 TB6 TB7 TB9
+related: rules/tournament/format
+s No tie-breaker, no difficulty and no Starting Bonus are printed.
+~ Není uveden rozhodující bod při shodě, obtížnost ani počáteční bonus.
+c TB3 The tile placement rules it refers to need a Hero on the map, but the map is built before Heroes stand on it.
+~ Pravidla pro přikládání dílků, na která odkazuje, potřebují hrdinu na mapě, mapa se ale staví dřív.
+c TB4 The second player's compensation is a Morale token, which Necropolis cannot use.
+~ Druhý hráč dostává jako vyrovnání žeton morálky, který Nekropole nemůže použít.
+
+=== R-42
+title: Three rounds without a Town: do Settlements count?
+title.cs: Tři kola bez města: počítají se osady?
+status: official-later-text
+cites: RB35 IS26 IS29
+related: rules/start/winning
+s Yes. A Settlement keeps you in the game. Only the Introduction Scenario speaks of the Town alone.
+~ Ano. Osada vás udrží ve hře. Jen úvodní scénář mluví pouze o městě.

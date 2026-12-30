@@ -1,0 +1,123 @@
+# Short sentences the app builds at run time. {x} are placeholders. English line, then "~ " Czech line.
+setup.pages = {book}, pages {pages}.
+~ {book}, strany {pages}.
+setup.page = {book}, page {pages}.
+~ {book}, strana {pages}.
+setup.players = {n} players, difficulty: {difficulty}.
+~ Hráči: {n}, obtížnost: {difficulty}.
+setup.free = Free game without a scenario: agree on the map, the starting values and the goal yourselves.
+~ Volná hra bez scénáře: na mapě, výchozích hodnotách a cíli se domluvte sami.
+setup.player-faction = {player}: {faction}
+~ {player}: {faction}
+setup.player-hero = {player}: {hero} ({faction})
+~ {player}: {hero} ({faction})
+setup.hero-open = {player}: choose a Hero of {faction}.
+~ {player}: zvolte hrdinu frakce {faction}.
+setup.restriction = The scenario says:
+~ Scénář říká:
+setup.hero-other-side = Take the Hero card with {hero}. Its other side shows {other}.
+~ Vezměte kartu hrdiny {hero}. Na druhé straně je {other}.
+setup.level = This scenario starts the Hero at level {level}.
+~ V tomto scénáři začíná hrdina na úrovni {level}.
+setup.tiles = {count} x {type} tile, back {back}
+~ {count} × {type} dílek, rub {back}
+setup.tiles-ids = {count} x {type} tile, back {back}: {ids}
+~ {count} × {type} dílek, rub {back}: {ids}
+setup.tiles-pool = {count} x {type} tile, back {back}, chosen from: {ids}
+~ {count} × {type} dílek, rub {back}, vybraný z: {ids}
+setup.tiles-unknown = {type} tile, back {back}: number not printed in the book
+~ {type} dílek, rub {back}: počet v knize není uveden
+setup.pool-per-player = Pool per player: {text}
+~ Zásoba na hráče: {text}
+setup.layout = The layout picture is on page {page}.
+~ Nákres mapy je na straně {page}.
+setup.tiles-owned = From your products: {ids}
+~ Z vašich produktů: {ids}
+setup.tiles-missing = Not in your collection: {ids}. The pool is smaller than the book assumes; the book does not say what to do then.
+~ Nemáte: {ids}. Výběr je menší, než kniha předpokládá; co v tom případě dělat, neříká.
+setup.buildings = Already built: {list}
+~ Už postaveno: {list}
+setup.no-buildings = No starting buildings are printed for this scenario.
+~ Pro tento scénář nejsou uvedeny žádné výchozí budovy.
+setup.income = Starting income: {gold} Gold, {bm} Building Materials, {val} Valuables
+~ Výchozí příjem: zlato {gold}, stavební materiály {bm}, cennosti {val}
+setup.resources = Starting resources: {gold} Gold, {bm} Building Materials, {val} Valuables
+~ Výchozí suroviny: zlato {gold}, stavební materiály {bm}, cennosti {val}
+setup.not-printed = not printed in the book
+~ v knize neuvedeno
+setup.statistics = {attack} Attack, {defense} Defense, {power} Power, {knowledge} Knowledge
+~ Útok {attack}, obrana {defense}, moc {power}, vědomosti {knowledge}
+setup.arrows = Magic Arrow: {count}
+~ Magický šíp: {count}
+setup.ability = Starting Ability: {ability}
+~ Výchozí dovednost: {ability}
+setup.specialty = Specialty: {specialty}, card I now, cards IV and VI later
+~ Zaměření: {specialty}, karta I teď, karty IV a VI později
+setup.deck-check = Check: {sum} cards
+~ Kontrola: {sum} karet
+setup.bonus-scenario = The scenario gives its own bonus instead:
+~ Scénář dává místo toho vlastní bonus:
+setup.units = Starting units: {list}
+~ Výchozí jednotky: {list}
+setup.no-units = No starting units are printed for this scenario.
+~ Pro tento scénář nejsou uvedeny žádné výchozí jednotky.
+setup.rounds = The game lasts {rounds} rounds.
+~ Hra trvá {rounds} kol.
+setup.rounds-range = The game lasts {min} to {max} rounds.
+~ Hra trvá {min} až {max} kol.
+setup.rounds-none = No last round is printed.
+~ Poslední kolo není uvedeno.
+setup.events = Mark the event rounds with black cubes on the tracker: {rounds}
+~ Kola s událostmi označte na počítadle černými kostičkami: {rounds}
+setup.cavity = Tray {tray}, cavity {code}
+~ Tác {tray}, prohlubeň {code}
+setup.ai-models = Models of the Enemy Heroes stand on the map only if the scenario says so.
+~ Figurky nepřátelských hrdinů stojí na mapě jen tehdy, když to scénář říká.
+setup.slip = Inconsistent in the book: {text}
+~ V knize nesouhlasí: {text}
+setup.caption-f16 = Inferno Far tiles are F16, F17 and F18. The Content Guide calls them F13 to F15 by mistake.
+~ Daleké dílky Inferna jsou F16, F17 a F18. Průvodce obsahem je omylem označuje F13 až F15.
+setup.caption-s8 = The Starting tile of Conflux is S8. The Content Guide calls it S5 by mistake.
+~ Startovní dílek Confluxu je S8. Průvodce obsahem ho omylem označuje S5.
+setup.caption-hash = Tile codes with # are a separate series: #F11 is not F11.
+~ Kódy dílků s # jsou samostatná řada: #F11 není F11.
+setup.sealed = Box 2 cards are still in sealed packs according to the profile. Open the pack first.
+~ Podle profilu jsou karty z krabice 2 ještě v zapečetěných balíčcích. Nejdřív balíček otevřete.
+setup.unpunched = These tokens are still on unpunched sheets according to the profile.
+~ Podle profilu jsou tyto žetony ještě na nevyloupaných arších.
+setup.product-pull = {product}: also take these parts for its rules
+~ {product}: vezměte si i tyto části pro jeho pravidla
+setup.random-town = Random Town: with the Town cards (Additional Content) draw one, without them roll dice.
+~ Náhodné město: s kartami měst (Additional Content) jednu lízněte, bez nich házejte kostkami.
+setup.battlefield = You play Hero fights on the Battlefield board: take the hex board, the obstacles and the Initiative token.
+~ Souboje hrdinů hrajete na desce Battlefield: vezměte šestiúhelníkovou desku, překážky a žeton iniciativy.
+setup.first-tutorial = Necropolis starts.
+~ Začíná Nekropole.
+setup.dice-colour = Recognise the dice by their faces, not by their colour: the booklet draws the colours the other way round.
+~ Kostky poznávejte podle stran, ne podle barvy: knížka je kreslí v prohozených barvách.
+length.easy = Easy
+~ Snadná
+length.normal = Normal
+~ Normální
+length.hard = Hard
+~ Obtížná
+length.impossible = Impossible
+~ Nemožná
+tile.starting = Starting
+~ startovní
+tile.far = Far
+~ daleký
+tile.near = Near
+~ blízký
+tile.center = Center
+~ středový
+tile.subterranean = Subterranean
+~ podzemní
+tile.sea = Sea
+~ mořský
+tile.random_town = Random Town
+~ náhodné město
+storage.unknown = Place not recorded
+~ Místo není zaznamenané
+storage.compartment = compartment not recorded
+~ přihrádka není zaznamenaná

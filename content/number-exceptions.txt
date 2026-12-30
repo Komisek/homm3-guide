@@ -1,0 +1,13 @@
+# English texts whose Czech translation correctly names other numbers (one text per line).
+**Models**: with wings = Two-way. Without wings = One-way. An empty doorway is always an Exit.
+Azure units are only Neutral. You can get them only with the third Dwelling and the Diplomacy ability.
+Bronze units need the first Dwelling, Silver units the second, Gold units the third.
+No other card moves a Hero between the two layers.
+Put the Battlefield board between you. Shuffle the two Morale decks, in Adventure also the Adventure deck.
+Read them aloud before you start. They replace the general rules where the two differ.
+Recognise the Resource and Treasure dice by their faces, not by their colour: the Introduction Scenario draws the two colours the other way round.
+The two later booklets differ, and the Rulebook is silent about the place.
+The two round types alternate. Nothing is said about round 1.
+Two different hourglasses are printed, but no book says what they are worth. See the ruling.
+Where the Hero goes after losing everything to Neutral Units is not clear: the two later booklets differ. See the ruling.
+You may use its basic or its Expert effect. The two do not add up.

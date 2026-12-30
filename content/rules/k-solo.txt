@@ -1,0 +1,83 @@
+# Group K - Solo and campaigns
+
+=== rules/solo/ai-hero
+group: K
+title: The AI Hero
+title.cs: AI hrdina
+cites: RB33 AA10 MC19
+findings: R-07
+terms: ai-card
+related: rules/solo/ai-movement rules/solo/ai-combat rules/solo/campaign faq/AA-p10-09
+s In solo games you play against Heroes who follow simple rules and draw their own cards.
+~ V sólových hrách stojíte proti hrdinům, kteří se řídí jednoduchými pravidly a lízají vlastní karty.
+- An AI Hero has two decks: AI cards (Might, Magic and Skill cards) and spells. The column of your difficulty shows how strong a card is. @@ RB33
+~ AI hrdina má dva balíčky: karty AI (síla, magie a dovednosti) a kouzla. Jak je karta silná, ukazuje sloupec vaší obtížnosti.
+- AI Heroes start in the Town of their faction, unless the scenario puts them somewhere else. @@ RB33
+~ AI hrdinové začínají ve městě své frakce, pokud je scénář neumístí jinam.
+- They win every Combat against Neutral Units automatically. @@ RB33
+~ Každý souboj s neutrálními jednotkami vyhrávají automaticky.
+- Beating an AI Hero gives exactly what the scenario says, Experience included. If it says nothing, you get nothing. @@ AA10
+~ Porážka AI hrdiny dává přesně to, co říká scénář, včetně zkušeností. Když neříká nic, nedostanete nic.
+- The scenario says which AI cards go into the deck. There is no general list per difficulty. @@ MC18-19
+~ Které karty AI patří do balíčku, říká scénář. Obecný seznam podle obtížnosti neexistuje.
+
+=== rules/solo/ai-movement
+group: K
+title: How an AI Hero moves
+title.cs: Jak se pohybuje AI hrdina
+cites: RB33 MH14
+related: rules/solo/ai-hero
+s It has 3 Movement Points and checks this list again for each step.
+~ Má 3 body pohybu a pro každý krok znovu prochází tento seznam.
+1 A player's Hero is on the same tile: move towards it and fight. @@ RB33
+~ Na stejném dílku je hrdina hráče: jde k němu a bojuje.
+2 There is a Mine or Settlement on its tile that it can flag: move to the closest one. @@ RB33
+~ Na jeho dílku je důl nebo osada, kterou může obsadit: jde k nejbližší.
+3 Otherwise: move towards the player's Town. @@ RB33
+~ Jinak: jde k městu hráče.
+- Many scenarios change this list. The scenario wins. @@ RB33
+~ Mnoho scénářů tento seznam mění. Přednost má scénář.
+
+=== rules/solo/ai-combat
+group: K
+title: How AI units fight
+title.cs: Jak bojují jednotky AI
+cites: RB33 AA10
+related: rules/combat/round rules/solo/ai-hero
+s Initiative works as usual. Each time an AI unit is activated, draw and resolve one AI card.
+~ Iniciativa funguje jako obvykle. Při každé aktivaci jednotky AI lízněte a vyhodnoťte jednu kartu AI.
+- **Ground and Flying units** attack a unit of their own tier if they can reach one. Otherwise they take the closest unit they reach, lower tiers first. @@ RB33
+~ **Pozemní a létající jednotky** útočí na jednotku svého stupně, když na ni dosáhnou. Jinak na nejbližší dosažitelnou, přednost mají nižší stupně.
+- **Ranged units** look for your Ranged units first: same tier, then lower, then higher. If you have none, they shoot a Ground or Flying unit of their own tier. @@ RB33
+~ **Střílející jednotky** hledají nejdřív vaše střílející: stejný stupeň, pak nižší, pak vyšší. Když žádné nemáte, střílejí na pozemní nebo létající jednotku svého stupně.
+- Still a tie? The closest target. Still a tie? You choose. @@ RB33
+~ Pořád shoda? Nejbližší cíl. Pořád shoda? Vyberete vy.
+- Attack and Defense AI cards go on one of the AI's own units and stay there until they are used. @@ AA10
+~ Karty AI s útokem a obranou se kladou na jednu z jednotek AI a zůstávají tam, dokud se nepoužijí.
+- "Special status" on an AI card means a harmful effect on your unit, such as paralysis. @@ AA10
+~ „Special status“ na kartě AI znamená škodlivý efekt na vaší jednotce, například ochromení.
+
+=== rules/solo/campaign
+group: K
+title: Playing a campaign
+title.cs: Hraní kampaně
+cites: RB6 RB33 MC18-19 AA10 MH14
+findings: R-08 R-28 R-29
+terms: campaign
+related: rules/solo/ai-hero rules/setup/difficulty campaigns
+s A campaign is a series of solo scenarios. You keep your deck, or a part of it, from one to the next.
+~ Kampaň je řada sólových scénářů. Balíček nebo jeho část si přenášíte z jednoho do druhého.
+- What you may keep is written in the campaign chapter of the Mission Book. The app shows it on the campaign page. @@ MC19
+~ Co si smíte nechat, říká kapitola o kampaních v Knize misí. Aplikace to ukazuje na stránce kampaně.
+- **Core Game**: after each scenario build a new starting deck from all your Statistic cards, the level I Specialty card and 5 other cards of your choice. The Hero goes back to level 1. @@ MC19
+~ **Základní hra**: po každém scénáři sestavte nový startovní balíček ze všech svých základních karet, karty zaměření I a 5 dalších karet podle výběru. Hrdina se vrací na úroveň 1.
+- **Core Game**: every campaign scenario starts with an income of 10 Gold and nothing else, unless its rules change that. @@ MC18
+~ **Základní hra**: každý scénář kampaně začíná s příjmem 10 zlaťáků a ničím dalším, pokud to jeho pravidla nemění.
+- An Enemy Hero has an AI deck, a Spell deck and its own Unit cards, all listed by the scenario. A skill given to it stays in play after use. @@ MC18
+~ Nepřátelský hrdina má balíček AI, balíček kouzel a vlastní karty jednotek; všechno uvádí scénář. Přidělená dovednost zůstává po použití ve hře.
+- **No surrender** in the solo campaign. An AI Hero is not an enemy player. @@ AA10 MH14
+~ V sólové kampani se **nelze vzdát**. AI hrdina není nepřátelský hráč.
+- You may retreat from Neutral Units, but the scenario counts it as a lost fight. If the scenario forbids losing, it also forbids retreating. @@ AA10
+~ Před neutrálními jednotkami ustoupit smíte, ale scénář to počítá jako prohraný souboj. Když zakazuje prohrát, zakazuje i ustoupit.
+- The books do not say which difficulty to use in a campaign. Choose one before you start. @@ RB9 MC18-20
+~ Knihy neříkají, jakou obtížnost v kampani použít. Zvolte ji před začátkem.

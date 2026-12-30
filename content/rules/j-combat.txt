@@ -1,0 +1,349 @@
+# Group J - Combat
+
+=== rules/combat/start
+group: J
+title: When a Combat starts
+title.cs: Kdy začíná souboj
+cites: RB10 RB29 IS12 IS20 AA3
+terms: combat
+related: rules/combat/board rules/combat/quick-combat rules/combat/round rules/combat/length
+s A Hero enters a guarded field, a field with an enemy Hero, or a defended Town or Settlement.
+~ Hrdina vstoupí na hlídané políčko, na políčko s nepřátelským hrdinou nebo do bráněného města či osady.
+- The one who moved in is the **attacker**. The Combat comes before anything else on that field. @@ IS12 AA3
+~ Kdo na políčko vstoupil, je **útočník**. Souboj se řeší dřív než cokoli jiného na políčku.
+- Neutral Units: check for Quick Combat first. @@ RB32
+~ Neutrální jednotky: nejdřív ověřte Rychlý souboj.
+- Last chance for Town actions: they are allowed right up to the start of the Combat, for the attacked player too. @@ RB10 IS20
+~ Poslední příležitost pro městské akce: smíte je použít až do začátku souboje, i jako napadený hráč.
+
+=== rules/combat/board
+group: J
+title: The Combat board and deployment
+title.cs: Deska bojiště a rozmístění
+cites: RB29 RB30 IS12 AA6 AA7
+status: official-later-text
+findings: R-09
+terms: combat-board backline frontline adjacent-unit
+related: rules/combat/neutral-setup rules/combat/siege faq/AA-p06-11
+aliases: centerline
+s Four columns, five rows. Each side deploys on its own two rows and never in the middle row.
+~ Čtyři sloupce, pět řad. Každá strana rozmisťuje na své dvě řady a nikdy na prostřední.
+D combat-board
+- From your side: **backline**, **frontline**, the middle row (centerline), then the enemy frontline and backline. @@ IS12 RB29
+~ Od vás: **zadní linie**, **přední linie**, prostřední řada (centerline), pak přední a zadní linie nepřítele.
+- Up to 5 units per side. You may own more and choose. @@ RB26 IS12
+~ Nejvýš 5 jednotek na každé straně. Vlastnit jich můžete víc a vybrat si.
+- Hero against Hero: the attacker deploys the whole army first, then the defender. @@ RB30 AA7
+~ Hrdina proti hrdinovi: nejdřív rozmístí celou armádu útočník, potom obránce.
+- **Adjacent** means directly above, below, left or right. Diagonal spaces are not adjacent. @@ RB30 AA6
+~ **Sousedící** je pole přímo nad, pod, vlevo nebo vpravo. Šikmo se nesousedí.
+
+=== rules/combat/neutral-setup
+group: J
+title: Setting up a fight against Neutral Units
+title.cs: Příprava souboje s neutrálními jednotkami
+cites: RB29 RB35 IS12 IS23
+findings: R-12
+related: rules/setup/difficulty rules/units/neutral rules/combat/board
+s You place your units first, then the guards are drawn and placed.
+~ Nejdřív rozmístíte své jednotky, pak se líznou a rozmístí strážci.
+1 Place up to 5 of your units on your two rows. @@ RB29 IS12
+~ Rozmístěte nejvýš 5 svých jednotek na své dvě řady.
+2 Look up the field number and your difficulty, and draw that many cards from each tier deck. @@ RB35
+~ Podle čísla políčka a obtížnosti lízněte uvedený počet karet z balíčků jednotlivých stupňů.
+T field-difficulty
+3 **Clash and Alliance**: the player who has just ended their turn places them, Ranged units in the backline if possible. @@ RB29
+~ **Střet a Aliance**: rozmístí je hráč, který právě skončil tah; střílející jednotky pokud možno do zadní linie.
+4 **Solo and Cooperative**: Ranged units go to the backline, all others to the front row. Place them from the controller's left in falling Initiative. If a row is full, go on in the backline. On a tie the higher tier goes first. @@ RB29
+~ **Sólo a kooperativní mód**: střílející jdou do zadní linie, ostatní do přední řady. Rozmisťujte je zleva z pohledu toho, kdo je ovládá, podle klesající iniciativy. Když je řada plná, pokračujte v zadní linii. Při shodě jde dřív vyšší stupeň.
+
+=== rules/combat/round
+group: J
+title: A Combat round step by step
+title.cs: Klání krok za krokem
+cites: RB30 RB31 IS12 AA7
+terms: combat-round activation initiative
+related: rules/combat/attack rules/combat/retaliation rules/combat/defend rules/combat/cards rules/combat/length
+s Every unit acts once, the highest Initiative first. Then the Combat round is over.
+~ Každá jednotka jedná jednou, nejvyšší iniciativa první. Pak klání končí.
+1 **Who is next?** The unit with the highest Initiative that has not acted yet. On a tie the attacker's unit goes first, then the sides take turns. @@ RB31 AA7
+~ **Kdo je na řadě?** Jednotka s nejvyšší iniciativou, která ještě nejednala. Při shodě začíná jednotka útočníka a pak se strany střídají.
+2 **Cards** that need your unit's activation: play them now. @@ RB30 IS23
+~ **Karty**, které potřebují aktivaci vaší jednotky: zahrajte je teď.
+3 **Move** as the unit type allows. Ranged units attack before they move. @@ RB31
+~ **Pohyb** podle typu jednotky. Střílející útočí dřív, než se pohnou.
+4 **Attack** one enemy, or **defend** instead. @@ RB31
+~ **Útok** na jednoho nepřítele, nebo místo něj **obrana**.
+5 **Retaliation**: if the target survived, stands next to the attacker and has not struck back in this Combat round, it does so now. @@ RB31
+~ **Odvetný útok**: pokud cíl přežil, stojí vedle útočníka a v tomto klání se ještě nemstil, vrátí teď úder.
+6 Mark the unit as activated with a faction cube and go on to the next one. @@ RB30
+~ Označte jednotku frakční kostičkou jako aktivovanou a pokračujte další.
+- If you own several units with the same Initiative, you choose their order. @@ IS12
+~ Máte-li víc jednotek se stejnou iniciativou, jejich pořadí si zvolíte.
+
+=== rules/combat/attack
+group: J
+title: Attack and damage
+title.cs: Útok a poškození
+cites: RB26 RB27 RB30 RB31 AA6 AA7 IS13
+terms: attack-die damage-token
+related: rules/units/few-pack rules/combat/ranged rules/combat/cards
+s Attack plus die minus Defense. The rest is damage.
+~ Útok plus kostka minus obrana. Zbytek je poškození.
+1 Both sides play the Instant cards that should change this attack. @@ RB31 IS13
+~ Obě strany zahrají okamžité karty, které mají tento útok ovlivnit.
+2 Roll the red Attack die: -1, 0 or +1. @@ RB30
+~ Hoďte červenou kostkou útoku: -1, 0 nebo +1.
+3 Add the Attack of the unit, the die and all bonuses. Subtract the Defense of the target. @@ RB31
+~ Sečtěte útok jednotky, kostku a všechny bonusy. Odečtěte obranu cíle.
+4 Put that much damage on the target. If the result is 0 or less, nothing happens. @@ RB31
+~ Tolik poškození dejte cíli. Je-li výsledek 0 nebo méně, nic se nestane.
+5 If the damage reaches the HP: a Pack flips to Few and keeps the rest of the damage, a Few unit is defeated. @@ RB26
+~ Dosáhne-li poškození HP: tlupa se otočí na hrstku a zbytek poškození si nechá, hrstka je poražena.
+- A unit with two attacks rolls for each of them. An Instant bonus counts for one attack only. @@ AA7
+~ Jednotka se dvěma útoky hází za každý zvlášť. Okamžitý bonus platí jen pro jeden útok.
+- Defense works only against attacks, not against spells and other effects. @@ RB27 AA6
+~ Obrana působí jen proti útokům, ne proti kouzlům a jiným efektům.
+
+=== rules/combat/retaliation
+group: J
+title: Retaliation
+title.cs: Odvetný útok
+status: official-conflict
+cites: RB27 RB30 RB31 AA5 AA6 AA8 IS17 IS25
+findings: R-02
+terms: retaliation
+related: rules/units/abilities rules/combat/paralysis faq/AA-p06-02 faq/AA-p08-01
+s An attacked unit that survives strikes back once per Combat round, if the attacker stands next to it.
+~ Napadená jednotka, která přežije, vrátí úder jednou za klání, pokud útočník stojí vedle ní.
+- It works like a normal attack: roll the die, cards may be played. @@ IS17 AA7
+~ Probíhá jako běžný útok: hází se kostkou a smějí se hrát karty.
+- Mark the unit so that you remember it has struck back. @@ RB30
+~ Jednotku si označte, ať víte, že už se mstila.
+- A retaliation never causes another one, and it does not trigger Attack Action abilities. @@ RB30 IS17
+~ Odvetný útok nikdy nevyvolá další odvetu a nespouští schopnosti typu útočná akce.
+- Only a neighbour can be hit back. An attack from a distance brings no retaliation. @@ RB30 AA8
+~ Vrátit úder lze jen sousedovi. Útok na dálku odvetu nevyvolá.
+- Between the attack and the retaliation you may play Instant cards. @@ AA5
+~ Mezi útokem a odvetou smíte hrát okamžité karty.
+! Some units ignore Retaliation. The official texts differ on whether that covers every attack or only the first one. See the ruling. @@ AA6 RB27 IS25
+~ Některé jednotky odvetný útok ignorují. Oficiální texty se liší v tom, zda to platí pro každý útok, nebo jen pro první. Viz rozhodnutí.
+
+=== rules/combat/ranged
+group: J
+title: Ranged attacks and the combat penalty
+title.cs: Střelba a bojový postih
+cites: RB27 IS24 IS26 AA7 AA11
+status: official-later-text
+findings: R-14
+terms: ranged-unit combat-penalty
+related: rules/units/types rules/combat/siege faq/AA-p07-06
+s Shooting is strong at a distance and weak next to an enemy.
+~ Střelba je silná na dálku a slabá vedle nepřítele.
+- No enemy next to the unit: it may target any enemy on the board. @@ RB27
+~ Vedle jednotky není nepřítel: smí mířit na kohokoli na desce.
+- An enemy next to it: it may attack only an adjacent enemy, or just move. @@ IS24 AA7
+~ Vedle ní nepřítel je: smí zaútočit jen na sousedního nepřítele, nebo se jen pohnout.
+- After its attack it may move 1 space. It never moves first and attacks later. @@ RB27 IS24
+~ Po útoku se smí pohnout o 1 pole. Nikdy se nepohne nejdřív a neútočí potom.
+- **Combat penalty**: roll 2 Attack dice and use the lower one. It applies when the target is adjacent, and when the unit shoots from its own backline at the enemy backline. @@ RB27 IS24
+~ **Bojový postih**: hoďte 2 kostkami útoku a použijte nižší. Platí, když je cíl vedle, a když jednotka střílí ze své zadní linie na nepřátelskou zadní linii.
+- The penalty also applies when a Ranged unit strikes back. @@ IS24
+~ Postih platí i tehdy, když střílející jednotka vrací úder.
+- Targets behind Walls or the Gate are harder to hit, see Siege. @@ RB27 IS26
+~ Cíle za hradbami nebo bránou se zasahují hůř, viz Obléhání.
+
+=== rules/combat/defend
+group: J
+title: Defending
+title.cs: Obrana místo útoku
+cites: RB30 RB31 AA7 IS25
+findings: R-15
+terms: defense paralysis-defense-token
+related: rules/combat/round faq/AA-p07-04
+s A unit that does not attack can defend. That ends its activation.
+~ Jednotka, která neútočí, se může bránit. Tím její aktivace končí.
+- Put a Defense token on it. Each time it is attacked, roll a second Attack die after the attack roll. On +1 it gets +1 Defense for that attack. @@ RB30 AA7 IS25
+~ Položte na ni žeton obrany. Při každém útoku na ni hoďte po útočném hodu druhou kostkou útoku. Padne-li +1, má pro tento útok o 1 obranu víc.
+- The token comes off when the unit is activated again. In that activation it may not defend. @@ RB30 AA7
+~ Žeton zmizí, až je jednotka znovu aktivována. V té aktivaci se bránit nesmí.
+- Neutral Units never defend. @@ IS25
+~ Neutrální jednotky se nikdy nebrání.
+
+=== rules/combat/paralysis
+group: J
+title: Paralysis
+title.cs: Ochromení
+status: official-later-text
+cites: RB30 AA6 AA7 IS25
+findings: R-01
+terms: paralysis paralysis-defense-token
+related: rules/combat/retaliation faq/AA-p07-02 faq/AA-p06-04 faq/AA-p07-07
+s A paralysed unit loses its next activation, unless it takes damage before that.
+~ Ochromená jednotka přijde o svou příští aktivaci, pokud předtím neutrpí poškození.
+- When its turn comes, remove the token instead of acting and mark the unit as activated. @@ RB30 IS25
+~ Když na ni přijde řada, místo jednání odstraňte žeton a označte jednotku jako aktivovanou.
+- The token comes off early when the unit takes 1 or more damage from anything. @@ AA6 AA7 IS25
+~ Žeton zmizí dřív, když jednotka utrpí aspoň 1 poškození z čehokoli.
+- If that damage came from an attack by a neighbour, the unit may strike back as usual. Damage from a spell or a shot only removes the token. @@ AA7 IS25
+~ Pokud poškození způsobil útok souseda, smí jednotka normálně vrátit úder. Poškození kouzlem nebo střelbou jen odstraní žeton.
+- A unit freed before its activation acts normally. @@ AA7
+~ Jednotka osvobozená před svou aktivací jedná normálně.
+! The Rulebook removes the token after any attack, even without damage. Both later booklets ask for at least 1 damage; this guide follows them. @@ RB30 AA7 IS25
+~ Pravidla žeton odstraňují po každém útoku, i bez poškození. Obě pozdější knížky žádají aspoň 1 poškození; průvodce se řídí jimi.
+
+=== rules/combat/cards
+group: J
+title: Playing cards in Combat
+title.cs: Hraní karet v souboji
+status: official-conflict
+cites: RB30 RB31 IS13 IS17 IS23 AA5 AA6
+findings: R-19
+terms: instant-effect activation-effect ongoing-effect
+related: rules/cards/effect-types rules/cards/spells rules/cards/when
+s One spell per Combat round. Instant cards nearly any time, Activation and Ongoing cards with your own unit.
+~ Jedno kouzlo za klání. Okamžité karty skoro kdykoli, aktivační a dlouhodobé s vlastní jednotkou.
+- **Instant**: at any time, also in the enemy's activation, but not between an attack roll and its result. @@ RB30 AA6
+~ **Okamžité**: kdykoli, i během aktivace nepřítele, ale ne mezi hodem na útok a jeho vyhodnocením.
+- To change an attack, play the card before the die is rolled. The bonus counts for that attack only. @@ IS13 AA6
+~ Chcete-li ovlivnit útok, zahrajte kartu před hodem. Bonus platí jen pro tento útok.
+- You may answer a card with another card. This can go back and forth several times. @@ IS23
+~ Na kartu smíte odpovědět další kartou. Takhle to může jít tam a zpět několikrát.
+- **Activation and Ongoing**: only in the activation of one of your own units and before it attacks. The safe order is card, move, attack. @@ RB30 IS23
+~ **Aktivační a dlouhodobé**: jen v aktivaci vlastní jednotky a dřív, než zaútočí. Bezpečné pořadí je karta, pohyb, útok.
+- **Spells**: one per Combat round and player. Specialty cards do not count. @@ RB30 IS17 AA8
+~ **Kouzla**: jedno za klání na hráče. Karty zaměření se nepočítají.
+! The official texts differ on whether such a card may still be played after the unit has moved. See the ruling. @@ RB31 IS23
+~ Oficiální texty se liší v tom, zda takovou kartu smíte zahrát ještě po pohybu jednotky. Viz rozhodnutí.
+
+=== rules/combat/obstacles
+group: J
+title: Obstacles
+title.cs: Bojové překážky
+cites: RB30 AA6 IS24 IS25
+status: official-later-text
+findings: R-06
+terms: obstacles wall-card gate-card
+related: rules/combat/siege faq/AA-p06-08 faq/AA-p06-09
+s Every card on the board is in the way: units, Walls and the Gate.
+~ Překáží každá karta na desce: jednotky, hradby i brána.
+- Ground and Ranged units cannot pass. Flying units can, but not stop there. @@ RB30 IS24
+~ Pozemní a střílející jednotky neprojdou. Létající ano, ale nesmějí tam skončit.
+- The defender's own units may pass through or stop on the Gate. @@ RB30 IS25
+~ Obráncovy vlastní jednotky smějí bránou projít i na ní stát.
+- **Effect Obstacles**, for example a Fire Wall, do not stop anyone from entering. Read the card for what happens there. @@ AA6
+~ **Překážky s efektem**, například Ohnivá stěna (Fire Wall), nikomu ve vstupu nebrání. Co se tam stane, říká karta.
+
+=== rules/combat/siege
+group: J
+title: Siege
+title.cs: Obléhání
+status: official-later-text
+cites: RB17 RB27 RB30 AA5 IS25 IS26
+findings: R-13
+terms: besiege-a-town-or-settlement wall-card gate-card arrow-tower-card citadel
+related: rules/town/capture rules/combat/obstacles rules/combat/ranged
+s A Town with a Citadel is defended by 3 Walls, a Gate and an Arrow Tower.
+~ Město s Citadelou brání 3 hradby, brána a střílna.
+D siege
+1 Walls and Gate fill the four spaces of the middle row. The defender chooses the order. @@ AA5 IS25
+~ Hradby a brána zaplní čtyři pole prostřední řady. Pořadí určí obránce.
+2 The Arrow Tower lies next to the board and acts as one more Ranged unit of the defender. It cannot strike back. @@ IS25
+~ Střílna leží vedle desky a jedná jako další střílející jednotka obránce. Úder nevrací.
+- **Breaking a Wall or the Gate**: a Ground or Flying unit next to it attacks and it falls at once. No die, no cards, no Attack Action abilities. @@ RB30 IS25
+~ **Zničení hradby nebo brány**: zaútočí na ni sousední pozemní nebo létající jednotka a ona hned padne. Bez kostky, karet a schopností typu útočná akce.
+- You may break your own Walls to open a way out. @@ IS26
+~ Můžete zničit i vlastní hradby a otevřít si cestu ven.
+- **Arrow Tower**: only spells and Ranged attacks can damage it. It falls by itself when the last Wall and the Gate are gone. You do not have to destroy it to win. @@ IS26
+~ **Střílna**: poškodit ji mohou jen kouzla a střelba. Padne sama, když zmizí poslední hradba i brána. K vítězství ji ničit nemusíte.
+- **Cover**: a defending unit behind an intact Wall or Gate in the same column takes 1 damage less from Ranged attacks. That ends when the shooter or the target reaches the middle row. @@ IS26 RB27
+~ **Kryt**: bránící jednotka za neporušenou hradbou nebo bránou ve stejném sloupci dostává ze střelby o 1 poškození méně. To končí, když střelec nebo cíl dojde na prostřední řadu.
+
+=== rules/combat/quick-combat
+group: J
+title: Quick Combat
+title.cs: Rychlý souboj
+cites: RB32 IS15 AA5
+findings: R-16
+terms: quick-combat
+related: rules/heroes/experience rules/combat/start
+s Is your Hero's level higher than the number of the field? Then the guards run away.
+~ Je úroveň vašeho hrdiny vyšší než číslo políčka? Pak strážci utečou.
+- You win at once, without cards and without the Combat board. @@ RB32 IS15
+~ Vyhráváte hned, bez karet a bez desky bojiště.
+- You gain no Experience for it. @@ IS15
+~ Zkušenosti za to nezískáte.
+- A Secondary Hero uses the level of your Main Hero. @@ AA5
+~ Sekundární hrdina používá úroveň vašeho hlavního hrdiny.
+
+=== rules/combat/length
+group: J
+title: How long a Combat lasts; retreat
+title.cs: Jak dlouho souboj trvá; ústup
+cites: RB29 RB32 IS24 AA6
+terms: retreat end-of-combat
+related: rules/rounds/movement-points rules/combat/defeat rules/combat/quick-combat
+s Against Neutral Units you get one Combat round. Every further one costs 1 Movement Point.
+~ Proti neutrálním jednotkám máte jedno klání. Každé další stojí 1 bod pohybu.
+- This is true for Bronze, Silver and Gold guards. @@ RB29
+~ To platí pro bronzové, stříbrné a zlaté strážce.
+- If you cannot or will not pay, you **retreat**: the Hero goes back to the field it came from, and you keep the units that are left. The field does not count as visited. Next time new guards are drawn. @@ RB29 RB32 IS24
+~ Když nemůžete nebo nechcete zaplatit, **ustupujete**: hrdina se vrací na políčko, odkud přišel, a zbylé jednotky vám zůstávají. Políčko se nepočítá jako navštívené. Příště se líznou noví strážci.
+- A Combat with Azure units or with another Hero has no limit. It goes on until one side is beaten or surrenders. @@ RB29 IS24
+~ Souboj s azurovými jednotkami nebo s jiným hrdinou limit nemá. Trvá, dokud jedna strana není poražena nebo se nevzdá.
+- Retreat is not a defeat. From another Hero and from Azure units you cannot retreat. @@ RB32
+~ Ústup není porážka. Před jiným hrdinou a před azurovými jednotkami ustoupit nelze.
+
+=== rules/combat/defeat
+group: J
+title: Surrender and defeat
+title.cs: Vzdání se a porážka
+status: official-conflict
+cites: RB26 RB32 AA6 IS24
+findings: R-03 R-08
+terms: surrender
+related: rules/combat/length rules/start/winning rules/solo/campaign faq/AA-p06-13
+s You can buy your way out of a fight against another player. Losing costs more.
+~ Ze souboje s jiným hráčem se můžete vykoupit. Porážka stojí víc.
+- **Surrender**: only against another player, and not while you defend a Town. Say it when one of your units is activated, before it acts. Pay 10 Gold to the opponent and put your Hero in an own Town or Settlement. You keep your units. @@ RB32
+~ **Vzdát se**: jen proti jinému hráči a ne při obraně města. Oznamte to při aktivaci své jednotky, než začne jednat. Zaplaťte soupeři 10 zlaťáků a hrdinu přesuňte do vlastního města nebo osady. Jednotky vám zůstanou.
+- **Your Main Hero is beaten by another player**: pay 5 Gold, gain Negative Morale and put the Hero in an own Town or Settlement. @@ RB32
+~ **Hlavního hrdinu porazí jiný hráč**: zaplaťte 5 zlaťáků, získejte negativní morálku a hrdinu přesuňte do vlastního města nebo osady.
+- **You have no units left at all**: take the starting units of the scenario again. @@ RB26 IS24
+~ **Nemáte vůbec žádné jednotky**: vezměte si znovu výchozí jednotky scénáře.
+! Where the Hero goes after losing everything to Neutral Units is not clear: the two later booklets differ. See the ruling. @@ AA6 IS24
+~ Kam jde hrdina po úplné porážce od neutrálních jednotek, není jasné: obě pozdější knížky se liší. Viz rozhodnutí.
+
+=== rules/combat/secondary-hero
+group: J
+title: A Secondary Hero in Combat
+title.cs: Sekundární hrdina v souboji
+cites: RB11 RB32 AA3 AA5 AA7
+related: rules/heroes/secondary-hero
+s It leads your units, but without cards.
+~ Vede vaše jednotky, ale bez karet.
+- You may not play cards, unless the scenario allows it. @@ RB11 AA3
+~ Karty hrát nesmíte, ledaže to scénář dovolí.
+- Choose any of your units, up to 5. @@ AA7
+~ Vyberte si libovolné své jednotky, nejvýš 5.
+- You may refuse the fight: the Secondary Hero leaves the map and the enemy counts a victory. @@ AA7
+~ Souboj můžete odmítnout: sekundární hrdina opustí mapu a soupeř si počítá vítězství.
+- Quick Combat uses the level of the Main Hero. Beating a Secondary Hero gives no Experience. @@ AA5 RB32
+~ Rychlý souboj se řídí úrovní hlavního hrdiny. Za porážku sekundárního hrdiny nejsou zkušenosti.
+
+=== rules/combat/targets
+group: J
+title: Choosing targets, friendly fire
+title.cs: Výběr cílů a zásah vlastních
+cites: AA5 AA6 AA7 AA9
+related: rules/combat/cards faq/AA-p05-08 faq/AA-p06-12
+s Whoever plays the card chooses, within what its text allows. Your own units are not safe.
+~ Vybírá ten, kdo kartu hraje, v mezích jejího textu. Vlastní jednotky v bezpečí nejsou.
+- An effect with several possible targets: its user chooses. @@ AA5 AA9
+~ Efekt s více možnými cíli: vybírá ten, kdo ho použil.
+- "Up to" means you may choose fewer targets. Without these words you must hit them all. @@ AA5
+~ „Až“ (up to) znamená, že smíte zvolit méně cílů. Bez tohoto slova musíte zasáhnout všechny.
+- Spells and abilities that hit several units can hit your own. @@ AA5
+~ Kouzla a schopnosti, které zasahují víc jednotek, mohou zasáhnout i ty vaše.
+- "Friendly unit" on a unit card means your other units, not the unit itself. @@ AA7
+~ „Spřátelená jednotka“ na kartě jednotky znamená vaše ostatní jednotky, ne ji samotnou.

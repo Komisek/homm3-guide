@@ -1,0 +1,107 @@
+# Group D - Heroes
+
+=== rules/heroes/main-hero
+group: D
+title: The Main Hero
+title.cs: Hlavní hrdina
+cites: RB11 RB12 AA3 AA4 IS8
+terms: main-hero hero-of-might hero-of-magic
+related: rules/heroes/hero-card rules/heroes/levels rules/heroes/experience rules/heroes/secondary-hero
+s Your Main Hero moves 3 fields per round, leads the army, gains Experience and is the only one who uses your cards.
+~ Hlavní hrdina má 3 body pohybu na kolo, vede armádu, získává zkušenosti a jako jediný používá vaše karty.
+- The Main Hero starts at level 1 and can reach level 7. @@ RB11
+~ Začíná na úrovni 1 a může dosáhnout úrovně 7.
+- Every faction has Heroes of Might and Heroes of Magic. A Hero of Magic starts with one more Magic Arrow. @@ RB11 RB9
+~ Každá frakce má hrdiny síly i hrdiny magie. Hrdina magie začíná s jedním Magickým šípem navíc.
+- The model starts on the Town field in the centre of the Starting tile, unless the scenario says otherwise. @@ RB9 AA3 IS8
+~ Pokud scénář neříká jinak, začíná na políčku města uprostřed startovního dílku.
+- Two Heroes may share a tile, never a field. You may pass through your own and allied Heroes. Entering a field with an enemy Hero starts a Combat. @@ AA4
+~ Dva hrdinové mohou být na jednom dílku, ale nikdy na jednom políčku. Vlastními a spojeneckými hrdiny můžete projít. Vstup na políčko s nepřátelským hrdinou začíná souboj.
+
+=== rules/heroes/hero-card
+group: D
+title: How to read a Hero card
+title.cs: Jak číst kartu hrdiny
+cites: RB11 RB12 AA4 IS4 IS7 IS14
+terms: hero-card
+related: rules/setup/starting-deck rules/heroes/levels
+s The card is mostly a recipe for your starting deck, plus the level track.
+~ Karta je hlavně návod na startovní balíček a k tomu ukazatel úrovně.
+- **Name, class, type (Might or Magic) and faction** @@ RB11
+~ **Jméno, povolání, typ (síla, nebo magie) a frakce**
+- **Attack, Defense, Power, Knowledge**: how many Statistic cards of each kind go into your starting deck. They are not added to anything in Combat. @@ RB12 AA4
+~ **Útok, obrana, moc, vědomosti**: kolik základních karet každého druhu dáte do startovního balíčku. V souboji se k ničemu nepřičítají.
+- **Starting Ability and Specialty**: the names of the cards to look for. @@ RB11 IS7
+~ **Výchozí dovednost a zaměření**: názvy karet, které máte vyhledat.
+- **Level track**: one cube. Two steps make one level. @@ RB11 AA4 IS14
+~ **Ukazatel úrovně**: jedna kostička. Dva kroky jsou jedna úroveň.
+
+=== rules/heroes/levels
+group: D
+title: Hero levels
+title.cs: Úrovně hrdiny
+cites: RB12 IS22 AA4 AA5
+findings: R-04
+terms: level-effects hand-limit expert-effect
+related: rules/heroes/experience rules/cards/specialty rules/cards/expert
+s Each new level gives you a card and often a larger hand or one more Expert use.
+~ Každá nová úroveň dává kartu a často i větší limit karet nebo další pokročilý efekt.
+T levels
+- Levels 2, 3, 5 and 7: Search (2) the Ability deck. @@ RB12
+~ Úrovně 2, 3, 5 a 7: Nahlédněte (2) do balíčku dovedností.
+- Levels 4 and 6: take the Specialty card with that number into your hand. @@ RB12 IS22
+~ Úrovně 4 a 6: vezměte si do ruky kartu zaměření s tímto číslem.
+- The hand limit and the number of Expert uses stay valid until a higher level raises them. @@ RB12
+~ Limit karet i počet pokročilých efektů platí, dokud je vyšší úroveň nezvýší.
+- Card effects can give you more Expert uses than the table shows. @@ AA5
+~ Efekty karet mohou dát víc pokročilých efektů, než uvádí tabulka.
+
+=== rules/heroes/experience
+group: D
+title: Gaining Experience
+title.cs: Získávání zkušeností
+cites: RB11 RB18 RB32 AA4 AA10 IS14 IS15 IS22
+findings: R-07 R-16
+terms: experience
+related: rules/heroes/levels rules/combat/quick-combat rules/solo/ai-hero
+s Experience moves the cube on the level track. One symbol is half a level.
+~ Zkušenosti posouvají kostičku na ukazateli úrovně. Jeden symbol je půl úrovně.
+- Beating Neutral Units or another player's Main Hero: compare the field difficulty or the enemy level with your own level. @@ RB32
+~ Porážka neutrálních jednotek nebo hlavního hrdiny jiného hráče: porovnejte obtížnost políčka nebo úroveň soupeře se svou úrovní.
+- **Lower than yours**: nothing. **Equal**: 1 step. **Higher**: 2 steps, a whole level. @@ RB32 IS22
+~ **Nižší než vaše**: nic. **Stejná**: 1 krok. **Vyšší**: 2 kroky, tedy celá úroveň.
+- Winning a Combat with Azure units takes you straight to level 7. @@ RB32 IS22
+~ Vítězství v souboji s azurovými jednotkami vás posune rovnou na úroveň 7.
+- Some locations and one result of the Treasure die also give Experience. @@ RB11 RB18
+~ Zkušenosti dávají i některé lokace a jeden výsledek kostky pokladu.
+- No Experience: Quick Combat, beating a Secondary Hero, beating an army that was sent to defend a Town without its Hero. @@ RB32 IS15
+~ Bez zkušeností: Rychlý souboj, porážka sekundárního hrdiny a porážka armády, která bránila město bez svého hrdiny.
+- An AI Hero gives only what the scenario says. @@ AA10
+~ AI hrdina dává jen to, co říká scénář.
+- A Secondary Hero never gains Experience. @@ RB11 AA4
+~ Sekundární hrdina zkušenosti nikdy nezískává.
+
+=== rules/heroes/secondary-hero
+group: D
+title: The Secondary Hero
+title.cs: Sekundární hrdina
+cites: RB11 AA4 AA5 AA7 AA11 IS21
+findings: R-18
+terms: secondary-hero
+related: rules/rounds/town-actions rules/combat/secondary-hero
+s A second Hero model with 2 Movement Points. Useful for collecting and flagging, weak in a fight.
+~ Druhá figurka hrdiny se 2 body pohybu. Hodí se na sbírání a obsazování, v souboji je slabší.
+- Hire: Population token and 10 Gold, while you control a Town or Settlement. The model appears there. @@ RB11
+~ Najmutí: žeton populace a 10 zlaťáků, když ovládáte město nebo osadu. Figurka se objeví tam.
+- You can have only one. @@ AA11
+~ Mít můžete jen jednoho.
+- It has no Hero card and gains no Experience. Cards and resources it finds are yours as usual. @@ RB11 AA4
+~ Nemá kartu hrdiny a nezískává zkušenosti. Karty a suroviny, které najde, jsou normálně vaše.
+- It fights with your units, but you may not play cards in that Combat unless the scenario allows it. @@ RB11 AA3
+~ Bojuje s vašimi jednotkami, ale v tom souboji nesmíte hrát karty, ledaže to scénář dovolí.
+- When an enemy Hero attacks it, you may fight or simply remove it from the map. @@ RB11 AA7
+~ Když na něj zaútočí nepřátelský hrdina, můžete bojovat, nebo ho prostě odebrat z mapy.
+- If it is beaten, the winner takes one of your faction cubes. You may hire it again from your next turn on. @@ RB11
+~ Je-li poražen, vítěz si vezme jednu vaši frakční kostičku. Znovu ho můžete najmout od svého dalšího tahu.
+- Many scenarios forbid a Secondary Hero.
+~ Mnoho scénářů sekundárního hrdinu zakazuje.

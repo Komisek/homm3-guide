@@ -1,0 +1,141 @@
+# Group O - Tournament
+
+=== rules/tournament/format
+group: O
+title: Tournament: how it works
+title.cs: Turnaj: jak funguje
+cites: TB2 TB3
+aliases: tournament, 1v1, turnaj
+related: rules/tournament/map-building rules/tournament/scoring rules/tournament/additional-rules
+s Two players build the map themselves. The most Victory Points win.
+~ Dva hráči si mapu postaví sami. Vyhrává víc vítězných bodů.
+- The game ends at the round limit or when somebody meets the scenario's Victory Condition. @@ TB3
+~ Hra končí limitem kol, nebo když někdo splní podmínku vítězství scénáře.
+- Then both players count their Victory Points. Meeting the condition alone does not win the game. @@ TB3
+~ Potom oba spočítají vítězné body. Samotné splnění podmínky ještě neznamená vítězství.
+- Three scenarios: Last Chance (8 rounds), The Great Race (11), Unexpected Inheritance (14). @@ TB5 TB6 TB8
+~ Tři scénáře: Last Chance (8 kol), The Great Race (11), Unexpected Inheritance (14).
+- All start with 10 Gold, 3 Building Materials, 1 Valuables, an income of 10 Gold, a Bronze Dwelling and three Bronze units as Few. @@ TB5-7
+~ Všechny začínají s 10 zlatými, 3 stavebními materiály, 1 cenností, příjmem 10 zlatých, bronzovým příbytkem a třemi bronzovými jednotkami jako hrstkami.
+! The booklet names no difficulty and no starting bonus. Agree on them. @@ TB5-8
+~ Knížka neuvádí obtížnost ani počáteční bonus. Domluvte se na nich.
+
+=== rules/tournament/map-building
+group: O
+title: Tournament: building the map
+title.cs: Turnaj: stavba mapy
+status: undefined
+cites: TB3 RB19
+findings: R-37
+related: rules/map/tiles rules/tournament/format
+s The scenario fixes only the middle. You lay the rest in turns, face up.
+~ Scénář určuje jen střed. Zbytek pokládáte střídavě, lícem nahoru.
+1 Each player rolls 2 Resource dice. The one with more resources chooses who goes first. @@ TB3
+~ Každý hodí 2 kostkami surovin. Kdo má víc surovin, určí, kdo začíná.
+2 The second player gains Positive Morale. @@ TB3
+~ Druhý hráč získá pozitivní morálku.
+3 Lay the tiles from the picture and turn them face up. You may rotate them. @@ TB3
+~ Položte dílky z obrázku a otočte je lícem nahoru. Smíte je natočit.
+4 Near tiles, in turns. The second player starts. Next to a Center tile if possible. @@ TB3
+~ Blízké dílky, střídavě. Začíná druhý hráč. Pokud to jde, vedle středového dílku.
+5 The first player lays a Starting tile next to a Near tile. The second player lays the other one as far away as possible. @@ TB3
+~ První hráč položí startovní dílek vedle blízkého. Druhý hráč položí svůj co nejdál od něj.
+6 Far tiles, in turns. The first player starts. Your first one goes next to your Starting tile. @@ TB3
+~ Daleké dílky, střídavě. Začíná první hráč. Váš první patří vedle vašeho startovního dílku.
+- At least two Near tiles must have an Obelisk. @@ TB3
+~ Aspoň dva blízké dílky musí mít Obelisk.
+! The booklet wants the normal placement rules, but these need a Hero next to the tile. While you build the map, nobody has a Hero there. Agree on what counts. @@ TB3 RB19
+~ Knížka chce běžná pravidla umístění, ta ale potřebují hrdinu vedle dílku. Při stavbě mapy tam žádný není. Domluvte se, co platí.
+
+=== rules/tournament/scoring
+group: O
+title: Tournament: Victory Points
+title.cs: Turnaj: vítězné body
+status: undefined
+cites: TB3 TB4 TB6 TB8
+findings: R-37
+aliases: victory points, vp, vítězné body, skóre
+related: rules/tournament/format
+s Count these points at the end.
+~ Na konci spočítejte tyto body.
+T victory-points
+- The pile of Removed Artifacts counts too. @@ TB4
+~ Počítá se i hromádka vyřazených artefaktů.
+! The booklet has no tie-breaker. It also does not limit the points for a Secondary Hero. @@ TB3
+~ Knížka neřeší rovnost bodů. Neomezuje ani body za sekundárního hrdinu.
+
+=== rules/tournament/additional-rules
+group: O
+title: Tournament: additional rules
+title.cs: Turnaj: další pravidla
+status: undefined
+cites: TB4
+findings: R-36 R-37
+aliases: mulligan, diplomacy, hourglass of the evil hour, redwood observatory
+related: rules/tournament/format rules/rounds/morale rules/cards/search-remove
+s Seven rules for every tournament scenario.
+~ Sedm pravidel pro každý turnajový scénář.
+1 Take the Ability card Diplomacy out of the game. @@ TB4
+~ Vyndejte ze hry kartu dovednosti Diplomacy.
+2 Take the Artifact Hourglass of the Evil Hour out of the game. @@ TB4
+~ Vyndejte ze hry artefakt Hourglass of the Evil Hour.
+3 Once, in round 1, you may shuffle your hand back into the deck and draw a new one. @@ TB4
+~ Jednou, v 1. kole, smíte zamíchat ruku zpět do balíčku a dobrat novou.
+4 The second player starts with a Morale token. @@ TB4
+~ Druhý hráč začíná se žetonem morálky.
+5 New use of a Morale token: discard all the cards of a Search and do the Search again. @@ TB4
+~ Nové použití žetonu morálky: odhoďte všechny karty z prohlížení a proveďte ho znovu.
+6 Put Removed Artifacts next to your deck. They count for the final score. @@ TB4
+~ Vyřazené artefakty odkládejte vedle balíčku. Počítají se do konečného skóre.
+7 At the Redwood Observatory you may rotate one adjacent tile without a Hero on it. @@ TB4
+~ V Sekvojové rozhledně smíte otočit jeden sousední dílek, na kterém není hrdina.
+! At the start of round 1 nobody has a hand yet. See the ruling about the redraw. @@ TB4 RB10
+~ Na začátku 1. kola ještě nikdo karty v ruce nemá. Viz rozhodnutí o výměně ruky.
+
+=== rules/tournament/optional-decks
+group: O
+title: Optional: split Artifact and Spell decks
+title.cs: Nepovinné: rozdělené balíčky artefaktů a kouzel
+cites: TB4 RB14
+aliases: split decks, minor, major, relic, basic spell, expert spell
+related: rules/cards/artifacts rules/cards/mage-guild rules/optional/list
+s The better the place on the map, the better the deck. You may use this in any scenario.
+~ Čím lepší místo na mapě, tím lepší balíček. Lze použít v libovolném scénáři.
+- Three Artifact decks: Minor, Major, Relic. Two Spell decks: Basic and Expert. Magic Arrow is Basic. @@ TB4
+~ Tři balíčky artefaktů: malé, velké, relikvie. Dva balíčky kouzel: základní (Basic) a pokročilá (Expert). Magický šíp je základní.
+- **Starting and Far tiles**: Minor Artifacts, Basic spells. @@ TB4
+~ **Startovní a daleké dílky**: malé artefakty, základní kouzla.
+- **Near tiles**: Minor or Major Artifacts, all spells. @@ TB4
+~ **Blízké dílky**: malé nebo velké artefakty, všechna kouzla.
+- **Center tiles**: all Artifacts, all spells. @@ TB4
+~ **Středové dílky**: všechny artefakty, všechna kouzla.
+! The rule does not say which Spell deck the Mage Guild uses. @@ TB4
+~ Pravidlo neříká, který balíček kouzel používá Cech mágů.
+
+=== rules/tournament/creator
+group: O
+title: Make your own scenario
+title.cs: Vlastní scénář
+cites: TB9 TB10
+aliases: scenario creator, custom scenario, vlastní scénář
+related: rules/optional/list rules/tournament/map-building
+s A checklist from the Tournament Book.
+~ Kontrolní seznam z Knihy turnajů.
+1 Name, number of players and length. The Round tracker ends at 16. @@ TB9
+~ Název, počet hráčů a délka. Počítadlo kol končí číslem 16.
+2 Map: for each player at least 1 Starting, 2 Near and 2 Far tiles. @@ TB9
+~ Mapa: na hráče aspoň 1 startovní, 2 blízké a 2 daleké dílky.
+3 Starting resources, usually 15 Gold, 3 Building Materials, 1 Valuables. @@ TB9
+~ Startovní suroviny, obvykle 15 zlatých, 3 stavební materiály, 1 cennost.
+4 Income, usually 10 Gold. @@ TB9
+~ Příjem, obvykle 10 zlatých.
+5 Starting buildings and units, usually three Bronze units as Few. @@ TB9
+~ Startovní budovy a jednotky, obvykle tři bronzové jednotky jako hrstky.
+6 Bonuses, if you want any. @@ TB9
+~ Bonusy, pokud je chcete.
+7 Rules for special places, above all Obelisk and Dragon Utopia. @@ TB9
+~ Pravidla zvláštních míst, hlavně pro Obelisk a Dračí utopii.
+8 Victory conditions, what happens at the round limit, and timed events. @@ TB9
+~ Podmínky vítězství, co se stane při limitu kol a časované události.
+! Give all players the same access to good tiles. @@ TB9
+~ Dejte všem hráčům stejný přístup k dobrým dílkům.

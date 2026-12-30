@@ -1,0 +1,44 @@
+# Expansion terms. No official Czech name was checked for them (REVIEW R-40), so the app shows them in English and
+# marks the Czech term as "not verified". Columns: id | category | English term | article or location | product
+summon | module | Summon | rules/modules/summon | inferno
+summoned-units-deck | module | Summoned Units deck | rules/modules/summon | conflux
+elemental-damage | module | Elemental damage | rules/modules/elemental | conflux
+elemental-tile | module | Elemental tile | rules/modules/elemental | conflux
+school-of-magic | module | School of Magic | rules/modules/schools | fortress
+permanent-card | module | Permanent card | rules/modules/permanent | rampart
+war-machine | module | War Machine | rules/modules/war-machines | rampart
+event-card | module | Event card | rules/modules/events | fortress
+empowered-statistic-card | module | Empowered Statistic card | rules/modules/empowered-statistics | inferno
+random-town | module | Random Town | rules/modules/random-town | inferno
+town-card | module | Town card | rules/modules/random-town | sg-regular
+subterranean-tile | module | Subterranean tile | rules/modules/subterranean | stronghold
+subterranean-gate | module | Subterranean Gate | rules/modules/subterranean | stronghold
+one-way-monolith | module | One-way Monolith | rules/modules/monoliths | conflux
+two-way-monolith | module | Two-way Monolith | rules/modules/monoliths | conflux
+time-token | module | Time token | rules/modules/time-tokens | conflux
+spell-scroll | module | Spell Scroll | rules/modules/spell-scrolls | stronghold
+quicksand-token | module | Quicksand token | rules/modules/board-tokens | stronghold
+land-mine-token | module | Land Mine token | rules/modules/board-tokens | sg-regular
+force-field-token | module | Force Field token | rules/modules/board-tokens | sg-regular
+attack-token | module | Attack token | rules/modules/status-tokens | stronghold
+weakness-token | module | Weakness token | rules/modules/status-tokens | cove
+corrosion-token | module | Corrosion token | rules/modules/status-tokens | stronghold
+clone-token | module | Clone token | rules/modules/status-tokens | cove
+sea-tile | module | Sea tile | rules/modules/sea | cove
+whirlpool-token | module | Whirlpool token | rules/modules/sea | cove
+ship-model | module | Ship | rules/modules/sea | sg-regular
+pandoras-box-card | module | Pandora's Box card | rules/modules/pandora | sg-regular
+chaos-cards | module | Chaos cards | rules/modules/advanced-settings | sg-regular
+gold-pool | module | Gold Pool | rules/modules/advanced-settings | sg-regular
+draft-start | module | Draft Start | rules/modules/advanced-settings | sg-regular
+neutral-army-setting | module | Neutral Army | rules/modules/advanced-settings | sg-regular
+naval-combat | module | Naval Combat | rules/modules/naval | naval-battles
+creature-bank | module | Creature Bank | rules/modules/creature-banks | naval-battles
+stack-token | module | Stack token | rules/modules/creature-banks | naval-battles
+empowered-ability-card | module | Empowered Ability card | rules/modules/empowered-ability | naval-battles
+adventure-mode | battlefield | Adventure Mode | rules/battlefield/adventure | battlefield
+skirmish-mode | battlefield | Skirmish Mode | rules/battlefield/skirmish | battlefield
+initiative-token | battlefield | Initiative token | rules/battlefield/combat | battlefield
+deployment-zone | battlefield | Deployment zone | rules/battlefield/combat | battlefield
+morale-deck | battlefield | Morale deck | rules/battlefield/morale-decks | battlefield
+victory-points | tournament | Victory Points | rules/tournament/scoring | core

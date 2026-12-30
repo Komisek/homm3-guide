@@ -1,0 +1,137 @@
+# Group B - Setup
+
+=== rules/setup/steps
+group: B
+title: Setup in short
+title.cs: Příprava hry ve zkratce
+cites: RB8 RB9
+terms: game-setup
+related: rules/setup/starting-deck rules/setup/difficulty rules/setup/first-player rules/setup/shared-decks
+s The Rulebook sets a game up in 22 steps. The setup wizard (Play tab) turns them into a checklist for your scenario and your boxes.
+~ Pravidla připravují hru ve 22 krocích. Průvodce přípravou (záložka Hra) z nich udělá seznam pro váš scénář a vaše krabice.
+1 Choose the scenario, the factions and the Main Heroes. @@ RB8
+~ Vyberte scénář, frakce a hlavní hrdiny.
+2 Take the faction kits: Hero card, models, Town Board with building tiles, Unit cards, cubes and the three Town action tokens. @@ RB8
+~ Vezměte si sady frakcí: kartu hrdiny, figurky, desku města s dílky budov, karty jednotek, kostičky a tři žetony městských akcí.
+3 Lay out the map as the scenario shows for your player count. @@ RB8
+~ Vyložte mapu podle scénáře pro váš počet hráčů.
+4 Set up the Town Board: starting buildings, starting income, the three action tokens. @@ RB8
+~ Připravte desku města: výchozí budovy, výchozí příjem a tři žetony akcí.
+5 Take the starting resources; sort all other tokens into shared piles. @@ RB8-9
+~ Vezměte si výchozí suroviny; ostatní žetony roztřiďte do obecné zásoby.
+6 Build the starting deck of 9 cards and shuffle it. @@ RB9
+~ Sestavte startovní balíček 9 karet a zamíchejte ho.
+7 Prepare the shared decks: Ability, Artifact, Spell, four Neutral Unit decks, Astrologers Proclaim. @@ RB9
+~ Připravte společné balíčky: dovednosti, artefakty, kouzla, čtyři balíčky neutrálních jednotek a hvězdářské vyhlášky.
+8 Choose the difficulty and take the Starting Bonus. @@ RB9
+~ Zvolte obtížnost a vezměte si počáteční bonus.
+9 Put out the Combat board, the Round tracker and the Hero models, then decide who starts. @@ RB9
+~ Vyložte desku bojiště, počítadlo kol a figurky hrdinů a určete, kdo začíná.
+
+=== rules/setup/faction-kit
+group: B
+title: The faction kit
+title.cs: Sada frakce
+cites: RB8 IS4 IS8
+terms: hero-card town-board building-tile hero-model
+related: rules/heroes/hero-card rules/units/card
+s Everything one player needs for their faction.
+~ Vše, co jeden hráč potřebuje pro svou frakci.
+- 1 double-sided Hero card and 2 Hero models. Each side of the card is a different Hero of the same faction. @@ RB8 IS4
+~ 1 oboustranná karta hrdiny a 2 figurky hrdinů. Na každé straně karty je jiný hrdina téže frakce.
+- 1 Town Board and 7 building tiles @@ RB8
+~ 1 deska města a 7 dílků budov
+- 7 double-sided Unit cards: Few on one side, Pack on the other. The Pack side is the one with the shiny foil. @@ RB8 IS8
+~ 7 oboustranných karet jednotek: na jedné straně hrstka, na druhé tlupa. Tlupa je strana s lesklou fólií.
+- 3 Specialty cards and 1 Ability card of the chosen Hero @@ RB8
+~ 3 karty zaměření a 1 karta dovednosti zvoleného hrdiny
+- 20 faction cubes and the Build, Population and Spell Book tokens @@ RB8
+~ 20 frakčních kostiček a žetony výstavby, populace a knihy kouzel
+- The faction colour is on the borders of its cards and boards. @@ IS4
+~ Barvu frakce poznáte podle okrajů jejích karet a desek.
+
+=== rules/setup/starting-deck
+group: B
+title: The starting deck of 9 cards
+title.cs: Startovní balíček 9 karet
+cites: RB9 RB12 RB13 AA4 IS8
+terms: deckbuilding statistics-card specialty-card
+related: rules/heroes/hero-card rules/cards/deck faq/AA-p04-06
+s Your Hero card tells you which nine cards you start with. After that its statistics are not used again.
+~ Karta hrdiny určuje, kterých devět karet máte na začátku. Potom už se její statistiky nepoužívají.
+- **Statistic cards**: as many Attack, Defense, Power and Knowledge cards as the four numbers on the Hero card. @@ RB9 RB12
+~ **Základní karty**: tolik karet útoku, obrany, moci a vědomostí, kolik říkají čtyři čísla na kartě hrdiny.
+- **Magic Arrow**: 1 copy for a Hero of Might, 2 copies for a Hero of Magic. @@ RB9
+~ **Magický šíp**: 1 karta pro hrdinu síly, 2 karty pro hrdinu magie.
+- **Ability**: the Hero's starting Ability card. Take it out of the Ability deck before you shuffle that deck. @@ RB9 IS8
+~ **Dovednost**: výchozí karta dovednosti hrdiny. Vyndejte ji z balíčku dovedností dřív, než ho zamícháte.
+- **Specialty**: the Specialty card marked I. The cards IV and VI wait for those levels. @@ RB9 AA4 IS7
+~ **Zaměření**: karta zaměření označená I. Karty IV a VI čekají na tyto úrovně.
+- Shuffle the nine cards and put the deck face down next to the Hero card. @@ RB9
+~ Devět karet zamíchejte a balíček položte lícem dolů vedle karty hrdiny.
+! Always end up with exactly 9 cards. If the count is off, check the number of Magic Arrows first. @@ RB13 IS8
+~ Balíček musí mít přesně 9 karet. Když počet nesedí, zkontrolujte nejdřív počet Magických šípů.
+
+=== rules/setup/shared-decks
+group: B
+title: Shared decks and discard piles
+title.cs: Společné balíčky a odhazovací hromádky
+cites: RB9 IS6 IS9 IS15
+terms: ability-card artifact-card spell-card neutral-unit-card discard-pile
+related: rules/cards/search-remove rules/units/neutral
+s Three decks for Searches, four decks of Neutral Units and the Astrologers Proclaim deck lie next to the map.
+~ Vedle mapy leží tři balíčky pro Nahlédnutí, čtyři balíčky neutrálních jednotek a balíček hvězdářských vyhlášek.
+- **Ability, Artifact, Spell**: shuffle each deck and turn its top card face up next to it. That starts the discard pile. @@ RB9
+~ **Dovednosti, artefakty, kouzla**: každý balíček zamíchejte a vrchní kartu otočte vedle něj lícem vzhůru. Tím vznikne odhazovací hromádka.
+- These three discard piles are never empty. If a Search takes the last card, turn up the top card of the deck. @@ IS9 IS15
+~ Tyto tři hromádky nejsou nikdy prázdné. Když při Nahlédnutí vezmete poslední kartu, otočte vrchní kartu balíčku.
+- **Neutral Units**: sort them by the card back into Bronze, Silver, Gold and Azure, shuffle each deck and leave room for its discard pile. @@ RB9 IS6
+~ **Neutrální jednotky**: roztřiďte je podle rubu na bronzové, stříbrné, zlaté a azurové, každý balíček zamíchejte a nechte místo na odhazovací hromádku.
+- **Astrologers Proclaim**: shuffle the deck and put it by the Round tracker. @@ RB9
+~ **Hvězdářské vyhlášky**: balíček zamíchejte a položte k počítadlu kol.
+- Statistic cards nobody needs can go back into the box. @@ IS9
+~ Základní karty, které nikdo nepotřebuje, můžete vrátit do krabice.
+
+=== rules/setup/difficulty
+group: B
+title: Difficulty and Starting Bonus
+title.cs: Obtížnost a počáteční bonus
+cites: RB9 RB35 MC32
+findings: R-28
+terms: difficulty-easy difficulty-normal difficulty-hard difficulty-impossible starting-bonuses
+related: rules/combat/neutral-setup rules/optional/list
+s You choose one of four difficulty levels. It decides your Starting Bonus and how many Neutral Units guard each field.
+~ Volíte jednu ze čtyř obtížností. Určuje počáteční bonus a počet neutrálních jednotek na políčkách.
+- **Easy**: roll 2 Resource dice and take both results, or Search (2) the Artifact deck twice. @@ RB35
+~ **Snadná**: hoďte 2 kostkami surovin a vezměte si oba výsledky, nebo dvakrát Nahlédněte (2) do balíčku artefaktů.
+- **Normal**: roll 2 Resource dice and take one result, or Search (2) the Artifact deck once. @@ RB35
+~ **Normální**: hoďte 2 kostkami surovin a vezměte si jeden výsledek, nebo jednou Nahlédněte (2) do balíčku artefaktů.
+- **Hard**: roll 1 Resource die, or turn up Artifact cards until a Minor Artifact appears and take that one. @@ RB35
+~ **Obtížná**: hoďte 1 kostkou surovin, nebo otáčejte karty artefaktů, dokud se neobjeví malý artefakt, a ten si vezměte.
+- **Impossible**: no bonus. @@ RB35
+~ **Nemožná**: žádný bonus.
+- Shuffle the Artifact deck once all bonuses are taken. @@ RB35
+~ Až si všichni vezmou bonus, balíček artefaktů zamíchejte.
+T field-difficulty
+! Campaign chapters do not name a difficulty. The setup wizard therefore asks you, and the scenario's own bonus list replaces the general one. @@ RB9 MC18-20
+~ Kapitoly o kampaních obtížnost neurčují. Průvodce přípravou se proto zeptá vás a místo obecného bonusu platí bonusy ze scénáře.
+
+=== rules/setup/first-player
+group: B
+title: Who starts
+title.cs: Kdo začíná
+cites: RB9 IS9 IS11 TB3 BF4
+findings: R-21
+related: rules/rounds/turn
+s Look into the scenario first. If it says nothing, use the Rulebook method.
+~ Nejdřív se podívejte do scénáře. Když nic neříká, použijte postup z pravidel.
+- **Rulebook**: the player who names five Neutral Units fastest, or the highest roll of the Attack die. @@ RB9
+~ **Pravidla**: začíná ten, kdo nejrychleji vyjmenuje pět neutrálních jednotek, nebo kdo hodí nejvíc kostkou útoku.
+- **Introduction Scenario**: Necropolis always starts. @@ IS9
+~ **Úvodní scénář**: vždy začíná Nekropole.
+- **Tournament**: each player rolls 2 Resource dice; the larger amount of resources starts, the other player gets a Morale token. @@ TB3
+~ **Turnaj**: každý hodí 2 kostkami surovin; začíná ten s větším množstvím surovin a druhý hráč dostane žeton morálky.
+- **Battlefield modes**: the higher result on 2 Resource dice. @@ BF4
+~ **Módy Battlefield**: vyšší výsledek na 2 kostkách surovin.
+- The starting player and the turn order then stay the same for the whole game. @@ IS11
+~ Začínající hráč a pořadí tahů se pak celou hru nemění.

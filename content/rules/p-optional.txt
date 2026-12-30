@@ -1,0 +1,45 @@
+# Group P - Optional rules
+
+=== rules/optional/list
+group: P
+title: The 14 optional rules
+title.cs: 14 volitelných pravidel
+cites: RB34
+terms: customising-the-game-optional-rules-difficulty
+related: rules/setup/difficulty
+s Agree on them before the game. The Rulebook sorts them by what they do to the difficulty.
+~ Domluvte se na nich před hrou. Pravidla je řadí podle toho, co udělají s obtížností.
+# Harder
+~ Těžší hra
+- A flagged Town gives no resources, but you may use the buildings of a captured Town. @@ RB34
+~ Obsazené město nedává suroviny, ale budovy obsazeného města smíte používat.
+- No rerolls of any dice. @@ RB34
+~ Žádné přehazování kostek.
+- Every Resource and Treasure die result gives only 1 resource. @@ RB34
+~ Každý výsledek kostky surovin a pokladu dává jen 1 surovinu.
+- No Starting Bonus. @@ RB34
+~ Žádný počáteční bonus.
+# Easier
+~ Lehčí hra
+- Every player starts with a Secondary Hero. @@ RB34
+~ Každý hráč začíná se sekundárním hrdinou.
+- Every attack deals at least 1 damage. @@ RB34
+~ Každý útok způsobí aspoň 1 poškození.
+- Mines and Settlements pay double income. @@ RB34
+~ Doly a osady dávají dvojnásobný příjem.
+- You may trade at any time. A Trading Post becomes Visitable and gives 1 Artifact card. @@ RB34
+~ Směňovat můžete kdykoli. Tržiště je pak k objevení a dává 1 kartu artefaktu.
+- Continuing a Combat costs no Movement Points. @@ RB34
+~ Pokračování souboje nestojí body pohybu.
+# Different
+~ Jiná hra
+- The Attack die no longer changes the damage. Abilities may still use it. @@ RB34
+~ Kostka útoku už nemění poškození. Schopnosti ji dál mohou používat.
+- Draw an Astrologers Proclaim card in Resource rounds too. @@ RB34
+~ Hvězdářskou vyhlášku lízejte i ve Výrobních kolech.
+- Never draw Astrologers Proclaim cards. @@ RB34
+~ Hvězdářské vyhlášky nelízejte vůbec.
+- In rounds 4, 8 and 12 remove the black cubes from all Visitable fields. @@ RB34
+~ V kolech 4, 8 a 12 odstraňte černé kostičky ze všech políček k objevení.
+- Cards that would go to your hand go to your discard pile instead. @@ RB34
+~ Karty, které by šly do ruky, jdou místo toho na odhazovací hromádku.

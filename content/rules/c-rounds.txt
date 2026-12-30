@@ -1,0 +1,149 @@
+# Group C - Rounds and turns
+
+=== rules/rounds/round-types
+group: C
+title: Round types and income
+title.cs: Typy kol a příjem
+status: official-later-text
+findings: R-05
+cites: RB9 AA3 IS19
+terms: round-order resource-round astrologers-round round-tracker
+related: rules/rounds/start-of-round rules/resources/basics faq/AA-p03-02
+aliases: income příjem
+s Resource rounds and Astrologers' rounds alternate. Round 1 pays no income.
+~ Výrobní a Hvězdářská kola se střídají. V 1. kole se příjem nevybírá.
+D round-track
+- **Round 1**: no income. You only have the starting resources of the scenario. @@ AA3
+~ **1. kolo**: žádný příjem. Máte jen výchozí suroviny ze scénáře.
+- **Even rounds (2, 4, 6 ...)** are Astrologers' rounds: draw one Astrologers Proclaim card, read it aloud and resolve it. It applies to all players. @@ RB9 IS19
+~ **Sudá kola (2, 4, 6 …)** jsou Hvězdářská: lízněte jednu hvězdářskou vyhlášku, přečtěte ji nahlas a vyhodnoťte. Platí pro všechny hráče.
+- **Odd rounds from round 3 on** are Resource rounds: every player collects the income shown on the Town Board. @@ RB9 IS19
+~ **Lichá kola od 3. kola** jsou Výrobní: každý hráč si vezme příjem podle desky města.
+- On the Round tracker the upper row (crystals) marks Resource rounds, the lower row (sextant) Astrologers' rounds. @@ IS19
+~ Na počítadle kol je horní řada (krystaly) pro Výrobní kola a spodní řada (sextant) pro Hvězdářská.
+! The Rulebook itself does not mention that round 1 has no income. The rule comes from the designers' answers. @@ RB9 AA3
+~ Samotná pravidla neříkají, že 1. kolo je bez příjmu. Pravidlo pochází z odpovědí autorů.
+
+=== rules/rounds/start-of-round
+group: C
+title: Start and end of a round
+title.cs: Začátek a konec kola
+cites: RB9 RB10 IS11 IS19 AA3
+related: rules/rounds/round-types rules/rounds/timed-events rules/team/alliance
+s Move the round marker, refresh your tokens, then resolve what the round type asks for.
+~ Posuňte ukazatel kola, obnovte žetony a pak vyhodnoťte, co přináší typ kola.
+1 Move the black cube one space on the Round tracker after every player has had a turn. @@ RB9
+~ Když odehrají všichni hráči, posuňte černou kostičku na počítadle kol o jedno pole.
+2 Refresh: Movement Points back, the three Town action tokens face up, all Expert uses back. @@ IS19 RB10
+~ Obnovte: body pohybu, tři žetony městských akcí i využití pokročilých efektů.
+3 Resource round: everyone takes income. Astrologers' round: draw and resolve one Astrologers Proclaim card. @@ RB9
+~ Výrobní kolo: všichni vyberou příjem. Hvězdářské kolo: lízněte a vyhodnoťte jednu hvězdářskou vyhlášku.
+4 Resolve scenario events that belong to this round. @@ RB10
+~ Vyhodnoťte události scénáře, které patří k tomuto kolu.
+5 Take turns in the fixed player order. In an Alliance game the teams alternate. @@ IS11 AA3
+~ Hráči hrají v pevném pořadí. V Alianci se střídají týmy.
+- If an Astrologers card cannot be resolved by all players at once, go in turn order from the first player. An Event card goes clockwise from the player who drew it. @@ AA9
+~ Když nelze hvězdářskou vyhlášku vyhodnotit současně, postupujte v pořadí tahů od prvního hráče. Karta události jde po směru hodinových ručiček od hráče, který ji lízl.
+
+=== rules/rounds/turn
+group: C
+title: Your turn
+title.cs: Váš tah
+cites: RB10 RB12 IS22 AA4
+terms: player-turn hand-limit
+related: rules/rounds/town-actions rules/rounds/movement-points rules/rounds/morale rules/cards/when
+s Fix your hand, then act in any order you like: move, visit, fight, use the Town, play cards.
+~ Upravte si ruku a pak jednejte v libovolném pořadí: pohyb, návštěvy, souboje, město, karty.
+1 **Hand**: if you hold more cards than your limit, discard down to it. Then you may discard more cards, and draw up to the limit. @@ RB10 IS22
+~ **Ruka**: máte-li víc karet, než je limit, odhoďte přebytek. Pak můžete odhodit další karty a dobrat do limitu.
+2 **Act** in any order and as often as your points and tokens allow. After a Combat you may go on with the Movement Points you have left. @@ RB10
+~ **Akce** v libovolném pořadí, dokud stačí body a žetony. Po souboji můžete pokračovat se zbylými body pohybu.
+3 **End**: if you gained Negative Morale while you already had it, discard your whole hand now. @@ RB10 IS21
+~ **Konec**: pokud jste získali negativní morálku a už jste ji měli, odhoďte teď celou ruku.
+- Hand limit by Hero level: 4 cards (levels 1-2), 5 (levels 3-4), 6 (levels 5-6), 7 (level 7). @@ RB12
+~ Limit karet podle úrovně hrdiny: 4 (úrovně 1-2), 5 (úrovně 3-4), 6 (úrovně 5-6), 7 (úroveň 7).
+- You may switch freely between your Main Hero and your Secondary Hero. Count their Movement Points separately. @@ AA4
+~ Hlavního a sekundárního hrdinu můžete libovolně střídat. Body pohybu počítejte každému zvlášť.
+
+=== rules/rounds/town-actions
+group: C
+title: Town actions: Build, Population, Spell Book
+title.cs: Městské akce: výstavba, populace, kniha kouzel
+cites: RB10 RB15 RB17 RB26 IS20 IS21 AA5 AA11
+findings: R-18
+terms: town-actions build-token population-token spell-book-token
+related: rules/town/build rules/town/recruit-reinforce rules/cards/mage-guild rules/heroes/secondary-hero
+s Three tokens, each usable once per round. You do not have to be in your Town.
+~ Tři žetony, každý jednou za kolo. Nemusíte být ve svém městě.
+- **Build**: put up one building and pay its cost. @@ RB10 RB17
+~ **Výstavba**: postavte jednu budovu a zaplaťte ji.
+- **Population**: recruit and reinforce units until your resources run out, or hire a Secondary Hero. @@ RB10 RB26 IS20-21
+~ **Populace**: naverbujte a posilte tolik jednotek, kolik zaplatíte, nebo najměte sekundárního hrdinu.
+- **Spell Book**: buy a spell if you have a Mage Guild. Not in the round in which you built it. @@ RB10 RB15 AA5
+~ **Kniha kouzel**: kupte kouzlo, máte-li Cech mágů. Ne v kole, kdy jste ho postavili.
+- Flip the token when you use it. All three are ready again at the start of the next round. @@ RB10
+~ Použitý žeton otočte. Na začátku dalšího kola jsou všechny tři znovu připravené.
+- You may also use them in another player's turn, even just before a Combat starts, but never during a Combat. @@ RB10 IS20
+~ Můžete je použít i v tahu jiného hráče, dokonce těsně před soubojem, ale nikdy během souboje.
+- Your Hero can be anywhere on the map. @@ AA11
+~ Váš hrdina může být kdekoli na mapě.
+
+=== rules/rounds/movement-points
+group: C
+title: Movement Points
+title.cs: Body pohybu
+cites: RB10 RB11 RB19 RB29 AA3 IS11 IS27
+findings: R-11
+terms: movement-points-mp movement-token movement-actions
+related: rules/map/movement rules/map/discover-place rules/combat/length rules/map/fields
+aliases: MP BP
+s The Main Hero has 3 Movement Points per round, a Secondary Hero 2. Each point buys one of these actions.
+~ Hlavní hrdina má 3 body pohybu na kolo, sekundární 2. Za každý bod můžete udělat jednu z těchto věcí.
+- Move the Hero one field. @@ RB10
+~ Posunout hrdinu o jedno políčko.
+- Turn up a face-down tile next to the Hero's field. @@ RB10
+~ Otočit neprozkoumaný dílek vedle hrdinova políčka.
+- Place a new Far tile from your own pool, if the scenario gives you one. @@ RB10 RB19
+~ Přiložit nový daleký dílek ze své zásoby, pokud vám ji scénář dává.
+- Continue a Combat against Neutral Units for one more Combat round. @@ RB10 RB29
+~ Pokračovat v souboji s neutrálními jednotkami o jedno klání.
+- Use the field your Hero is standing on once more, for example a Trading Post. @@ AA3 IS27
+~ Znovu použít políčko, na kterém hrdina stojí, třeba Tržiště.
+- Flip a Movement token for each point you spend. Points do not carry over to the next round. @@ RB10 IS11
+~ Za každý utracený bod otočte žeton pohybu. Nevyužité body se do dalšího kola nepřenášejí.
+
+=== rules/rounds/morale
+group: C
+title: Morale
+title.cs: Morálka
+cites: RB10 RB40 IS21 AA4 AA11
+findings: R-15
+terms: morale-actions positive-morale negative-morale morale-token
+related: faq/AA-p04-03 faq/AA-p11-04
+s You hold at most one Morale token. Positive Morale is a small reserve, a second Negative Morale costs you your hand.
+~ Můžete mít nejvýš jeden žeton morálky. Pozitivní morálka je malá rezerva, druhá negativní vás stojí celou ruku.
+- Spend a **Positive** token at any time, also in Combat, for one of three things: draw 1 card, or discard any number of cards and draw as many, or reroll a die you have just rolled. @@ RB10 RB40 IS21
+~ **Pozitivní** žeton utratíte kdykoli, i v souboji, za jednu ze tří věcí: doberte 1 kartu, nebo odhoďte libovolný počet karet a stejný počet doberte, nebo přehoďte kostku, kterou jste právě hodili.
+- Gaining a second Positive token? You may spend the first one on the spot and then take the new one. @@ IS21
+~ Získáváte druhý pozitivní žeton? První můžete hned utratit a pak si vzít nový.
+- Positive and Negative cancel each other out: you end up with no token. @@ RB10 IS21
+~ Pozitivní a negativní se navzájem ruší: zůstanete bez žetonu.
+- One **Negative** token does nothing by itself. If you gain another one while you hold it, you discard your whole hand at the end of your turn. @@ RB10 IS21
+~ Jeden **negativní** žeton sám nic nedělá. Když ale získáte další, na konci tahu odhodíte celou ruku.
+- Necropolis ignores Morale completely. @@ RB10 IS21
+~ Nekropole morálku úplně ignoruje.
+! Rerolling a die that an opponent rolled is not covered by any official text. @@ RB10 IS21
+~ Jestli smíte přehodit kostku, kterou hodil soupeř, neřeší žádný oficiální text.
+
+=== rules/rounds/timed-events
+group: C
+title: Scenario events
+title.cs: Události scénáře
+cites: RB10
+related: rules/rounds/start-of-round
+s Many scenarios list events that happen in a certain round or when something is done.
+~ Mnoho scénářů má události, které nastanou v určitém kole nebo po splnění podmínky.
+- The round guide shows them when they are due. In campaigns they stay hidden until then, so that the story is not spoiled.
+~ Průvodce kolem je ukáže, až na ně přijde řada. V kampaních zůstávají do té doby skryté, aby neprozradily děj.
+- The app gives the instruction in its own words and the page. The story text is in the Mission Book. @@ RB10
+~ Aplikace uvádí pokyn vlastními slovy a stránku. Příběh si přečtěte v Knize misí.

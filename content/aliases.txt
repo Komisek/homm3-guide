@@ -1,0 +1,37 @@
+# Different names for one thing. Search treats all names on a line as equal. (REVIEW D-19 and the glossary.)
+Astrologers Answer | Designer's Commentary | Odpovědi hvězdářů
+Introduction Scenario | Rulebook Supplement | Úvodní scénář | tutorial
+Additional Content | SG2 | Stretch Goals Regular
+Wolf Raiders | Wolf Riders | Wolf Rider
+Stack token | Stacked Unit token
+Empowered Statistic card | Empowered Statistics card
+Subterranean | Subterrain | underground | podzemí
+Monolith model | Monolith token | monolit
+Creature Bank token | Location Tile | banka tvorů
+Town cards | Random Town cards | karty měst
+Dragon Slayer | The Dragon Slayer
+Wall card | Gates & Walls card | hradby
+Movement Point | MP | BP | bod pohybu
+Hit points | HP | health | životy
+Search | Nahlédni | look at the top cards
+Remove | vyřadit | trash
+Few | hrstka | A Few
+Pack | tlupa
+Recruit | verbovat | buy units
+Reinforce | posílit | upgrade units
+Combat round | klání
+Combat | souboj | battle | boj
+Retaliation | odvetný útok | odveta | counterattack
+Paralysis | ochromení | stun
+Main Hero | hlavní hrdina
+Secondary Hero | sekundární hrdina | second hero
+Trading Post | Tržiště | market
+Settlement | Osada
+Mine | Důl
+Sanctuary | Kostel
+Mage Guild | Cech mágů
+Astrologers Proclaim | hvězdářská vyhláška
+Magic Arrow | Magický šíp
+Castle | Hrad
+Dungeon | Kobky
+Necropolis | Nekropole

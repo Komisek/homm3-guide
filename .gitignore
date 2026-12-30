@@ -26,5 +26,6 @@ signing.properties
 *.iml
 .vscode/
 .kotlin/
+__pycache__/
 .DS_Store
 Thumbs.db

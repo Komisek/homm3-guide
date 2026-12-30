@@ -1,0 +1,183 @@
+# Group E - Cards
+
+=== rules/cards/deck
+group: E
+title: Deck, hand and discard pile
+title.cs: Balíček, ruka a odhazovací hromádka
+cites: RB13 AA3 AA8 AA9 AA11 IS13
+terms: draw-deck discard-pile
+related: rules/setup/starting-deck rules/cards/search-remove rules/rounds/turn
+s Your Might and Magic deck grows during the game. Used cards come back when the deck runs out.
+~ Váš balíček Might & Magic během hry roste. Použité karty se vrátí, až balíček dojde.
+- A card you gain goes into your **hand**, unless the effect says otherwise. @@ RB13 AA3
+~ Získaná karta jde rovnou **do ruky**, pokud efekt neříká jinak.
+- A played card goes to your own discard pile once its effect is over. A card with a lasting effect stays on the table until then. @@ RB13 AA8 AA9
+~ Zahraná karta jde na vaši odhazovací hromádku, až její efekt skončí. Karta s trvajícím efektem zůstává do té doby na stole.
+- When you must draw and the deck is empty, shuffle the discard pile into a new deck. @@ RB13 AA11
+~ Když máte dobrat a balíček je prázdný, zamíchejte odhazovací hromádku jako nový balíček.
+- If a card tells you to discard cards, the card itself does not count as one of them. @@ AA9
+~ Když vám karta přikáže odhodit karty, ona sama se mezi ně nepočítá.
+- In Combat lay a played card next to the Combat board, or next to the unit it affects. @@ IS13 AA8
+~ V souboji pokládejte zahranou kartu vedle desky bojiště nebo k jednotce, na kterou působí.
+
+=== rules/cards/search-remove
+group: E
+title: Search (X) and Remove
+title.cs: Nahlédni (X) a vyřazení karty
+cites: RB13 IS9 IS15 AA3
+terms: search-x
+related: rules/setup/shared-decks faq/AA-p03-07
+s Search is how you get new cards. Remove throws a card out of the game for good.
+~ Nahlédnutím získáváte nové karty. Vyřazená karta opouští hru nadobro.
+- **Search (X)**: choose one of two ways. Look at the top X cards of the deck, keep one and discard the rest. Or take the top card of that deck's discard pile without looking at the deck. @@ RB13
+~ **Nahlédni (X)**: vyberte jeden ze dvou způsobů. Prohlédněte si X vrchních karet balíčku, jednu si nechte a ostatní odhoďte. Nebo si místo toho vezměte vrchní kartu odhazovací hromádky.
+- If that empties the discard pile, turn up the top card of the deck as its new start. @@ IS15
+~ Pokud tím hromádka zmizí, otočte vrchní kartu balíčku a začněte jí novou.
+- **Remove**: the card leaves the game and goes back into the box. That is different from discarding. @@ RB13
+~ **Vyřadit**: karta opouští hru a vrací se do krabice. To není totéž co odhodit.
+
+=== rules/cards/effect-types
+group: E
+title: Four kinds of card effects
+title.cs: Čtyři druhy efektů karet
+cites: RB13 RB30 RB40 IS23 AA9
+findings: R-19
+terms: instant-effect activation-effect map-effect ongoing-effect
+related: rules/combat/cards rules/cards/when symbols
+s The symbol on the card tells you when you may play it and how long it works.
+~ Symbol na kartě říká, kdy ji smíte zahrát a jak dlouho působí.
+- **Instant**: works at once and is over. You can play it on the map and in Combat. @@ RB13 RB40 AA9
+~ **Okamžitý efekt**: působí hned a tím končí. Můžete ho zahrát na mapě i v souboji.
+- **Activation**: played while one of your own units is being activated in Combat. @@ RB13 RB40
+~ **Aktivační efekt**: hrajete ho v souboji během aktivace jedné ze svých jednotek.
+- **Map**: only outside Combat. @@ RB13 RB40
+~ **Mapový efekt**: jen mimo souboj.
+- **Ongoing**: stays until it is used up or until your next turn starts, whichever comes first. @@ RB13 RB40
+~ **Dlouhodobý efekt**: trvá, dokud se nevyčerpá nebo dokud nezačne váš další tah, podle toho, co nastane dřív.
+! For Combat the Rulebook adds a second end: Ongoing effects last until the end of that Combat. See the ruling on card timing. @@ RB30
+~ Pro souboj uvádějí pravidla ještě jiný konec: dlouhodobé efekty trvají do konce souboje. Viz rozhodnutí o načasování karet.
+
+=== rules/cards/when
+group: E
+title: When you may play cards
+title.cs: Kdy smíte hrát karty
+cites: AA3 IS23 RB10 AA9
+status: official-later-text
+findings: R-10
+related: rules/combat/cards rules/rounds/town-actions faq/AA-p03-08
+s In your own turn, or in a Combat in which your Main Hero takes part.
+~ Ve svém tahu, nebo v souboji, kterého se účastní váš hlavní hrdina.
+- In another player's turn you may play cards only during such a Combat. @@ AA3 IS23
+~ V tahu jiného hráče smíte hrát karty jen během takového souboje.
+- Your cards cannot help in a Combat your Hero is not part of. That includes Neutral Units you control for another player. @@ IS12 IS23
+~ Vaše karty nemohou pomoci v souboji, kterého se váš hrdina neúčastní. To platí i pro neutrální jednotky, které ovládáte za jiného hráče.
+- Positive Morale and Town actions follow their own rules: Morale at any time, Town actions at any time outside Combat. @@ RB10
+~ Pozitivní morálka a městské akce mají vlastní pravidla: morálka kdykoli, městské akce kdykoli mimo souboj.
+
+=== rules/cards/expert
+group: E
+title: Ability and Statistic cards: Basic and Expert effect
+title.cs: Dovednosti a základní karty: běžný a pokročilý efekt
+cites: RB12 RB13 AA5 IS19
+findings: R-34
+terms: expert-effect statistics-card ability-card
+related: rules/heroes/levels rules/cards/spells
+s These cards have two effects. The Expert effect (crown) is stronger and limited per round.
+~ Tyto karty mají dva efekty. Pokročilý efekt (koruna) je silnější a jeho počet za kolo je omezený.
+- Your Hero level sets how many Expert effects you may play in one round: 0 at level 1, 1 at levels 2-3, 2 at levels 4-5, 3 at levels 6-7. @@ RB12
+~ Počet pokročilých efektů za kolo určuje úroveň hrdiny: 0 na úrovni 1, 1 na úrovních 2-3, 2 na úrovních 4-5, 3 na úrovních 6-7.
+- All uses come back at the start of the next round. @@ IS19
+~ Na začátku dalšího kola se všechna využití obnoví.
+- Some cards, such as Artifacts, give additional Expert uses. @@ AA5
+~ Některé karty, například artefakty, přidávají další využití.
+
+=== rules/cards/specialty
+group: E
+title: Specialty cards
+title.cs: Karty zaměření
+cites: RB9 RB12 IS7 IS22 AA4 AA8 AA9 AA10
+findings: R-04
+terms: specialty-card
+related: rules/heroes/levels faq/AA-p08-11 faq/AA-p09-02
+s Three cards belong to your Hero alone. They are marked I, IV and VI.
+~ Tři karty patří jen vašemu hrdinovi. Jsou označené I, IV a VI.
+- Card I is in your starting deck. Cards IV and VI go into your hand when your Hero reaches level 4 and level 6. @@ RB9 IS22
+~ Karta I je ve startovním balíčku. Karty IV a VI si vezmete do ruky, když hrdina dosáhne úrovně 4 a 6.
+- You recognise them by the Hero's portrait, the numeral and the name printed on the Hero card. @@ IS7
+~ Poznáte je podle portrétu hrdiny, číslice a názvu uvedeného na kartě hrdiny.
+- The name does not limit the target. You may play the card on any unit that its text allows. @@ AA9
+~ Název neomezuje cíl. Kartu můžete zahrát na kteroukoli jednotku, kterou její text dovoluje.
+- A Specialty card is never a spell, even if it works like one. It does not count toward the spell limit, and Knowledge cannot bring it back. @@ AA8 AA10
+~ Karta zaměření není nikdy kouzlo, ani když se tak chová. Nepočítá se do limitu kouzel a vědomosti ji nevrátí.
+
+=== rules/cards/spells
+group: E
+title: Spells and Power
+title.cs: Kouzla a moc
+cites: RB14 IS17 AA3 AA6 AA10 AA11
+terms: spell-card
+related: rules/combat/cards rules/cards/mage-guild rules/modules/schools faq/AA-p06-01
+s Casting is free. You make a spell stronger by adding Power while you cast it.
+~ Seslání je zdarma. Kouzlo zesílíte tím, že při něm přidáte moc.
+- One Spell card per Combat round. Some cards raise this limit. @@ RB14 AA11
+~ Jedna karta kouzla za klání. Některé karty tento limit zvyšují.
+- A spell shows three effects. The first is usually free, the others need the printed amount of Power. @@ IS17
+~ Kouzlo má tři efekty. První je obvykle zdarma, další potřebují uvedené množství moci.
+- Power comes from Power cards, some Artifacts and Abilities, and from other Spell cards that you discard for it. Add as many cards as you like. @@ RB14 IS17
+~ Moc dávají karty moci, některé artefakty a dovednosti a také jiné karty kouzel, které za ni odhodíte. Přidat můžete libovolný počet karet.
+- Power you do not need is lost. @@ RB14
+~ Přebytečná moc propadá.
+- Spell damage is a fixed number. Defense does not reduce it and no die is rolled. @@ AA6 RB27
+~ Poškození kouzlem je pevné číslo. Obrana ho nesnižuje a kostkou se nehází.
+- Rarity: a Basic spell shows one School of Magic symbol, an Expert spell four. @@ AA10
+~ Vzácnost: běžné kouzlo má jeden symbol školy magie, pokročilé čtyři.
+- A Magic Arrow counts as a basic spell and belongs to all schools. @@ AA9 AA10
+~ Magický šíp se počítá jako běžné kouzlo a patří do všech škol.
+
+=== rules/cards/mage-guild
+group: E
+title: The Mage Guild
+title.cs: Cech mágů
+cites: RB15 AA3 AA5
+terms: mage-guild spell-book-token
+related: rules/rounds/town-actions rules/cards/spells rules/cards/search-remove
+s The building that brings you spells: two Searches at once, then one purchase per round.
+~ Budova, která přináší kouzla: hned dvě Nahlédnutí a pak jeden nákup za kolo.
+- When you build it, Search (2) the Spell deck twice. @@ RB15
+~ Po postavení dvakrát Nahlédněte (2) do balíčku kouzel.
+- If the scenario starts you with a Mage Guild, those two spells go into your deck, not into your hand. @@ RB15
+~ Máte-li Cech mágů na začátku podle scénáře, tato dvě kouzla jdou do balíčku, ne do ruky.
+- Later, once per round: pay the cost on the Town Board, flip the Spell Book token and Search (2) the Spell deck. @@ RB15
+~ Později jednou za kolo: zaplaťte cenu z desky města, otočte žeton knihy kouzel a Nahlédněte (2) do balíčku kouzel.
+- You cannot buy a spell in the round in which you built the Guild. @@ RB15 AA5
+~ V kole, kdy jste Cech postavili, kouzlo koupit nemůžete.
+
+=== rules/cards/artifacts
+group: E
+title: Artifacts and Permanent cards
+title.cs: Artefakty a trvalé karty
+cites: RB14 AA9 AA10 MR3
+findings: R-20 R-25
+terms: artifact-card minor-artifact major-artifact relic
+related: rules/cards/search-remove rules/modules/war-machines
+s Artifacts come in three levels, all shuffled into one deck.
+~ Artefakty mají tři úrovně a všechny jsou v jednom balíčku.
+- The levels are Minor, Major and Relic. You tell them apart by the card border. @@ RB14 AA10
+~ Úrovně jsou malý artefakt, velký artefakt a relikvie. Poznáte je podle okraje karty.
+- You find them on the map or with the Treasure die. @@ RB14
+~ Najdete je na mapě nebo díky kostce pokladu.
+- Expansions add Permanent cards. You may have only one in play; to play another, discard the first. @@ AA9 MR3
+~ Rozšíření přidávají trvalé karty. Ve hře můžete mít jen jednu; chcete-li zahrát další, tu první odhoďte.
+
+=== rules/cards/faction-specific
+group: E
+title: Cards for one faction only
+title.cs: Karty jen pro jednu frakci
+cites: RB13 AA10 IS23
+related: faq/AA-p10-04
+s A card with a faction symbol works only for that faction. Necromancy is the example in the Core Game.
+~ Karta se symbolem frakce funguje jen pro ni. V základní hře je to Nekromancie.
+- If you find one that you cannot use while Searching the Ability deck, you may show it, discard it and take a replacement. @@ RB13 AA10
+~ Když při Nahlédnutí do dovedností najdete kartu, kterou nemůžete použít, smíte ji ukázat, odhodit a vzít si náhradní.
+- You may also keep it, but it stays useless for you. @@ AA10 IS23
+~ Můžete si ji i nechat, ale k ničemu vám nebude.

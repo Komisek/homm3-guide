@@ -1,0 +1,130 @@
+# Group A - Start here. Format: see docs/content-pipeline.md
+
+=== rules/start/overview
+group: A
+title: What the game is about
+title.cs: O čem hra je
+cites: RB2 RB6 RB9 RB35
+terms: rulebook mission-book
+related: rules/start/modes rules/start/winning rules/setup/steps rules/rounds/turn
+s Every player leads one faction: a Town, a Main Hero, an army of units and a personal deck of cards. You explore a map of tiles, collect resources, grow your army and fight.
+~ Každý hráč vede jednu frakci: má město, hlavního hrdinu, armádu jednotek a vlastní balíček karet. Prozkoumáváte mapu z dílků, sbíráte suroviny, rozšiřujete armádu a bojujete.
+- A game is always one scenario from a Mission Book. The scenario sets the map, the starting values, the length and the goal. @@ RB8
+~ Hraje se vždy jeden scénář z Knihy misí. Scénář určuje mapu, výchozí hodnoty, délku hry i cíl.
+- The game runs in rounds. In each round every player takes one turn: moves the Hero, visits fields, fights and uses the Town. @@ RB9-10
+~ Hra běží po kolech. V každém kole odehraje každý hráč jeden tah: pohybuje hrdinou, navštěvuje políčka, bojuje a využívá město.
+- Fights take place on a separate Combat board with Unit cards. Cards from your hand can change them. @@ RB29-31
+~ Souboje se odehrávají na samostatné desce bojiště s kartami jednotek. Ovlivnit je můžete kartami z ruky.
+- For a first game use the Introduction Scenario: it teaches the rules step by step with fixed starting cards. @@ IS3-4
+~ Pro první hru použijte úvodní scénář (Introduction Scenario): učí pravidla krok za krokem s předem danými kartami.
+
+=== rules/start/modes
+group: A
+title: Game modes
+title.cs: Herní módy
+cites: RB6 RB33
+terms: clash campaign alliance cooperative
+related: rules/solo/campaign rules/team/alliance rules/team/coop
+s The Rulebook knows four modes. The Mission Books and later books add solo scenarios, the Tournament and the Battlefield modes.
+~ Pravidla znají čtyři módy. Knihy misí a pozdější knihy přidávají sólové scénáře, turnaj a módy Battlefield.
+- **Clash**: every player for themselves, 2-3 players in the Core Game; some later scenarios allow 4. @@ RB6 M211
+~ **Střet**: každý hraje sám za sebe, v základní hře 2-3 hráči; některé pozdější scénáře dovolují 4.
+- **Campaign**: solo play against AI Heroes in linked scenarios played in order. @@ RB6 RB33
+~ **Kampaň**: sólová hra proti AI hrdinům v propojených scénářích, které se hrají po sobě.
+- **Alliance**: two teams of two. It needs an expansion with another faction; its scenarios are in the expansion Mission Books. @@ RB6
+~ **Aliance**: dva týmy po dvou. Potřebujete rozšíření s další frakcí; scénáře jsou v Knihách misí rozšíření.
+- **Cooperative**: 2-3 players share one goal and win or lose together. @@ RB6
+~ **Kooperativní mód**: 2-3 hráči mají společný cíl a společně vyhrají, nebo prohrají.
+
+=== rules/start/winning
+group: A
+title: Winning and being eliminated
+title.cs: Vítězství a vyřazení ze hry
+cites: RB35 MC4 IS26 IS29
+findings: R-42
+terms: victory-conditions
+related: rules/town/capture rules/combat/defeat
+s The scenario sets the goal. The usual one is to take every Town and Settlement of the enemy factions.
+~ Cíl určuje scénář. Obvykle jde o to obsadit všechna města a osady nepřátelských frakcí.
+- Unless the scenario says otherwise, you are out when you control no Town and no Settlement for 3 full rounds. @@ RB35
+~ Neříká-li scénář jinak, vypadáváte, když 3 celá kola neovládáte žádné město ani osadu.
+- You are also out when your Main Hero is beaten while defending your besieged Town and you control no other Town or Settlement. @@ RB35
+~ Vypadáváte také tehdy, když je váš hlavní hrdina poražen při obraně obléhaného města a žádné jiné město ani osadu neovládáte.
+- **Clash**: the last player left wins. With 3 or more players you also win when you hold a faction cube of every opponent still in the game. You take one by beating any Hero of that player or by capturing the faction Town. @@ MC4
+~ **Střet**: vyhrává poslední zbývající hráč. Při 3 a více hráčích vyhráváte i tehdy, když máte frakční kostičku každého soupeře, který je ještě ve hře. Získáte ji porážkou kteréhokoli jeho hrdiny nebo obsazením jeho frakčního města.
+- In Clash the game goes on to the end of the round in which someone meets the goal. @@ MC4
+~ Ve Střetu se dohrává kolo, ve kterém někdo splnil cíl.
+- An eliminated player may still control Neutral Units in other players' Combats. @@ RB35
+~ Vyřazený hráč může dál ovládat neutrální jednotky v soubojích ostatních hráčů.
+- Some scenarios count the enemy faction cubes you have captured. @@ RB35
+~ Některé scénáře počítají ukořistěné kostičky nepřátelských frakcí.
+! The Introduction Scenario words the countdown differently ("your Town", no Settlements). Inside that scenario its own text applies. @@ IS26 IS29
+~ Úvodní scénář popisuje odpočet jinak (jen „vaše město“, bez osad). V tomto scénáři platí jeho vlastní text.
+
+=== rules/start/priority
+group: A
+title: Which text wins
+title.cs: Který text má přednost
+cites: AA3 AA6
+status: official-later-text
+findings: R-20
+related: faq/AA-p03-01 rules/start/open-rulings
+s When two texts disagree, the more specific one wins. The designers' booklet lists the order.
+~ Když si dva texty odporují, vyhrává ten konkrétnější. Pořadí uvádí knížka odpovědí autorů (Astrologers Answer).
+1 Cards in play @@ AA3
+~ Karty ve hře
+2 Unit cards @@ AA3
+~ Karty jednotek
+3 Town Boards @@ AA3
+~ Desky měst
+4 Mission Books (scenario and expansion rules) @@ AA3
+~ Knihy misí (pravidla scénáře a rozšíření)
+5 Rulebook @@ AA3
+~ Pravidla
+- Before you play a card, look at what is already in effect, unit abilities included. @@ AA3
+~ Než zahrajete kartu, podívejte se, co už působí, včetně schopností jednotek.
+! The list does not say where the designers' booklet itself stands. This guide follows its answer when it covers exactly the question asked, and says so.
+~ Seznam neříká, kam patří samotná knížka odpovědí. Tento průvodce se řídí její odpovědí tehdy, když řeší přesně danou otázku, a vždy to uvádí.
+
+=== rules/start/open-rulings
+group: A
+title: Where the official texts are open
+title.cs: Kde oficiální texty nejsou jednoznačné
+cites: AA2 AA3
+related: rules/start/priority
+s Some official texts disagree, and some questions are not answered anywhere. This guide shows both readings and never decides for you.
+~ Některé oficiální texty si odporují a na některé otázky neodpovídá žádný. Průvodce ukazuje obě čtení a nerozhoduje za vás.
+- **Official texts differ**: two official texts say different things and nothing ranks them.
+~ **Oficiální texty se liší**: dva oficiální texty říkají něco jiného a nic neurčuje, který platí.
+- **Not defined by the publisher**: no official text covers the point.
+~ **Vydavatel neurčil**: žádný oficiální text to neřeší.
+- **Clarified later**: a later official text completes or changes the Rulebook.
+~ **Upřesněno později**: pozdější oficiální text pravidla doplňuje nebo mění.
+- Agree on such points before they matter. The choice your group makes is stored as a **table ruling - not official** and shown wherever the rule comes up.
+~ Na takových věcech se domluvte dřív, než na nich začne záležet. Volba vaší skupiny se uloží jako **pravidlo stolu - neoficiální** a ukazuje se všude, kde se pravidlo použije.
+
+=== rules/start/components
+group: A
+title: What is in the Core box
+title.cs: Co je v základní krabici
+cites: RB3 RB4 RB5
+terms: attack-die resource-die treasure-die faction-cube
+related: rules/map/tiles rules/units/card
+s Counts as printed in the Rulebook. The full lists of all products are in the component catalogue (Boxes tab).
+~ Počty podle pravidel. Úplné seznamy všech produktů jsou v katalogu komponent (záložka Krabice).
+- **Map**: 20 tiles - 3 Starting, 9 Far, 6 Near, 2 Center. @@ RB3
+~ **Mapa**: 20 dílků - 3 startovní, 9 dalekých, 6 blízkých, 2 středové.
+- **Dice**: 8 - 2 Attack, 3 Resource, 3 Treasure. @@ RB3
+~ **Kostky**: 8 - 2 kostky útoku, 3 kostky surovin, 3 kostky pokladu.
+- **Unit cards**: 21 faction units and 41 Neutral Units. @@ RB3-4
+~ **Karty jednotek**: 21 frakčních a 41 neutrálních.
+- **Might and Magic cards**: 30 Ability, 32 Artifact, 46 Spell, 18 Specialty and 24 Statistic cards. @@ RB3-4
+~ **Karty Might & Magic**: 30 dovedností, 32 artefaktů, 46 kouzel, 18 zaměření a 24 základních karet.
+- **Other cards**: 20 AI, 5 Fortification (3 Walls, 1 Gate, 1 Arrow Tower), 19 Astrologers Proclaim. @@ RB3-4
+~ **Další karty**: 20 karet AI, 5 karet opevnění (3 hradby, 1 brána, 1 střílna), 19 hvězdářských vyhlášek.
+- **Tokens**: 33 Gold, 21 Building Materials, 16 Valuables, 9 Town action tokens (3 of each), 15 Damage, 6 Paralysis/Defense, 17 Movement, 2 Morale, 1 Grail. @@ RB4-5
+~ **Žetony**: 33 zlata, 21 stavebních materiálů, 16 cenností, 9 městských akcí (po 3), 15 poškození, 6 ochromení/obrany, 17 pohybu, 2 morálky, 1 Grál.
+- **Cubes**: 100 - 20 blue, 20 purple, 20 grey, 40 black. @@ RB5
+~ **Kostičky**: 100 - 20 modrých, 20 fialových, 20 šedých, 40 černých.
+! Recognise the Resource and Treasure dice by their faces, not by their colour: the Introduction Scenario draws the two colours the other way round. @@ RB3 IS9
+~ Kostky surovin a pokladu poznávejte podle stran, ne podle barvy: úvodní scénář je kreslí v prohozených barvách.

@@ -1,0 +1,83 @@
+# Group H - Map
+
+=== rules/map/tiles
+group: H
+title: Reading a map tile
+title.cs: Jak číst dílek mapy
+cites: RB18 RB24 RB40 IS6 IS11 AA4
+terms: map-tile starting-tile far-tile near-tile center-tile blocked-field
+related: rules/map/movement rules/map/fields locations symbols tiles
+s A tile has seven fields. The back shows how far from home and how dangerous it is.
+~ Dílek má sedm políček. Rub ukazuje, jak daleko od domova a jak nebezpečný je.
+D tile-anatomy
+- **Roman numeral** on a field: its difficulty, I to VII. Neutral Units of that strength guard it. @@ RB18 RB40
+~ **Římská číslice** na políčku: jeho obtížnost, I až VII. Hlídají ho neutrální jednotky této síly.
+- **Symbols**: what you get or what you may do there. @@ RB40
+~ **Symboly**: co tam získáte nebo co tam můžete udělat.
+- **Thick yellow border**: a Blocked field, nobody may enter it. @@ RB18 RB24 IS11
+~ **Silný žlutý okraj**: blokované políčko, nikdo na něj nesmí.
+- **Thick line** between two fields: a barrier you cannot cross. Thin lines only separate the fields. @@ AA4
+~ **Silná čára** mezi dvěma políčky: překážka, kterou nepřekročíte. Tenké čáry políčka jen oddělují.
+- **Code** on one field, for example F4: the name of the tile. Setup lists use it. @@ IS6
+~ **Kód** na jednom políčku, například F4: označení dílku. Používají ho seznamy v přípravě.
+D tile-backs
+- Backs: Starting **I**, Far **II-III**, Near **IV-V**, Center **VI-VII**. @@ RB18
+~ Ruby: startovní **I**, daleký **II-III**, blízký **IV-V**, středový **VI-VII**.
+
+=== rules/map/discover-place
+group: H
+title: Discovering and placing tiles
+title.cs: Prozkoumání a přikládání dílků
+cites: RB10 RB19 IS16
+related: rules/rounds/movement-points rules/map/tiles
+s Both cost 1 Movement Point. Discovering turns up a tile that already lies there, placing adds a new one.
+~ Obojí stojí 1 bod pohybu. Prozkoumáním otočíte dílek, který už na mapě leží, přiložením přidáte nový.
+- **Discover**: turn up a face-down tile next to your Hero's field. You may rotate it before you put it back. @@ RB10 IS16
+~ **Prozkoumat**: otočte neprozkoumaný dílek vedle hrdinova políčka. Než ho vrátíte, můžete ho natočit.
+- **Place**: take the top tile of your Far tile pool and put it face up on the map. When the pool is empty, you cannot place any more. @@ RB19
+~ **Přiložit**: vezměte vrchní dílek ze své zásoby dalekých dílků a přiložte ho lícem vzhůru. Když je zásoba prázdná, další už přiložit nemůžete.
+D placement
+- A placed tile must touch the tile your Hero is on and at least two tiles in total. @@ RB19
+~ Přiložený dílek se musí dotýkat dílku, na kterém stojí váš hrdina, a celkem aspoň dvou dílků.
+- However you turn a tile, there must be a path to it. You may not close it off with impassable fields. @@ RB19 IS16
+~ Ať dílek natočíte jakkoli, musí k němu vést cesta. Nesmíte ho uzavřít neprůchodnými políčky.
+- Artwork and symbols do not have to match. @@ IS16
+~ Obrázky ani symboly na sebe navazovat nemusí.
+
+=== rules/map/movement
+group: H
+title: Moving on the map
+title.cs: Pohyb po mapě
+cites: RB10 RB18 RB23 AA3 AA4 IS11 IS30
+related: rules/rounds/movement-points rules/map/fields
+s One field costs 1 Movement Point, always.
+~ Jedno políčko stojí vždy 1 bod pohybu.
+- You cannot cross thick lines or enter Blocked fields, unless a card or the scenario allows it. @@ AA4 IS11
+~ Silné čáry nepřekročíte a na blokovaná políčka nevstoupíte, ledaže to dovolí karta nebo scénář.
+- Every field you enter must be resolved. If there is a Combat, fight first. @@ AA3
+~ Každé políčko, na které vstoupíte, musíte vyhodnotit. Je-li na něm souboj, nejdřív bojujte.
+- You may pass through a field with your own or an allied Hero, but not stop there. @@ AA4
+~ Políčkem s vlastním nebo spojeneckým hrdinou můžete projít, ale ne na něm skončit.
+- Entering a field with an enemy Hero starts a Combat. A Hero in a Sanctuary cannot be attacked: you may only pass through. @@ AA4 RB23 IS30
+~ Vstup na políčko s nepřátelským hrdinou začíná souboj. Na hrdinu v Kostele útočit nelze: políčkem smíte jen projít.
+
+=== rules/map/fields
+group: H
+title: Visiting fields: three categories
+title.cs: Návštěva políček: tři kategorie
+cites: RB19 RB20 AA3 IS27
+findings: R-11
+terms: visitable flaggable revisitable
+related: locations rules/town/settlements-mines rules/rounds/movement-points
+s The category of a location decides whether it works once, belongs to someone, or works every time.
+~ Kategorie lokace určuje, jestli funguje jednou, někomu patří, nebo funguje pokaždé.
+- **Visitable**: works once in the game. Put a black cube on it, even if you turned the offer down. From then on it is an empty field. @@ RB19 IS27
+~ **K objevení**: funguje jednou za hru. Položte na něj černou kostičku, i když jste nabídku odmítli. Od té chvíle je to prázdné políčko.
+- **Flaggable**: belongs to whoever put a cube on it last. Others can take it over. An ally treats it as empty. @@ RB19
+~ **K vlastnění**: patří tomu, kdo na něj položil kostičku naposledy. Ostatní ho mohou převzít. Pro spojence je prázdné.
+- **Revisitable**: works every time you enter it. It never gets a cube. @@ RB19
+~ **K navštěvování**: funguje při každém vstupu. Kostička se na něj nedává.
+- To use the field you are standing on again, pay 1 Movement Point. @@ AA3 IS27
+~ Chcete-li znovu použít políčko, na kterém stojíte, zaplaťte 1 bod pohybu.
+- Empty fields do nothing and have no guards. @@ RB19
+~ Prázdná políčka nic nedělají a nikdo je nehlídá.

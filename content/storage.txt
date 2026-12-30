@@ -1,0 +1,768 @@
+# Example storage profile "two big boxes": where each component family lives. The facts (box, unit, confidence) are
+# checked against analysis/data/box-mapping.json by tools/build_content.py. Confidence labels: photo, inventory,
+# inferred, unknown. This is one owner's packing, not official data.
+
+=== profile two-big-boxes
+title: Two big boxes (example)
+title.cs: Dvě velké krabice (příklad)
+s One owner's packing of the two campaign storage boxes. Import it, then change what is different at your place.
+~ Uložení jednoho majitele ve dvou velkých krabicích z kampaní. Načtěte ho a změňte, co máte jinak.
+
+# ---------------------------------------------------------------- boxes and storage units, top to bottom
+
+=== box B1
+title: Box 1
+title.cs: Krabice 1
+products: core tower-sg rampart fortress inferno battlefield
+s First big box: Core Game, Tower with Stretch Goals, Rampart, Fortress, Inferno and Battlefield.
+~ První velká krabice: základní hra, Tower se Stretch Goals, Rampart, Fortress, Inferno a Battlefield.
+- All directions assume that the box edge next to the white plastic cap is at the bottom of your view.
+~ Všechny směry platí tak, že hrana krabice u bílého plastového krytu je z vašeho pohledu dole.
+
+=== unit B1/DOCS
+title: Books and aids
+title.cs: Knihy a přehledy
+confidence: inventory
+layer: 1
+s On top. The exact order of the stack is not recorded.
+~ Úplně nahoře. Přesné pořadí není zaznamenané.
+- Rulebook, Battlefield Rulebook, Tournament Book, Astrologers Answer
+~ Pravidla, pravidla Battlefield, Kniha turnajů, Astrologers Answer
+- Mission Books: Core, Stretch Goals, Rampart, Fortress, Inferno
+~ Knihy misí: Core, Stretch Goals, Rampart, Fortress, Inferno
+- 7 Player's Aids, 2 Battlefield aids, Trays Guide
+~ 7 přehledových karet, 2 přehledy Battlefield, průvodce tácy
+
+=== unit B1/SEQ-A
+title: Map and player insert
+title.cs: Vložka s mapou a hráčskými deskami
+confidence: photo
+layer: 2
+s The large insert. Which well holds which pile is not recorded.
+~ Velká vložka. Která prohlubeň patří ke které hromádce, není zaznamenané.
+- 56 map tiles in piles sorted by the back: I, II-III, IV-V, VI-VII
+~ 56 dílků mapy v hromádkách podle rubu: I, II-III, IV-V, VI-VII
+- 7 Town Boards and the Hero cards
+~ 7 desek měst a karty hrdinů
+- Some bags with cubes, dice and tokens
+~ Několik sáčků s kostičkami, kostkami a žetony
+
+=== unit B1/TM1
+title: Miniature tray TM1
+title.cs: Tác s figurkami TM1
+confidence: photo
+layer: 3
+tray: B1-TM1
+s Directly under the insert.
+~ Přímo pod vložkou.
+- Small units of Castle, Dungeon, Necropolis, Tower, Rampart and Fortress
+~ Malé jednotky frakcí Hrad, Kobky, Nekropole, Tower, Rampart a Fortress
+- 12 Hero models of these factions (cavities 8 and 9)
+~ 12 figurek hrdinů těchto frakcí (prohlubně 8 a 9)
+- Neutral Rogues, Sharpshooters and Enchanters
+~ Neutrální Rogues, Sharpshooters a Enchanters
+- Small red, yellow and black pieces: most likely the plastic resource tokens (our conclusion from the colours)
+~ Malé červené, žluté a černé dílky: nejspíš plastové žetony surovin (náš závěr podle barev)
+
+=== unit B1/SCB
+title: Combat board
+title.cs: Deska bojiště
+confidence: photo
+layer: 4
+s On the left, on top of the Battlefield board.
+~ Vlevo, na desce Battlefield.
+- 1 standard Combat board
+~ 1 běžná deska bojiště
+
+=== unit B1/CT
+title: Card tray
+title.cs: Tác na karty
+confidence: photo
+layer: 4
+s Deep black tray on the right. It stays in place while you lift out the boards on the left.
+~ Hluboký černý tác vpravo. Zůstává na místě, zatímco vlevo vyndáváte desky.
+- All cards of Box 1. Which of the four compartments holds which deck is not recorded.
+~ Všechny karty z krabice 1. Která ze čtyř přihrádek patří ke kterému balíčku, není zaznamenané.
+
+=== unit B1/BFB
+title: Battlefield board
+title.cs: Deska Battlefield
+confidence: photo
+layer: 5
+s Under the Combat board.
+~ Pod deskou bojiště.
+- 1 large green board with hexagons
+~ 1 velká zelená deska se šestiúhelníky
+
+=== unit B1/BF-OT
+title: Battlefield obstacle tray
+title.cs: Tác s překážkami Battlefield
+confidence: photo
+layer: 6
+s Transparent tray on the left, under the Battlefield board.
+~ Průhledný tác vlevo pod deskou Battlefield.
+- 10 obstacles and the Initiative token, each in its own well
+~ 10 překážek a žeton iniciativy, každý ve své prohlubni
+
+=== unit B1/TM3
+title: Miniature tray TM3
+title.cs: Tác s figurkami TM3
+confidence: photo
+layer: 7
+tray: B1-TM3
+s On the left.
+~ Vlevo.
+- Inferno units and Heroes (I1 to I9)
+~ Jednotky a hrdinové Inferna (I1 až I9)
+- Town models and the Dragon Utopia (cavities ending in 10, and U16)
+~ Modely měst a Dračí utopie (prohlubně končící na 10 a U16)
+- Archangels, Pegasi and nine neutral units
+~ Archandělé, Pegasi a devět neutrálních jednotek
+
+=== unit B1/TM2
+title: Miniature tray TM2
+title.cs: Tác s figurkami TM2
+confidence: photo
+layer: 8
+tray: B1-TM2
+s At the bottom, under TM3.
+~ Dole pod TM3.
+- 16 large models, such as Black Dragons, Titans and the Azure Dragon
+~ 16 velkých figurek, například černí draci, Titans a Azure Dragon
+
+=== unit B1/BAGS
+title: Bags
+title.cs: Sáčky
+confidence: photo
+layer: 0
+s Loose bags in free places. No bag has a label or a fixed place yet.
+~ Volné sáčky na volných místech. Žádný zatím nemá popisek ani pevné místo.
+- Gold (1/3/10), Building Materials (1/3), Valuables (1/3)
+~ Zlato (1/3/10), stavební materiály (1/3), cennosti (1/3)
+- Damage, Movement, Morale and Town action tokens
+~ Žetony poškození, pohybu, morálky a městských akcí
+- 7 colour sets of cubes, each with black cubes
+~ 7 barevných sad kostiček, každá s černými
+- One bag with all 8 dice; plastic resource pieces
+~ Jeden sáček se všemi 8 kostkami; plastové suroviny
+
+=== unit B1/SEQ-H
+title: Bottom panel
+title.cs: Spodní panel
+confidence: unknown
+layer: 9
+s A flat illustrated panel at the very bottom. What it is has not been identified.
+~ Plochý ilustrovaný panel úplně dole. Co to je, se zatím nezjistilo.
+
+=== box B2
+title: Box 2
+title.cs: Krabice 2
+products: stronghold conflux cove sg-regular sg-crystal
+s Second big box: Stronghold, Conflux, Cove, Additional Content (Stretch Goals Regular) and Stretch Goals Crystal. It needs the Core Game.
+~ Druhá velká krabice: Stronghold, Conflux, Cove, Additional Content (Stretch Goals Regular) a Stretch Goals Crystal. Potřebuje základní hru.
+- No viewing direction and no photographed removal order are recorded for this box.
+~ Pro tuto krabici není zaznamenaný směr pohledu ani vyfocené pořadí vyndávání.
+
+=== unit B2/DOCS
+title: Books, leaflets and aids
+title.cs: Knihy, letáky a přehledy
+confidence: inventory
+layer: 1
+s On top.
+~ Nahoře.
+- Mission Books: Stronghold, Conflux, Cove, Additional Content
+~ Knihy misí: Stronghold, Conflux, Cove, Additional Content
+- Introduction Scenario (it uses Core components, but the booklet is here)
+~ Úvodní scénář (používá komponenty základní hry, ale knížka je tady)
+- Map Locations sheet, 10 Unit leaflets, Player's Aids, Trays Guide
+~ List s lokacemi, 10 letáků s jednotkami, přehledové karty, průvodce tácy
+
+=== unit B2/FLATS
+title: Town Boards, Hero cards, Combat board
+title.cs: Desky měst, karty hrdinů, deska bojiště
+confidence: photo
+layer: 2
+s The exact place is recorded only as a layer.
+~ Přesné místo je zaznamenané jen jako vrstva.
+- 3 Town Boards with 21 building tiles
+~ 3 desky měst s 21 dílky budov
+- 18 double-sided Hero cards
+~ 18 oboustranných karet hrdinů
+- 1 more standard Combat board
+~ 1 další běžná deska bojiště
+
+=== unit B2/LOOSE-CARDS
+title: 30 loose Unit cards
+title.cs: 30 volných karet jednotek
+confidence: photo
+layer: 2
+s Counted, 30 of 30.
+~ Přepočítáno, 30 z 30.
+- 21 faction Unit cards (Stronghold, Conflux, Cove)
+~ 21 karet frakčních jednotek (Stronghold, Conflux, Cove)
+- 8 Summoned Unit cards of Conflux and 1 alternate Manticores card
+~ 8 karet přivolaných jednotek (Conflux) a 1 alternativní karta mantikor
+
+=== unit B2/TILES
+title: Map tile insert
+title.cs: Vložka s dílky mapy
+confidence: photo
+layer: 2
+s Insert with two round wells. Which well holds which pile is not recorded.
+~ Vložka se dvěma kulatými prohlubněmi. Která patří ke které hromádce, není zaznamenané.
+- 51 tiles in seven piles: I (3), II-III (12), IV-V (10), IV-V underground (10), IV-V water (10), VI-VII underground (3), VI-VII water (3)
+~ 51 dílků v sedmi hromádkách: I (3), II-III (12), IV-V (10), IV-V podzemí (10), IV-V voda (10), VI-VII podzemí (3), VI-VII voda (3)
+
+=== unit B2/PACKS
+title: Five sealed card packs
+title.cs: Pět zapečetěných balíčků karet
+confidence: photo
+layer: 3
+s The labels are read, the cards inside are not checked one by one.
+~ Popisky jsou přečtené, karty uvnitř nejsou ověřené po jedné.
+- Stronghold, Conflux and Cove: one pack each
+~ Stronghold, Conflux a Cove: po jednom balíčku
+- Regular Stretch Goals: deck 1 of 2 and deck 2 of 2
+~ Regular Stretch Goals: balíček 1 ze 2 a balíček 2 ze 2
+
+=== unit B2/PUNCH
+title: Four token sheets
+title.cs: Čtyři archy žetonů
+confidence: photo
+layer: 3
+s Not punched out yet.
+~ Zatím nevyloupané.
+- Resources, damage, attack/weakness, time, movement, morale, whirlpools, force fields, gates, monoliths and other markers
+~ Suroviny, poškození, útok/oslabení, čas, pohyb, morálka, víry, silová pole, brány, monolity a další značky
+
+=== unit B2/BAGS
+title: Bags with cubes and plastic tokens
+title.cs: Sáčky s kostičkami a plastovými žetony
+confidence: photo
+layer: 3
+s Counted. The places of the bags are not recorded.
+~ Přepočítáno. Místa sáčků nejsou zaznamenaná.
+- 3 sets of cubes: yellow (Stronghold), pink (Conflux), turquoise (Cove), each with black cubes. We matched the colours to the factions.
+~ 3 sady kostiček: žlutá (Stronghold), růžová (Conflux), tyrkysová (Cove), každá s černými. Barvy jsme k frakcím přiřadili my.
+- 8 yellow Paralysis/Defense, 10 red Damage and 14 black Retaliation tokens
+~ 8 žlutých žetonů ochromení/obrany, 10 červených poškození a 14 černých odvetného útoku
+- 6 double-hexagon pieces, most likely the Subterranean Gates
+~ 6 dvojitých šestiúhelníků, nejspíš podzemní brány
+
+=== unit B2/T1
+title: Miniature tray 1
+title.cs: Tác s figurkami 1
+confidence: photo
+layer: 4
+tray: B2-T1
+s On top of tray 2.
+~ Na tácu 2.
+- Small units of Stronghold, Conflux and Cove and five of their Hero models
+~ Malé jednotky frakcí Stronghold, Conflux a Cove a pět jejich figurek hrdinů
+- First Aid Tents, Ammo Carts, Elementals, ships and map elements
+~ First Aid Tents, Ammo Carts, Elementals, lodě a prvky mapy
+
+=== unit B2/T2
+title: Miniature tray 2
+title.cs: Tác s figurkami 2
+confidence: photo
+layer: 5
+tray: B2-T2
+s At the very bottom. One cavity marked * is empty on purpose.
+~ Úplně dole. Jedna prohlubeň označená * je prázdná záměrně.
+- Large units, three Town models, Random Town, Temple of the Sea
+~ Velké jednotky, tři modely měst, náhodné město (Random Town), Temple of the Sea
+- Ballistas, Catapults, Cannons, Tarnum, Fangarm
+~ Ballistas, Catapults, Cannons, Tarnum, Fangarm
+
+# ---------------------------------------------------------------- component families. "map" = index in box-mapping.json
+
+=== family books B1
+map: 0
+units: B1/DOCS
+title: Rulebooks and Mission Books
+title.cs: Pravidla a Knihy misí
+recognise: title on the cover
+recognise.cs: název na obálce
+
+=== family players-aids B1
+map: 1
+units: B1/DOCS
+title: Player's Aids
+title.cs: Přehledové karty
+recognise: A5 sheets
+recognise.cs: listy A5
+
+=== family map-tiles B1
+map: 2
+units: B1/SEQ-A
+title: Map tiles (56)
+title.cs: Dílky mapy (56)
+recognise: The back shows I, II-III, IV-V or VI-VII. The code (S, F, N or C and a number, # for Stretch Goals) is on the face.
+recognise.cs: Na rubu je I, II-III, IV-V nebo VI-VII. Kód (S, F, N nebo C a číslo, # pro Stretch Goals) je na líci.
+note: Piles are sorted by the back. The well of each pile is not recorded.
+note.cs: Hromádky jsou podle rubu. Prohlubeň každé hromádky není zaznamenaná.
+
+=== family town-boards B1
+map: 3
+units: B1/SEQ-A
+title: Town Boards (7) with building tiles
+title.cs: Desky měst (7) s dílky budov
+recognise: faction artwork, faction name on the back
+recognise.cs: motiv frakce, název frakce na zadní straně
+note: Photographed from top to bottom: Dungeon, Tower, Necropolis, Rampart, Fortress, Castle, Inferno.
+note.cs: Na fotce shora dolů: Kobky, Tower, Nekropole, Rampart, Fortress, Hrad, Inferno.
+
+=== family hero-cards B1
+map: 4
+units: B1/SEQ-A
+title: Hero cards (14)
+title.cs: Karty hrdinů (14)
+recognise: portrait and name, frame in the faction colour
+recognise.cs: portrét a jméno, rám v barvě frakce
+note: In the insert, the exact slot is not recorded.
+note.cs: Ve vložce, přesné místo není zaznamenané.
+
+=== family unit-cards B1
+map: 5
+units: B1/CT
+title: Unit cards of the factions
+title.cs: Karty frakčních jednotek
+recognise: frame in the faction colour, "# PACK" on the reverse
+recognise.cs: rám v barvě frakce, na zadní straně „# PACK“
+note: Compartment not recorded.
+note.cs: Přihrádka není zaznamenaná.
+
+=== family neutral-cards B1
+map: 6
+units: B1/CT
+title: Neutral Units, four decks
+title.cs: Neutrální jednotky, čtyři balíčky
+recognise: same brown back with a bronze, silver, gold or blue star
+recognise.cs: stejný hnědý rub s bronzovou, stříbrnou, zlatou nebo modrou hvězdou
+note: Compartment not recorded.
+note.cs: Přihrádka není zaznamenaná.
+
+=== family might-magic-cards B1
+map: 7
+units: B1/CT
+title: Ability, Artifact, Spell, Specialty and Statistic cards
+title.cs: Karty dovedností, artefaktů, kouzel, zaměření a základní karty
+recognise: red back with a gold emblem, sort them by the face
+recognise.cs: červený rub se zlatým znakem, třiďte podle líce
+note: Compartment not recorded.
+note.cs: Přihrádka není zaznamenaná.
+
+=== family astrologers B1
+map: 8
+units: B1/CT
+title: Astrologers Proclaim cards
+title.cs: Hvězdářské vyhlášky
+recognise: landscape cards with a star emblem
+recognise.cs: karty na šířku s hvězdným znakem
+note: Compartment not recorded.
+note.cs: Přihrádka není zaznamenaná.
+
+=== family ai-cards B1
+map: 9
+units: B1/CT
+title: AI, Event, War Machine and Town cards
+title.cs: Karty AI, událostí, válečných strojů a měst
+recognise: see the Content Guide of the product
+recognise.cs: viz průvodce obsahem daného produktu
+note: Compartment not recorded. There is a separator "Tower Stretch Goals AI Deck II".
+note.cs: Přihrádka není zaznamenaná. Je tam oddělovač „Tower Stretch Goals AI Deck II“.
+
+=== family fortification B1
+map: 10
+units: B1/CT
+title: Fortification cards: 3 Walls, 1 Gate, 1 Arrow Tower
+title.cs: Karty opevnění: 3 hradby, 1 brána, 1 střílna
+recognise: green fortification pictures, the Arrow Tower shows a tower
+recognise.cs: zelené obrázky opevnění, na střílně je věž
+note: Compartment not recorded.
+note.cs: Přihrádka není zaznamenaná.
+
+=== family battlefield-cards B1
+map: 11
+units: B1/CT
+title: Battlefield cards (70)
+title.cs: Karty Battlefield (70)
+recognise: see the Battlefield Content Guide
+recognise.cs: viz průvodce obsahem Battlefield
+note: No source says where they are. The card tray is only the likely place.
+note.cs: Žádný zdroj neříká, kde jsou. Tác na karty je jen pravděpodobné místo.
+
+=== family combat-board B1
+map: 12
+units: B1/SCB
+title: Combat board
+title.cs: Deska bojiště
+recognise: small rectangular board with rows of squares
+recognise.cs: malá obdélníková deska s řadami čtverců
+
+=== family battlefield-board B1
+map: 13
+units: B1/BFB
+title: Battlefield board
+title.cs: Deska Battlefield
+recognise: large green board with hexagons
+recognise.cs: velká zelená deska se šestiúhelníky
+
+=== family battlefield-obstacles B1
+map: 14
+units: B1/BF-OT
+title: Battlefield obstacles (10) and Initiative token
+title.cs: Překážky Battlefield (10) a žeton iniciativy
+recognise: pieces of 1, 2 or 3 hexagons: skeleton, skull, log, rocks
+recognise.cs: dílky z 1, 2 nebo 3 šestiúhelníků: kostra, lebka, kláda, kameny
+
+=== family round-tracker B1
+map: 15
+units: -
+title: Round tracker
+title.cs: Počítadlo kol
+recognise: small board with spaces 1 to 16
+recognise.cs: malá deska s poli 1 až 16
+note: It is in the box, but nobody has written down where.
+note.cs: V krabici je, ale nikdo nezapsal kde.
+
+=== family dice B1
+map: 16
+units: B1/BAGS
+title: Dice (8): 2 Attack, 3 Resource, 3 Treasure
+title.cs: Kostky (8): 2 útoku, 3 surovin, 3 pokladu
+recognise: red Attack, yellow Resource, grey Treasure in this box; go by the faces
+recognise.cs: v této krabici červené útoku, žluté surovin, šedé pokladu; řiďte se stranami
+note: All eight in one bag. The place of the bag is not recorded.
+note.cs: Všech osm v jednom sáčku. Místo sáčku není zaznamenané.
+
+=== family cubes B1
+map: 17
+units: B1/BAGS
+title: Cubes: 7 faction colours and black
+title.cs: Kostičky: 7 barev frakcí a černé
+recognise: colour of the faction
+recognise.cs: barva frakce
+note: The places of the bags are not recorded.
+note.cs: Místa sáčků nejsou zaznamenaná.
+
+=== family tokens B1
+map: 18
+units: B1/BAGS
+title: Cardboard tokens: resources, Damage, Movement, Morale, Town actions
+title.cs: Kartonové žetony: suroviny, poškození, pohyb, morálka, městské akce
+recognise: printed symbol and value
+recognise.cs: natištěný symbol a hodnota
+note: The bags and their places are not recorded. The bag of the Paralysis/Defense tokens was not identified.
+note.cs: Sáčky a jejich místa nejsou zaznamenané. Sáček s žetony ochromení/obrany se nepodařilo určit.
+
+=== family plastic-tokens B1
+map: 19
+units: B1/TM1 B1/BAGS
+title: Plastic resource tokens
+title.cs: Plastové žetony surovin
+recognise: red, yellow and black pieces
+recognise.cs: červené, žluté a černé dílky
+
+=== family models B1
+map: 20
+units: B1/TM1 B1/TM2 B1/TM3
+title: Unit, Hero and Town models
+title.cs: Figurky jednotek a hrdinů, modely měst
+recognise: code next to the cavity, for example N8
+recognise.cs: kód u prohlubně, například N8
+
+=== family books B2
+map: 21
+units: B2/DOCS
+title: Mission Books, Introduction Scenario, leaflets
+title.cs: Knihy misí, úvodní scénář, letáky
+recognise: title on the cover
+recognise.cs: název na obálce
+
+=== family map-tiles B2
+map: 22
+units: B2/TILES
+title: Map tiles (51) in seven piles
+title.cs: Dílky mapy (51) v sedmi hromádkách
+recognise: the back and the terrain: normal, underground, water
+recognise.cs: rub a terén: běžný, podzemí, voda
+note: The well of each pile is not recorded.
+note.cs: Prohlubeň každé hromádky není zaznamenaná.
+
+=== family town-boards B2
+map: 23
+units: B2/FLATS
+title: Town Boards (3) with building tiles
+title.cs: Desky měst (3) s dílky budov
+recognise: faction artwork
+recognise.cs: motiv frakce
+
+=== family hero-cards B2
+map: 24
+units: B2/FLATS
+title: Hero cards (18)
+title.cs: Karty hrdinů (18)
+recognise: portrait, name, frame colour
+recognise.cs: portrét, jméno, barva rámu
+
+=== family unit-cards B2
+map: 25
+units: B2/LOOSE-CARDS
+title: Unit cards of the factions, Summoned Units, alternate Manticores
+title.cs: Karty frakčních jednotek, přivolané jednotky, alternativní mantikory
+recognise: faction frame; elementals; Manticores
+recognise.cs: rám frakce; elementálové (Elementals); mantikory
+
+=== family neutral-cards B2
+map: 26
+units: B2/PACKS
+title: Neutral Units of Box 2
+title.cs: Neutrální jednotky z krabice 2
+recognise: label on the sealed pack
+recognise.cs: popisek na zapečetěném balíčku
+note: Inside the sealed packs. Which pack is not recorded for the Regular Stretch Goals.
+note.cs: V zapečetěných balíčcích. U Regular Stretch Goals není zaznamenané, ve kterém.
+
+=== family might-magic-cards B2
+map: 26
+units: B2/PACKS
+title: Ability, Artifact, Spell, Specialty and Statistic cards of Box 2
+title.cs: Karty dovedností, artefaktů, kouzel, zaměření a základní karty z krabice 2
+recognise: label on the sealed pack
+recognise.cs: popisek na zapečetěném balíčku
+note: Inside the sealed packs. Which pack is not recorded for the Regular Stretch Goals.
+note.cs: V zapečetěných balíčcích. U Regular Stretch Goals není zaznamenané, ve kterém.
+
+=== family ai-cards B2
+map: 26
+units: B2/PACKS
+title: AI, Event, War Machine and Town cards of Box 2
+title.cs: Karty AI, událostí, válečných strojů a měst z krabice 2
+recognise: label on the sealed pack
+recognise.cs: popisek na zapečetěném balíčku
+note: Inside the sealed packs. Which pack is not recorded for the Regular Stretch Goals.
+note.cs: V zapečetěných balíčcích. U Regular Stretch Goals není zaznamenané, ve kterém.
+
+=== family combat-board B2
+map: 27
+units: B2/FLATS
+title: Combat board, second copy
+title.cs: Deska bojiště, druhý kus
+recognise: same board as in Box 1
+recognise.cs: stejná deska jako v krabici 1
+
+=== family tokens B2
+map: 28
+units: B2/PUNCH
+title: Cardboard tokens
+title.cs: Kartonové žetony
+recognise: still on four unpunched sheets
+recognise.cs: zatím na čtyřech nevyloupaných arších
+
+=== family cubes B2
+map: 29
+units: B2/BAGS
+title: Cubes: yellow, turquoise, pink and black
+title.cs: Kostičky: žluté, tyrkysové, růžové a černé
+recognise: colour
+recognise.cs: barva
+note: yellow = Stronghold, pink = Conflux, turquoise = Cove (matched by us)
+note.cs: žlutá = Stronghold, růžová = Conflux, tyrkysová = Cove (přiřadili jsme my)
+
+=== family plastic-tokens B2
+map: 30
+units: B2/BAGS
+title: Plastic tokens: 8 Paralysis/Defense, 10 Damage, 14 Retaliation
+title.cs: Plastové žetony: 8 ochromení/obrany, 10 poškození, 14 odvetného útoku
+recognise: yellow shields, red drops, black round tokens
+recognise.cs: žluté štíty, červené kapky, černé kulaté žetony
+
+=== family models B2
+map: 31
+units: B2/T1 B2/T2
+title: Unit, Hero, Town, War Machine and ship models, map elements
+title.cs: Figurky jednotek, hrdinů, modely měst, válečné stroje, lodě a prvky mapy
+recognise: code next to the cavity; shapes
+recognise.cs: kód u prohlubně; tvary
+
+=== family naval -
+map: 32
+units: -
+title: Naval Battles components
+title.cs: Komponenty Naval Battles
+recognise: neoprene Combat boards, Creature Bank cards and tokens, Stack tokens, 4 more Attack dice
+recognise.cs: neoprenové desky bojiště, karty a žetony bank tvorů, žetony Stack, 4 další kostky útoku
+note: Not found in either box. Whether the set is owned is not confirmed.
+note.cs: V žádné krabici se nenašly. Zda sadu máte, není potvrzené.
+
+# ---------------------------------------------------------------- packing order, bottom to top
+
+=== put-away B1
+confidence: photo
+s Box 1, bottom to top: the reverse of the photographed unpacking.
+~ Krabice 1, zdola nahoru: opačné pořadí, než jak byla vyfocena při vyndávání.
+1 Tray TM2 with the large models, on the bottom panel @@ B1/TM2
+~ Tác TM2 s velkými figurkami na spodní panel
+2 Tray TM3 on the left, the section with the large models on the right @@ B1/TM3
+~ Tác TM3 vlevo, část s velkými figurkami vpravo
+3 Battlefield obstacle tray on the left, card tray on the right @@ B1/BF-OT B1/CT
+~ Tác s překážkami Battlefield vlevo, tác na karty vpravo
+4 Battlefield board on the left @@ B1/BFB
+~ Deska Battlefield vlevo
+5 Combat board on the left, on top of it @@ B1/SCB
+~ Na ni vlevo deska bojiště
+6 Tray TM1 @@ B1/TM1
+~ Tác TM1
+7 Map and player insert with tiles, Town Boards, Hero cards and bags @@ B1/SEQ-A B1/BAGS
+~ Vložka s dílky mapy, deskami měst, kartami hrdinů a sáčky
+8 Books and aids on top @@ B1/DOCS
+~ Nahoru knihy a přehledy
+! Two records give different packing orders for this box. This list follows the photographed one.
+~ Dva záznamy uvádějí pro tuto krabici jiné pořadí. Tento seznam se řídí tím vyfoceným.
+
+=== put-away B2
+confidence: inventory
+s Box 2, bottom to top. Written down by the owner, no photographs exist.
+~ Krabice 2, zdola nahoru. Pořadí zapsal majitel, fotky neexistují.
+1 Miniature tray 2 @@ B2/T2
+~ Tác s figurkami 2
+2 Miniature tray 1 @@ B2/T1
+~ Tác s figurkami 1
+3 Token sheets, cubes, plastic tokens and card packs @@ B2/PUNCH B2/BAGS B2/PACKS
+~ Archy žetonů, kostičky, plastové žetony a balíčky karet
+4 Town Boards, Hero cards, loose Unit cards and map tiles @@ B2/FLATS B2/LOOSE-CARDS B2/TILES
+~ Desky měst, karty hrdinů, volné karty jednotek a dílky mapy
+5 Books, Introduction Scenario, leaflets, aids and the Trays Guide @@ B2/DOCS
+~ Knihy, úvodní scénář, letáky, přehledy a průvodce tácy
+
+# ---------------------------------------------------------------- open gaps: what, why it matters, smallest fix. "map" = index in box-mapping.json
+
+=== gap 0
+gap: What is in the four compartments of the card tray
+gap.cs: Co je ve čtyřech přihrádkách tácu na karty
+why: Every step that needs a deck can only say "card tray".
+why.cs: Každý krok, který potřebuje balíček karet, může říct jen „tác na karty“.
+fix: one photo of the filled tray from above
+fix.cs: jedna fotka plného tácu shora
+
+=== gap 1
+gap: Which well of the insert holds which tile pile, the Town Boards and the Hero cards
+gap.cs: Která prohlubeň vložky patří hromádkám dílků, deskám měst a kartám hrdinů
+why: map, Town Boards and Hero cards in the setup
+why.cs: mapa, desky měst a karty hrdinů při přípravě
+fix: one photo of the filled insert from above
+fix.cs: jedna fotka plné vložky shora
+
+=== gap 2
+gap: Label, contents and place of every bag
+gap.cs: Popisek, obsah a místo každého sáčku
+why: tokens, cubes and dice in the setup
+why.cs: žetony, kostičky a kostky při přípravě
+fix: put labels on the bags and photograph each one with its contents
+fix.cs: označte sáčky a každý vyfoťte s obsahem
+
+=== gap 3
+gap: Where the Round tracker is
+gap.cs: Kde je počítadlo kol
+why: step 19 of the setup
+why.cs: krok 19 přípravy
+fix: a photo, or type the place into the app
+fix.cs: fotka, nebo zapište místo do aplikace
+
+=== gap 4
+gap: The order of books and aids on top
+gap.cs: Pořadí knih a přehledů nahoře
+why: The layers cannot get fixed numbers.
+why.cs: Vrstvy nelze pevně očíslovat.
+fix: photograph each layer when you pack the box next time
+fix.cs: při příštím balení vyfoťte každou vrstvu
+
+=== gap 5
+gap: What the illustrated bottom panel is
+gap.cs: Co je ilustrovaný spodní panel
+why: packing order
+why.cs: pořadí balení
+fix: a photo of the panel
+fix.cs: fotka panelu
+
+=== gap 6
+gap: How the trays with large models lie next to each other
+gap.cs: Jak vedle sebe leží tácy s velkými figurkami
+why: order of the trays TM3 and TM2
+why.cs: pořadí táců TM3 a TM2
+fix: a photo with the lid off
+fix.cs: fotka bez víka
+
+=== gap 7
+gap: Where the 70 Battlefield cards are
+gap.cs: Kde je 70 karet Battlefield
+why: setup of the Battlefield modes
+why.cs: příprava módů Battlefield
+fix: a photo
+fix.cs: fotka
+
+=== gap 8
+gap: No unpacking order and no viewing direction for Box 2
+gap.cs: Pro krabici 2 chybí pořadí vyndávání i směr pohledu
+why: Only a scheme with four layers exists.
+why.cs: Existuje jen schéma se čtyřmi vrstvami.
+fix: photograph each layer once while unpacking
+fix.cs: jednou při vyndávání vyfoťte každou vrstvu
+
+=== gap 9
+gap: Which well holds which of the seven tile piles
+gap.cs: Která prohlubeň patří které ze sedmi hromádek dílků
+why: maps for Stronghold, Conflux, Cove and Additional Content
+why.cs: mapy pro Stronghold, Conflux, Cove a Additional Content
+fix: one photo of the tile insert
+fix.cs: jedna fotka vložky s dílky
+
+=== gap 10
+gap: What is in the five sealed packs, above all the split between the two Regular Stretch Goals decks
+gap.cs: Co je v pěti zapečetěných balíčcích, hlavně jak jsou rozdělené dva balíčky Regular Stretch Goals
+why: every deck from Box 2
+why.cs: každý balíček karet z krabice 2
+fix: open the packs and photograph the first card of each part
+fix.cs: otevřete balíčky a vyfoťte první kartu každé části
+
+=== gap 11
+gap: Tokens on the four unpunched sheets: names, counts and future bags
+gap.cs: Žetony na čtyřech nevyloupaných arších: názvy, počty a budoucí sáčky
+why: The box list says 322 tokens, the Content Guides add up to 304.
+why.cs: Seznam na krabici uvádí 322 žetonů, průvodci obsahem dávají dohromady 304.
+fix: photograph both sides of each sheet before you punch it
+fix.cs: před vyloupáním vyfoťte obě strany každého archu
+
+=== gap 12
+gap: What the "20 Plastic Markers" of the box list are
+gap.cs: Co je „20 Plastic Markers“ ze seznamu na krabici
+why: complete inventory
+why.cs: úplnost obsahu
+fix: a photo of the bags with plastic pieces
+fix.cs: fotka sáčků s plastovými dílky
+
+=== gap 13
+gap: 10 Unit leaflets in the box, 7 in the Content Guide
+gap.cs: 10 letáků s jednotkami v krabici, 7 v průvodci obsahem
+why: Which three are extra is not written anywhere. Most likely Stronghold, Conflux and Cove.
+why.cs: Které tři jsou navíc, nikde není napsané. Nejspíš Stronghold, Conflux a Cove.
+fix: a photo of the ten leaflets
+fix.cs: fotka deseti letáků
+
+=== gap 14
+gap: Which Heroes share one card in Box 2
+gap.cs: Kteří hrdinové z krabice 2 jsou na jedné kartě
+why: The first photos do not fit the pairs in the Content Guides.
+why.cs: První fotky nesedí s dvojicemi v průvodcích obsahem.
+fix: photograph both sides of the Conflux and Cove Hero cards
+fix.cs: vyfoťte obě strany karet hrdinů Conflux a Cove
+
+=== gap 15
+gap: Is Naval Battles owned?
+gap.cs: Patří ke sbírce Naval Battles?
+why: It decides whether its three scenarios count as playable.
+why.cs: Rozhoduje, zda se jeho tři scénáře počítají jako hratelné.
+fix: look for the Naval Battles Mission Book or a neoprene Combat board
+fix.cs: podívejte se po Knize misí Naval Battles nebo neoprenové desce bojiště

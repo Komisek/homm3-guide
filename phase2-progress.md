@@ -27,3 +27,10 @@ Newest milestone at the bottom. Times are not logged; the git history has them.
     approval nobody could give). Nothing of it ran. The wrapper was generated with Gradle's own `wrapper` task instead.
   - `.gitignore` had `keystore*`, which also hid the required example file; one line `!keystore.properties.example` was added.
   - Checked on this machine: Robolectric renders real screens and runs real SQLite FTS4, so UI and search can be tested without an emulator.
+- [done] Content pipeline and first content: `tools/build_content.py` (33 generated files), `tools/check_content.py`, `tools/cs_todo.py`.
+  Written by hand in `content/`, English and Czech: 115 rule articles in 16 groups, 37 rulings, 25 setup steps, 61 run-time sentences,
+  76 storage records, 70 locations, 55 symbols. Formats: `docs/content-pipeline.md`.
+  - Checks: 7581 texts, equal numbers in English and Czech (12 reviewed exceptions), links, no private remarks: 0 problems.
+  - Copied-text check against the plain text of the official books (local only): runs of 13 or more equal words are only lists of armies,
+    cards or tile IDs. Sentences that came close were reworded.
+  - Texts that come from the phase 1 data (scenarios, FAQ, tutorial, unit abilities) start in English. Czech versions go to `content/cs/`.

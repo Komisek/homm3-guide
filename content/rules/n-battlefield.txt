@@ -1,0 +1,186 @@
+# Group N - Battlefield expansion
+
+=== rules/battlefield/overview
+group: N
+title: Battlefield: what it adds
+title.cs: Battlefield: co přidává
+cites: BF2 BF3 BF4
+aliases: battlefield, hex board, adventure mode, skirmish mode
+related: rules/battlefield/adventure rules/battlefield/skirmish rules/battlefield/regular rules/battlefield/combat
+products: battlefield
+s A large board with hexagons and three ways to use it.
+~ Velká deska se šestiúhelníky a tři způsoby, jak ji použít.
+- **Adventure** (1 vs. 1): a deck of cards replaces the map. After 9, 13 or 16 rounds one big battle decides. @@ BF2 BF6
+~ **Adventure** (1 proti 1): mapu nahrazuje balíček karet. Po 9, 13 nebo 16 kolech rozhodne jedna velká bitva.
+- **Skirmish** (1 vs. 1): build a deck from a template and fight at once. @@ BF2 BF10
+~ **Skirmish** (1 proti 1): sestavte balíček podle předlohy a hned bojujte.
+- **Regular games**: the board replaces the Combat board, best for fights between players. @@ BF11
+~ **Běžné hry**: deska nahradí desku bojiště, nejlépe pro souboje mezi hráči.
+- Everything the booklet does not change follows the Core rules. @@ BF2
+~ Co knížka nemění, platí podle základních pravidel.
+
+=== rules/battlefield/setup
+group: N
+title: Battlefield: setup of Adventure and Skirmish
+title.cs: Battlefield: příprava módů Adventure a Skirmish
+cites: BF4 BF5
+related: rules/battlefield/adventure rules/battlefield/skirmish rules/setup/starting-deck
+products: battlefield
+s Both modes use the Core components of two factions. Skirmish leaves out Town, map, resources and rounds.
+~ Oba módy používají komponenty dvou frakcí ze základní hry. Skirmish vynechává město, mapu, suroviny i kola.
+1 Choose a faction. Take the Hero card, 7 Unit cards and models, 3 Specialty cards, the Hero's Ability card and 20 cubes. In Adventure also the Town Board. @@ BF4
+~ Vyberte frakci. Vezměte kartu hrdiny, 7 karet a figurek jednotek, 3 karty zaměření, dovednost hrdiny a 20 kostiček. V módu Adventure i desku města.
+2 Prepare the Artifact, Spell and Ability decks. Take out Diplomacy and Logistics. @@ BF4
+~ Připravte balíčky artefaktů, kouzel a dovedností. Vyndejte Diplomacy a Logistics.
+3 Sort the tokens. Put the Attack and Resource dice ready, in Adventure also the Treasure dice. @@ BF4
+~ Roztřiďte žetony. Připravte kostky útoku a surovin, v módu Adventure i kostky pokladu.
+4 Adventure only: black cube on round 1, 15 Gold, 3 Building Materials, 1 Valuables, income 10 / 0 / 0. @@ BF4
+~ Jen Adventure: černá kostička na kolo 1, 15 zlatých, 3 stavební materiály, 1 cennost, příjem 10 / 0 / 0.
+5 Hero level 1. Build the starting deck by the Core rules. @@ BF4 RB9
+~ Hrdina na úrovni 1. Startovní balíček sestavte podle základních pravidel.
+6 Put the Battlefield board between you. Shuffle the two Morale decks, in Adventure also the Adventure deck. @@ BF4 BF5
+~ Desku Battlefield položte mezi sebe. Zamíchejte oba balíčky morálky, v módu Adventure i balíček Adventure.
+7 Lay out the obstacle tokens and the Initiative token. @@ BF4
+~ Připravte žetony překážek a žeton iniciativy.
+8 Each player rolls 2 Resource dice. The highest result is the first player. @@ BF4
+~ Každý hodí 2 kostkami surovin. Nejvyšší výsledek je první hráč.
+! The setup does not mention building tiles, Build, Population or Spell Book tokens or starting units, although Town actions are allowed. See the ruling. @@ BF4 BF6
+~ Příprava nezmiňuje dílky budov, žetony výstavby, populace a knihy kouzel ani startovní jednotky, přestože městské akce jsou povolené. Viz rozhodnutí.
+
+=== rules/battlefield/adventure
+group: N
+title: Battlefield: Adventure mode
+title.cs: Battlefield: mód Adventure
+status: undefined
+cites: BF6 BF7
+findings: R-35
+aliases: adventure, adventure cards, dobrodružství
+related: rules/battlefield/setup rules/battlefield/morale-decks rules/battlefield/combat
+products: battlefield
+s You share out three cards every round, build up your army and fight one battle at the end.
+~ Každé kolo si rozdělíte tři karty, budujete armádu a nakonec svedete jednu bitvu.
+- **Length**: Small 9 rounds, Medium 13, Large 16. @@ BF6
+~ **Délka**: Small 9 kol, Medium 13, Large 16.
+1 The first player starts the odd rounds, the second player the even rounds. @@ BF6
+~ Lichá kola začíná první hráč, sudá druhý.
+2 The starting player draws 3 Adventure cards, keeps 1 and passes 2. The other player keeps 1 and discards 1. @@ BF6
+~ Začínající hráč vezme 3 karty Adventure, 1 si nechá a 2 předá. Soupeř si 1 nechá a 1 odhodí.
+3 Resolve your card, or keep it face down on your Hero card. You may keep only one. @@ BF6
+~ Kartu vyhodnoťte, nebo ji odložte lícem dolů na kartu hrdiny. Odložená smí být jen jedna.
+4 Use your Town actions as in a normal game. @@ BF6
+~ Městské akce používejte jako v běžné hře.
+- **Combat card**: choose one of its power values. Add the Attack of 2 of your units and 2 Attack dice. Reach the value: basic and battle reward. Miss it: only the basic reward, and one of the two units gets a Paralysis token. @@ BF7
+~ **Karta Combat**: vyberte jednu z jejích hodnot síly. Sečtěte útok 2 svých jednotek a 2 kostky útoku. Dosáhnete hodnoty: základní i bojová odměna. Nedosáhnete: jen základní odměna a jedna z obou jednotek dostane žeton ochromení.
+- **Event card**: do what it says. Obelisk cards get stronger with every Obelisk played. @@ BF7
+~ **Karta Event**: proveďte, co říká. Karty Obelisk sílí s každým zahraným obeliskem.
+- **Astrologers' Round**: no card. Raise one income of your choice by a step, or roll a Resource die, raise that income and take its basic income at once (5 Gold, 2 Building Materials or 1 Valuables). @@ BF6
+~ **Hvězdářské kolo**: bez karty. Zvyšte jeden příjem podle výběru o stupeň, nebo hoďte kostkou surovin, zvyšte tento příjem a hned získejte jeho základ (5 zlatých, 2 stavební materiály nebo 1 cennost).
+- Cards that give resources or movement or lower costs lie next to the Hero, work once and leave the game. Movement only lets you redraw Adventure cards. @@ BF6
+~ Karty, které dávají suroviny či pohyb nebo snižují cenu, leží u hrdiny, fungují jednou a odcházejí ze hry. Pohyb slouží jen k výměně karet Adventure.
+- **Last round**: no cards are drawn. Spend what you have, then the battle starts. @@ BF6 BF8
+~ **Poslední kolo**: karty se neberou. Utraťte, co máte, pak začíná bitva.
+
+=== rules/battlefield/morale-decks
+group: N
+title: Battlefield: Morale decks
+title.cs: Battlefield: balíčky morálky
+cites: BF5 BF12
+aliases: morale deck, positive morale card, negative morale card
+related: rules/rounds/morale
+products: battlefield
+s Two decks replace the Morale tokens in Adventure and Skirmish. In regular games they are optional.
+~ V módech Adventure a Skirmish nahrazují žetony morálky dva balíčky. V běžné hře jsou nepovinné.
+- **Positive Morale**: first it removes one Negative card you have. Otherwise look at 2 cards and keep 1. You may have two and use them at any time. @@ BF5
+~ **Pozitivní morálka**: nejdřív zruší jednu vaši negativní kartu. Jinak si prohlédněte 2 karty a 1 si nechte. Smíte mít dvě a použít je kdykoli.
+- **Negative Morale**: first it removes a Positive card you have. Otherwise take a card. It works when its situation comes up. There is no limit. @@ BF5
+~ **Negativní morálka**: nejdřív zruší vaši pozitivní kartu. Jinak si vezměte kartu. Účinkuje, když nastane popsaná situace. Limit není.
+- Used cards go to the bottom of their deck. @@ BF5
+~ Použité karty patří dospod jejich balíčku.
+- **Regular games**: always draw just 1 card. If the deck is empty, use the Core rule. Take out cards with the Battlefield symbol. @@ BF12 BF5
+~ **Běžná hra**: vždy berte jen 1 kartu. Když je balíček prázdný, platí základní pravidlo. Karty se symbolem Battlefield vyndejte.
+
+=== rules/battlefield/skirmish
+group: N
+title: Battlefield: Skirmish mode
+title.cs: Battlefield: mód Skirmish
+cites: BF10 BF4
+findings: R-35
+aliases: skirmish, template, bitka
+related: rules/battlefield/setup rules/battlefield/combat rules/heroes/levels
+products: battlefield
+s Choose a template, build the deck and go straight into battle.
+~ Vyberte předlohu, sestavte balíček a jděte rovnou do bitvy.
+T skirmish
+- Add the listed cards to the starting deck. Draw at random. @@ BF10
+~ Uvedené karty přidejte do startovního balíčku. Berte je náhodně.
+- You win when all enemy units on the board are defeated. @@ BF10
+~ Vyhráváte, když jsou poraženy všechny soupeřovy jednotky na desce.
+! For Medium and Short the booklet names only Bronze and Silver units. It does not say whether Gold units fight too. @@ BF10
+~ U předloh Medium a Short knížka jmenuje jen bronzové a stříbrné jednotky. Neříká, zda bojují i zlaté.
+
+=== rules/battlefield/combat
+group: N
+title: Battlefield: how the battle differs from the Core Combat
+title.cs: Battlefield: čím se bitva liší od běžného souboje
+status: official-conflict
+cites: BF8 BF9 BF12
+findings: R-34
+aliases: initiative token, deployment zone, hex, žeton iniciativy, zóna rozmístění
+related: rules/combat/round rules/combat/ranged rules/battlefield/siege rules/battlefield/regular
+products: battlefield
+s Units move as far as their Initiative, Ranged units move or attack, and ties are broken by a token.
+~ Jednotky se pohybují podle iniciativy, střílející jednotky se pohnou, nebo útočí, a o rovnosti rozhoduje žeton.
+1 Only Adventure and Skirmish: draw cards up to your hand limit. @@ BF8
+~ Jen Adventure a Skirmish: doberte karty do limitu ruky.
+2 Take turns placing obstacles, not next to each other and not next to a deployment zone. The first player starts. @@ BF8
+~ Střídavě pokládejte překážky, ne vedle sebe a ne vedle zóny pro rozmístění. Začíná první hráč.
+3 Take turns placing units in your zone, the grey area. The first player chooses the side with the first unit. @@ BF8 BF9
+~ Střídavě rozmisťujte jednotky ve své zóně, v šedé oblasti. První hráč si první jednotkou vybere stranu.
+- **Movement**: as many hexes as the unit's Initiative. @@ BF9 BF12
+~ **Pohyb**: tolik polí, kolik je iniciativa jednotky.
+- **Ranged units**: either move or attack. Combat penalty against adjacent targets and against targets 8 or more hexes away. @@ BF9 BF12
+~ **Střílející jednotky**: buď pohyb, nebo útok. Bojový postih proti sousedícím cílům a proti cílům vzdáleným 8 a více polí.
+- **Same Initiative on both sides**: the side with the Initiative token goes first. After all units with this Initiative have acted, the token changes sides. @@ BF9 BF12
+~ **Stejná iniciativa na obou stranách**: začíná strana se žetonem iniciativy. Až odehrají všechny jednotky s touto iniciativou, žeton přejde k soupeři.
+- **Cards, only Adventure and Skirmish**: after each Combat round draw 2 cards and get 1 Expert use back, up to your limit. @@ BF9
+~ **Karty, jen Adventure a Skirmish**: po každém klání doberte 2 karty a obnovte si 1 použití pokročilého efektu, nejvýš do svého limitu.
+- Put a cube on every unit that has acted. @@ BF9
+~ Na každou jednotku, která odehrála, dejte kostičku.
+- Unit models count as obstacles too. @@ BF8
+~ Překážkou jsou i figurky jednotek.
+
+=== rules/battlefield/regular
+group: N
+title: Battlefield board in regular games
+title.cs: Deska Battlefield v běžných hrách
+cites: BF11 BF12
+related: rules/battlefield/combat rules/battlefield/siege rules/battlefield/morale-decks rules/combat/board
+products: battlefield
+s The booklet recommends the board for fights between players.
+~ Knížka doporučuje desku pro souboje mezi hráči.
+- The attacker places the first obstacle and the first unit. @@ BF11
+~ První překážku i první jednotku pokládá útočník.
+- The attacker starts with the Initiative token. @@ BF12
+~ Žeton iniciativy má na začátku útočník.
+- Movement and Ranged units work as in the other modes. The extra cards and Expert uses after each Combat round are not listed for regular games. @@ BF12
+~ Pohyb a střílející jednotky fungují jako v ostatních módech. Karty a pokročilé efekty navíc po každém klání se pro běžné hry neuvádějí.
+- Against Neutral Units there is no round limit and extra rounds cost no Movement Points. This can make the game much longer. @@ BF11
+~ Proti neutrálním jednotkám neplatí limit klání a další klání nestojí body pohybu. Hra se tím může hodně prodloužit.
+
+=== rules/battlefield/siege
+group: N
+title: Battlefield: siege
+title.cs: Battlefield: obléhání
+cites: BF12 BF13
+related: rules/combat/siege rules/battlefield/regular
+products: battlefield
+s Only the Wall and Gate sides of the obstacle tokens are used.
+~ Použijí se jen strany žetonů překážek s hradbami a bránou.
+- Place two Walls, the Gate and two Walls in one line directly in front of the defender's zone. @@ BF12 BF13
+~ Těsně před zónu obránce položte v jedné řadě dvě hradby, bránu a dvě hradby.
+- The defender's units move through the Gate as if it were empty. @@ BF12
+~ Jednotky obránce procházejí branou, jako by tam nebyla.
+- A unit next to a Wall or the Gate can destroy it with an attack. Take it off the board. @@ BF12
+~ Jednotka vedle hradby nebo brány ji může zničit útokem. Odstraňte ji z desky.
+! The booklet does not mention the Arrow Tower. @@ BF12-13
+~ Knížka se nezmiňuje o střílně.

@@ -1,0 +1,765 @@
+# Map locations. category: flaggable | visitable | revisitable | none. icon = name of our own drawing.
+# Names of expansion locations stay English: their official Czech names were not checked.
+
+=== town
+title: Town
+term: town
+category: flaggable
+icon: town
+cites: RB20
+related: rules/town/capture
+s The starting field of a player. What you get for capturing one depends on the scenario.
+~ Startovní políčko hráče. Co za dobytí získáte, určuje scénář.
+
+=== settlement
+title: Settlement
+term: settlement
+category: flaggable
+icon: settlement
+cites: RB25
+related: rules/town/settlements-mines
+s Works like a Town without buildings. When you flag it, choose one bonus.
+~ Funguje jako město bez budov. Když ji obsadíte, vyberte jeden bonus.
+- Income: +5 Gold, or +2 Building Materials, or +1 Valuables. @@ RB25
+~ Příjem: +5 zlatých, nebo +2 stavební materiály, nebo +1 cennost.
+- Or reinforce one Bronze or Silver unit for half the price, rounded up. This works once and gives no income. @@ RB25
+~ Nebo posilte jednu bronzovou či stříbrnou jednotku za polovinu ceny, zaokrouhleno nahoru. Jen jednou a bez příjmu.
+- If nobody has owned it before, you also get the chosen income at once. Or you reinforce one Bronze or Silver unit for free. @@ RB25
+~ Pokud ji předtím nikdo neovládal, získáte zvolený příjem i hned. Nebo posílíte jednu bronzovou či stříbrnou jednotku zdarma.
+- You lose the income when you lose the Settlement. @@ RB25
+~ O příjem přijdete, když o Osadu přijdete.
+
+=== mine
+title: Mine
+term: mine
+category: flaggable
+icon: mine
+cites: RB25
+related: rules/town/settlements-mines
+s Gives income in every Resource round. A Mine without an owner is guarded by Neutral Units.
+~ Dává příjem v každém Výrobním kole. Důl bez majitele hlídají neutrální jednotky.
+- When a Mine is flagged for the first time, it pays its income at once. @@ RB25
+~ Při prvním obsazení vyplatí důl svůj příjem hned.
+- You flag another player's unguarded Mine just by entering it. @@ RB25
+~ Nehlídaný důl jiného hráče obsadíte pouhým vstupem.
+- Ore Mine: 2 Building Materials. Gold Mine: 5 Gold. Alchemist's Lab, Crystal Mine, Gem Pond: 1 Valuables. @@ RB25
+~ Rudný důl: 2 stavební materiály. Zlatý důl: 5 zlatých. Alchymistická laboratoř, Křišťálový důl, Diamantové jezírko: 1 cennost.
+
+=== sawmill
+title: Sawmill
+category: flaggable
+icon: mine
+cites: MR25 MS41 M245
+products: tower-sg rampart sg-regular
+s A Mine that gives 2 Building Materials.
+~ Důl, který dává 2 stavební materiály.
+
+=== obelisk
+title: Obelisk
+term: obelisk
+category: flaggable
+icon: obelisk
+cites: RB24
+s What it does depends on the scenario.
+~ Účinek určuje scénář.
+- Every faction adds its own cube. The others stay. After that the field is empty for this faction. @@ RB24
+~ Každá frakce přidá svou kostičku. Ostatní zůstanou. Potom je pro ni políčko prázdné.
+
+=== dragon-utopia
+title: Dragon Utopia
+term: dragon-utopia
+category: flaggable
+icon: dragon
+cites: RB22
+related: dragon-utopia-bank
+s What it does depends on the scenario.
+~ Účinek určuje scénář.
+
+=== grail
+title: Grail
+term: grail
+category: visitable
+icon: grail
+cites: RB23
+related: faq/AA-p04-01
+s Take the Grail token.
+~ Vezměte žeton Grálu.
+
+=== water-wheel
+title: Water Wheel
+term: water-wheel
+category: visitable
+icon: wheel
+cites: RB20
+s Gain 3 Gold.
+~ Získejte 3 zlaté.
+
+=== windmill
+title: Windmill
+term: windmill
+category: visitable
+icon: windmill
+cites: RB20
+s Gain 1 Valuables.
+~ Získejte 1 cennost.
+
+=== mystical-garden
+title: Mystical Garden
+term: mystical-garden
+category: visitable
+icon: garden
+cites: RB20
+s Gain 2 Gold or 1 Valuables.
+~ Získejte 2 zlaté, nebo 1 cennost.
+
+=== shrine-of-magic-gesture
+title: Shrine of Magic Gesture
+term: shrine-of-magic-gesture
+category: visitable
+icon: shrine
+cites: RB21 MV37 M243
+related: rules/cards/search-remove
+s You may Search (2) the Spell deck.
+~ Smíte Nahlédnout (2) do balíčku kouzel.
+
+=== shrine-of-magic-incantation
+title: Shrine of Magic Incantation
+term: shrine-of-magic-incantation
+category: visitable
+icon: shrine
+cites: RB21 MV37 M244
+related: rules/cards/search-remove
+s You may pay 3 Gold to Search (2) the Spell deck.
+~ Smíte zaplatit 3 zlaté a Nahlédnout (2) do balíčku kouzel.
+
+=== learning-stone
+title: Learning Stone
+term: learning-stone
+category: visitable
+icon: stone
+cites: RB21
+related: rules/heroes/experience
+s Your Main Hero gains one step of Experience (half a level).
+~ Váš hlavní hrdina získá jeden stupínek zkušenosti (půl úrovně).
+
+=== tree-of-knowledge
+title: Tree of Knowledge
+term: tree-of-knowledge
+category: visitable
+icon: tree
+cites: RB21
+related: rules/heroes/experience
+s You may pay 3 Valuables or 10 Gold for two steps of Experience.
+~ Smíte zaplatit 3 cennosti nebo 10 zlatých za dva stupínky zkušenosti.
+
+=== redwood-observatory
+title: Redwood Observatory
+term: redwood-observatory
+category: visitable
+icon: tower
+cites: RB21 TB4
+related: rules/map/discover-place rules/tournament/additional-rules
+s Discover a tile next to this one.
+~ Objevte dílek sousedící s tímto.
+- In a tournament you may rotate an adjacent tile without a Hero instead. @@ TB4
+~ V turnaji smíte otočit sousední dílek, na kterém není hrdina.
+
+=== witch-hut
+title: Witch Hut
+term: witch-hut
+category: visitable
+icon: hut
+cites: RB21
+s Either Remove one of the Ability cards you hold, or reveal the top Ability card and take or discard it.
+~ Vyberte jedno: vyřaďte z ruky kartu dovednosti, nebo se podívejte na vrchní kartu dovedností a vezměte ji či odhoďte.
+
+=== temple
+title: Temple
+term: temple
+category: visitable
+icon: temple
+cites: RB22
+related: rules/rounds/morale
+s Gain Positive Morale.
+~ Získejte pozitivní morálku.
+
+=== stables
+title: Stables
+term: stables
+category: revisitable
+icon: stables
+cites: RB22
+related: rules/rounds/movement-points
+s Gain 1 extra Movement Point.
+~ Získejte 1 bod pohybu navíc.
+
+=== warriors-tomb
+title: Warrior's Tomb
+term: warrior-s-tomb
+category: visitable
+icon: tomb
+cites: RB22
+related: rules/rounds/morale
+s You may Search (2) the Artifact deck twice. Then you gain Negative Morale twice.
+~ Smíte dvakrát Nahlédnout (2) do balíčku artefaktů. Potom dvakrát získáte negativní morálku.
+
+=== fountain-of-youth
+title: Fountain of Youth
+term: fountain-of-youth
+category: visitable
+icon: fountain
+cites: RB22
+s This Hero gains 1 extra Movement Point this turn, and you gain Positive Morale.
+~ Tento hrdina má v tomto tahu 1 bod pohybu navíc a vy získáte pozitivní morálku.
+
+=== magic-spring
+title: Magic Spring
+term: magic-spring
+category: visitable
+icon: fountain
+cites: RB22
+s Look at the top 3 cards of your discard pile. Take one. Put the others back on top in any order.
+~ Prohlédněte si 3 vrchní karty své odhazovací hromádky. Jednu vezměte. Ostatní vraťte nahoru v libovolném pořadí.
+
+=== trading-post
+title: Trading Post
+term: trading-post
+category: revisitable
+icon: trade
+cites: RB23 MC11 MR26
+related: rules/resources/trade rules/modules/war-machines
+s Trade resources by the Trade Table, or Remove a card.
+~ Vyměňte suroviny podle tabulky tržiště, nebo vyřaďte kartu.
+- In cooperative games: pass resources to another player. @@ MC11
+~ V kooperativní hře: předejte suroviny jinému hráči.
+- With War Machines in play: buy one. Then you can do nothing else here in this visit. @@ MR26 MR3
+~ Pokud hrajete s válečnými stroji: jeden kupte. Při téže návštěvě pak už nic jiného.
+
+=== sanctuary
+title: Sanctuary
+term: sanctuary
+category: revisitable
+icon: temple
+cites: RB23
+s No Hero can attack a Hero who stands here. Others may pass through, but not stop.
+~ Na hrdinu, který tu stojí, nesmí jiný hrdina zaútočit. Ostatní smí projít, ale ne se zastavit.
+
+=== treasure-symbol
+title: Treasure symbol
+title.cs: Symbol pokladu
+category: visitable
+icon: treasure-die
+cites: RB23
+related: rules/resources/dice
+s Roll the shown number of Treasure dice. Choose one result.
+~ Hoďte uvedeným počtem kostek pokladu. Vyberte jeden výsledek.
+
+=== artifact-symbol
+title: Artifact symbol
+title.cs: Symbol artefaktu
+category: visitable
+icon: artifact
+cites: RB23
+related: rules/cards/artifacts
+s You may Search (2) the Artifact deck.
+~ Smíte Nahlédnout (2) do balíčku artefaktů.
+
+=== resource-symbol
+title: Resource symbol
+title.cs: Symbol suroviny
+category: visitable
+icon: resource-die
+cites: RB23
+related: rules/resources/dice
+s Roll the shown number of Resource dice. Choose one result.
+~ Hoďte uvedeným počtem kostek surovin. Vyberte jeden výsledek.
+
+=== blocked-field
+title: Blocked field
+term: blocked-field
+category: none
+icon: blocked
+cites: RB24
+related: rules/map/fields
+s A field with a thick yellow border. Nobody can enter it.
+~ Políčko s tlustým žlutým okrajem. Nikdo na něj nesmí.
+
+=== war-machine-factory
+title: War Machine Factory
+category: revisitable
+icon: machine
+cites: MR26
+products: rampart cove sg-regular
+related: rules/modules/war-machines
+s A Hero can buy a War Machine here for the Factory price on the card.
+~ Hrdina tu koupí válečný stroj (War Machine) za tovární cenu na kartě.
+
+=== scholar
+title: Scholar
+category: visitable
+icon: scholar
+cites: MF26
+products: fortress
+s Roll an Attack die.
+~ Hoďte kostkou útoku.
+- **+1**: take a Statistic card of your choice, or Remove one from your hand. @@ MF26
+~ **+1**: vezměte základní kartu podle výběru, nebo jednu vyřaďte z ruky.
+- **0**: draw 2 Ability cards, keep one. @@ MF26
+~ **0**: vezměte 2 karty dovedností, jednu si nechte.
+- **-1**: draw 2 Spell cards, keep one. @@ MF26
+~ **-1**: vezměte 2 karty kouzel, jednu si nechte.
+
+=== random-town
+title: Random Town
+category: flaggable
+icon: town
+cites: MI12 M245
+products: inferno sg-regular
+related: rules/modules/random-town
+s A neutral Town with defenders of an unused faction. The first owner gains 10 Gold at once. Then it gives 10 Gold in every Resource round.
+~ Neutrální město s obránci frakce, která se nehraje. První majitel získá hned 10 zlatých. Potom dává 10 zlatých v každém Výrobním kole.
+
+=== star-axis
+title: Star Axis
+category: flaggable
+icon: star
+cites: MI12
+products: inferno
+related: rules/modules/empowered-statistics
+s You may Remove a Statistic card from your hand and take the Empowered card of the same type.
+~ Smíte vyřadit z ruky základní kartu a vzít posílenou kartu (Empowered) stejného typu.
+- Cubes of several factions can lie here. A faction that has been here treats the field as empty. @@ MI12
+~ Může tu ležet víc kostiček různých frakcí. Pro frakci, která tu už byla, je políčko prázdné.
+
+=== black-market
+title: Black Market
+category: revisitable
+icon: trade
+cites: MS41
+products: tower-sg
+s Look at the top 4 cards of the Artifact discard pile. You may buy one: Minor 5 Gold, Major 7, Relic 10.
+~ Prohlédněte si 4 vrchní karty odhazovací hromádky artefaktů. Jednu smíte koupit: malý 5 zlatých, velký 7, relikvie 10.
+
+=== university
+title: University
+category: visitable
+icon: scholar
+cites: MS41
+products: tower-sg
+s Pay 6 Gold to Search (4) the Ability discard pile.
+~ Zaplaťte 6 zlatých a Nahlédněte (4) do odhazovací hromádky dovedností.
+
+=== market-of-time
+title: Market of Time
+category: visitable
+icon: trade
+cites: MS41
+products: tower-sg
+s Remove a card from your hand. Then Search (2) the Ability, Spell or Artifact deck.
+~ Vyřaďte kartu z ruky. Potom Nahlédněte (2) do balíčku dovedností, kouzel nebo artefaktů.
+
+=== prison
+title: Prison
+category: visitable
+icon: prison
+cites: MS42
+products: tower-sg
+related: rules/heroes/secondary-hero
+s You gain a Secondary Hero, placed on this field. If you already have one, gain 3 Gold instead.
+~ Získáte sekundárního hrdinu, postavte ho na toto políčko. Pokud už ho máte, získáte místo toho 3 zlaté.
+
+=== tavern
+title: Tavern
+category: revisitable
+icon: tavern
+cites: MS42
+products: tower-sg
+related: rules/heroes/secondary-hero
+s For 7 Gold you gain a Secondary Hero. Also choose an enemy player who discards a random card.
+~ Za 7 zlatých získáte sekundárního hrdinu. Vyberte také soupeře, který odhodí náhodnou kartu z ruky.
+
+=== library-of-enlightenment
+title: Library of Enlightenment
+category: revisitable
+icon: scholar
+cites: MS42
+products: tower-sg
+s For 3 Gold, Remove a Statistic card from your hand or discard pile and take any other Statistic card. Twice per visit at most.
+~ Za 3 zlaté vyřaďte základní kartu z ruky nebo odhazovací hromádky a vezměte jinou základní kartu. Nejvýš dvakrát za návštěvu.
+
+=== hill-fort
+title: Hill Fort
+category: visitable
+icon: fort
+cites: MS42
+products: tower-sg
+related: rules/town/recruit-reinforce
+s You may reinforce a Bronze or Silver unit at once and pay 3 Gold less.
+~ Smíte hned posílit bronzovou nebo stříbrnou jednotku a zaplatit o 3 zlaté méně.
+
+=== cyclops-stockpile
+title: Cyclops Stockpile
+category: visitable
+icon: guard
+cites: MH32 M245
+products: stronghold sg-regular
+related: cyclops-stockpile-bank
+s Two Gold Cyclops cards join the guards instead of the Azure unit. If you win, roll 4 Resource dice and resolve all of them.
+~ K obráncům místo azurové jednotky patří dvě zlaté karty Cyclops. Když vyhrajete, hoďte 4 kostkami surovin a všechny vyhodnoťte.
+- Look for the Cyclops cards first in the Gold discard pile, then in the Gold deck. @@ MH32
+~ Karty Cyclops hledejte nejdřív ve zlaté odhazovací hromádce, potom ve zlatém balíčku.
+- The scenario can add more. @@ MH32
+~ Scénář může přidat další účinek.
+
+=== spell-scroll
+title: Spell Scroll
+category: visitable
+icon: scroll
+cites: MH33
+products: stronghold
+related: rules/modules/spell-scrolls
+s Take a Spell Scroll card and put it next to your Hero card.
+~ Vezměte kartu svitku (Spell Scroll) a položte ji vedle karty hrdiny.
+
+=== subterranean-gate
+title: Subterranean Gate
+category: revisitable
+icon: gate
+cites: MH33 M245
+products: stronghold sg-regular
+related: rules/modules/subterranean
+s Takes your Hero to the connected field on the tile next to it. The only field that links surface and underground.
+~ Přenese hrdinu na propojené políčko sousedního dílku. Jediné políčko, které spojuje povrch a podzemí.
+
+=== elemental-conflux
+title: Elemental Conflux
+category: visitable
+icon: star
+cites: MX44
+products: conflux
+related: rules/town/recruit-reinforce
+s For each of your Dwellings, draw from the matching Neutral deck until Elementals appear. You may recruit one of the units you found.
+~ Za každý svůj příbytek berte karty z odpovídajícího neutrálního balíčku, dokud nenajdete elementály (Elementals). Jednu nalezenou jednotku smíte naverbovat.
+- Shuffle all the other cards back. @@ MX44
+~ Ostatní karty zamíchejte zpět.
+
+=== faerie-ring
+title: Faerie Ring
+category: visitable
+icon: garden
+cites: MX44
+products: conflux
+related: rules/cards/search-remove
+s Remove a card from your hand, then Search (2) the deck it came from.
+~ Vyřaďte kartu z ruky a Nahlédněte (2) do balíčku, ze kterého je.
+- Not with Statistic, Specialty or starting Ability cards. @@ MX44
+~ Ne se základní kartou, kartou zaměření ani startovní dovedností.
+
+=== one-way-monolith
+title: One-way Monolith
+category: revisitable
+icon: portal
+cites: MX45
+products: conflux sg-regular
+related: rules/modules/monoliths
+s Moves your Hero from the Entrance to its Exit. There is no way back.
+~ Přenese hrdinu od vchodu k jeho východu. Zpět to nejde.
+
+=== two-way-monolith
+title: Two-way Monolith
+category: revisitable
+icon: portal
+cites: MX45
+products: conflux sg-regular
+related: rules/modules/monoliths
+s Moves your Hero to its partner. It works in both directions.
+~ Přenese hrdinu k druhému monolitu. Funguje oběma směry.
+
+=== whirlpool
+title: Whirlpool
+category: revisitable
+category.note: the book does not print a category
+icon: whirlpool
+cites: MV3
+products: cove
+related: rules/modules/sea
+s Moves your Hero to another Whirlpool. After the journey your army loses 1 unit.
+~ Přenese hrdinu k jinému víru. Po cestě ztratí vaše armáda 1 jednotku.
+
+=== derelict-ship
+title: Derelict Ship
+category: visitable
+icon: ship
+cites: MV35 M244
+products: cove sg-regular
+related: derelict-ship-bank
+s You may Search (2) the Artifact deck. If you do, also gain 2 Gold.
+~ Smíte Nahlédnout (2) do balíčku artefaktů. Pokud to uděláte, získáte i 2 zlaté.
+
+=== shipwreck
+title: Shipwreck
+category: visitable
+icon: ship
+cites: MV35 M244
+products: cove sg-regular
+related: shipwreck-bank
+s Roll 2 Resource dice and take both results.
+~ Hoďte 2 kostkami surovin a vyhodnoťte obě.
+
+=== flotsam
+title: Flotsam
+category: visitable
+icon: barrel
+cites: MV36 M243
+products: cove sg-regular
+s Gain 2 Building Materials.
+~ Získejte 2 stavební materiály.
+
+=== sea-barrel
+title: Sea Barrel
+category: visitable
+icon: barrel
+cites: MV36 M243
+products: cove sg-regular
+s Roll a Resource die and take the result.
+~ Hoďte kostkou surovin a vyhodnoťte ji.
+
+=== shipwreck-survivor
+title: Shipwreck Survivor
+category: visitable
+icon: barrel
+cites: MV36 M243
+products: cove sg-regular
+s Search (2) the Artifact deck.
+~ Nahlédněte (2) do balíčku artefaktů.
+
+=== mermaid
+title: Mermaid
+category: visitable
+icon: fountain
+cites: MV36 M244
+products: cove sg-regular
+s This Hero gains 1 extra Movement Point this turn, and you gain Positive Morale.
+~ Tento hrdina má v tomto tahu 1 bod pohybu navíc a vy získáte pozitivní morálku.
+
+=== sea-chest
+title: Sea Chest
+category: visitable
+icon: chest
+cites: MV36 M244
+products: cove sg-regular
+s Roll an Attack die. **+1**: Search (1) the Artifact deck. **0**: 5 Gold. **-1**: nothing.
+~ Hoďte kostkou útoku. **+1**: Nahlédněte (1) do balíčku artefaktů. **0**: 5 zlatých. **-1**: nic.
+
+=== jetsam
+title: Jetsam
+category: visitable
+icon: chest
+cites: MV36 M244
+products: cove sg-regular
+s Roll an Attack die. **+1**: roll 2 Resource dice and take both results. **0**: roll 1 Resource die. **-1**: nothing.
+~ Hoďte kostkou útoku. **+1**: hoďte 2 kostkami surovin a vyhodnoťte obě. **0**: hoďte 1 kostkou surovin. **-1**: nic.
+
+=== temple-of-the-sea
+title: Temple of the Sea
+category: visitable
+icon: temple
+cites: MV37 M243
+products: cove sg-regular
+s Gain 10 Gold and Search (2) the Artifact deck twice.
+~ Získejte 10 zlatých a dvakrát Nahlédněte (2) do balíčku artefaktů.
+
+=== buoy
+title: Buoy
+category: visitable
+icon: barrel
+cites: MV37 M243
+products: cove sg-regular
+s Gain Positive Morale.
+~ Získejte pozitivní morálku.
+
+=== pandoras-box
+title: Pandora's Box
+category: visitable
+icon: chest
+cites: MV37 M27
+products: cove sg-regular
+related: rules/modules/pandora
+s Roll the given number of Resource or Treasure dice. Choose one result.
+~ Hoďte určeným počtem kostek surovin nebo pokladu. Vyberte jeden výsledek.
+- With the Pandora's Box cards you may draw a card instead. @@ M27
+~ Máte-li karty Pandora's Box, smíte místo toho vzít kartu.
+! The book does not say where the number of dice is given. @@ MV37
+~ Kniha neříká, kde je počet kostek určen.
+
+=== grave
+title: Grave
+category: visitable
+icon: tomb
+cites: MV37 M245
+products: cove sg-regular
+s Gain Negative Morale and 3 Gold, and Search (1) the Artifact deck.
+~ Získejte negativní morálku a 3 zlaté a Nahlédněte (1) do balíčku artefaktů.
+
+=== derelict-ship-bank
+title: Derelict Ship (Creature Bank)
+title.cs: Derelict Ship (banka tvorů)
+category: visitable
+icon: guard
+cites: MN7
+products: naval-battles
+related: rules/modules/creature-banks
+s Guards: 4 Water Elementals. Reward: 7 Gold and Negative Morale.
+~ Obránci: 4 Water Elementals. Odměna: 7 zlatých a negativní morálka.
+- Extra for each Stacked unit: 2 Gold. Also Search (X) the Spell deck, X = number of Stacked units. @@ MN7
+~ Navíc za každou jednotku se žetonem Stack: 2 zlaté. A Nahlédněte (X) do balíčku kouzel, X = počet těchto jednotek.
+- The field is not a sea field. @@ MN7
+~ Políčko se nepočítá jako mořské.
+
+=== pyramid
+title: Pyramid (Creature Bank)
+title.cs: Pyramid (banka tvorů)
+category: visitable
+icon: guard
+cites: MN7
+products: naval-battles
+related: rules/modules/creature-banks
+s Guards: 2 Gold Golems and 2 Diamond Golems. Reward: Search (5) the Spell deck.
+~ Obránci: 2 Gold Golems a 2 Diamond Golems. Odměna: Nahlédněte (5) do balíčku kouzel.
+- Extra for each Stacked unit: you may Remove a Spell, Ability or Artifact card from your hand or discard pile and Search (5) the matching deck. @@ MN7
+~ Navíc za každou jednotku se žetonem Stack: smíte vyřadit z ruky nebo odhazovací hromádky kouzlo, dovednost nebo artefakt a Nahlédnout (5) do odpovídajícího balíčku.
+
+=== shipwreck-bank
+title: Shipwreck (Creature Bank)
+title.cs: Shipwreck (banka tvorů)
+category: visitable
+icon: guard
+cites: MN7
+products: naval-battles
+related: rules/modules/creature-banks
+s Guards: 4 Wraiths. Reward: 5 Gold and Negative Morale.
+~ Obránci: 4 přízraky (Wraiths). Odměna: 5 zlatých a negativní morálka.
+- Extra for each Stacked unit: 2 Gold. Also Search (X) the Artifact deck, X = number of Stacked units. @@ MN7
+~ Navíc za každou jednotku se žetonem Stack: 2 zlaté. A Nahlédněte (X) do balíčku artefaktů, X = počet těchto jednotek.
+- The field is not a sea field. @@ MN7
+~ Políčko se nepočítá jako mořské.
+
+=== dragon-fly-hive
+title: Dragon Fly Hive (Creature Bank)
+title.cs: Dragon Fly Hive (banka tvorů)
+category: visitable
+icon: guard
+cites: MN7
+products: naval-battles
+related: rules/modules/creature-banks
+s Guards: 4 Dragon Flies. Reward: one Dragon Flies unit.
+~ Obránci: 4 Dragon Flies. Odměna: jedna jednotka Dragon Flies.
+- If two or more guards were Stacked, you get it with a Stack token. @@ MN7
+~ Pokud měli žeton Stack aspoň dva obránci, dostanete ji se žetonem Stack.
+
+=== medusa-stores
+title: Medusa Stores (Creature Bank)
+title.cs: Medusa Stores (banka tvorů)
+category: visitable
+icon: guard
+cites: MN8
+products: naval-battles
+related: rules/modules/creature-banks
+s Guards: 4 Medusas. Reward: 6 Gold and 1 Valuables.
+~ Obránci: 4 medúzy (Medusas). Odměna: 6 zlatých a 1 cennost.
+- Extra for each Stacked unit: 3 Gold or 1 Valuables. @@ MN8
+~ Navíc za každou jednotku se žetonem Stack: 3 zlaté, nebo 1 cennost.
+
+=== dwarven-treasury
+title: Dwarven Treasury (Creature Bank)
+title.cs: Dwarven Treasury (banka tvorů)
+category: visitable
+icon: guard
+cites: MN8
+products: naval-battles
+related: rules/modules/creature-banks
+s Guards: 4 Dwarves. Reward: 7 Gold.
+~ Obránci: 4 Dwarves. Odměna: 7 zlatých.
+- Extra for each Stacked unit: 3 Gold. @@ MN8
+~ Navíc za každou jednotku se žetonem Stack: 3 zlaté.
+
+=== griffin-conservatory
+title: Griffin Conservatory (Creature Bank)
+title.cs: Griffin Conservatory (banka tvorů)
+category: visitable
+icon: guard
+cites: MN8
+products: naval-battles
+related: rules/modules/creature-banks
+s Guards: 4 Griffins. Reward: one Griffins unit.
+~ Obránci: 4 gryfové (Griffins). Odměna: jedna jednotka gryfů.
+- If two or more guards were Stacked, you get it with a Stack token. @@ MN8
+~ Pokud měli žeton Stack aspoň dva obránci, dostanete ji se žetonem Stack.
+
+=== naga-bank
+title: Naga Bank (Creature Bank)
+title.cs: Naga Bank (banka tvorů)
+category: visitable
+icon: guard
+cites: MN8
+products: naval-battles
+related: rules/modules/creature-banks
+s Guards: 4 Nagas. Reward: 6 Gold and 2 Valuables.
+~ Obránci: 4 Nagas. Odměna: 6 zlatých a 2 cennosti.
+- Extra for each Stacked unit: 6 Gold and 1 Valuables. @@ MN8
+~ Navíc za každou jednotku se žetonem Stack: 6 zlatých a 1 cennost.
+
+=== crypt
+title: Crypt (Creature Bank)
+title.cs: Crypt (banka tvorů)
+category: visitable
+icon: guard
+cites: MN8
+products: naval-battles
+related: rules/modules/creature-banks
+s Guards: Skeletons, Zombies, Wraiths and Vampires, 1 each. Reward: 6 Gold.
+~ Obránci: kostlivci, zombie, přízraky a upíři, po 1. Odměna: 6 zlatých.
+- Extra for each Stacked unit: 2 Gold. @@ MN8
+~ Navíc za každou jednotku se žetonem Stack: 2 zlaté.
+
+=== imp-cache
+title: Imp Cache (Creature Bank)
+title.cs: Imp Cache (banka tvorů)
+category: visitable
+icon: guard
+cites: MN8
+products: naval-battles
+related: rules/modules/creature-banks
+s Guards: 4 Familiars. Reward: 3 Gold.
+~ Obránci: 4 Familiars. Odměna: 3 zlaté.
+- Extra for each Stacked unit: 1 Gold. @@ MN8
+~ Navíc za každou jednotku se žetonem Stack: 1 zlatý.
+
+=== cyclops-stockpile-bank
+title: Cyclops Stockpile (Creature Bank)
+title.cs: Cyclops Stockpile (banka tvorů)
+category: visitable
+icon: guard
+cites: MN9
+products: naval-battles
+related: rules/modules/creature-banks cyclops-stockpile
+s Guards: 4 Cyclopes. Reward: 8 Building Materials and 2 Valuables.
+~ Obránci: 4 Cyclopes. Odměna: 8 stavebních materiálů a 2 cennosti.
+- Extra for each Stacked unit: 2 Building Materials and 1 Valuables. @@ MN9
+~ Navíc za každou jednotku se žetonem Stack: 2 stavební materiály a 1 cennost.
+
+=== dragon-utopia-bank
+title: Dragon Utopia (Creature Bank)
+title.cs: Dračí utopie (Dragon Utopia, banka tvorů)
+category: visitable
+icon: dragon
+cites: MN9
+findings: R-30
+products: naval-battles
+related: rules/modules/creature-banks dragon-utopia
+s Guards: Black, Gold, Crystal and Faerie Dragons, 1 each. Reward: 40 Gold and Search (3) the Artifact deck.
+~ Obránci: Black Dragons, Gold Dragons, Crystal Dragons a Faerie Dragons, po 1. Odměna: 40 zlatých a Nahlédněte (3) do balíčku artefaktů.
+- Extra for each Stacked unit: Search (5) the Artifact deck or the Spell deck. @@ MN9
+~ Navíc za každou jednotku se žetonem Stack: Nahlédněte (5) do balíčku artefaktů nebo kouzel.
+! This is not the Dragon Utopia of the Center tile. It does not count for victory conditions unless the scenario says so. @@ MN9
+~ Tohle není Dračí utopie ze středového dílku. Do podmínek vítězství se nepočítá, pokud scénář neříká jinak.

@@ -1,0 +1,17 @@
+# Article groups in reading order: letter | EN | CS | icon
+A | Start here | Začínáme | flag
+B | Setup | Příprava hry | setup
+C | Rounds and turns | Kola a tahy | loop
+D | Heroes | Hrdinové | helmet
+E | Cards | Karty | cards
+F | Resources | Suroviny | gold
+G | Town | Město | town
+H | Map | Mapa | map
+I | Units | Jednotky | people
+J | Combat | Souboj | swords
+K | Solo and campaigns | Sólo a kampaně | flag
+L | Playing together | Společná hra | people
+M | Expansion modules | Moduly rozšíření | plus
+N | Battlefield | Battlefield | hex
+O | Tournament | Turnaj | trophy
+P | Optional rules | Nepovinná pravidla | tune

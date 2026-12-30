@@ -1,0 +1,220 @@
+# Czech texts that occur in more than one scope. Format and style: docs/translation-guide.md.
+
+Per player.
+~ Na hráče.
+
+Bronze Dwelling
+~ bronzový příbytek
+
+3 x Few Bronze units
+~ 3 x hrstka bronzové jednotky
+
+Mage Guild
+~ Cech mágů
+
+Secondary Heroes are not allowed.
+~ Sekundární hrdinové nejsou povoleni.
+
+The Hero cannot gain Experience beyond Level 4.
+~ Hrdina nemůže získat zkušenost nad 4. úroveň.
+
+round 1
+~ 1. kolo
+
+round 3
+~ 3. kolo
+
+round 5
+~ 5. kolo
+
+round 9
+~ 9. kolo
+
+round 12
+~ 12. kolo
+
+scenario completed
+~ scénář dokončen
+
+Dragon Utopia Center Map tile (C1)
+~ středový dílek mapy s Dračí utopií (C1)
+
+City Hall
+~ Radnice
+
+The Hero cannot gain Experience beyond Level 5.
+~ Hrdina nemůže získat zkušenost nad 5. úroveň.
+
+round 8
+~ 8. kolo
+
+round 10
+~ 10. kolo
+
+Citadel
+~ Citadela
+
+The end of round 10 is reached without a win.
+~ Skončí 10. kolo a vítězství není dosaženo.
+
+round 7
+~ 7. kolo
+
+Silver Dwelling
+~ stříbrný příbytek
+
+round 6
+~ 6. kolo
+
+round 14
+~ 14. kolo
+
+Not placed at setup: each player gets 2 of these tiles.
+~ Při přípravě se nepokládají: každý hráč dostane 2 z těchto dílků.
+
+start of rounds 3, 6 and 9
+~ začátek 3., 6. a 9. kola
+
+Remove all Black cubes from all locations on the map.
+~ Odstraňte všechny černé kostičky ze všech lokací na mapě.
+
+Grail token
+~ žeton Grálu
+
+Losing a single Combat encounter.
+~ Prohra v jediném souboji.
+
+the Hero enters a field with an Obelisk
+~ hrdina vstoupí na políčko s Obeliskem
+
+the scenario is completed
+~ scénář je dokončen
+
+Losing control of your Faction Town.
+~ Ztráta kontroly nad městem vaší frakce.
+
+No player may have a Secondary Hero.
+~ Žádný hráč nesmí mít sekundárního hrdinu.
+
+Players may use their Might and Magic deck when they pay gold to defend their Faction Town.
+~ Když hráči zaplatí zlato za obranu města své frakce, smějí použít svůj balíček síly a magie.
+
+rounds 3, 6 and 9
+~ 3., 6. a 9. kolo
+
+Necropolis Starting tile.
+~ Startovní dílek Nekropole.
+
+You may still retreat from Combat against Neutral Armies that are not of the Azure tier.
+~ Ze souboje s neutrálními armádami, které nejsou azurového stupně, smíte dál ustoupit.
+
+Your Hero is defeated in any Combat.
+~ Váš hrdina je poražen v kterémkoli souboji.
+
+round 13
+~ 13. kolo
+
+4 of the 8 must contain an Obelisk. Before placing, sort them into a pile with and a pile without Obelisk and lay them out alternately so that Obelisk tiles are never adjacent.
+~ 4 z těchto 8 musí obsahovat Obelisk. Před umístěním je roztřiďte na hromádku s Obeliskem a na hromádku bez něj a pokládejte je střídavě, aby dílky s Obeliskem nikdy nesousedily.
+
+1 of the 2 must contain a Grail.
+~ 1 z těchto 2 musí obsahovat Grál.
+
+Set on each player's income tracker.
+~ Nastaví se na ukazateli příjmu každého hráče.
+
+Near tiles are split into a pile with and a pile without Obelisk and placed alternately, so that tiles with an Obelisk are not adjacent to each other.
+~ Blízké dílky se rozdělí na hromádku s Obeliskem a na hromádku bez něj a pokládají se střídavě, aby spolu dílky s Obeliskem nesousedily.
+
+The Grail field is closed to an Alliance until it has visited 4 or more different Obelisks, or until some Hero has picked up the Grail token for the first time.
+~ Políčko s Grálem je pro alianci uzavřené, dokud nenavštíví 4 nebo více různých Obelisků, nebo dokud některý hrdina poprvé nezvedne žeton Grálu.
+
+Picking up the Grail token costs the Hero 2 Movement Points, paid on the Grail field.
+~ Zvednutí žetonu Grálu stojí hrdinu 2 body pohybu, které zaplatí na políčku s Grálem.
+
+A Hero who defeats the Hero carrying the Grail token takes the token.
+~ Hrdina, který porazí hrdinu nesoucího žeton Grálu, si žeton vezme.
+
+A carrier who surrenders in Combat leaves the Grail token on the hex of the surrender.
+~ Nositel, který se v souboji vzdá, nechá žeton Grálu na políčku, kde se vzdal.
+
+A carrier beaten by a Neutral Army leaves the Grail token on the hex of the defeat.
+~ Nositel, kterého porazí neutrální armáda, nechá žeton Grálu na políčku, kde byl poražen.
+
+The Grail token is worth +5 Gold income.
+~ Žeton Grálu dává +5 k příjmu zlata.
+
+Near tiles with an Obelisk (4)
+~ blízké dílky s Obeliskem (4)
+
+Center tile with a Grail field (at least 1)
+~ středový dílek s políčkem Grálu (alespoň 1)
+
+Morale tokens
+~ žetony morálky
+
+One per player.
+~ Jeden na hráče.
+
+The tile with the Grail field.
+~ Dílek s políčkem Grálu.
+
+Not part of the printed layouts; each player gets 2 of these tiles.
+~ Nejsou součástí natištěných rozložení; každý hráč dostane 2 z těchto dílků.
+
+Each player receives 2 Far (II-III) tiles (4 in total with 2 players, 6 with 3 players). The page gives no further instruction on their use. The general rule is in the Core Rulebook (p. 19, Scenario Map Tiles): the personal pool is shuffled face down and a player who explores adds its top tile to the map face up.
+~ Každý hráč dostane 2 daleké (II-III) dílky (celkem 4 při 2 hráčích, 6 při 3 hráčích). Stránka k jejich použití nic dalšího neříká. Obecné pravidlo je v pravidlech základní hry (s. 19, Scenario Map Tiles): osobní zásoba se zamíchá lícem dolů a hráč, který objevuje, přidá její vrchní dílek na mapu lícem nahoru.
+
+The Grail field is closed to a player until that player has visited 2 or more different Obelisks, or until some Hero has picked up the Grail token for the first time.
+~ Políčko s Grálem je pro hráče uzavřené, dokud nenavštíví 2 nebo více různých Obelisků, nebo dokud některý hrdina poprvé nezvedne žeton Grálu.
+
+Center tile with the Grail field
+~ středový dílek s políčkem Grálu
+
+Necropolis Near tile: choose 1 of the 2 listed IDs.
+~ Blízký dílek Nekropole: vyberte 1 ze 2 uvedených ID.
+
+round 4
+~ 4. kolo
+
+No starting income values are printed. The Player Setup only grants 'additional +5 Gold production'; the base production it is added to is not given anywhere in this book. External check (not from this book): the campaign rules of the Core Game Mission Book (p. 18) set the income at the start of each campaign scenario to 10 Gold, 0 Building Materials and 0 Valuables.
+~ Hodnoty startovního příjmu nejsou vytištěné. Příprava hráče dává jen „dalších +5 k produkci zlata“; základní produkce, ke které se to přičítá, v této knize nikde není. Ověření mimo tuto knihu: pravidla kampaně v Knize misí základní hry (s. 18) nastavují příjem na začátku každého scénáře kampaně na 10 zlatých, 0 stavebních materiálů a 0 cenností.
+
+Wall, Gate and Arrow Tower cards
+~ karty hradby, brány a střílny
+
+Nothing is printed. The scenario neither refers to results of scenario 1 nor says what is taken on to scenario 3; it starts from its own complete Player Setup. External check (not from this book): the Core Game Mission Book (p. 19, 'Finishing the Mission After Each Scenario') describes how a deck is carried into the next campaign scenario and resets the Hero to level 1; this book neither repeats nor cites that procedure, so whether it applies here is not stated.
+~ Nic není vytištěno. Scénář se neodvolává na výsledky scénáře 1 ani neříká, co se přenáší do scénáře 3; začíná vlastní úplnou přípravou hráče. Ověření mimo tuto knihu: Kniha misí základní hry (s. 19, „Finishing the Mission After Each Scenario“) popisuje, jak se balíček přenáší do dalšího scénáře kampaně, a vrací hrdinu na úroveň 1; tato kniha ten postup neopakuje ani na něj neodkazuje, takže není uvedeno, zda tu platí.
+
+Necropolis Near tiles (both).
+~ Blízké dílky Nekropole (oba).
+
+Each time an Enemy Hero's Army is defeated, the player gains 2 Valuables.
+~ Pokaždé, když je poražena armáda nepřátelského hrdiny, získá hráč 2 cennosti.
+
+The player loses control of their Faction Town.
+~ Hráč ztratí kontrolu nad městem své frakce.
+
+If the player has not won by the end of this round, the scenario is lost.
+~ Pokud hráč do konce tohoto kola nezvítězil, scénář je prohraný.
+
+Two Necropolis Faction Hero models
+~ dva modely hrdinů frakce Nekropole
+
+Nothing is printed. This is the last scenario of the campaign; it starts from its own complete Player Setup and gives no instruction about anything kept from scenarios 1 and 2 or about what follows the campaign. External check (not from this book): the Core Game Mission Book (p. 19, 'Finishing the Mission After Each Scenario') describes how a deck is carried into the next campaign scenario and resets the Hero to level 1; this book neither repeats nor cites that procedure, so whether it applies here is not stated.
+~ Nic není vytištěno. Toto je poslední scénář kampaně; začíná vlastní úplnou přípravou hráče a neříká nic o tom, co zůstává ze scénářů 1 a 2, ani o tom, co následuje po kampani. Ověření mimo tuto knihu: Kniha misí základní hry (s. 19, „Finishing the Mission After Each Scenario“) popisuje, jak se balíček přenáší do dalšího scénáře kampaně, a vrací hrdinu na úroveň 1; tato kniha ten postup neopakuje ani na něj neodkazuje, takže není uvedeno, zda tu platí.
+
+2 x Pack of Bronze units with the lowest Recruitment cost
+~ 2 x tlupa bronzové jednotky s nejnižší cenou naverbování
+
+1 x Pack of Bronze units with the highest Recruitment cost
+~ 1 x tlupa bronzové jednotky s nejvyšší cenou naverbování
+
+round 11
+~ 11. kolo
+
+At the end of the round the scenario is lost.
+~ Na konci kola je scénář prohraný.
+
+AI deck cards: Might, Magic and Skill cards
+~ karty balíčku AI: karty síly, magie a dovedností

@@ -1,0 +1,30 @@
+# Citation codes and short chip labels. Columns: id | code | chip EN | chip CS | title CS
+rulebook | RB | Rulebook | Pravidla | Pravidla základní hry
+astrologers-answer | AA | Astrologers Answer | Astrologers Answer | Astrologers Answer (otázky a odpovědi autorů)
+intro-scenario | IS | Intro Scenario | Úvodní scénář | Úvodní scénář (Rulebook Supplement)
+tournament-book | TB | Tournament Book | Kniha turnajů | Kniha turnajů
+battlefield-rulebook | BF | Battlefield | Battlefield | Pravidla Battlefield
+mb-core | MC | Core MB | Mise Core | Kniha misí: základní hra
+mb-sg | MS | Stretch Goals MB | Mise SG | Kniha misí: Stretch Goals (Tower a první kampaň)
+mb-rampart | MR | Rampart MB | Mise Rampart | Kniha misí: Rampart
+mb-fortress | MF | Fortress MB | Mise Fortress | Kniha misí: Fortress
+mb-inferno | MI | Inferno MB | Mise Inferno | Kniha misí: Inferno
+mb-stronghold | MH | Stronghold MB | Mise Stronghold | Kniha misí: Stronghold
+mb-conflux | MX | Conflux MB | Mise Conflux | Kniha misí: Conflux
+mb-cove | MV | Cove MB | Mise Cove | Kniha misí: Cove
+mb-naval | MN | Naval Battles MB | Mise Naval Battles | Kniha misí: Naval Battles
+mb-sg2 | M2 | Additional Content MB | Mise Additional Content | Kniha misí: Additional Content (SG2)
+cg-core | CGCORE | Core Guide | Obsah Core | Průvodce obsahem: základní hra
+cg-tower-sg | CGTOWER | Tower + SG Guide | Obsah Tower + SG | Průvodce obsahem: Tower + Stretch Goals
+cg-rampart | CGRAMP | Rampart Guide | Obsah Rampart | Průvodce obsahem: Rampart
+cg-fortress | CGFORT | Fortress Guide | Obsah Fortress | Průvodce obsahem: Fortress
+cg-inferno | CGINF | Inferno Guide | Obsah Inferno | Průvodce obsahem: Inferno
+cg-battlefield | CGBF | Battlefield Guide | Obsah Battlefield | Průvodce obsahem: Battlefield
+cg-stronghold | CGSTR | Stronghold Guide | Obsah Stronghold | Průvodce obsahem: Stronghold
+cg-conflux | CGCON | Conflux Guide | Obsah Conflux | Průvodce obsahem: Conflux
+cg-cove | CGCOVE | Cove Guide | Obsah Cove | Průvodce obsahem: Cove
+cg-naval | CGNV | Naval Battles Guide | Obsah Naval Battles | Průvodce obsahem: Naval Battles
+cg-sg-regular | CGSGR | SG Regular Guide | Obsah SG Regular | Průvodce obsahem: Stretch Goals Regular
+cg-sg-crystal | CGSGC | SG Crystal Guide | Obsah SG Crystal | Průvodce obsahem: Stretch Goals Crystal
+trays-b1 | TRB1 | Trays Guide 1 | Tácy 1 | Průvodce tácy: velká krabice 1
+trays-b2 | TRB2 | Trays Guide 2 | Tácy 2 | Průvodce tácy: velká krabice 2

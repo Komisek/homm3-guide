@@ -1,0 +1,54 @@
+# Group L - Cooperative and Alliance
+
+=== rules/team/coop
+group: L
+title: Cooperative games
+title.cs: Kooperativní hra
+cites: RB6 RB29 RB33 MC11
+terms: cooperative
+related: rules/combat/neutral-setup rules/solo/ai-combat
+s All players win or lose together against the scenario.
+~ Všichni hráči společně vyhrají, nebo prohrají proti scénáři.
+- As soon as one player meets the goal, the game ends and everybody wins. @@ MC11
+~ Jakmile jeden hráč splní cíl, hra končí a vyhráli všichni.
+- Neutral Units fight by the solo rules: a fixed placement and the target rules of AI units. @@ MC11 RB29 RB33
+~ Neutrální jednotky bojují podle sólových pravidel: pevné rozmístění a výběr cílů jako u jednotek AI.
+- At a Trading Post a Hero may also pass resources to any other player. @@ MC11
+~ Na Tržišti smí hrdina navíc předat suroviny kterémukoli jinému hráči.
+- Each scenario adds its own rules for the enemy. Read its page first. @@ MC11
+~ Každý scénář přidává vlastní pravidla pro nepřítele. Nejdřív si přečtěte jeho stránku.
+
+=== rules/team/alliance
+group: L
+title: Alliance: two against two
+title.cs: Aliance: dva proti dvěma
+status: official-later-text
+cites: RB6 RB19 AA3 AA4
+findings: R-23
+terms: alliance
+related: rules/team/exchange rules/rounds/start-of-round faq/AA-p03-03
+s The teams take turns. Each team decides which of its players goes.
+~ Týmy se střídají. Každý tým si určí, který z jeho hráčů hraje.
+- Team A, team B, team A, team B: until all four have had their turn. The order inside a team can change every round. @@ AA3
+~ Tým A, tým B, tým A, tým B: dokud nehráli všichni čtyři. Pořadí uvnitř týmu se může každé kolo změnit.
+- A field your ally has flagged is an empty field for you. @@ RB19
+~ Políčko, které obsadil spojenec, je pro vás prázdné.
+- You may pass through a field with an allied Hero, but not stop there. @@ AA4
+~ Políčkem se spojeneckým hrdinou smíte projít, ale ne na něm skončit.
+
+=== rules/team/exchange
+group: L
+title: What allies may give each other
+title.cs: Co si spojenci smějí předat
+status: official-conflict
+cites: RB36 MR4 MF5 MI5 MH6 MX7 MV6
+findings: R-22
+related: rules/team/alliance
+s Resources go freely between allies. Artifacts change hands when the Heroes stand next to each other.
+~ Suroviny si spojenci předávají volně. Artefakty tehdy, když hrdinové stojí vedle sebe.
+- **Resources**: any amount, in the turn of either ally. @@ MR4 MX7
+~ **Suroviny**: libovolné množství, v tahu kteréhokoli ze spojenců.
+- **Artifacts**: when both Heroes are on adjacent fields. @@ MR4 MX7
+~ **Artefakty**: když oba hrdinové stojí na sousedních políčkách.
+! The Rulebook also names Spell cards, one card for one card from the hand. The Mission Books do not repeat this. See the ruling. @@ RB36
+~ Pravidla uvádějí i karty kouzel, jednu za jednu z ruky. Knihy misí to neopakují. Viz rozhodnutí.

@@ -1,0 +1,92 @@
+# Group G - Town
+
+=== rules/town/build
+group: G
+title: Buildings and how to build
+title.cs: Budovy a výstavba
+cites: RB17 IS20 AA5
+terms: city-hall citadel dwellings mage-guild faction-buildings build-token
+related: rules/rounds/town-actions rules/town/recruit-reinforce towns
+s One building per round with the Build token. The cost is printed on the Town Board.
+~ Jedna budova za kolo za žeton výstavby. Cena je na desce města.
+- **City Hall**: more income in Resource rounds, or a special ability of the faction. @@ RB17
+~ **Radnice**: vyšší příjem ve Výrobních kolech, nebo zvláštní schopnost frakce.
+- **Citadel**: lets you reinforce units, and gives your Town Walls, a Gate and an Arrow Tower in a siege. @@ RB17
+~ **Citadela**: umožňuje posilovat jednotky a při obléhání dává městu hradby, bránu a střílnu.
+- **Dwellings**: let you recruit units. Build them in the order Bronze, Silver, Gold. @@ RB17
+~ **Příbytky**: umožňují verbovat jednotky. Stavějí se v pořadí bronzový, stříbrný, zlatý.
+- **Mage Guild**: gives you spells. @@ RB17
+~ **Cech mágů**: dává kouzla.
+- **Faction buildings**: each faction has its own effects. Read them on the Town Board. @@ RB17
+~ **Frakční budovy**: každá frakce má vlastní efekty. Přečtěte si je na desce města.
+- Pay the cost, flip the Build token and put the tile on its slot. @@ RB17
+~ Zaplaťte cenu, otočte žeton výstavby a položte dílek na jeho místo.
+- If a slot shows two buildings, the upper one comes first. @@ IS20
+~ Ukazuje-li jedno místo dvě budovy, nejdřív se staví ta horní.
+
+=== rules/town/recruit-reinforce
+group: G
+title: Recruiting and reinforcing units
+title.cs: Verbování a posilování jednotek
+cites: RB26 RB27 RB28 IS20 IS23 AA5 AA10 AA11
+findings: R-12
+terms: recruit reinforce population-token few-side-of-a-unit-card pack-side-of-a-unit-card
+related: rules/rounds/town-actions rules/units/tiers rules/units/few-pack
+s One Population token covers all your purchases of this round: new units and stronger ones, as long as you can pay.
+~ Za jeden žeton populace můžete naverbovat a posílit tolik jednotek, kolik zaplatíte.
+- **Recruit**: you need the Dwelling of that tier and pay the Recruitment cost. The unit arrives on its Few side and can fight at once. @@ RB27 IS20
+~ **Verbovat**: potřebujete příbytek daného stupně a zaplatíte náklady na verbování. Jednotka přichází jako hrstka a může hned bojovat.
+- **Reinforce**: you need the Citadel and pay the Reinforcement cost. Turn the card to its Pack side. @@ RB27
+~ **Posílit**: potřebujete Citadelu a zaplatíte náklady na posílení. Kartu otočíte na stranu tlupy.
+- You may reinforce a unit you have just recruited. @@ IS20
+~ Můžete posílit i jednotku, kterou jste právě naverbovali.
+- If a card effect tells you to reinforce a unit, you do not need the buildings. @@ IS20
+~ Když vám posílení přikáže efekt karty, budovy nepotřebujete.
+- Recruiting is not tied to weeks as in the video game. Your Hero does not have to be in the Town. @@ AA11
+~ Verbování není vázané na týdny jako v počítačové hře. Hrdina nemusí být ve městě.
+- Neutral Units that join you can never be reinforced: their cards have only one side. @@ IS23 AA9
+~ Neutrální jednotky, které se k vám přidají, nelze posílit: jejich karty mají jen jednu stranu.
+
+=== rules/town/capture
+group: G
+title: Attacking and capturing a Town
+title.cs: Útok na město a jeho obsazení
+cites: RB17 RB20 IS25 IS26 AA5
+findings: R-13
+terms: besiege-a-town-or-settlement town
+related: rules/combat/siege rules/start/winning
+s Enter an enemy Town to take it. If it is defended, you fight first.
+~ Do nepřátelského města vstoupíte, abyste ho obsadili. Pokud ho někdo brání, nejdřív se bojuje.
+- The Hero stands in the Town: normal siege with cards on both sides. @@ IS25
+~ Hrdina stojí ve městě: běžné obléhání s kartami na obou stranách.
+- The Hero is elsewhere: the owner may pay 8 Gold and defend with the army alone. Without a Hero there are no cards. Afterwards the army goes back to the Hero. @@ RB17 IS25
+~ Hrdina je jinde: majitel může zaplatit 8 zlaťáků a bránit jen armádou. Bez hrdiny nemá karty. Armáda se pak vrátí k hrdinovi.
+- The owner does not defend: the Town falls without a fight. @@ IS25
+~ Majitel nebrání: město padne bez boje.
+- After a capture put your cube on the field and take one of the owner's cubes. @@ RB17
+~ Po obsazení položte na políčko svou kostičku a vezměte si jednu kostičku majitele.
+- You cannot use the buildings of a captured Town or recruit its units. The original owner still can. @@ RB17 AA5 IS26
+~ Budovy obsazeného města nemůžete používat ani verbovat jeho jednotky. Původní majitel dál může.
+
+=== rules/town/settlements-mines
+group: G
+title: Settlements and Mines
+title.cs: Osady a doly
+cites: RB25 AA3 IS15
+findings: R-20
+terms: settlement mine gold-mine ore-mine alchemist-s-lab crystal-mine gem-pond
+related: rules/map/fields rules/resources/basics locations
+s Take them once and they pay every Resource round, until someone takes them from you.
+~ Jednou je obsadíte a platí každé Výrobní kolo, dokud vám je někdo nevezme.
+- **Settlement**, on flagging choose one: income +5 Gold, or +2 Building Materials, or +1 Valuables; or reinforce one Bronze or Silver unit once for half the cost, rounded up. @@ RB25
+~ **Osada**, při obsazení vyberte jedno: příjem +5 zlaťáků, nebo +2 stavební materiály, nebo +1 cennost; nebo jednou posilte bronzovou či stříbrnou jednotku za polovinu ceny, zaokrouhleno nahoru.
+- The first player ever to flag that Settlement also gets the chosen income at once, or may reinforce one Bronze or Silver unit for free instead. @@ RB25
+~ Úplně první hráč, který osadu obsadí, dostane zvolený příjem hned navíc, nebo může místo toho zdarma posílit jednu bronzovou či stříbrnou jednotku.
+- **Mines** per Resource round: Ore Mine 2 Building Materials; Alchemist's Lab, Crystal Mine and Gem Pond 1 Valuables; Gold Mine 5 Gold. @@ RB25
+~ **Doly** za Výrobní kolo: Rudný důl 2 stavební materiály; Alchymistická laboratoř, Křišťálový důl a Diamantové jezírko 1 cennost; Zlatý důl 5 zlaťáků.
+- A Mine nobody owns is guarded by Neutral Units. The first player to flag it also gets its income at once. @@ RB25 IS15
+~ Důl, který nikomu nepatří, hlídají neutrální jednotky. První hráč, který ho obsadí, dostane jeho příjem hned.
+- An enemy Mine without a Hero on it is yours as soon as you enter. Swap the cubes and adjust both incomes. @@ RB25 IS15
+~ Nepřátelský důl bez hrdiny je váš, jakmile na něj vstoupíte. Vyměňte kostičky a upravte oba příjmy.
+- Flagging something you or your ally already own is not possible. @@ AA3
+~ Co už patří vám nebo spojenci, znovu obsadit nelze.

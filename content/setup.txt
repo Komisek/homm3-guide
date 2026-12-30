@@ -1,0 +1,265 @@
+# The 22 setup steps of the Rulebook (p8-9) as a checklist. The engine merges the scenario, the players and the
+# storage profile into these steps. "take" = storage family, count per game or per player ("p"), label.
+# "slot" names the scenario values that are inserted here.
+
+=== scenario
+n: 1
+title: Scenario and book
+title.cs: Scénář a kniha
+cites: RB8
+take: books | 1 | Mission Book | Kniha misí
+slot: scenario
+s Open the Mission Book at the scenario. Keep it at hand for the map picture and the story.
+~ Otevřete Knihu misí na stránce scénáře. Nechte ji po ruce kvůli nákresu mapy a příběhu.
+
+=== factions
+n: 2
+title: Factions
+title.cs: Frakce
+cites: RB8
+take: dice | 1 | Resource die, if you roll for the choice | kostka surovin, pokud o výběr házíte
+slot: factions
+s Every player picks a free faction. If you cannot agree, the highest roll of a Resource die chooses first.
+~ Každý hráč si vybere volnou frakci. Když se nedohodnete, vybírá první ten, kdo hodí nejvíc kostkou surovin.
+
+=== hero
+n: 3
+title: Main Hero
+title.cs: Hlavní hrdina
+cites: RB8
+perPlayer: yes
+take: hero-cards | 1 | Hero card | karta hrdiny
+slot: hero
+s Choose one Hero of the faction and turn the Hero card to that side.
+~ Zvolte jednoho hrdinu frakce a otočte kartu hrdiny na jeho stranu.
+
+=== kit
+n: 4
+title: Faction kit
+title.cs: Sada frakce
+cites: RB8
+perPlayer: yes
+take: town-boards | 1 | Town Board with 7 building tiles | deska města se 7 dílky budov
+take: unit-cards | 7 | Unit cards of the faction | karty jednotek frakce
+take: cubes | 20 | faction cubes | frakční kostičky
+take: tokens | 3 | Build, Population and Spell Book tokens | žetony výstavby, populace a knihy kouzel
+take: might-magic-cards | 3 | Specialty cards of the Hero | karty zaměření hrdiny
+slot: kit
+s Collect everything that belongs to the faction and to the chosen Hero.
+~ Shromážděte vše, co patří k frakci a ke zvolenému hrdinovi.
+
+=== level
+n: 5
+title: Level marker
+title.cs: Ukazatel úrovně
+cites: RB8
+perPlayer: yes
+take: cubes | 1 | faction cube | frakční kostička
+slot: level
+s Put a faction cube on space 1 of the level track on the Hero card.
+~ Položte frakční kostičku na pole 1 ukazatele úrovně na kartě hrdiny.
+
+=== map
+n: 6
+title: Map
+title.cs: Mapa
+cites: RB8
+take: map-tiles | ? | Map tiles | dílky mapy
+slot: map
+s Lay out the tiles as the picture of the scenario shows for your number of players.
+~ Vyložte dílky podle nákresu scénáře pro váš počet hráčů.
+
+=== town-board
+n: 7
+title: Town Board and starting buildings
+title.cs: Deska města a výchozí budovy
+cites: RB8
+perPlayer: yes
+slot: buildings
+s Put the Town Board in front of you and the building tiles next to it. Buildings the scenario gives you go on the board now.
+~ Položte před sebe desku města a vedle ní dílky budov. Budovy, které vám dává scénář, umístěte rovnou na desku.
+
+=== income
+n: 8
+title: Income and Town action tokens
+title.cs: Příjem a žetony městských akcí
+cites: RB8
+perPlayer: yes
+take: cubes | 3 | faction cubes | frakční kostičky
+slot: income
+s Mark the starting income on the three tracks of the Town Board. Put the three action tokens on their spots, ready to use.
+~ Na třech stupnicích desky města označte výchozí příjem. Tři žetony akcí položte na jejich místa, připravené k použití.
+
+=== resources
+n: 9
+title: Starting resources
+title.cs: Výchozí suroviny
+cites: RB8
+perPlayer: yes
+take: tokens | ? | Gold, Building Materials and Valuables tokens | žetony zlata, stavebních materiálů a cenností
+slot: resources
+s Make shared piles of the resource tokens. Every player takes the starting resources of the scenario.
+~ Ze žetonů surovin vytvořte obecnou zásobu. Každý hráč si vezme výchozí suroviny podle scénáře.
+
+=== tokens
+n: 10
+title: Other tokens
+title.cs: Ostatní žetony
+cites: RB9
+take: tokens | ? | Damage, Movement, Morale and Paralysis/Defense tokens | žetony poškození, pohybu, morálky a ochromení/obrany
+take: cubes | ? | black cubes | černé kostičky
+slot: tokens
+s Sort the remaining tokens into shared piles. The Main Hero gets 3 Movement tokens.
+~ Zbylé žetony roztřiďte do obecné zásoby. Hlavní hrdina dostane 3 žetony pohybu.
+
+=== statistic-cards
+n: 11
+title: Starting deck: Statistic cards
+title.cs: Startovní balíček: základní karty
+cites: RB9
+perPlayer: yes
+take: might-magic-cards | ? | Statistic cards | základní karty
+slot: statistics
+s Take as many Attack, Defense, Power and Knowledge cards as the Hero card shows.
+~ Vezměte si tolik karet útoku, obrany, moci a vědomostí, kolik ukazuje karta hrdiny.
+
+=== magic-arrow
+n: 12
+title: Starting deck: Magic Arrow
+title.cs: Startovní balíček: Magický šíp
+cites: RB9
+perPlayer: yes
+take: might-magic-cards | ? | Magic Arrow | Magický šíp
+slot: arrow
+s A Hero of Might gets 1 Magic Arrow, a Hero of Magic 2. Take them from the Spell cards.
+~ Hrdina síly dostane 1 Magický šíp, hrdina magie 2. Vezměte je z karet kouzel.
+
+=== ability-specialty
+n: 13
+title: Starting deck: Ability and Specialty I
+title.cs: Startovní balíček: dovednost a zaměření I
+cites: RB9 IS8
+perPlayer: yes
+take: might-magic-cards | 2 | starting Ability and Specialty card I | výchozí dovednost a karta zaměření I
+slot: ability
+s Take the starting Ability out of the Ability cards and add Specialty card I. Keep the cards IV and VI aside for later levels.
+~ Z karet dovedností vyndejte výchozí dovednost a přidejte kartu zaměření I. Karty IV a VI si nechte stranou na pozdější úrovně.
+
+=== shuffle
+n: 14
+title: Shuffle the 9 cards
+title.cs: Zamíchejte 9 karet
+cites: RB9 RB13
+perPlayer: yes
+slot: shuffle
+s You must have exactly 9 cards. Shuffle them and put the deck face down next to the Hero card.
+~ Musíte mít přesně 9 karet. Zamíchejte je a balíček položte lícem dolů vedle karty hrdiny.
+
+=== shared-decks
+n: 15
+title: Shared decks
+title.cs: Společné balíčky
+cites: RB9 IS9
+take: might-magic-cards | ? | Ability, Artifact and Spell cards | karty dovedností, artefaktů a kouzel
+slot: shared
+s Shuffle the Ability, Artifact and Spell cards as three separate decks. Turn the top card of each deck face up next to it.
+~ Karty dovedností, artefaktů a kouzel zamíchejte jako tři oddělené balíčky. Vrchní kartu každého otočte vedle něj lícem vzhůru.
+
+=== bonus
+n: 16
+title: Difficulty and Starting Bonus
+title.cs: Obtížnost a počáteční bonus
+cites: RB9 RB35
+take: dice | 2 | Resource dice | kostky surovin
+slot: bonus
+s Every player takes the Starting Bonus of the chosen difficulty. Then shuffle the Artifact deck.
+~ Každý hráč si vezme počáteční bonus podle zvolené obtížnosti. Pak zamíchejte balíček artefaktů.
+
+=== neutral-decks
+n: 17
+title: Neutral Unit decks
+title.cs: Balíčky neutrálních jednotek
+cites: RB9 IS6
+take: neutral-cards | 4 | decks: Bronze, Silver, Gold, Azure | balíčky: bronzový, stříbrný, zlatý, azurový
+slot: neutrals
+s Sort the Neutral Units by the star on the back into four decks, shuffle each and leave room for the discard piles.
+~ Neutrální jednotky roztřiďte podle hvězdy na rubu do čtyř balíčků, každý zamíchejte a nechte místo na odhazovací hromádky.
+
+=== combat-board
+n: 18
+title: Combat board and starting units
+title.cs: Deska bojiště a výchozí jednotky
+cites: RB9
+take: combat-board | 1 | Combat board | deska bojiště
+take: fortification | 5 | 3 Walls, 1 Gate, 1 Arrow Tower, for a siege | 3 hradby, 1 brána a 1 střílna pro obléhání
+slot: units
+s Put the Combat board next to the map. Every player lays out the starting units of the scenario.
+~ Položte desku bojiště vedle mapy. Každý hráč si vyloží výchozí jednotky podle scénáře.
+
+=== round-tracker
+n: 19
+title: Round tracker
+title.cs: Počítadlo kol
+cites: RB9 MC3
+take: round-tracker | 1 | Round tracker | počítadlo kol
+take: cubes | 1 | black cube | černá kostička
+slot: rounds
+s Put a black cube on space 1.
+~ Položte černou kostičku na pole 1.
+
+=== astrologers
+n: 20
+title: Astrologers Proclaim deck
+title.cs: Balíček hvězdářských vyhlášek
+cites: RB9
+take: astrologers | 19 | Astrologers Proclaim cards | hvězdářské vyhlášky
+slot: astrologers
+s Shuffle the deck and put it next to the Round tracker. The first card is drawn in round 2.
+~ Balíček zamíchejte a položte k počítadlu kol. První karta se lízne ve 2. kole.
+
+=== models
+n: 21
+title: Hero models on the map
+title.cs: Figurky hrdinů na mapu
+cites: RB9
+perPlayer: yes
+take: models | 1 | Hero model | figurka hrdiny
+slot: model
+s Turn your Starting tile any way you like and put your Hero on its Town field.
+~ Startovní dílek natočte, jak chcete, a hrdinu postavte na políčko města.
+
+=== first-player
+n: 22
+title: First player
+title.cs: Začínající hráč
+cites: RB9
+take: dice | 1 | Attack die, if you roll for it | kostka útoku, pokud o to házíte
+slot: first
+s The player who names five Neutral Units fastest starts, or the highest roll of the Attack die.
+~ Začíná ten, kdo nejrychleji vyjmenuje pět neutrálních jednotek, nebo kdo hodí nejvíc kostkou útoku.
+
+=== ai
+n: 23
+title: Enemy Heroes and AI decks
+title.cs: Nepřátelští hrdinové a balíčky AI
+cites: RB33
+take: ai-cards | ? | AI cards | karty AI
+slot: ai
+s Prepare the enemy as the scenario lists it: armies, AI deck and Spell deck.
+~ Připravte nepřítele podle scénáře: armády, balíček AI a balíček kouzel.
+
+=== extras
+n: 24
+title: Extra components of this scenario
+title.cs: Další komponenty tohoto scénáře
+slot: extras
+s Get these out now, the scenario needs them later.
+~ Tohle si vyndejte už teď, scénář to bude potřebovat.
+
+=== special-rules
+n: 25
+title: Special rules of this scenario
+title.cs: Zvláštní pravidla tohoto scénáře
+slot: special
+s Read them aloud before you start. They replace the general rules where the two differ.
+~ Před začátkem je přečtěte nahlas. Kde se liší od obecných pravidel, platí tato.

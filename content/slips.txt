@@ -1,0 +1,74 @@
+# Known slips in the printed scenarios (REVIEW R-38). One record per scenario. Each "!" line: what does not fit and what we suggest.
+=== mb-conflux/troubled-walking-on-clouds
+! The scenario lasts 13 rounds, but a timed event makes you lose at the end of round 12. We suggest: play to the end of round 12. @@ MX19 MX20
+~ Scénář má 13 kol, ale podle časované události prohrajete na konci 12. kola. Náš návrh: hrajte do konce 12. kola.
+! The pool of Tower Far tiles is #F1-#F3 here and #F1-#F3, #F7 in the last scenario. We suggest: use the list of the scenario you play. @@ MX19 MX38
+~ Zásoba dalekých dílků Tower je tady #F1-#F3, v posledním scénáři #F1-#F3, #F7. Náš návrh: použijte seznam scénáře, který hrajete.
+=== mb-conflux/master-of-the-elements
+! The pool of Tower Far tiles is #F1-#F3, #F7 here and #F1-#F3 in the first scenario. We suggest: use the list of the scenario you play. @@ MX19 MX38
+~ Zásoba dalekých dílků Tower je tady #F1-#F3, #F7, v prvním scénáři #F1-#F3. Náš návrh: použijte seznam scénáře, který hrajete.
+=== mb-conflux/too-many-monsters
+! The text gives each player a sector, but both pictures show all Starting tiles in sector 1. We suggest: follow the picture. @@ MX13
+~ Text dává každému hráči jeden sektor, ale na obou nákresech leží všechny startovní dílky v sektoru 1. Náš návrh: řiďte se nákresem.
+=== mb-sg2/crimson-and-clover
+! At the end of round 14 one line names a winner, another says that all players lose. There is no answer. Decide before the game. @@ M220
+~ Na konci 14. kola jedna věta určuje vítěze, jiná říká, že prohráli všichni. Odpověď neexistuje. Rozhodněte se před hrou.
+=== mb-sg2/strike-the-iron-while-its-cold
+! The text about losing is garbled and does not fit the rules that let Towns fall. We suggest: you lose when the countdown started by 2 fallen Towns runs out. @@ M232-33
+~ Text o prohře je zmatený a nesedí s pravidly, podle kterých města mohou padnout. Náš návrh: prohrajete, když doběhne odpočet spuštěný pádem 2 měst.
+=== mb-sg2/keepers-of-sorrows
+! The number of starting Building Materials is not printed, and Phoenixes are listed twice. Both stay unknown. @@ M236
+~ Počet startovních stavebních materiálů není uveden a jednotka Phoenixes je v seznamu dvakrát. Obojí zůstává neznámé.
+=== mb-sg2/loss-of-innocence
+! The introduction speaks of an ally, but this is a scenario for 3 players without alliances. We suggest: ignore this sentence. @@ M218
+~ Úvod mluví o spojenci, ale je to scénář pro 3 hráče bez aliancí. Náš návrh: větu ignorujte.
+=== mb-sg/master
+! The starting Gold is not printed. A lost Combat is not a reason to lose here, unlike in the scenario before. @@ MS20-21
+~ Startovní zlato není uvedeno. Prohraný souboj tady na rozdíl od předchozího scénáře neznamená prohru.
+=== mb-sg/duke-alarice
+! There are three Near tiles in all, but after the second one the story asks for "the remaining two". We suggest: discover the one that is left. @@ MS24 MS26
+~ Blízké dílky jsou celkem tři, ale po druhém z nich příběh mluví o „zbývajících dvou“. Náš návrh: objevte ten, který zbývá.
+=== mb-sg/blood-thirsty
+! The scenario lasts 10 rounds, but nothing is printed for the end of round 10. We suggest: play to the end of round 10. @@ MS12-15
+~ Scénář má 10 kol, ale pro konec 10. kola není uvedeno nic. Náš návrh: hrajte do konce 10. kola.
+! The text calls an enemy a Dungeon Hero although Castle and Necropolis models are used. @@ MS12-15
+~ Text označuje nepřítele jako hrdinu Kobek, ačkoli se používají figurky Hradu a Nekropole.
+=== mb-sg/rust-dragons
+! You need the Fortress expansion. The book does not say how the campaign goes on without it. @@ MS30
+~ Potřebujete rozšíření Fortress. Kniha neříká, jak kampaň pokračuje bez něj.
+=== mb-sg/faerie-dragons
+! You need the Rampart expansion. The book does not say how the campaign goes on without it. @@ MS33
+~ Potřebujete rozšíření Rampart. Kniha neříká, jak kampaň pokračuje bez něj.
+=== mb-rampart/final-peace
+! To win, you must defeat all Enemy Armies, but the event of round 13 names only Lord Fayette. We suggest: the winning conditions count. @@ MR16
+~ K vítězství musíte porazit všechny nepřátelské armády, ale událost 13. kola jmenuje jen Lorda Fayette. Náš návrh: platí podmínky vítězství.
+=== mb-fortress/march-of-the-undead
+! You win by flagging all Settlements and Mines, but the event of round 12 makes defeat depend on the Enemy Army. We suggest: both conditions count. @@ MF16-17
+~ Vyhrajete obsazením všech Osad a Dolů, ale podle události 12. kola závisí prohra na nepřátelské armádě. Náš návrh: platí obě podmínky.
+=== mb-fortress/burning-of-tatalia
+! Three Enemy Heroes are listed, but "both" are placed with two models. We suggest: Lord Haart has no model. @@ MF21
+~ Uvedeni jsou tři nepřátelští hrdinové, ale rozmisťují se „oba“ se dvěma figurkami. Náš návrh: Lord Haart figurku nemá.
+=== mb-fortress/arrogance
+! There is a rule for two tiles with the Grail, but the setup allows only one. The rule can never be used. @@ MF6
+~ Je tu pravidlo pro dva dílky s Grálem, ale příprava dovoluje jen jeden. Pravidlo se nikdy nepoužije.
+=== mb-fortress/search-for-the-grail
+! There is a rule for two tiles with the Grail, but the setup allows only one. The rule can never be used. @@ MF8
+~ Je tu pravidlo pro dva dílky s Grálem, ale příprava dovoluje jen jeden. Pravidlo se nikdy nepoužije.
+=== mb-core/homecoming
+! The Starting tile is already discovered in the text, but face down in the picture. We suggest: follow the text. @@ MC20-21
+~ Startovní dílek je podle textu už objevený, ale na nákresu leží lícem dolů. Náš návrh: řiďte se textem.
+=== mb-core/unholy-quest
+! The Obelisk condition for the Dragon Utopia is worded per Hero in one scenario and per faction in another. We suggest: use the words of the scenario you play. @@ MC16 MC12
+~ Podmínka s Obelisky pro Dračí utopii je v jednom scénáři psaná pro hrdinu, v jiném pro frakci. Náš návrh: držte se textu scénáře, který hrajete.
+=== mb-core/geleas-champions
+! The Obelisk condition for the Dragon Utopia is worded per Hero in one scenario and per faction in another. We suggest: use the words of the scenario you play. @@ MC12 MC16
+~ Podmínka s Obelisky pro Dračí utopii je v jednom scénáři psaná pro hrdinu, v jiném pro frakci. Náš návrh: držte se textu scénáře, který hrajete.
+=== mb-stronghold/gathering-the-legion
+! The scenario asks for 3 Legion cards "if you have them". Core and Stronghold hold exactly 3. Two more are in Rampart and Fortress. @@ MH23
+~ Scénář chce 3 karty Legion, „pokud je máte“. Základní hra a Stronghold obsahují právě 3. Další dvě jsou v Rampart a Fortress.
+=== mb-stronghold/dwarven-tunnels
+! Round limits are printed for Normal, Hard and Impossible, but not for Easy. We suggest: do not play it on Easy. @@ MH12
+~ Limit kol je uveden pro obtížnost Normální, Obtížná a Nemožná, ale ne pro Snadnou. Náš návrh: na Snadnou ho nehrajte.
+=== mb-naval/island-of-fire
+! One line says that the story effect comes first, another that the field has no effect of its own. There is no answer. Decide before the game. @@ MN16 MN18
+~ Jedna věta říká, že nejdřív proběhne účinek příběhu, jiná, že políčko vlastní účinek nemá. Odpověď neexistuje. Rozhodněte se před hrou.

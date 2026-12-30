@@ -1,0 +1,88 @@
+# Products: short names for chips and filters. Facts (factions, wave) are taken from analysis/data/components.json.
+
+=== core
+title: Core Game
+title.cs: Základní hra
+short: Core
+short.cs: Základ
+book: mb-core
+s Castle, Necropolis and Dungeon, the rules, 20 map tiles and the Core missions.
+~ Hrad, Nekropole a Kobky, pravidla, 20 dílků mapy a základní mise.
+
+=== tower-sg
+title: Tower and Stretch Goals (first campaign)
+title.cs: Tower a Stretch Goals (první kampaň)
+short: Tower + SG
+book: mb-sg
+s The Tower faction, extra cards, tiles and three campaigns.
+~ Frakce Tower, karty a dílky navíc a tři kampaně.
+
+=== rampart
+title: Rampart
+short: Rampart
+book: mb-rampart
+s The Rampart faction, War Machines and missions.
+~ Frakce Rampart, válečné stroje a mise.
+
+=== fortress
+title: Fortress
+short: Fortress
+book: mb-fortress
+s The Fortress faction, Event cards and missions.
+~ Frakce Fortress, karty událostí a mise.
+
+=== inferno
+title: Inferno
+short: Inferno
+book: mb-inferno
+s The Inferno faction, Random Town and missions.
+~ Frakce Inferno, náhodné město a mise.
+
+=== battlefield
+title: Battlefield
+short: Battlefield
+s A hexagon board for big battles and the modes Adventure and Skirmish.
+~ Deska se šestiúhelníky pro velké bitvy a módy Adventure a Skirmish.
+
+=== stronghold
+title: Stronghold
+short: Stronghold
+book: mb-stronghold
+s The Stronghold faction, underground tiles, Spell Scrolls and missions.
+~ Frakce Stronghold, podzemní dílky, svitky kouzel a mise.
+
+=== conflux
+title: Conflux
+short: Conflux
+book: mb-conflux
+s The Conflux faction, Elemental tiles, Monoliths, summoned units and missions.
+~ Frakce Conflux, dílky Elemental, monolity, přivolané jednotky a mise.
+
+=== cove
+title: Cove
+short: Cove
+book: mb-cove
+s The Cove faction, sea tiles, Whirlpools and missions.
+~ Frakce Cove, mořské dílky, víry a mise.
+
+=== naval-battles
+title: Naval Battles
+short: Naval
+book: mb-naval
+s Neoprene Combat boards, Creature Banks and three missions.
+~ Neoprenové desky bojiště, banky tvorů a tři mise.
+
+=== sg-regular
+title: Additional Content (Stretch Goals Regular, second campaign)
+title.cs: Additional Content (Stretch Goals Regular, druhá kampaň)
+short: Add. Content
+book: mb-sg2
+s More cards, tiles and tokens, four game variants and missions.
+~ Další karty, dílky a žetony, čtyři herní varianty a mise.
+
+=== sg-crystal
+title: Stretch Goals Crystal (miniatures, second campaign)
+title.cs: Stretch Goals Crystal (figurky, druhá kampaň)
+short: Crystal
+s Only miniatures: neutral units, ships, War Machines and map elements.
+~ Jen figurky: neutrální jednotky, lodě, válečné stroje a prvky mapy.

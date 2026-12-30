@@ -1,0 +1,21 @@
+# Table captions and headers. The numbers come from analysis/data (see tools/build_content.py).
+=== levels
+title: What a level gives
+title.cs: Co dává úroveň
+cites: RB12
+=== field-difficulty
+title: Guards of a field by difficulty
+title.cs: Obránci políčka podle obtížnosti
+cites: RB35
+=== trade
+title: Trade Table
+title.cs: Tabulka tržiště
+cites: RB36 MC32
+=== skirmish
+title: Skirmish templates
+title.cs: Předlohy pro Skirmish
+cites: BF10
+=== victory-points
+title: Victory Points
+title.cs: Vítězné body
+cites: TB3 TB6 TB8

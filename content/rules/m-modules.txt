@@ -1,0 +1,473 @@
+# Group M - Expansion modules
+
+=== rules/modules/schools
+group: M
+title: Schools of Magic
+title.cs: Školy magie
+cites: MF4 MI4 MS3 M28 MX6
+findings: R-33
+aliases: school of magic, magic arrow, fire, water, air, earth
+related: rules/cards/spells rules/modules/elemental
+s Every Spell card belongs to one of four Schools: Air, Fire, Earth or Water. Some cards and units refer to them.
+~ Každá karta kouzla patří do jedné ze čtyř škol: vzduch, oheň, země nebo voda. Některé karty a jednotky se na ně odkazují.
+- The ornament around the symbol on the card shows the School: flames = Fire, a shell with purple ribbons = Water, a cloud = Air, green leaves = Earth. @@ MF4 MI4
+~ Školu poznáte podle ozdoby kolem symbolu na kartě: plameny = oheň, mušle s fialovými stuhami = voda, oblak = vzduch, zelené listy = země.
+- Magic Arrow belongs to all four Schools, but only one School's bonus can help it at a time. Say which one when you cast it. @@ M28 MX6
+~ Magický šíp patří do všech čtyř škol, ale najednou mu pomůže bonus jen jedné. Při seslání řekněte které.
+- Efreet: the Pack side of the Inferno unit and the Neutral unit ignore damage from Fire spells. Other effects of such a spell still work. @@ MI4
+~ Efreet: strana tlupy u jednotky Inferna i neutrální jednotka ignorují zranění z ohnivých kouzel. Ostatní účinky takového kouzla platí.
+! No book lists which spell belongs to which School. Look at the card.
+~ Žádná kniha neuvádí, které kouzlo patří do které školy. Podívejte se na kartu.
+
+=== rules/modules/permanent
+group: M
+title: Permanent cards
+title.cs: Permanent cards (trvalé karty)
+cites: MR3 MS3 MV5 MX6 M28
+aliases: permanent, infinity, trvalá karta, nekonečno
+related: rules/cards/effect-types rules/modules/war-machines rules/cards/expert
+s A card with the infinity symbol stays in front of you and works for as long as it lies there.
+~ Karta se symbolem nekonečna zůstane ležet před vámi a působí, dokud tam je.
+- A Hero may have only one Permanent card at a time. A new one replaces the old one. @@ MR3
+~ Hrdina smí mít jen jednu takovou kartu. Nová nahradí starou.
+- You play it like a card with the Map or the Activation symbol. @@ MX6 M28
+~ Hraje se jako karta se symbolem mapového nebo aktivačního efektu.
+- You may use its basic or its Expert effect. The two do not add up. @@ MR3
+~ Můžete použít běžný, nebo pokročilý efekt. Nesčítají se.
+- It leaves play when you discard it or replace it. @@ MR3
+~ Ze hry odejde, když ji odhodíte nebo nahradíte.
+- It carries a bonus, or a condition that waits to be met. @@ MR3
+~ Přináší bonus, nebo podmínku, která čeká na splnění.
+
+=== rules/modules/war-machines
+group: M
+title: War Machines
+title.cs: War Machines (válečné stroje)
+status: undefined
+cites: MR3 MR26 MV5 M27
+findings: R-25
+aliases: war machine, ballista, ammo cart, first aid tent, catapult, cannon, válečné stroje, balista
+related: rules/modules/permanent rules/resources/trade rules/combat/siege
+s A Hero buys a War Machine at a War Machine Factory or, for more Gold, at a Trading Post.
+~ Hrdina koupí válečný stroj v lokaci War Machine Factory, nebo dráž na Tržišti.
+- Both prices are printed on the card. The Trading Post costs 3 or 4 Gold more. @@ MR3 MV5 M27
+~ Obě ceny jsou na kartě. Na Tržišti je to o 3 nebo 4 zlaté víc.
+- If you buy at a Trading Post, you may not use any other action of the Trading Post in that visit. @@ MR3
+~ Když koupíte na Tržišti, nesmíte při téže návštěvě využít žádnou jinou jeho akci.
+- Put the War Machine deck where all players can reach it. @@ MR3
+~ Balíček válečných strojů položte tak, aby na něj všichni dosáhli.
+- Ballista and Cannon carry the infinity symbol of a Permanent card. @@ MR3 MV5
+~ Ballista a Cannon mají symbol nekonečna jako trvalé karty.
+! No book says how many War Machines a Hero may own, how you lose one, or how it counts for the limit of one Permanent card. Agree on it before you play. @@ MR3
+~ Žádná kniha neříká, kolik strojů smí hrdina mít, jak o stroj přijde a zda se počítá do limitu jedné trvalé karty. Domluvte se před hrou.
+
+=== rules/modules/events
+group: M
+title: Event cards
+title.cs: Event cards (karty událostí)
+cites: MF3
+aliases: event, události, karta události
+related: rules/rounds/round-types rules/rounds/timed-events
+products: fortress
+s In every Resource round except the first, one Event card is revealed after everybody has collected resources.
+~ V každém Výrobním kole kromě prvního se odhalí jedna karta události, jakmile všichni získali suroviny.
+- Put the shuffled deck face down next to the Round tracker. @@ MF3
+~ Zamíchaný balíček položte lícem dolů k počítadlu kol.
+- The first player draws the first card. In each later Resource round the next player clockwise draws. @@ MF3
+~ První kartu bere první hráč. V každém dalším Výrobním kole hráč po směru hodinových ručiček.
+- Only for scenarios with several players. @@ MF3
+~ Jen pro scénáře s více hráči.
+- If an action does not involve others, every player does it, clockwise from the player who drew the card. Unconnected actions may happen at the same time. @@ MF3
+~ Pokud se akce netýká ostatních, provede ji každý hráč, po směru hodinových ručiček od toho, kdo kartu vzal. Nesouvisející akce lze dělat současně.
+- Cards left over from an event go back into their decks. Shuffle them. @@ MF3
+~ Karty, které po události zbudou, zamíchejte zpět do jejich balíčků.
+! The book does not say what happens to a used Event card or whether the deck must be used. @@ MF3
+~ Kniha neříká, co s použitou kartou události ani zda je balíček povinný.
+
+=== rules/modules/empowered-statistics
+group: M
+title: Empowered Statistic cards and the Star Axis
+title.cs: Empowered Statistic cards (posílené základní karty) a Star Axis
+cites: MI3 MI12
+aliases: empowered statistics, empowered statistic card, posílená základní karta, star axis
+related: rules/cards/expert rules/cards/deck
+products: inferno
+s They work like Statistic cards, but have one strong effect that needs no Expert use.
+~ Fungují jako základní karty, ale mají jeden silný efekt, který nestojí použití pokročilého efektu.
+- At a Star Axis you may Remove one Statistic card from your hand and take the Empowered card of the same type. @@ MI3 MI12
+~ Na Star Axis smíte vyřadit z ruky jednu základní kartu a vzít posílenou kartu stejného typu.
+- Some Artifacts, Abilities and Astrologers Proclaim cards give them too. @@ MI3
+~ Dávají je i některé artefakty, dovednosti a hvězdářské vyhlášky.
+
+=== rules/modules/summon
+group: M
+title: Summon: units that join during Combat
+title.cs: Summon: jednotky přivolané během souboje
+status: official-conflict
+cites: MI3 MX5 MX6
+findings: R-24
+aliases: summon, summoned unit, elemental, pit lords, demons, přivolat, přivolané jednotky, elementál
+related: rules/combat/round rules/modules/elemental
+s A Summon effect puts one more unit on the board while the Combat is going on.
+~ Efekt Summon přidá na desku další jednotku přímo během souboje.
+- It acts in the same Combat round only if its Initiative is equal to or lower than that of the unit activating now. Otherwise it counts as activated. @@ MI3 MX5
+~ Ve stejném klání jedná jen tehdy, když má iniciativu stejnou nebo nižší než právě aktivovaná jednotka. Jinak se bere jako už aktivovaná.
+- **Where**: next to the unit that summoned it (Inferno book), or on any empty space (Conflux book). @@ MI3 MX5
+~ **Kam**: vedle jednotky, která ji přivolala (kniha Inferno), nebo na libovolné volné pole (kniha Conflux).
+- **After the Combat**: it joins your unit deck unless the effect says otherwise. @@ MI3 MX5
+~ **Po souboji**: přidá se do vašeho balíčku jednotek, pokud efekt neříká jinak.
+- **Summon spells**: the Spell Power decides between the Few and the Pack side. The unit is gone when it dies or when the Combat ends. @@ MX5
+~ **Kouzla Summon**: síla kouzla rozhodne mezi stranou hrstky a tlupy. Jednotka zmizí, když padne, nebo když souboj skončí.
+- **Summoned Units deck**: 8 cards, next to the Neutral Unit decks. You take the named card, not a random one. @@ MX5
+~ **Balíček Summoned Units**: 8 karet vedle balíčků neutrálních jednotek. Berete jmenovanou kartu, ne náhodnou.
+- **Pit Lords**: their summoning action works once per Combat and cannot take the Demons from the Silver Neutral deck. @@ MI3
+~ **Pit Lords**: jejich přivolání funguje jednou za souboj a nesmí vzít démony (Demons) ze stříbrného neutrálního balíčku.
+
+=== rules/modules/random-town
+group: M
+title: Random Town and Town cards
+title.cs: Random Town (náhodné město) a karty měst
+status: official-conflict
+cites: MI3 MI12 M26 M27 M245
+findings: R-26
+aliases: random town, town cards, náhodné město
+related: rules/combat/siege rules/town/capture rules/setup/faction-kit
+s A neutral Town, held by a faction that nobody plays. You win it in a siege.
+~ Neutrální město, které brání frakce, za niž nikdo nehraje. Získáte ho obléháním.
+- Use its tile only if at least one faction is free. @@ MI12 M245
+~ Jeho dílek použijte jen tehdy, když zbývá aspoň jedna volná frakce.
+- **Which faction**: Inferno book: each player rolls 2 Resource dice, the highest total chooses. Additional Content book: draw a Town card. @@ MI3 M27
+~ **Která frakce**: kniha Inferno: každý hodí 2 kostkami surovin a vybírá ten s nejvyšším součtem. Kniha Additional Content: vezměte kartu města.
+- **Defenders**: 1 Bronze unit as a Pack, 2 Silver units as Packs and 2 Gold units as Few. No Arrow Tower. @@ MI3 M27
+~ **Obránci**: 1 bronzová jednotka jako tlupa, 2 stříbrné jako tlupy a 2 zlaté jako hrstky. Bez střílny.
+- **Reward**: 10 Gold at once for the first owner, then 10 Gold in every Resource round. @@ MI12 M245
+~ **Odměna**: první vlastník hned 10 zlatých, potom 10 zlatých v každém Výrobním kole.
+- **Town cards for setup**: deal two cards to each player and let everybody choose a faction, or pass the unused card on from player to player. @@ M26 M27
+~ **Karty měst při přípravě**: rozdejte každému dvě a každý si vybere frakci, nebo si nepoužitou kartu posílejte dál.
+! No book says who moves the defenders, whether Walls and Gate are used, or whether the garrison comes back. @@ MI3 M27
+~ Žádná kniha neříká, kdo hraje za obránce, zda se použijí hradby a brána ani zda se posádka obnoví.
+
+=== rules/modules/subterranean
+group: M
+title: Subterranean tiles and Gates
+title.cs: Podzemní dílky (Subterranean) a brány (Subterranean Gate)
+cites: MH4 MH33 M24 M245
+aliases: subterranean, subterrain, underground, gate, podzemí, podzemní brána, town portal
+related: rules/map/discover-place rules/modules/monoliths
+s The surface and the underground are connected only by a Subterranean Gate or by the Town Portal spell.
+~ Povrch a podzemí spojuje jen podzemní brána, nebo kouzlo Town Portal.
+- No other card moves a Hero between the two layers. @@ MH4 M24
+~ Žádná jiná karta hrdinu mezi oběma vrstvami nepřesune.
+1 When you discover the tile with a Gate, place the tile first. @@ MH4 M24
+~ Když objevíte dílek s bránou, nejdřív ho umístěte.
+2 Choose one of its fields next to the underground tile as the entrance. Lay the Gate so that half of it covers this field. @@ MH4 M24
+~ Vyberte jeho políčko vedle podzemního dílku jako vchod. Bránu položte tak, aby její polovina ležela na něm.
+3 When a Hero enters the Gate, discover the underground tile and choose the field under the other half as the exit. @@ MH4 M24
+~ Když hrdina vstoupí do brány, objevte podzemní dílek a zvolte políčko pod druhou polovinou jako východ.
+4 The Hero moves to the exit. This costs no extra Movement Points. @@ MH4 M24
+~ Hrdina se přesune na východ. Nestojí to žádné další body pohybu.
+- Both fields count as one location. Later the Gate works in both directions. @@ MH4 M24
+~ Obě políčka se počítají jako jedna lokace. Později brána funguje oběma směry.
+- A Gate may not cover a blocked field, another token or a location that a victory condition needs. The location below it is gone. @@ MH4 M24
+~ Brána nesmí zakrýt blokované políčko, jiný žeton ani lokaci potřebnou k vítězství. Zakrytá lokace přestane platit.
+
+=== rules/modules/monoliths
+group: M
+title: Monoliths
+title.cs: Monolity
+cites: MX4 MX45 M25
+aliases: monolith, one-way, two-way, portal, teleport, monolit
+related: rules/map/discover-place rules/modules/subterranean
+s A Monolith moves the Hero to its partner on another tile.
+~ Monolit přesune hrdinu ke svému protějšku na jiném dílku.
+- **One-way**: from the Entrance to the Exit, never back. @@ MX4 M25
+~ **Jednosměrný (One-way)**: od vchodu k východu, nikdy zpět.
+- **Two-way**: in both directions between the same two. @@ MX4 M25
+~ **Obousměrný (Two-way)**: oběma směry mezi stejnými dvěma.
+- Place the tile first, then put the Monolith on the field shown in the scenario's layout. The location below it is gone. @@ MX4 M25
+~ Nejdřív umístěte dílek, potom dejte monolit na políčko podle mapy scénáře. Zakrytá lokace přestane platit.
+- It may not cover a blocked field, another token or a location that a victory condition needs. @@ MX4 M25
+~ Nesmí zakrýt blokované políčko, jiný žeton ani lokaci potřebnou k vítězství.
+- **Models**: with wings = Two-way. Without wings = One-way. An empty doorway is always an Exit. @@ M25
+~ **Modely**: s křídly = obousměrný. Bez křídel = jednosměrný. Prázdný průchod je vždy východ.
+- Some scenarios change the partner. Then the scenario wins.
+~ Některé scénáře určují jiný protějšek. Potom platí scénář.
+! The books do not say whether the journey costs Movement Points. @@ M25
+~ Knihy neříkají, zda cesta stojí body pohybu.
+
+=== rules/modules/time-tokens
+group: M
+title: Time tokens
+title.cs: Time tokens (žetony času)
+status: undefined
+cites: MX4 MV4 MH4 M26
+findings: R-27
+aliases: time token, hourglass, přesýpací hodiny, žeton času
+related: rules/cards/effect-types
+s Optional markers that count how long an Ongoing effect still lasts.
+~ Nepovinné značky, které ukazují, jak dlouho ještě trvá dlouhodobý efekt.
+- Put them on the card or token that has the effect. Take 1 off at the end of each round. @@ MX4 MV4 MH4 M26
+~ Dejte je na kartu nebo žeton s efektem. Na konci každého kola uberte 1.
+- When none is left, the effect ends. Discard its card or token. @@ MX4 MV4 MH4 M26
+~ Když žádný nezbývá, efekt končí. Odhoďte jeho kartu nebo žeton.
+! Two different hourglasses are printed, but no book says what they are worth. See the ruling. @@ MX4
+~ Na žetonech jsou dvoje různé přesýpací hodiny, ale žádná kniha neříká, jakou mají hodnotu. Viz rozhodnutí.
+
+=== rules/modules/spell-scrolls
+group: M
+title: Spell Scrolls
+title.cs: Spell Scrolls (svitky kouzel)
+cites: MH5 MH14 MH33 MX16
+aliases: spell scroll, svitek, svitky
+related: rules/cards/spells rules/resources/trade rules/combat/cards
+products: stronghold
+s A scroll lies next to your Hero card and holds two spells that do not go through your hand.
+~ Svitek leží vedle karty hrdiny a drží dvě kouzla, která neprocházejí vaší rukou.
+- Setup: shuffle 10 scrolls into the Artifact deck. The other 10 form the Spell Scroll deck. @@ MH5
+~ Příprava: 10 svitků zamíchejte do balíčku artefaktů. Dalších 10 tvoří balíček svitků.
+- When you gain one, put the top 2 cards of the Spell deck face down on it. You may look at them at any time. @@ MH5
+~ Když svitek získáte, dejte na něj lícem dolů 2 vrchní karty z balíčku kouzel. Smíte se na ně kdykoli podívat.
+- A spell from a scroll does not count for the limit of spells per Combat round. @@ MH5
+~ Kouzlo ze svitku se nepočítá do limitu kouzel za klání.
+- It always has its lowest Power, and it cannot strengthen another spell. @@ MH5
+~ Má vždy nejnižší sílu a nesmí posílit jiné kouzlo.
+- Remove a used spell. An empty scroll goes to the Spell Scroll deck. @@ MH5
+~ Použité kouzlo vyřaďte. Prázdný svitek patří do balíčku svitků.
+- A Trading Post pays 2 Gold for each spell still on the scroll. @@ MH5
+~ Tržiště zaplatí 2 zlaté za každé kouzlo, které na svitku ještě leží.
+- Limit: 2 scrolls per player. With a third, discard it or replace an old one. @@ MH5
+~ Limit: 2 svitky na hráče. Třetí odhoďte, nebo jím nahraďte starší.
+- In a campaign scrolls do not move on to the next scenario. @@ MH14 MX16
+~ V kampani se svitky do dalšího scénáře nepřenášejí.
+
+=== rules/modules/board-tokens
+group: M
+title: Quicksand, Land Mine, Force Field and Fire Wall tokens
+title.cs: Žetony Quicksand, Land Mine, Force Field a Fire Wall
+cites: MH5 M27 M28 MX5
+aliases: quicksand, land mine, force field, fire wall, pohyblivé písky, mina, silové pole
+related: rules/combat/obstacles rules/cards/spells
+s Spells can put tokens on the Combat board.
+~ Kouzla mohou položit žetony na desku bojiště.
+- **Quicksand** and **Land Mine**: depending on the Spell Power take 2, 4 or 6 tokens of one set, half of them empty. Shuffle them and put them face down on empty spaces, one per space. @@ MH5 M28
+~ **Quicksand** a **Land Mine**: podle síly kouzla vezměte 2, 4 nebo 6 žetonů jedné sady, polovinu prázdných. Zamíchejte je a položte lícem dolů na volná pole, po jednom.
+- A unit that enters reveals the token. Empty: it goes on. Quicksand: its movement and its activation end. Land Mine: 2 damage, then it goes on if it is still alive. @@ MH5 M28
+~ Jednotka, která na pole vstoupí, žeton odhalí. Prázdný: pokračuje. Quicksand: její pohyb i aktivace končí. Land Mine: 2 zranění a pokračuje, pokud žije.
+- You may always look at your own tokens. Two tokens share a space only if they belong to different players. @@ MH5 M28
+~ Na vlastní žetony se smíte kdykoli podívat. Dva žetony na jednom poli smí ležet, jen když patří různým hráčům.
+- **Force Field**: an obstacle on an empty space. Only Flying units may cross it. On the Battlefield board place two tokens next to each other. @@ M27
+~ **Force Field**: překážka na volném poli. Projít smí jen létající jednotky. Na desku Battlefield dejte dva žetony vedle sebe.
+- **Fire Wall**: on the Battlefield board these tokens stand for Luna's Specialty cards. @@ MX5
+~ **Fire Wall**: na desce Battlefield tyto žetony zastupují karty zaměření hrdinky Luna.
+
+=== rules/modules/status-tokens
+group: M
+title: Attack, Weakness, Corrosion and Clone tokens
+title.cs: Žetony Attack, Weakness, Corrosion a Clone
+cites: MH5 MV3 MV4 M26
+aliases: attack token, weakness, corrosion, clone, útok, oslabení, koroze, klon
+related: rules/combat/attack rules/combat/defend
+s Small tokens change the values of a unit.
+~ Malé žetony mění hodnoty jednotky.
+- **Attack**: +1 or +2 Attack. **Weakness**: -1 or -2 Attack. A unit may have one of each kind. If it would get a second one, its owner chooses which one stays. @@ MH5 MV3 M26
+~ **Attack**: +1 nebo +2 k útoku. **Weakness**: -1 nebo -2 k útoku. Jednotka smí mít od každého druhu jeden. Když by dostala druhý, její majitel vybere, který zůstane.
+- **Corrosion**: -1 Defense, never below 0. Only one per unit. It stays until the Combat ends or an effect removes it. @@ MH5
+~ **Corrosion**: -1 k obraně, nikdy pod 0. Nejvýš jeden na jednotku. Zůstává do konce souboje, nebo dokud ho neodstraní nějaký efekt.
+- **Clone**: one token marks your unit, the other stands on an empty space next to it. The clone has the same values and abilities, but 1 HP and 0 Defense. @@ MV4
+~ **Clone**: jeden žeton označí vaši jednotku, druhý stojí na volném poli vedle ní. Klon má stejné hodnoty a schopnosti, ale 1 HP a obranu 0.
+- The clone is gone when it is attacked, when a spell damages it or when its original leaves the board. Effects on the original do not help it. @@ MV4
+~ Klon zmizí, když je napaden, když ho zraní kouzlo nebo když jeho předloha opustí desku. Efekty na předloze mu nepomáhají.
+! The books do not say which cards give the Attack, Weakness and Corrosion tokens. The card tells you. @@ MH5 MV3
+~ Knihy neříkají, které karty dávají žetony Attack, Weakness a Corrosion. Řekne vám to karta.
+
+=== rules/modules/elemental
+group: M
+title: Elemental tiles and elemental damage
+title.cs: Elemental dílky a elementální zranění (Elemental damage)
+status: undefined
+cites: MX4 MX6 M26
+findings: R-32
+aliases: elemental damage, elemental tile, immune, elementální zranění, imunita
+related: rules/modules/schools rules/combat/attack rules/modules/summon
+s Elemental damage ignores Defense. Elemental tiles strengthen spells of their School.
+~ Elementální zranění ignoruje obranu. Dílky Elemental posilují kouzla své školy.
+- **Elemental damage**: attack as usual, but the damage counts like damage from a spell and ignores Defense. @@ MX6 M26
+~ **Elementální zranění**: útok proběhne jako obvykle, ale zranění se bere jako z kouzla a ignoruje obranu.
+- Effects that reduce damage from spells do not reduce it. @@ MX6 M26
+~ Efekty, které snižují zranění z kouzel, ho nesnižují.
+- **Immune**: the unit ignores effects of the named source, for example of one School. @@ MX6 M26
+~ **Immune (imunita)**: jednotka ignoruje účinky uvedeného zdroje, například jedné školy.
+- **Elemental tiles** (Near tiles, 2 per School): a Hero on the tile casts spells of its School with +1 Power. @@ MX4
+~ **Dílky Elemental** (blízké, 2 na každou školu): hrdina na dílku sesílá kouzla jeho školy se silou +1.
+! The book does not say whether the +1 is meant for spells in Combat, on the map or both. @@ MX4
+~ Kniha neříká, zda +1 platí pro kouzla v souboji, na mapě, nebo pro obojí.
+
+=== rules/modules/sea
+group: M
+title: Sea tiles, Ships and Whirlpools
+title.cs: Mořské dílky (Sea), lodě (Ship) a víry (Whirlpool)
+status: our-reading
+cites: MV3 MV29 M25 M26
+findings: R-31
+aliases: sea, water, ship, whirlpool, boat, moře, voda, loď, vír
+related: rules/rounds/movement-points rules/map/movement rules/modules/naval
+s Stepping from land into the sea ends your movement for this turn.
+~ Vstup z pevniny do moře ukončí váš pohyb v tomto tahu.
+- Sea to sea, land to land and sea to land: move as usual. @@ MV3 M25
+~ Z moře do moře, z pevniny na pevninu a z moře na pevninu: běžný pohyb.
+- After land to sea no card moves this Hero any more this turn. Points you have left may still pay for other things, for example for a longer Combat. @@ MV3 M25
+~ Po vstupu z pevniny do moře už hrdinu v tomto tahu neposune ani karta. Zbylé body smíte utratit za něco jiného, například za delší souboj.
+- **Ship** (optional): on the sea a Ship with your cube may stand in for your Hero. @@ M26
+~ **Loď** (nepovinné): na moři může hrdinu zastoupit model lodě s vaší kostičkou.
+- **Whirlpools**: with three on the map, roll the Attack die and go to the one with that number. Roll again if it is the one you are on. @@ MV3
+~ **Víry**: jsou-li na mapě tři, hoďte kostkou útoku a přesuňte se k víru s tímto číslem. Pokud je to ten, na kterém stojíte, házejte znovu.
+- With two Whirlpools go straight to the other one. The book says so for one scenario only. We read it the same way for the others. @@ MV29
+~ Jsou-li dva, přesuňte se rovnou k druhému. Kniha to říká jen u jednoho scénáře. U ostatních to čteme stejně.
+- After each journey your army loses 1 unit. You may recruit it again later. @@ MV3
+~ Po každé cestě ztratí vaše armáda 1 jednotku. Později ji smíte znovu naverbovat.
+
+=== rules/modules/pandora
+group: M
+title: Pandora's Box cards
+title.cs: Pandora's Box (karty Pandořiny skříňky)
+cites: M27 MV37
+aliases: pandora, pandořina skříňka
+related: rules/map/fields locations
+s At a Pandora's Box you may draw a Pandora's Box card instead of using the normal effect.
+~ Na políčku Pandora's Box smíte místo běžného efektu vzít kartu Pandora's Box.
+- Resolve the card. Mark the field with a black cube in either case. @@ M27
+~ Kartu vyhodnoťte. Políčko v každém případě označte černou kostičkou.
+- Normal effect: roll the shown number of Resource or Treasure dice and resolve one. @@ MV37
+~ Běžný efekt: hoďte uvedeným počtem kostek surovin nebo pokladu a jednu vyhodnoťte.
+
+=== rules/modules/advanced-settings
+group: M
+title: Advanced Settings: Chaos cards, Gold Pool, Draft Start, Neutral Army
+title.cs: Advanced Settings: Chaos cards, Gold Pool, Draft Start, Neutral Army
+cites: M29 M210
+aliases: chaos cards, gold pool, draft, neutral army, varianty
+related: rules/optional/list rules/town/recruit-reinforce rules/setup/starting-deck
+products: sg-regular
+s Four optional variants for any scenario. They change the balance of the game.
+~ Čtyři nepovinné varianty pro libovolný scénář. Mění vyváženost hry.
+- **Chaos cards**: when you would discard a card, Remove it. Put the top card of the matching deck into your discard pile. Statistic and Specialty cards are discarded as usual. @@ M29
+~ **Chaos cards**: když máte kartu odhodit, vyřaďte ji. Do odhazovací hromádky dejte vrchní kartu odpovídajícího balíčku. Základní karty a karty zaměření odhazujte běžně.
+- **Gold Pool**: Gold and Valuables paid for units go to a reserve pile. You get them back when a unit is sold, dies or flips back to Few. With the Population token you may also sell units. @@ M29
+~ **Gold Pool**: zlato a cennosti zaplacené za jednotky jdou na odloženou hromádku. Vrátí se vám, když jednotku prodáte, když padne nebo když se otočí zpět na hrstku. S žetonem populace smíte jednotky i prodávat.
+- **Draft Start** (better with 3 or more): draft 12 cards from the Artifact, Ability and Spell decks, add your Statistic cards, keep 7 of them. With the starting Ability and the first Specialty card you have 9. @@ M29 M210
+~ **Draft Start** (lepší od 3 hráčů): postupným výběrem si vezměte 12 karet z balíčků artefaktů, dovedností a kouzel, přidejte základní karty a nechte si 7. Se startovní dovedností a první kartou zaměření jich máte 9.
+- **Neutral Army**: instead of recruiting as usual, draw 2 Neutral Units of the matching tier for each of your Dwellings. Recruit as many of them as you can pay. @@ M210
+~ **Neutral Army**: místo běžného verbování vezměte za každý svůj příbytek 2 neutrální jednotky stejného stupně. Naverbujte jich, kolik zaplatíte.
+
+=== rules/modules/miniatures
+group: M
+title: Playing with miniatures
+title.cs: Hra s figurkami
+cites: MS3
+aliases: miniatures, models, figurky
+related: rules/combat/neutral-setup rules/town/recruit-reinforce
+products: tower-sg
+s A miniature on top of its Unit card shows where the unit stands on the Combat board.
+~ Figurka na kartě jednotky ukazuje, kde jednotka na desce bojiště stojí.
+- **Combat against Neutral Units**: draw another card if the unit was drawn twice, is already in your army or belongs to your faction. @@ MS3
+~ **Souboj s neutrálními jednotkami**: vezměte jinou kartu, pokud jste jednotku vytáhli dvakrát, už ji máte v armádě nebo patří k vaší frakci.
+- **Recruiting Neutral Units**: not a unit of a faction in play and not a unit that somebody already has. Draw another card. @@ MS3
+~ **Verbování neutrálních jednotek**: ne jednotku frakce, která je ve hře, ani jednotku, kterou už někdo má. Vezměte jinou kartu.
+- These limits apply only if you play with miniatures. @@ MS3
+~ Tato omezení platí jen při hře s figurkami.
+
+=== rules/modules/naval
+group: M
+title: Naval Combat
+title.cs: Naval Combat (námořní souboj)
+cites: MN3
+aliases: naval, neoprene, ship board, námořní souboj
+related: rules/combat/board rules/modules/sea rules/modules/creature-banks
+products: naval-battles
+s A Combat board with a gap in the middle, for Combats on sea tiles.
+~ Deska bojiště s mezerou uprostřed pro souboje na mořských dílcích.
+- Decide before the game whether you use it for Combats on Sea tiles. @@ MN3
+~ Už před hrou se rozhodněte, zda ji pro souboje na mořských dílcích použijete.
+- The two spaces in the centre are missing. Ground units must walk around them. @@ MN3
+~ Chybí dvě pole uprostřed. Pozemní jednotky je musí obejít.
+- Flying units may cross the gap, but not stop there. @@ MN3
+~ Létající jednotky smí mezeru přeletět, ale ne na ní skončit.
+! Ranged attacks across the gap are not mentioned. @@ MN3
+~ O útocích střílejících jednotek přes mezeru se kniha nezmiňuje.
+
+=== rules/modules/creature-banks
+group: M
+title: Creature Banks and Stack tokens
+title.cs: Creature Banks (banky tvorů) a žetony Stack
+cites: MN5 MN6 MN7-9
+aliases: creature bank, stack token, stacked unit token, banka tvorů
+related: rules/combat/neutral-setup rules/map/discover-place locations
+products: naval-battles
+s A blocked field can become a guarded place with a reward.
+~ Blokované políčko se může změnit na hlídané místo s odměnou.
+- Before the game sort the bank tokens into Near and Far, shuffle them and put them next to the map. @@ MN5
+~ Před hrou rozdělte žetony bank na blízké a daleké, zamíchejte je a dejte k mapě.
+- When you discover a Near or Far tile, you may put a bank token of the same type on one of its blocked fields. @@ MN5
+~ Když objevíte blízký nebo daleký dílek, smíte na jedno jeho blokované políčko dát žeton banky stejného typu.
+1 A Hero who enters fights the guards of this bank. Place up to 5 units on the 6 central spaces. @@ MN6
+~ Hrdina, který vstoupí, bojuje s obránci banky. Rozmístěte až 5 jednotek na 6 středových polí.
+2 Take the listed guards from the Creature Bank deck and put them at random on the 4 corners. @@ MN6
+~ Uvedené obránce vezměte z balíčku Creature Bank a náhodně je dejte do 4 rohů.
+3 Give out Stack tokens at random, at most one per unit: Easy 1, Normal 2, Hard 3, Impossible 4. @@ MN6
+~ Náhodně rozdejte žetony Stack, nejvýš jeden na jednotku: Snadná 1, Normální 2, Obtížná 3, Nemožná 4.
+4 If you win, take the reward, and the extra reward for every Stacked unit you defeated. Mark the field with a black cube. @@ MN5 MN6
+~ Když vyhrajete, vezměte odměnu a navíc další odměnu za každou poraženou jednotku se žetonem Stack. Políčko označte černou kostičkou.
+- **Stack token**: +1 Attack, +1 Defense, +1 HP or +2 Initiative. When the damage reaches the unit's HP, it loses the token instead of dying. Damage left over still counts. @@ MN5
+~ **Žeton Stack**: +1 útok, +1 obrana, +1 HP nebo +2 iniciativa. Když zranění dosáhne HP jednotky, přijde místo smrti o žeton. Přebytečné zranění platí dál.
+- There is no round limit, no Quick Combat and no Experience. @@ MN6
+~ Neplatí limit klání, Rychlý souboj ani zkušenost.
+! The book does not say whether you may retreat or what happens to the bank after a lost Combat. @@ MN6
+~ Kniha neříká, zda smíte ustoupit ani co se s bankou stane po prohraném souboji.
+
+=== rules/modules/empowered-ability
+group: M
+title: Empowered Ability cards
+title.cs: Empowered Ability cards (posílené karty dovedností)
+cites: MN4
+aliases: empowered ability, posílená dovednost
+related: rules/cards/expert rules/heroes/levels
+products: naval-battles
+s With an Empowered token you take the strong version of a new Ability card.
+~ S žetonem Empowered si vezmete silnou verzi nové karty dovednosti.
+- Use the token when you gain an Ability card. Remove the normal card and take the Empowered one instead. @@ MN4
+~ Žeton použijte, když získáváte kartu dovednosti. Běžnou kartu vyřaďte a vezměte místo ní posílenou.
+- It has one effect and needs no Expert use. @@ MN4
+~ Má jeden efekt a nestojí použití pokročilého efektu.
+- There is only one copy of each card. Its deck lies face up next to the Ability deck. @@ MN4
+~ Každá karta existuje jen jednou. Balíček leží lícem nahoru vedle balíčku dovedností.
+- You may keep the token on your Hero card for later. @@ MN4
+~ Žeton si smíte nechat na kartě hrdiny na později.
+- If a Search shows an Ability card that your faction cannot use, reveal it, discard it and draw another one. @@ MN4
+~ Když při prohlížení najdete dovednost, kterou vaše frakce nemůže použít, ukažte ji, odhoďte a vezměte jinou.
+
+=== rules/modules/scenario-tokens
+group: M
+title: Which module comes from which box
+title.cs: Který modul je ze které krabice
+cites: MR3 MF3 MI3 MS3 MH4-5 MX4-6 MV3-5 M24-10 MN3-6
+related: rules/start/components
+s Rules of an expansion matter only when its cards, tiles or tokens are in play.
+~ Pravidla rozšíření se týkají jen her, ve kterých jsou jeho karty, dílky nebo žetony.
+- Tower + Stretch Goals: Permanent cards, Schools of Magic, miniatures, 8 locations.
+~ Tower + Stretch Goals: trvalé karty, školy magie, figurky, 8 lokací.
+- Rampart: War Machines, Permanent cards, Sawmill.
+~ Rampart: válečné stroje, trvalé karty, Sawmill.
+- Fortress: Event cards, Schools of Magic, Scholar.
+~ Fortress: karty událostí, školy magie, Scholar.
+- Inferno: Empowered Statistic cards, Summon, Random Town, Star Axis.
+~ Inferno: posílené základní karty, Summon, Random Town, Star Axis.
+- Stronghold: Subterranean tiles, Spell Scrolls, Quicksand, Attack and Corrosion tokens.
+~ Stronghold: podzemní dílky, svitky kouzel, Quicksand, žetony Attack a Corrosion.
+- Conflux: Elemental tiles, Monoliths, Summon spells, elemental damage.
+~ Conflux: dílky Elemental, monolity, kouzla Summon, elementální zranění.
+- Cove: Sea tiles, Whirlpools, Weakness and Clone tokens, Cannon.
+~ Cove: mořské dílky, víry, žetony Weakness a Clone, Cannon.
+- Additional Content: Advanced Settings, Pandora's Box cards, Town cards, Land Mine, Monolith and Ship models.
+~ Additional Content: Advanced Settings, karty Pandora's Box, karty měst, Land Mine, modely monolitů a lodí.
+- Naval Battles: Naval Combat, Creature Banks, Empowered Ability cards.
+~ Naval Battles: námořní souboj, banky tvorů, posílené karty dovedností.

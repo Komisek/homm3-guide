@@ -1,0 +1,19 @@
+# Corrections of English texts taken from analysis/data: the original line, then "~ " and the text that ships.
+Read 'Seer's Hut' (p. 32): choose one of three options, resolve it, then put your faction cube on the field. 'Displeased Pirates': Reinforce two Bronze or Silver units of your army for free. 'Dragon Hunt': draw from the Azure Neutral Units deck until a 'Dragons' unit comes up, shuffle the other drawn cards back and fight those Dragons; if your Hero was below level 6 before that Combat, you gain 15 Gold, 2 Valuables and 1 Experience icon (placeholder <Exp> in the text layer) after defeating them. 'Mermaid Charms': you may Remove as many as 2 cards (Ability or Spell) from your deck; removing at least one earns 1 Valuable; afterwards deck and discard pile are shuffled into a new deck.
+~ Read 'Seer's Hut' (p. 32): choose one of three options, resolve it, then put your faction cube on the field. 'Displeased Pirates': Reinforce two Bronze or Silver units of your army for free. 'Dragon Hunt': draw from the Azure Neutral Units deck until a 'Dragons' unit comes up, shuffle the other drawn cards back and fight those Dragons; if your Hero was below level 6 before that Combat, you gain 15 Gold, 2 Valuables and 1 Experience after defeating them. 'Mermaid Charms': you may Remove as many as 2 cards (Ability or Spell) from your deck; removing at least one earns 1 Valuable; afterwards deck and discard pile are shuffled into a new deck.
+Center tile with the Grail field; drawn face up. The ID is read from a small label on the low-resolution tile picture (reads as 'C2'; medium confidence) - the text names no ID.
+~ Center tile with the Grail field; drawn face up. The text names no ID; the small label in the picture seems to read C2.
+The moving enemy is represented by one of the two Castle Faction Hero models - the player decides which - and is kept beside the map until the story places it.
+~ Use a Castle Hero model of your choice for the moving enemy. Keep it beside the map until the story places it.
+The four Enemy Heroes are represented by the four Faction Hero models of the Castle and Necropolis factions, kept beside the map until needed.
+~ Use the four Hero models of Castle and Necropolis for the four Enemy Heroes. Keep them beside the map until you need them.
+At the end of the round the player fails the scenario.
+~ The scenario is lost when this round ends.
+At the end of this round the player fails the scenario.
+~ The scenario is lost when this round ends.
+Ethric is represented by one of the two Dungeon Faction Hero models (player's choice) and starts on the top-leftmost Starting tile.
+~ Use a Dungeon Hero model of your choice for Ethric. It starts on the top-leftmost Starting tile.
+Ivor is represented by one of the two Castle Faction Hero models (player's choice) and waits beside the map until the story brings him in.
+~ Use a Castle Hero model of your choice for Ivor. Keep it beside the map until the story brings him in.
+Melodia and Thorgrim are represented by the two Castle Faction Hero models, kept beside the map until the story places them.
+~ Use the two Castle Hero models for Melodia and Thorgrim. Keep them beside the map until the story places them.

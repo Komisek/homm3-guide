@@ -1,0 +1,554 @@
+# Symbols on cards, units and the map. icon = name of our own drawing in the app; the official icons are not copied.
+
+=== instant
+group: card
+title: Instant
+title.cs: Okamžitý efekt
+icon: bolt
+cites: RB13 RB40
+related: rules/cards/effect-types
+s Works at once.
+~ Vyhodnotí se hned.
+
+=== activation
+group: card
+title: Activation
+title.cs: Aktivační efekt
+icon: play
+cites: RB13 RB40
+related: rules/cards/effect-types
+s Play it in a Combat, while one of your units is activating.
+~ Hraje se v souboji při aktivaci vaší jednotky.
+
+=== map
+group: card
+title: Map
+title.cs: Mapový efekt
+icon: map
+cites: RB13 RB40
+related: rules/cards/effect-types
+s Play it outside Combat.
+~ Hraje se mimo souboj.
+
+=== ongoing
+group: card
+title: Ongoing
+title.cs: Dlouhodobý efekt
+icon: loop
+cites: RB13 RB40
+related: rules/cards/effect-types rules/modules/time-tokens
+s Stays until it is used up or until your next turn starts.
+~ Zůstává, dokud se nevyužije, nebo do začátku vašeho dalšího tahu.
+
+=== permanent
+group: card
+title: Permanent (infinity sign)
+title.cs: Permanent (nekonečno)
+icon: infinity
+cites: MR3 MS3 MX6 MV5 M28
+products: tower-sg rampart conflux cove sg-regular
+related: rules/modules/permanent
+s Stays in front of you. One per Hero.
+~ Zůstává ležet před vámi. Jedna na hrdinu.
+
+=== expert
+group: card
+title: Expert effect (crown)
+title.cs: Pokročilý efekt (koruna)
+icon: crown
+cites: RB12 RB13
+related: rules/cards/expert
+s Uses one of your Expert effects of this round.
+~ Spotřebuje jedno využití pokročilého efektu v tomto kole.
+
+=== hand-limit
+group: hero
+title: Hand limit
+title.cs: Limit karet v ruce
+icon: cards
+cites: RB12
+related: rules/heroes/levels
+s The number of cards up to which you draw at the start of your turn.
+~ Počet karet, do kterého na začátku tahu dobíráte.
+
+=== hero-attack
+group: hero
+title: Attack
+title.cs: Útok
+icon: sword
+cites: RB11
+related: rules/setup/starting-deck
+s Number of Attack cards in the Hero's starting deck.
+~ Počet karet Útoku ve startovním balíčku hrdiny.
+
+=== hero-defense
+group: hero
+title: Defense
+title.cs: Obrana
+icon: shield
+cites: RB11
+related: rules/setup/starting-deck
+s Number of Defense cards in the Hero's starting deck.
+~ Počet karet Obrany ve startovním balíčku hrdiny.
+
+=== hero-power
+group: hero
+title: Power
+title.cs: Síla
+icon: wand
+cites: RB11
+related: rules/cards/spells
+s Number of Power cards in the Hero's starting deck.
+~ Počet karet Síly ve startovním balíčku hrdiny.
+
+=== hero-knowledge
+group: hero
+title: Knowledge
+title.cs: Znalosti
+icon: book
+cites: RB11
+related: rules/setup/starting-deck
+s Number of Knowledge cards in the Hero's starting deck.
+~ Počet karet Znalostí ve startovním balíčku hrdiny.
+
+=== unit-activation
+group: unit
+title: Activation ability
+title.cs: Aktivační schopnost
+icon: play
+cites: RB40
+related: rules/units/abilities
+s Works when the unit activates.
+~ Funguje, když se jednotka aktivuje.
+
+=== unit-attack-action
+group: unit
+title: Attack ability
+title.cs: Útočná schopnost
+icon: sword
+cites: RB40
+related: rules/units/abilities
+s Works when the unit attacks. Only with its first attack of the activation.
+~ Funguje, když jednotka útočí. Jen při prvním útoku v aktivaci.
+
+=== unit-other-action
+group: unit
+title: Special action
+title.cs: Zvláštní akce
+icon: star-circle
+cites: RB40
+related: rules/units/abilities
+s The unit does it instead of its normal actions.
+~ Jednotka ji provede místo běžných akcí.
+
+=== unit-passive
+group: unit
+title: Passive ability
+title.cs: Pasivní schopnost
+icon: eye
+cites: RB40
+related: rules/units/abilities
+s Works whenever its condition is met.
+~ Funguje, kdykoli je splněna její podmínka.
+
+=== unit-retaliate
+group: unit
+title: Retaliation ability
+title.cs: Schopnost při odvetě
+icon: return
+cites: RB40
+related: rules/units/abilities rules/combat/retaliation
+s Works when the unit retaliates.
+~ Funguje, když jednotka provádí odvetný útok.
+
+=== ground
+group: unit
+title: Ground unit
+title.cs: Pozemní jednotka
+icon: boot
+cites: RB27
+related: rules/units/types
+s Walks up to 3 spaces, around obstacles.
+~ Jde až o 3 pole, překážky obchází.
+
+=== flying
+group: unit
+title: Flying unit
+title.cs: Létající jednotka
+icon: wing
+cites: RB27
+related: rules/units/types
+s Flies up to 3 spaces, over units and Walls.
+~ Letí až o 3 pole, přes jednotky i hradby.
+
+=== ranged
+group: unit
+title: Ranged unit
+title.cs: Střílející jednotka
+icon: bow
+cites: RB27
+related: rules/units/types rules/combat/ranged
+s Shoots at any distance and moves 1 space.
+~ Střílí na libovolnou vzdálenost a pohne se o 1 pole.
+
+=== unit-attack
+group: unit
+title: Attack
+title.cs: Útok
+icon: sword
+cites: RB26
+related: rules/units/card rules/combat/attack
+s How much damage the unit deals before Defense and die.
+~ Kolik zranění jednotka dává před odečtením obrany a hodem.
+
+=== unit-defense
+group: unit
+title: Defense
+title.cs: Obrana
+icon: shield
+cites: RB26
+related: rules/units/card rules/combat/attack
+s Reduces the damage of an attack.
+~ Snižuje zranění z útoku.
+
+=== unit-hp
+group: unit
+title: HP
+title.cs: HP
+icon: heart
+cites: RB26
+related: rules/units/card
+s When the damage reaches this number, the unit flips to Few or dies.
+~ Když zranění dosáhne tohoto čísla, tlupa se otočí na hrstku a hrstka padne.
+
+=== unit-initiative
+group: unit
+title: Initiative
+title.cs: Iniciativa
+icon: feather
+cites: RB26
+related: rules/combat/round
+s The highest number acts first.
+~ Nejvyšší číslo jedná první.
+
+=== tier-bronze
+group: unit
+title: Bronze star
+title.cs: Bronzová hvězda
+icon: star-bronze
+cites: RB28 RB9
+related: rules/units/tiers
+s Bronze tier: the weakest units.
+~ Bronzový stupeň: nejslabší jednotky.
+
+=== tier-silver
+group: unit
+title: Silver star
+title.cs: Stříbrná hvězda
+icon: star-silver
+cites: RB28 RB9
+related: rules/units/tiers
+s Silver tier: middle units.
+~ Stříbrný stupeň: střední jednotky.
+
+=== tier-gold
+group: unit
+title: Gold star
+title.cs: Zlatá hvězda
+icon: star-gold
+cites: RB28 RB9
+related: rules/units/tiers
+s Gold tier: the strongest units of a faction.
+~ Zlatý stupeň: nejsilnější jednotky frakce.
+
+=== tier-azure
+group: unit
+title: Azure star
+title.cs: Azurová hvězda
+icon: star-azure
+cites: RB28 RB9
+related: rules/units/tiers rules/units/neutral
+s Azure tier: only Neutral Units.
+~ Azurový stupeň: jen neutrální jednotky.
+
+=== gold
+group: resource
+title: Gold
+title.cs: Zlato
+icon: gold
+cites: RB16 RB40
+related: rules/resources/basics
+s Pays for almost everything.
+~ Platí se jím skoro všechno.
+
+=== building-materials
+group: resource
+title: Building Materials
+title.cs: Stavební materiály
+icon: materials
+cites: RB16 RB40
+related: rules/resources/basics rules/town/build
+s For buildings.
+~ Na budovy.
+
+=== valuables
+group: resource
+title: Valuables
+title.cs: Cennosti
+icon: valuables
+cites: RB16 RB40
+related: rules/resources/basics
+s For strong units and some buildings.
+~ Na silné jednotky a některé budovy.
+
+=== field-difficulty
+group: map
+title: Roman numeral I to VII
+title.cs: Římská číslice I až VII
+icon: roman
+cites: RB18 RB40
+related: rules/setup/difficulty rules/combat/neutral-setup
+s Guarded by Neutral Units. The number is the difficulty of the field.
+~ Hlídají neutrální jednotky. Číslo je obtížnost políčka.
+
+=== experience
+group: map
+title: Experience
+title.cs: Zkušenost
+icon: half-star
+cites: RB18 RB40
+related: rules/heroes/experience
+s One step of Experience, half a level.
+~ Jeden stupínek zkušenosti, půl úrovně.
+
+=== treasure-die
+group: map
+title: Treasure die
+title.cs: Kostka pokladu
+icon: treasure-die
+cites: RB18 RB40
+related: rules/resources/dice
+s Roll it and take the bonus.
+~ Hoďte jí a vezměte si bonus.
+
+=== resource-die
+group: map
+title: Resource die
+title.cs: Kostka surovin
+icon: resource-die
+cites: RB18 RB40
+related: rules/resources/dice
+s Roll it and take the resources.
+~ Hoďte jí a vezměte si suroviny.
+
+=== attack-die
+group: combat
+title: Attack die
+title.cs: Kostka útoku
+icon: attack-die
+cites: RB30
+related: rules/combat/attack
+s Changes an attack by +1, 0 or -1.
+~ Změní útok o +1, 0 nebo -1.
+
+=== spell
+group: map
+title: Spell
+title.cs: Kouzlo
+icon: scroll
+cites: RB40
+related: rules/cards/spells rules/cards/search-remove
+s Search (2) the Spell deck.
+~ Nahlédněte (2) do balíčku kouzel.
+
+=== artifact
+group: map
+title: Artifact
+title.cs: Artefakt
+icon: artifact
+cites: RB18 RB40
+related: rules/cards/artifacts rules/cards/search-remove
+s Search (2) the Artifact deck.
+~ Nahlédněte (2) do balíčku artefaktů.
+
+=== morale-positive
+group: map
+title: Positive Morale
+title.cs: Pozitivní morálka
+icon: morale-up
+cites: RB10 RB40
+related: rules/rounds/morale
+s Gain Positive Morale.
+~ Získejte pozitivní morálku.
+
+=== morale-negative
+group: map
+title: Negative Morale
+title.cs: Negativní morálka
+icon: morale-down
+cites: RB10 RB40
+related: rules/rounds/morale
+s Gain Negative Morale.
+~ Získejte negativní morálku.
+
+=== movement
+group: map
+title: Movement
+title.cs: Pohyb
+icon: horseshoe
+cites: RB40
+related: rules/rounds/movement-points
+s Gain 1 extra Movement Point.
+~ Získejte 1 bod pohybu navíc.
+
+=== question-mark
+group: map
+title: Question mark
+title.cs: Otazník
+icon: question
+cites: RB40
+related: locations
+s A place with its own effect. Look it up in the list of locations.
+~ Místo s vlastním účinkem. Najdete ho v seznamu lokací.
+
+=== plus-resource
+group: map
+title: Plus and a resource
+title.cs: Plus a surovina
+icon: plus
+cites: RB40
+related: rules/resources/basics
+s Gain it at once.
+~ Získejte ji hned.
+
+=== income-resource
+group: map
+title: Ongoing arrow and a resource
+title.cs: Šipka dlouhodobého efektu a surovina
+icon: loop
+cites: RB40
+related: rules/town/settlements-mines
+s Raise this income. The first owner also gains the resource at once.
+~ Zvyšte tento příjem. První majitel získá surovinu i hned.
+
+=== pay-resource
+group: map
+title: Hand and a resource
+title.cs: Ruka a surovina
+icon: pay
+cites: RB40
+s Pay it to get the effect.
+~ Zaplaťte ji, abyste účinek získali.
+
+=== twice
+group: map
+title: 2 and a symbol
+title.cs: 2 a symbol
+icon: twice
+cites: RB40
+s Do the action twice.
+~ Proveďte akci dvakrát.
+
+=== damage
+group: combat
+title: Damage
+title.cs: Zranění
+icon: drop
+cites: RB26 RB30
+related: rules/combat/attack
+s Shows how much damage a unit has.
+~ Ukazuje, kolik zranění jednotka má.
+
+=== defense-token
+group: combat
+title: Defense token
+title.cs: Žeton obrany
+icon: shield
+cites: RB30
+related: rules/combat/defend
+s The unit defends until its next activation.
+~ Jednotka se brání do své další aktivace.
+
+=== paralysis
+group: combat
+title: Paralysis token
+title.cs: Žeton ochromení
+icon: chain
+cites: RB30
+related: rules/combat/paralysis
+s The unit loses its next activation.
+~ Jednotka přijde o svou příští aktivaci.
+
+=== build-token
+group: town
+title: Build token
+title.cs: Žeton výstavby
+icon: hammer
+cites: RB10
+related: rules/town/build rules/rounds/town-actions
+s Build one building per round.
+~ Postavte jednu budovu za kolo.
+
+=== population-token
+group: town
+title: Population token
+title.cs: Žeton populace
+icon: people
+cites: RB10
+related: rules/town/recruit-reinforce rules/rounds/town-actions
+s Recruit and reinforce units, once per round.
+~ Verbujte a posilujte jednotky, jednou za kolo.
+
+=== spell-book-token
+group: town
+title: Spell Book token
+title.cs: Žeton knihy kouzel
+icon: book
+cites: RB10
+related: rules/cards/mage-guild rules/rounds/town-actions
+s Buy a spell at the Mage Guild, once per round.
+~ Kupte kouzlo v Cechu mágů, jednou za kolo.
+
+=== school-fire
+group: school
+title: School of Fire
+title.cs: Škola ohně
+icon: flame
+cites: MF4 MI4
+related: rules/modules/schools
+products: tower-sg fortress inferno conflux sg-regular
+s Flames around the symbol of the spell.
+~ Plameny kolem symbolu kouzla.
+
+=== school-water
+group: school
+title: School of Water
+title.cs: Škola vody
+icon: drop
+cites: MF4 MI4
+related: rules/modules/schools
+products: tower-sg fortress inferno conflux sg-regular
+s A shell with purple ribbons.
+~ Mušle s fialovými stuhami.
+
+=== school-air
+group: school
+title: School of Air
+title.cs: Škola vzduchu
+icon: cloud
+cites: MF4 MI4
+related: rules/modules/schools
+products: tower-sg fortress inferno conflux sg-regular
+s A white cloud.
+~ Bílý oblak.
+
+=== school-earth
+group: school
+title: School of Earth
+title.cs: Škola země
+icon: mountain
+cites: MF4 MI4
+related: rules/modules/schools
+products: tower-sg fortress inferno conflux sg-regular
+s Green leaves on a curled stem.
+~ Zelené listy na stočeném stonku.
