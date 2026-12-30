@@ -25,7 +25,8 @@ from build_content import CONTENT, ROOT, Builder
 ASSETS = ROOT / "app" / "src" / "main" / "assets" / "content"
 PRIVATE = re.compile(
     r"pavel|komisek|rypien|homm3-board-game-skill|skill/|SKILL\.md|/home/|\bdpi\b|text layer|text-layer|placeholder|"
-    r"\bbrief's\b|low-resolution|low resolution|barcode|\bwork/|our count from|\bmy count|this job", re.IGNORECASE)
+    r"\bbrief's\b|low-resolution|low resolution|barcode|\bwork/|our count from|\bmy count|this job|machine-readable|data set|"
+    r"\b[a-z]+_[a-z_]+\b|counts match", re.IGNORECASE)
 # Number words. "both", "second" and the like are left out: they rarely match one to one between the languages.
 WORDS = {
     "en": {"two": 2, "twice": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10},
@@ -50,10 +51,23 @@ def texts(value, path=""):
         yield path, value, None
 
 
+# Names keep their English words in Czech: "Two-way" is a kind of Monolith, and a title stands in quotes.
+NAMES = re.compile(r"""\b(?:one|two)-way\b|"[^"]*"|„[^“]*“|(?<!\w)'[^']*'(?!\w)""", re.IGNORECASE)
+
+
 def numbers(text: str, language: str) -> set[int]:
     found = {int(n) for n in re.findall(r"\d+", text)}
     found |= {WORDS[language][w] for w in re.findall(r"\w+", text.lower()) if w in WORDS[language]}
     return {n for n in found if n >= 2}
+
+
+def same_numbers(english: str, czech: str) -> bool:
+    """True when both texts name the same numbers; number words inside names may be missing on one side."""
+    digits = set(map(int, re.findall(r"\d+", english + " " + czech)))
+    en, cs = numbers(english, "en"), numbers(czech, "cs")
+    in_names = {n for text, language in ((english, "en"), (czech, "cs"))
+                for name in NAMES.findall(text) for n in numbers(name, language)} - digits
+    return en - in_names == cs - in_names
 
 
 def words(text: str) -> list[str]:
@@ -105,11 +119,12 @@ def main() -> int:
                 for link in re.findall(r"\[\[([^|\]]+)\|", text):
                     if link not in links:
                         problems.append(f"{where}: broken link '{link}'")
-            if czech and (en := numbers(english, "en")) != (cs := numbers(czech, "cs")):
+            if czech and not same_numbers(english, czech):
                 if english in exceptions:
                     used.add(english)
                 else:
-                    problems.append(f"{where}: numbers differ: {sorted(en)} / {sorted(cs)}\n    EN {english}\n    CS {czech}")
+                    problems.append(f"{where}: numbers differ: {sorted(numbers(english, 'en'))} / {sorted(numbers(czech, 'cs'))}\n"
+                                    f"    EN {english}\n    CS {czech}")
     for english in sorted(exceptions - used):
         problems.append(f"content/number-exceptions.txt: not needed: {english[:70]}")
 

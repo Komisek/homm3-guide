@@ -1,0 +1,281 @@
+# Czech texts of the scope 'mb-naval'. Format and style: docs/translation-guide.md.
+
+# mb-naval/barbarian-breakout tile note 1
+One per player plus the enemy's Starting tile, which lies face-up in the middle of the layout.
+~ Jeden na hráče a k tomu startovní dílek nepřítele, který leží lícem nahoru uprostřed rozložení.
+
+# mb-naval/barbarian-breakout tile note 2
+Every one of them must be a Near tile with an Obelisk.
+~ Každý z nich musí být blízký dílek s Obeliskem.
+
+# mb-naval/barbarian-breakout teams
+All players are allied (Cooperative Mode, p10).
+~ Všichni hráči jsou spojenci (Kooperativní mód, s. 10).
+
+# mb-naval/barbarian-breakout factions
+Players: no faction or Hero prescribed. The central 'Enemy Town' tile should be the Stronghold Starting tile (a recommendation); without the Stronghold expansion it is the Starting tile of any faction that nobody is playing.
+~ Hráči: kniha nepředepisuje frakci ani hrdinu. Prostřední dílek „Enemy Town“ (nepřátelské město) by měl být startovní dílek Stronghold (doporučení). Bez rozšíření Stronghold je to startovní dílek kterékoli frakce, za kterou nikdo nehraje.
+
+# mb-naval/barbarian-breakout map layout
+Three layouts: 3-player and 2-player on p12, 4-player on p13. In each, one Starting tile lies face-up in the middle (the enemy's) and everything else is face-down. Every player's Starting tile touches the central tile, side by side along the ring of six around it; the rest of that ring is Far tiles (2 players: 2 Starting + 4 Far; 3 players: 3 Starting + 3 Far; 4 players: 4 Starting + 2 Far). Near tiles are always the outermost tips. 2 players: the 3 Near tiles hang off the ring's Far tiles (left, top, right). 3 players: 3 further Far tiles lie beyond the players' Starting tiles; 2 Near tiles sit beyond the ring's Far tiles and 2 beyond the outer Far tiles. 4 players: 6 further Far tiles in three outer pairs; 3 Near tiles sit beyond those pairs and 2 are wedged between a ring Far tile and a player's Starting tile. The three pictures show three different face-up centre tiles (brown ground with a dark fortress; grey ground with a tall dark tower; green ground with a stone castle).
+~ Tři rozložení: pro 3 hráče a 2 hráče na s. 12, pro 4 hráče na s. 13. V každém leží uprostřed lícem nahoru jeden startovní dílek (nepřítele) a všechno ostatní je lícem dolů. Startovní dílky všech hráčů se dotýkají prostředního dílku a leží vedle sebe v prstenci šesti dílků kolem něj. Zbytek prstence tvoří daleké dílky (2 hráči: 2 startovní + 4 daleké; 3 hráči: 3 startovní + 3 daleké; 4 hráči: 4 startovní + 2 daleké). Blízké dílky jsou vždy úplně na okraji. 2 hráči: 3 blízké dílky navazují na daleké dílky prstence (vlevo, nahoře, vpravo). 3 hráči: 3 další daleké dílky leží za startovními dílky hráčů; 2 blízké dílky leží za dalekými dílky prstence a 2 za vnějšími dalekými dílky. 4 hráči: 6 dalších dalekých dílků ve třech vnějších dvojicích; 3 blízké dílky leží za těmito dvojicemi a 2 jsou vklíněné mezi daleký dílek prstence a startovní dílek hráče. Tři obrázky ukazují lícem nahoru tři různé prostřední dílky (hnědá země s tmavou pevností; šedá země s vysokou tmavou věží; zelená země s kamenným hradem).
+
+# mb-naval/barbarian-breakout enemies
+No AI Hero. The 'Enemy Town' field on the central Starting tile is held by defenders printed as 3 x a Pack of (Bronze tier icon) and 2 x a Few of (Gold tier icon); the book gives tiers only, no unit names and no source. Each player has to beat these defenders separately. For Neutral Units in cooperative games the mode page (p10) points to the Core Rulebook's AI Combat rules.
+~ Žádný hrdina AI. Políčko „Enemy Town“ na prostředním startovním dílku brání 3 x tlupa (ikona bronzového stupně) a 2 x hrstka (ikona zlatého stupně). Kniha uvádí jen stupně, ne jména jednotek ani to, odkud se berou. Každý hráč musí tyto obránce porazit zvlášť. Pro neutrální jednotky v kooperativních hrách odkazuje stránka tohoto módu (s. 10) na pravidla AI souboje v pravidlech základní hry.
+
+# mb-naval/barbarian-breakout rule 1
+The Starting tile in the middle belongs to the enemy and is laid out as in the picture.
+~ Startovní dílek uprostřed patří nepříteli a položí se podle obrázku.
+
+# mb-naval/barbarian-breakout rule 2
+The Stronghold faction is recommended for the 'Enemy Town'; players without that expansion use any other faction that is not taking part.
+~ Pro „Enemy Town“ se doporučuje frakce Stronghold. Hráči bez tohoto rozšíření použijí jakoukoli jinou frakci, která není ve hře.
+
+# mb-naval/barbarian-breakout rule 3
+Players may exchange artifacts when their Heroes stand on adjacent fields.
+~ Hráči si smějí vyměňovat artefakty, když jejich hrdinové stojí na sousedních políčkách.
+
+# mb-naval/barbarian-breakout rule 4
+A player cannot Flag a location that another player has already Flagged.
+~ Hráč nemůže obsadit lokaci, kterou už obsadil jiný hráč.
+
+# mb-naval/barbarian-breakout rule 5
+No Hero may move onto the 'Enemy Town' field until all Near tiles have been discovered and every Obelisk has been visited at least once by any player.
+~ Žádný hrdina nesmí vstoupit na políčko „Enemy Town“, dokud nejsou objeveny všechny blízké dílky a dokud každý Obelisk alespoň jednou nenavštívil některý hráč.
+
+# mb-naval/barbarian-breakout rule 6
+A player who visits an Obelisk gains an Empowered Ability token.
+~ Hráč, který navštíví Obelisk, získá žeton Empowered Ability (posílená dovednost).
+
+# mb-naval/barbarian-breakout rule 7
+Entering the 'Enemy Town' field starts a Combat against its defenders: 3 x a Pack of Bronze-tier units and 2 x a Few of Gold-tier units.
+~ Vstup na políčko „Enemy Town“ zahájí souboj s jeho obránci: 3 x tlupa bronzové jednotky a 2 x hrstka zlaté jednotky.
+
+# mb-naval/barbarian-breakout rule 8
+A player who wins that Combat puts a cube of their faction on the field. It then counts as visited for that player only; the field can be visited again, each time by a different faction, so several cubes can lie on it.
+~ Hráč, který tento souboj vyhraje, položí na políčko kostičku své frakce. Políčko se pak počítá jako navštívené jen pro tohoto hráče. Lze ho navštívit znovu, pokaždé jinou frakcí, takže na něm může ležet několik kostiček.
+
+# mb-naval/barbarian-breakout rule 9
+General Cooperative Mode rules (p10) apply: all players are allied, and a Trading Post visit additionally lets the visiting Hero's player pass resources to any player.
+~ Platí obecná pravidla Kooperativního módu (s. 10): všichni hráči jsou spojenci a hráč, jehož hrdina navštíví Tržiště, smí navíc předat suroviny kterémukoli hráči.
+
+# mb-naval/barbarian-breakout win 1
+Once the 'Enemy Town' field holds a cube of every faction, the game is over and everybody wins.
+~ Jakmile na políčku „Enemy Town“ leží kostička každé frakce, hra končí a všichni vyhrávají.
+
+# mb-naval/barbarian-breakout loss 1
+If that has not happened by the end of round 11, the game ends and all players lose.
+~ Pokud se to nestane do konce 11. kola, hra končí a všichni hráči prohrávají.
+
+# mb-naval/barbarian-breakout round limit
+If round 11 ends without the victory condition being fulfilled, all players lose.
+~ Pokud 11. kolo skončí a podmínka vítězství není splněna, všichni hráči prohrávají.
+
+# mb-naval/barbarian-breakout component 1
+Empowered Ability tokens (one per Obelisk visit) and the Empowered Ability card deck they unlock
+~ žetony Empowered Ability (jeden za každou návštěvu Obelisku) a balíček karet Empowered Ability (posílené dovednosti), ke kterému dávají přístup
+
+# mb-naval/barbarian-breakout component 2
+Near (IV-V) tiles with an Obelisk: 3 / 4 / 5
+~ blízké (IV-V) dílky s Obeliskem: 3 / 4 / 5
+
+# mb-naval/barbarian-breakout component 3
+One extra Starting tile of a faction nobody plays (Stronghold recommended) as the Enemy Town
+~ jeden startovní dílek navíc jako „Enemy Town“, od frakce, za kterou nikdo nehraje (doporučuje se Stronghold)
+
+# mb-naval/barbarian-breakout component 4
+Unit cards for the defenders: 3 Bronze-tier (Pack side) and 2 Gold-tier (Few side)
+~ karty jednotek pro obránce: 3 bronzové (strana tlupy) a 2 zlaté (strana hrstky)
+
+# mb-naval/gorlams-tentacle-swampland tile note 1
+One per player, at the two lower ends of the layout.
+~ Jeden na hráče, na dvou dolních koncích rozložení.
+
+# mb-naval/gorlams-tentacle-swampland tile note 2
+Clustered at the top of the layout.
+~ Pohromadě v horní části rozložení.
+
+# mb-naval/gorlams-tentacle-swampland tile note 3
+2 between each Starting tile and the Near cluster.
+~ 2 mezi každým startovním dílkem a skupinou blízkých dílků.
+
+# mb-naval/gorlams-tentacle-swampland map layout
+Full-page layout on p15, all 9 tiles face-down with ordinary backs (no Sea tiles). The 3 Near tiles form a tight cluster at the top, each touching the other two. Two arms run down from it like an inverted V: to the lower left Far - Far - Starting tile, to the lower right Far - Far - Starting tile. The first Far tile of each arm touches two of the Near tiles. The Starting tiles do not touch each other; the only link between them runs up one arm, through the Near cluster and down the other.
+~ Celostránkové rozložení na s. 15, všech 9 dílků lícem dolů s běžným rubem (žádné mořské dílky). 3 blízké dílky tvoří nahoře těsnou skupinu, každý se dotýká obou zbývajících. Dolů z ní vedou dvě ramena jako obrácené V: doleva dolů daleký – daleký – startovní dílek, doprava dolů daleký – daleký – startovní dílek. První daleký dílek každého ramene se dotýká dvou blízkých dílků. Startovní dílky se navzájem nedotýkají. Jediné spojení mezi nimi vede jedním ramenem nahoru, přes skupinu blízkých dílků a druhým ramenem dolů.
+
+# mb-naval/gorlams-tentacle-swampland rule 1
+A player who wins a Combat at a Creature Bank also receives an Empowered Ability token.
+~ Hráč, který vyhraje souboj v bance tvorů (Creature Bank), dostane navíc žeton Empowered Ability (posílená dovednost).
+
+# mb-naval/gorlams-tentacle-swampland win 1
+If at the end of a round any player controls 6 or more Mines, one final round is played; whoever holds the most Mines when that last round is over wins.
+~ Pokud na konci kola některý hráč ovládá 6 nebo více dolů, odehraje se jedno závěrečné kolo. Kdo má po jeho skončení nejvíc dolů, vyhrává.
+
+# mb-naval/gorlams-tentacle-swampland loss 1
+No separate loss condition is printed; by implication the player with fewer Mines at the end of the final round loses.
+~ Samostatná podmínka prohry není vytištěna. Nepřímo plyne, že prohrává hráč, který má na konci závěrečného kola méně dolů.
+
+# mb-naval/gorlams-tentacle-swampland round limit
+If the Mine condition has not been met by the end of round 14, the game ends in a draw.
+~ Pokud podmínka s doly není splněna do konce 14. kola, hra končí remízou.
+
+# mb-naval/gorlams-tentacle-swampland event 1 trigger
+rounds 4, 5, 6, 10, 11 and 12
+~ 4., 5., 6., 10., 11. a 12. kolo
+
+# mb-naval/gorlams-tentacle-swampland event 1
+Mines on edge fields of the map produce no income. In addition, any Combat a player starts on an edge field during these rounds is treated as Naval Combat. An edge field is defined as a field with at least one edge that is not adjacent to another field.
+~ Doly na okrajových políčkách mapy nedávají příjem. Každý souboj, který hráč v těchto kolech zahájí na okrajovém políčku, se navíc počítá jako námořní souboj (Naval Combat). Okrajové políčko má alespoň jednu hranu, která nesousedí s jiným políčkem.
+
+# mb-naval/gorlams-tentacle-swampland component 1
+Naval Combat board (Naval side of a neoprene Combat board) - required by the timed event
+~ deska pro námořní souboj (strana Naval neoprenové desky bojiště) – vyžaduje ji časovaná událost
+
+# mb-naval/gorlams-tentacle-swampland component 2
+Creature Bank tokens, Creature Bank Unit cards and Stack tokens - implied by the Creature Bank reward rule
+~ žetony bank tvorů (Creature Bank), karty jednotek Creature Bank a žetony Stack – vyplývají z pravidla o odměně za banku tvorů
+
+# mb-naval/gorlams-tentacle-swampland component 3
+Empowered Ability tokens and the Empowered Ability card deck
+~ žetony Empowered Ability a balíček karet Empowered Ability (posílené dovednosti)
+
+# mb-naval/island-of-fire tile note 2
+Each receives a fixed Creature Bank token in the order of discovery: 1st Griffin Conservatory, 2nd Naga Bank, 3rd Pyramid, 4th Dragon Utopia.
+~ Každý dostane pevně daný žeton banky tvorů (Creature Bank) podle pořadí objevení: 1. Griffin Conservatory, 2. Naga Bank, 3. Pyramid, 4. Dračí utopie (Dragon Utopia).
+
+# mb-naval/island-of-fire tile note 3
+Each receives an Imp Cache token when discovered. The Special Tiles list (p18) has an entry for tile F5 (Mystical Garden); the MAP SETUP does not require F5, so that entry applies only if F5 is one of the two Far tiles used.
+~ Každý dostane při objevení žeton Imp Cache. Seznam Special Tiles (s. 18) má položku pro dílek F5 (Mystická zahrada). Příprava mapy (MAP SETUP) dílek F5 nevyžaduje, takže tato položka platí jen tehdy, když je F5 jedním ze dvou použitých dalekých dílků.
+
+# mb-naval/island-of-fire map layout
+Full-page layout on p17, all 7 tiles face-down with ordinary backs. The Starting tile is at the upper left of the group. The 2 Far tiles extend from it in a row towards the upper right (only the first touches the Starting tile). The 4 Near tiles hang below in a loose two-by-two block around a one-field hole: the upper two both touch the Starting tile (the upper-right one also touches the first Far tile) and each lower one touches the Near tile above it and the other lower one.
+~ Celostránkové rozložení na s. 17, všech 7 dílků lícem dolů s běžným rubem. Startovní dílek je ve skupině vlevo nahoře. 2 daleké dílky z něj vybíhají v řadě doprava nahoru (startovního dílku se dotýká jen první z nich). 4 blízké dílky leží níže ve volném bloku dva krát dva kolem mezery o velikosti jednoho políčka. Oba horní se dotýkají startovního dílku (pravý horní se dotýká i prvního dalekého dílku). Každý dolní se dotýká blízkého dílku nad sebou a druhého dolního dílku.
+
+# mb-naval/island-of-fire bonus
+The scenario prints no difficulty setting and no starting bonus. A difficulty is nevertheless needed, because the Creature Bank Combat rule (p6) sets the number of Stack tokens by game difficulty level: Easy 1, Normal 2, Hard 3, Impossible 4.
+~ Scénář neuvádí obtížnost ani počáteční bonus. Obtížnost je přesto potřeba, protože pravidlo o souboji v bance tvorů (Creature Bank, s. 6) určuje počet žetonů Stack podle obtížnosti hry: Snadná 1, Normální 2, Obtížná 3, Nemožná 4.
+
+# mb-naval/island-of-fire enemies
+No AI Hero is set up, although the introductory text names a devil and his hordes as the enemy. The opposition is the guards of the Creature Banks that must be placed during exploration: Imp Cache (4 x Familiars) on each of the 2 Far tiles; Griffin Conservatory (4 x Griffins), Naga Bank (4 x Nagas), Pyramid (2 x Gold Golems + 2 x Diamond Golems) and Dragon Utopia (Black, Gold, Crystal and Faerie Dragons) on the 1st to 4th Near tile. Each bank fight adds 1-4 Stack tokens by difficulty (p6). How the guards are controlled in solo play is not stated in this book.
+~ Hrdina AI se nepřipravuje, i když úvodní text jmenuje jako nepřítele ďábla a jeho hordy. Soupeřem jsou stráže bank tvorů (Creature Bank), které se musí umístit při objevování: Imp Cache (4 x Familiars) na každý ze 2 dalekých dílků; Griffin Conservatory (4 x gryfové), Naga Bank (4 x Nagas), Pyramid (2 x Gold Golems + 2 x Diamond Golems) a Dračí utopie (černí draci, Gold Dragons, Crystal Dragons a Faerie Dragons) na 1. až 4. blízký dílek. Každý souboj v bance přidává 1-4 žetony Stack podle obtížnosti (s. 6). Jak se stráže ovládají v sólové hře, tato kniha neuvádí.
+
+# mb-naval/island-of-fire rule 1
+Every time a tile is discovered a Creature Bank token must be placed on it: a Far tile gets an Imp Cache; the first Near tile a Griffin Conservatory; the second a Naga Bank; the third a Pyramid; the fourth a Dragon Utopia.
+~ Při každém objevení dílku se na něj musí umístit žeton banky tvorů (Creature Bank): na daleký dílek Imp Cache; na první blízký dílek Griffin Conservatory; na druhý Naga Bank; na třetí Pyramid; na čtvrtý Dračí utopie (Dragon Utopia).
+
+# mb-naval/island-of-fire rule 2
+Winning a Combat at a Creature Bank also gives an Empowered Ability token.
+~ Vítězství v souboji v bance tvorů (Creature Bank) dává navíc žeton Empowered Ability (posílená dovednost).
+
+# mb-naval/island-of-fire rule 3
+Each Trading Post is a Visitable location.
+~ Každé Tržiště je lokace k objevení.
+
+# mb-naval/island-of-fire rule 4
+On entering a location, first resolve the effect given for it under Story Locations (p18): for a Water Wheel, Witch Hut, Trading Post and the Mystical Garden on tile F5 a numbered paragraph (p19-21) is read instead of the field's normal effect, under the conditions listed in the events below.
+~ Při vstupu na lokaci nejdřív vyhodnoťte efekt, který pro ni uvádí část Story Locations (s. 18). U lokací Vodní mlýn, Chýše čarodějnice, Tržiště a Mystická zahrada na dílku F5 se místo běžného efektu políčka čte očíslovaný odstavec (s. 19-21). Podmínky jsou uvedeny níže u událostí.
+
+# mb-naval/island-of-fire rule 5
+After reading the paragraph for a story location, put a Black cube on the visited location.
+~ Po přečtení odstavce k příběhové lokaci položte na navštívenou lokaci černou kostičku.
+
+# mb-naval/island-of-fire rule 6
+Paragraphs can tell the player to write down keywords and to follow further paragraphs. Their texts are only in the book.
+~ Odstavce mohou hráči nařídit, aby si zapsal klíčová slova a pokračoval dalšími odstavci. Jejich texty jsou jen v knize.
+
+# mb-naval/island-of-fire win 1
+Every Creature Bank on the map must be beaten in Combat.
+~ Všechny banky tvorů (Creature Bank) na mapě musí být poraženy v souboji.
+
+# mb-naval/island-of-fire loss 1
+If that has not been done by the end of round 16, the game ends and the player loses.
+~ Pokud se to nepodaří do konce 16. kola, hra končí a hráč prohrává.
+
+# mb-naval/island-of-fire round limit
+If round 16 ends without the victory condition being fulfilled, the scenario is lost.
+~ Pokud 16. kolo skončí a podmínka vítězství není splněna, scénář je prohraný.
+
+# mb-naval/island-of-fire event 1 trigger
+first visit to a Water Wheel
+~ první návštěva Vodního mlýna
+
+# mb-naval/island-of-fire event 1
+Do not resolve the field; read paragraph 1 instead.
+~ Políčko nevyhodnocujte; místo toho si přečtěte odstavec 1.
+
+# mb-naval/island-of-fire event 2 trigger
+first visit to a Witch Hut
+~ první návštěva Chýše čarodějnice
+
+# mb-naval/island-of-fire event 2
+Do not resolve the field; read paragraph 2 instead.
+~ Políčko nevyhodnocujte; místo toho si přečtěte odstavec 2.
+
+# mb-naval/island-of-fire event 3 trigger
+visit to another Witch Hut
+~ návštěva další Chýše čarodějnice
+
+# mb-naval/island-of-fire event 3
+Do not resolve the field; read paragraph 13 instead.
+~ Políčko nevyhodnocujte; místo toho si přečtěte odstavec 13.
+
+# mb-naval/island-of-fire event 4 trigger
+visit to a Witch Hut that carries a Defense token
+~ návštěva Chýše čarodějnice, na které leží žeton obrany
+
+# mb-naval/island-of-fire event 4
+Do not resolve the field; read paragraph 23 instead.
+~ Políčko nevyhodnocujte; místo toho si přečtěte odstavec 23.
+
+# mb-naval/island-of-fire event 5 trigger
+first visit to a Trading Post
+~ první návštěva Tržiště
+
+# mb-naval/island-of-fire event 5
+Do not resolve the field; read paragraph 3 instead.
+~ Políčko nevyhodnocujte; místo toho si přečtěte odstavec 3.
+
+# mb-naval/island-of-fire event 6 trigger
+visit to a Trading Post while the keyword 'Job' is noted down
+~ návštěva Tržiště, když máte zapsané klíčové slovo „Job“
+
+# mb-naval/island-of-fire event 6
+Do not resolve the field; read paragraph 8 instead.
+~ Políčko nevyhodnocujte; místo toho si přečtěte odstavec 8.
+
+# mb-naval/island-of-fire event 7 trigger
+first visit to the Mystical Garden on tile F5
+~ první návštěva Mystické zahrady na dílku F5
+
+# mb-naval/island-of-fire event 7
+Do not resolve the field; read paragraph 4 instead and put a Black cube on the field.
+~ Políčko nevyhodnocujte; místo toho si přečtěte odstavec 4 a položte na políčko černou kostičku.
+
+# mb-naval/island-of-fire component 1
+Creature Bank tokens: 2 x Imp Cache, 1 x Griffin Conservatory, 1 x Naga Bank, 1 x Pyramid, 1 x Dragon Utopia
+~ žetony bank tvorů (Creature Bank): 2 x Imp Cache, 1 x Griffin Conservatory, 1 x Naga Bank, 1 x Pyramid, 1 x Dračí utopie (Dragon Utopia)
+
+# mb-naval/island-of-fire component 2
+Creature Bank Unit cards for those banks: Familiars, Griffins, Nagas, Gold Golems, Diamond Golems, Black / Gold / Crystal / Faerie Dragons
+~ karty jednotek Creature Bank pro tyto banky: Familiars, gryfové, Nagas, Gold Golems, Diamond Golems, černí draci, Gold / Crystal / Faerie Dragons
+
+# mb-naval/island-of-fire component 3
+Stack tokens (1-4 per bank fight, by difficulty)
+~ žetony Stack (1-4 na souboj v bance, podle obtížnosti)
+
+# mb-naval/island-of-fire component 5
+Attack dice (two are rolled in some paragraphs)
+~ kostky útoku (v některých odstavcích se hází dvěma)
+
+# mb-naval/island-of-fire component 6
+A Defense token used as a marker on a map location (some paragraphs)
+~ žeton obrany jako značka na lokaci mapy (některé odstavce)
+
+# mb-naval/island-of-fire component 7
+Black cubes; pen and paper for keywords
+~ černé kostičky; tužka a papír na klíčová slova
+
+# mb-naval/island-of-fire component 8
+The Paragraphs section of this book (p19-21)
+~ část Paragraphs (odstavce) této knihy (s. 19-21)

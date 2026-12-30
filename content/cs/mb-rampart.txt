@@ -1,0 +1,501 @@
+# Czech texts of the scope 'mb-rampart'. Format and style: docs/translation-guide.md.
+
+# mb-rampart/the-challenge tile note 1
+One per player; in the layout at the top, left, right and bottom points.
+~ Jeden na hráče; v rozložení leží nahoře, vlevo, vpravo a dole.
+
+# mb-rampart/the-challenge tile note 4
+Not part of the printed layout; each player gets 2 of these tiles.
+~ Nejsou součástí natištěného rozložení; každý hráč dostane 2 z těchto dílků.
+
+# mb-rampart/the-challenge teams
+Two Alliances of 2 players each (2 vs. 2). Per the Alliance rules on p. 4 the teams are fixed at the start for the whole scenario and every player chooses their own faction. The scenario does not say which Starting tile belongs to which team; in the printed layout the four Starting tiles sit at four separate points and no two of them touch.
+~ Dvě aliance po 2 hráčích (2 proti 2). Podle pravidel aliance na s. 4 se týmy určí na začátku pro celý scénář a každý hráč si vybere vlastní frakci. Scénář neříká, který startovní dílek patří kterému týmu; v natištěném rozložení leží čtyři startovní dílky na čtyřech oddělených místech a žádné dva se nedotýkají.
+
+# mb-rampart/the-challenge factions
+No fixed factions or heroes. By the Alliance rule on p. 4 every player picks a faction when the scenario starts.
+~ Scénář nepředepisuje frakce ani hrdiny. Podle pravidla aliance na s. 4 si každý hráč vybere frakci na začátku scénáře.
+
+# mb-rampart/the-challenge tile pool
+Each of the 4 players receives 2 Far (II-III) tiles (8 in total). This page gives no further instruction on how they are kept or used. The general rule is in the Core Rulebook (p. 19, Scenario Map Tiles): the personal pool is shuffled face down and a player who explores adds its top tile to the map face up.
+~ Každý ze 4 hráčů dostane 2 daleké (II-III) dílky (celkem 8). Stránka k jejich uložení ani použití nic dalšího neříká. Obecné pravidlo je v pravidlech základní hry (s. 19, Scenario Map Tiles): osobní zásoba se zamíchá lícem dolů a hráč, který objevuje, přidá její vrchní dílek na mapu lícem nahoru.
+
+# mb-rampart/the-challenge map layout
+14 tiles, all shown face-down (backs with Roman numerals). The two Center tiles lie next to each other in the middle. The 8 Near tiles form a closed ring around that pair: each Center tile touches 5 Near tiles and the other Center tile, and two of the Near tiles touch both Center tiles. The 4 Starting tiles sit outside the ring at the top, the left, the right and the bottom; each touches two neighbouring Near tiles and no other Starting tile. The Far tiles are not shown.
+~ 14 dílků, všechny zakreslené lícem dolů (ruby s římskými číslicemi). Dva středové dílky leží vedle sebe uprostřed. Kolem této dvojice tvoří 8 blízkých dílků uzavřený prstenec: každý středový dílek se dotýká 5 blízkých dílků a druhého středového dílku; dva z blízkých dílků se dotýkají obou středových. 4 startovní dílky leží vně prstence nahoře, vlevo, vpravo a dole; každý se dotýká dvou sousedních blízkých dílků a žádného jiného startovního. Daleké dílky zakreslené nejsou.
+
+# mb-rampart/the-challenge unit 1
+2 × Pack of the Bronze unit with the lowest Recruitment cost
+~ 2 × tlupa bronzové jednotky s nejnižší cenou naverbování
+
+# mb-rampart/the-challenge rule 1
+General Alliance rules of p. 4 apply: fixed teams of 2, artifacts may be exchanged between allies whose Heroes are adjacent, resources may be exchanged freely during either teammate's turn, a teammate's Flagged location cannot be Flagged, victory and defeat are shared.
+~ Platí obecná pravidla aliance na s. 4: pevné týmy po 2 hráčích; spojenci si smějí vyměňovat artefakty, když jejich hrdinové sousedí; suroviny si smějí volně vyměňovat v tahu kteréhokoli z nich; lokaci obsazenou spoluhráčem nelze obsadit; vítězství i porážka jsou společné.
+
+# mb-rampart/the-challenge rule 3
+A player who visits an Obelisk rolls 2 Treasure dice and resolves one of them, their choice.
+~ Hráč, který navštíví Obelisk, hodí 2 kostkami pokladu a jednu z nich podle vlastního výběru vyhodnotí.
+
+# mb-rampart/the-challenge rule 4
+A player who pays gold to defend the Faction Town may use the deck of Might and Magic in that defence.
+~ Hráč, který zaplatí zlato za obranu města své frakce, smí při této obraně použít svůj balíček síly a magie.
+
+# mb-rampart/the-challenge win 1
+A Hero obtains the Grail token and brings it to their Faction Town. By the Alliance rules the victory is shared by both players of that team.
+~ Hrdina získá žeton Grálu a donese ho do města své frakce. Podle pravidel aliance vítězí oba hráči tohoto týmu společně.
+
+# mb-rampart/the-challenge loss 1
+If no Hero has picked up the Grail by the time round 11 is over, play stops and everybody loses.
+~ Pokud do konce 11. kola žádný hrdina nezvedne Grál, hra končí a všichni prohrávají.
+
+# mb-rampart/the-challenge loss 2
+If the Grail has been obtained but has not been brought to a Faction Town by the end of round 14, all players lose.
+~ Pokud byl Grál získán, ale do konce 14. kola ho nikdo nedonesl do frakčního města, prohrávají všichni hráči.
+
+# mb-rampart/the-challenge round limit
+Two-stage limit. End of round 11: if no Hero has obtained the Grail at least once, the game ends and everybody loses. If the Grail has been obtained, the players get extra time until the end of round 14 to bring it to their Faction Town; if that fails, everybody loses.
+~ Limit má dva stupně. Konec 11. kola: pokud žádný hrdina ani jednou nezískal Grál, hra končí a všichni prohrávají. Pokud byl Grál získán, mají hráči čas navíc do konce 14. kola, aby ho donesli do města své frakce; když se to nepodaří, prohrávají všichni.
+
+# mb-rampart/the-challenge event 1 trigger
+start of round 4 and start of round 9
+~ začátek 4. kola a začátek 9. kola
+
+# mb-rampart/dwarven-gold tile note 2
+2 players: all 4 must contain an Obelisk. 3 players: 3 of the 6 must contain an Obelisk. Sort into piles with / without Obelisk and place alternately so Obelisk tiles are not adjacent.
+~ 2 hráči: všechny 4 musí obsahovat Obelisk. 3 hráči: 3 z těchto 6 musí obsahovat Obelisk. Roztřiďte je na hromádku s Obeliskem a na hromádku bez něj a pokládejte je střídavě, aby dílky s Obeliskem nesousedily.
+
+# mb-rampart/dwarven-gold map layout
+Two layouts on one page, all tiles face-down. 2-PLAYER SCENARIO (7 tiles): the Center tile in the middle with the 4 Near tiles at its four diagonal positions, each touching the Center; one Starting tile at the top touching the two upper Near tiles and one at the bottom touching the two lower Near tiles. The Starting tiles do not touch the Center (a one-hex hole lies between them) and no Near tile touches another Near tile. 3-PLAYER SCENARIO (10 tiles): a three-armed pinwheel. Three Near tiles touch the Center; each of them continues outwards with a second Near tile and then a Starting tile, so every arm reads Starting - Near - Near - Center. Tiles of different arms do not touch.
+~ Dvě rozložení na jedné stránce, všechny dílky lícem dolů. SCÉNÁŘ PRO 2 HRÁČE (7 dílků): středový dílek leží uprostřed a 4 blízké dílky na čtyřech úhlopříčných pozicích kolem něj, každý se ho dotýká. Jeden startovní dílek nahoře se dotýká dvou horních blízkých dílků, jeden dole dvou dolních. Startovní dílky se středového nedotýkají (leží mezi nimi mezera o velikosti jednoho políčka) a žádný blízký dílek se nedotýká jiného blízkého. SCÉNÁŘ PRO 3 HRÁČE (10 dílků): větrník se třemi rameny. Středového dílku se dotýkají tři blízké dílky; na každý z nich navazuje směrem ven druhý blízký dílek a pak startovní dílek, takže každé rameno má pořadí startovní – blízký – blízký – středový. Dílky různých ramen se nedotýkají.
+
+# mb-rampart/dwarven-gold unit 1
+1 × Pack of the Bronze unit with the highest Recruitment cost
+~ 1 × tlupa bronzové jednotky s nejvyšší cenou naverbování
+
+# mb-rampart/dwarven-gold rule 1
+Cards that provide resources are banned for the whole scenario. A player who draws such a card during a Search (X) action shows it to the other players, discards it and takes another card instead.
+~ Karty, které dávají suroviny, jsou po celý scénář zakázané. Hráč, který takovou kartu vezme při Nahlédnutí (X), ji ukáže ostatním hráčům, odhodí ji a vezme si místo ní jinou.
+
+# mb-rampart/dwarven-gold rule 3
+The Grail token can be picked up by a Main Hero only.
+~ Žeton Grálu smí zvednout jen hlavní hrdina.
+
+# mb-rampart/dwarven-gold rule 4
+Picking up the Grail token pays 15 Gold at once; the +5 Gold income is added only when the Main Hero has carried the token back to the player's own Town.
+~ Zvednutí žetonu Grálu přinese hned 15 zlatých; +5 k příjmu zlata se přidá, až když hlavní hrdina donese žeton zpět do vlastního města hráče.
+
+# mb-rampart/dwarven-gold rule 12
+If the Resource Pool runs out of Gold tokens, a Black cube placed on a '1' Gold token makes it count as a '10' Gold token.
+~ Když v zásobě surovin dojdou žetony zlaťáků, žeton zlaťáků „1“ s položenou černou kostičkou se počítá jako žeton zlaťáků „10“.
+
+# mb-rampart/dwarven-gold win 1
+Hold 75 Gold when a round ends. If several players manage this in the same round, the richest of them wins.
+~ Mějte na konci kola 75 zlatých. Pokud se to ve stejném kole podaří více hráčům, vítězí nejbohatší z nich.
+
+# mb-rampart/dwarven-gold loss 1
+If no player meets the victory condition by the end of round 10, play stops and everybody loses.
+~ Pokud do konce 10. kola žádný hráč nesplní podmínku vítězství, hra končí a všichni prohrávají.
+
+# mb-rampart/dwarven-gold round limit
+10 rounds. If no player has reached the 75 Gold target by the time round 10 is over, play stops and everybody loses.
+~ 10 kol. Pokud do konce 10. kola žádný hráč nedosáhne cíle 75 zlatých, hra končí a všichni prohrávají.
+
+# mb-rampart/dwarven-gold event 1 trigger
+start of rounds 2, 4, 6, 8 and 10
+~ začátek 2., 4., 6., 8. a 10. kola
+
+# mb-rampart/dwarven-gold event 1
+All Black cubes are taken off the Windmill and Water Wheel locations.
+~ Odstraňte všechny černé kostičky z lokací Větrný mlýn a Vodní mlýn.
+
+# mb-rampart/dwarven-gold component 2
+Near tiles with an Obelisk (4 with 2 players, 3 with 3 players)
+~ blízké dílky s Obeliskem (4 při 2 hráčích, 3 při 3 hráčích)
+
+# mb-rampart/search-for-a-killer tile note 2
+Rampart Starting tile; the player's Hero starts on its center field.
+~ Startovní dílek Rampart; hrdina hráče začíná na jeho prostředním políčku.
+
+# mb-rampart/search-for-a-killer tile note 3
+Rampart Far tiles: choose 2 of the 3 listed IDs.
+~ Daleké dílky Rampart: vyberte 2 ze 3 uvedených ID.
+
+# mb-rampart/search-for-a-killer tile note 5
+Rampart Near tiles (both).
+~ Blízké dílky Rampart (oba).
+
+# mb-rampart/search-for-a-killer tile note 6
+Dungeon Far tile, 1 at random from the 3 listed IDs. Set aside 'for the timed event'; not part of the starting map (not counted in the printed '2 × Far Map tile').
+~ Daleký dílek Kobek, náhodně 1 ze 3 uvedených ID. Odložte ho stranou „pro časovanou událost“; není součástí výchozí mapy (nepočítá se do vytištěného „2 × Far Map tile“).
+
+# mb-rampart/search-for-a-killer tile note 7
+Dungeon Near tile, 1 at random from the 2 listed IDs. Set aside 'for the timed event'; not part of the starting map (not counted in the printed '3 × Near Map tile').
+~ Blízký dílek Kobek, náhodně 1 ze 2 uvedených ID. Odložte ho stranou „pro časovanou událost“; není součástí výchozí mapy (nepočítá se do vytištěného „3 × Near Map tile“).
+
+# mb-rampart/search-for-a-killer factions
+Player: faction Rampart with the Faction Hero Gelu (both fixed). Opponent: AI-controlled Necropolis with the Enemy Heroes Galthran and Aislinn and a Town Army.
+~ Hráč: frakce Rampart s hrdinou Gelu (obojí pevně určeno). Soupeř: Nekropole řízená AI, nepřátelští hrdinové Galthran a Aislinn a armáda města (Town Army).
+
+# mb-rampart/search-for-a-killer map layout
+Seven face-down tiles in two groups that do not touch, plus two ghosted tiles. Rampart group (green outline, left, 5 tiles): the Starting tile S4 at the lower left, marked with the hero portrait and an 'S4' label; one Far tile directly above it and one Far tile to its right, these three touching one another; the two Near tiles on the right side, one above the other, both touching the right-hand Far tile and each other. Necropolis group (dark outline, upper right, 2 tiles): the Near tile with the Starting tile directly to its right. A gap of about one hex separates the Necropolis Near tile from the upper Rampart Near tile. Two ghosted purple tiles labelled 'Dungeon Map Tiles' mark where the set-aside tiles are added later: the Dungeon Near tile directly below the Necropolis Near tile and the Dungeon Far tile to its lower left, touching the lower Rampart Near tile.
+~ Sedm dílků lícem dolů ve dvou skupinách, které se nedotýkají, a navíc dva poloprůhledné dílky. Skupina Rampart (zelený obrys, vlevo, 5 dílků): startovní dílek S4 vlevo dole, označený portrétem hrdiny a popiskem „S4“; jeden daleký dílek přímo nad ním a jeden napravo od něj, tyto tři se navzájem dotýkají; na pravé straně dva blízké dílky, jeden nad druhým, oba se dotýkají pravého dalekého dílku i sebe navzájem. Skupina Nekropole (tmavý obrys, vpravo nahoře, 2 dílky): blízký dílek a přímo napravo od něj startovní dílek. Blízký dílek Nekropole odděluje od horního blízkého dílku Rampart mezera o velikosti asi jednoho políčka. Dva poloprůhledné fialové dílky s popiskem „Dungeon Map Tiles“ ukazují místa, kam se později přidají odložené dílky: blízký dílek Kobek je přímo pod blízkým dílkem Nekropole, daleký dílek Kobek vlevo dole od něj a dotýká se dolního blízkého dílku Rampart.
+
+# mb-rampart/search-for-a-killer resources note
+Only Gold and Building Materials are listed; no Valuables are mentioned in the Player Setup.
+~ Uvedeno je jen zlato a stavební materiály; cennosti příprava hráče nezmiňuje.
+
+# mb-rampart/search-for-a-killer unit 1
+a Few Centaurs
+~ hrstka jednotky Centaurs
+
+# mb-rampart/search-for-a-killer unit 2
+a Few Dwarves
+~ hrstka jednotky Dwarves
+
+# mb-rampart/search-for-a-killer unit 3
+a Few Elves
+~ hrstka jednotky Elves
+
+# mb-rampart/search-for-a-killer bonus
+Bonus - choose one: +2 Valuables; +4 Building Materials; the Ammo Cart War Machine card. No difficulty level is chosen in the setup; from round 7 all Combat encounters on the map are one difficulty level higher for the rest of the scenario.
+~ Bonus – vyberte si jeden: +2 cennosti; +4 stavební materiály; karta Ammo Cart (War Machine, válečný stroj). Obtížnost se při přípravě nevolí; od 7. kola mají všechny souboje na mapě až do konce scénáře o jednu úroveň vyšší obtížnost.
+
+# mb-rampart/search-for-a-killer enemies
+AI faction: Necropolis. Listed as Enemy Heroes: Galthran, Aislinn and the Town army. Aislinn's Army: a Pack of Skeletons, a Pack of Zombies, a Few Liches and the Bronze neutral unit Rogues. Galthran's Army: a Pack of Vampires, a Pack of Zombies, a Pack of Liches and the Silver neutral unit Mummies. Town Army: a Pack of Zombies, a Pack of Vampires, a Pack of Dread Knights, a Pack of Liches, a Few Black Dragons, plus Wall and Gate cards (no quantity printed). AI decks: Galthran 4 Might cards; Aislinn 1 Might and 3 Magic cards; Town Army 3 Might and 2 Skill cards. Aislinn's Spell deck: 2 × Haste, 1 × Magic arrow (capitalisation as printed). Town Army's skill: the Ballista War Machine card, kept beside the army; its effect fires when a Skill card calls for it, not at the start of the Combat. The two neutral unit cards are taken from the matching Neutral Unit decks before the game. Neither Enemy Hero starts on the map: the two Necropolis Faction Hero models stand in for them (assigned freely) and appear through events.
+~ Frakce AI: Nekropole. Jako nepřátelští hrdinové jsou uvedeni Galthran, Aislinn a armáda města (Town Army). Armáda hrdiny Aislinn: tlupa kostlivců, tlupa zombií, hrstka lichů a bronzová neutrální jednotka Rogues. Armáda hrdiny Galthran: tlupa upírů, tlupa zombií, tlupa lichů a stříbrná neutrální jednotka Mummies. Armáda města: tlupa zombií, tlupa upírů, tlupa děsivých rytířů, tlupa lichů, hrstka černých draků a k tomu karty hradby a brány (počet není uveden). Balíčky AI: Galthran 4 karty síly; Aislinn 1 karta síly a 3 karty magie; armáda města 3 karty síly a 2 karty dovedností. Balíček kouzel hrdiny Aislinn: 2 × Haste, 1 × Magický šíp (v knize „Magic arrow“). Dovednost armády města: karta Ballista (War Machine, válečný stroj), kterou nechte ležet vedle armády; její efekt se použije, když si ho vyžádá karta dovedností, ne na začátku souboje. Obě karty neutrálních jednotek vezměte před hrou z odpovídajících balíčků neutrálních jednotek. Ani jeden nepřátelský hrdina nezačíná na mapě: představují je dvě figurky hrdinů frakce Nekropole (přiřaďte je libovolně), které se objeví při událostech.
+
+# mb-rampart/search-for-a-killer rule 1
+Start position of the player's Hero: Rampart Starting tile, center field. No Enemy Hero model is on the map at the start.
+~ Výchozí pozice hrdiny hráče: startovní dílek Rampart, prostřední políčko. Na začátku není na mapě žádná figurka nepřátelského hrdiny.
+
+# mb-rampart/search-for-a-killer rule 2
+Find the Rogues and Mummies cards in the matching Neutral Unit decks before the scenario begins.
+~ Než scénář začne, najděte v odpovídajících balíčcích neutrálních jednotek karty Rogues a Mummies.
+
+# mb-rampart/search-for-a-killer rule 3
+The player moves first; Enemy Heroes take their movement afterwards.
+~ Nejdřív se pohybuje hráč, nepřátelští hrdinové až po něm.
+
+# mb-rampart/search-for-a-killer rule 4
+A blocked field can be entered if an Enemy Hero stands on it.
+~ Na blokované políčko se smí vstoupit, když na něm stojí nepřátelský hrdina.
+
+# mb-rampart/search-for-a-killer rule 6
+The first Obelisk field a Hero enters triggers a story event. Afterwards, every other Obelisk field entered for the first time gives a roll of 2 Treasure dice, of which the player applies one.
+~ První políčko s Obeliskem, na které hrdina vstoupí, spustí příběhovou událost. Potom za každé další políčko s Obeliskem, na které vstoupí poprvé, hodí hráč 2 kostkami pokladu a jednu z nich použije.
+
+# mb-rampart/search-for-a-killer rule 7
+The Ballista of the Town Army is used when the AI's Skill card calls for it instead of at the beginning of the Combat.
+~ Ballista armády města se nepoužije na začátku souboje, ale až když si ji vyžádá karta dovedností AI.
+
+# mb-rampart/search-for-a-killer rule 8
+Opening story section (round 1): one Rampart Near tile on the map is flipped and counts as already discovered; the player is told to reach an Obelisk by the end of round 4 in order to unlock a further story section.
+~ Úvodní část příběhu (1. kolo): otočte jeden blízký dílek Rampart na mapě; počítá se jako už objevený. Hráč má do konce 4. kola dojít k Obelisku, aby odemkl další část příběhu.
+
+# mb-rampart/search-for-a-killer rule 9
+If an Obelisk is reached by the end of round 4 ('Saving Soledare'): entering the Obelisk field starts a fight against Aislinn's Army. After winning, choose one reward: +4 Building Materials and Building Material production +2, or +15 Gold and Gold production +5. Then the section 'A Way Forward' is read.
+~ Když hráč dojde k Obelisku do konce 4. kola („Saving Soledare“): vstup na políčko s Obeliskem spustí souboj s armádou hrdiny Aislinn. Po vítězství si vyberte jednu odměnu: +4 stavební materiály a +2 k produkci stavebních materiálů, nebo +15 zlatých a +5 k produkci zlata. Potom si přečtěte část „A Way Forward“.
+
+# mb-rampart/search-for-a-killer rule 10
+'A Way Forward': the two set-aside Dungeon tiles are added between the two halves of the map so that they connect the Necropolis Near tile with a Rampart Near tile; the player arranges them freely and both count as already discovered.
+~ „A Way Forward“: mezi obě poloviny mapy přidejte dva odložené dílky Kobek tak, aby spojily blízký dílek Nekropole s některým blízkým dílkem Rampart. Uspořádejte je, jak chcete; oba se počítají jako už objevené.
+
+# mb-rampart/search-for-a-killer rule 11
+Instruction at the end of the round-7 story section: entering the Necropolis Starting tile triggers the section 'Herding' and the fight against the Town Army; once the Town Army is beaten, the closing section is read.
+~ Pokyn na konci části příběhu pro 7. kolo: vstup na startovní dílek Nekropole spustí část „Herding“ a souboj s armádou města. Až armádu města porazíte, přečtěte si závěrečnou část.
+
+# mb-rampart/search-for-a-killer win 1
+Defeat all Enemy Armies.
+~ Porazte všechny nepřátelské armády.
+
+# mb-rampart/search-for-a-killer loss 2
+The player loses a fight against an Enemy Army.
+~ Hráč prohraje souboj s nepřátelskou armádou.
+
+# mb-rampart/search-for-a-killer loss 3
+Not all Enemy Armies are defeated before the end of round 11.
+~ Do konce 11. kola nejsou poražené všechny nepřátelské armády.
+
+# mb-rampart/search-for-a-killer round limit
+11 rounds. If victory is not secured by the end of round 11, the scenario is lost.
+~ 11 kol. Pokud hráč do konce 11. kola nezvítězí, scénář je prohraný.
+
+# mb-rampart/search-for-a-killer event 1
+Read the story section 'Mysterious Death' (it contains the opening instructions listed under the additional rules).
+~ Přečtěte si část příběhu „Mysterious Death“ (obsahuje úvodní pokyny uvedené v dalších pravidlech).
+
+# mb-rampart/search-for-a-killer event 2
+Only if the section 'Saving Soledare' has not been read: read 'The Ruins of Soledare'. The player gains 8 Building Materials and 2 extra Movement Points for this round; the Aislinn model is placed on the Obelisk field of the Rampart Near tile (all Rampart Near tiles are flipped first if it is still undiscovered) and a Few Vampires are added to her army; then 'A Way Forward' is read (the Dungeon tiles are added to the map).
+~ Jen pokud jste nečetli část „Saving Soledare“: přečtěte si „The Ruins of Soledare“. Hráč získá 8 stavebních materiálů a pro toto kolo 2 body pohybu navíc. Figurku hrdiny Aislinn postavte na políčko s Obeliskem na blízkém dílku Rampart (pokud ještě není objevený, nejdřív otočte všechny blízké dílky Rampart) a k armádě hrdiny Aislinn přidejte hrstku upírů. Potom si přečtěte „A Way Forward“ (na mapu se přidají dílky Kobek).
+
+# mb-rampart/search-for-a-killer event 3
+From this turn on, all Combat encounters on the map are one difficulty level higher until the scenario ends (Field Difficulty Level Table, Core Rulebook p. 35). Read the story section 'The Path One Chooses'.
+~ Od tohoto tahu mají všechny souboje na mapě až do konce scénáře o jednu úroveň vyšší obtížnost (Tabulka obtížnosti setkání dle políček, pravidla základní hry, s. 35). Přečtěte si část příběhu „The Path One Chooses“.
+
+# mb-rampart/search-for-a-killer event 4
+Galthran is placed on the blocked field of the Necropolis Near tile; the tile is flipped if it was still undiscovered.
+~ Hrdinu Galthran postavte na blokované políčko blízkého dílku Nekropole; pokud dílek ještě nebyl objevený, otočte ho.
+
+# mb-rampart/search-for-a-killer event 6
+Read the story section 'Answers That Breed More Questions'.
+~ Přečtěte si část příběhu „Answers That Breed More Questions“.
+
+# mb-rampart/search-for-a-killer component 1
+Ammo Cart War Machine card (starting-bonus option)
+~ karta Ammo Cart (War Machine, válečný stroj), jedna z možností počátečního bonusu
+
+# mb-rampart/search-for-a-killer component 2
+Ballista War Machine card (skill of the AI Town Army)
+~ karta Ballista (War Machine, válečný stroj), dovednost armády města řízené AI
+
+# mb-rampart/search-for-a-killer component 3
+Neutral Unit cards: Rogues (Bronze), Mummies (Silver)
+~ karty neutrálních jednotek: Rogues (bronzová), Mummies (stříbrná)
+
+# mb-rampart/search-for-a-killer component 4
+Necropolis unit cards: Skeletons, Zombies, Vampires, Liches, Dread Knights; Black Dragons unit card
+~ karty jednotek Nekropole: kostlivci, zombie, upíři, lichové, děsiví rytíři; karta jednotky černých draků
+
+# mb-rampart/search-for-a-killer component 5
+Wall and Gate cards
+~ karty hradby a brány
+
+# mb-rampart/search-for-a-killer component 6
+AI cards (Might, Magic, Skill); Spell cards Haste (2) and Magic arrow (1)
+~ karty AI (síla, magie, dovednosti); karty kouzel Haste (2) a Magický šíp (1)
+
+# mb-rampart/search-for-a-killer component 8
+Necropolis tiles S1 and N1 or N4; Dungeon tiles (one of F2/F5/F8, one of N2/N5)
+~ dílky Nekropole S1 a N1 nebo N4; dílky Kobek (jeden z F2/F5/F8, jeden z N2/N5)
+
+# mb-rampart/search-for-a-killer component 9
+Treasure dice
+~ kostky pokladu
+
+# mb-rampart/search-for-a-killer campaign
+Nothing is printed. The scenario has no carry-over instruction, and scenario 2 starts from its own complete Player Setup with a different hero (Gem). External check (not from this book): the Core Game Mission Book (p. 19, 'Finishing the Mission After Each Scenario') describes how a deck is carried into the next campaign scenario and resets the Hero to level 1; this book neither repeats nor cites that procedure, so whether it applies here is not stated.
+~ Nic není vytištěno. Scénář neobsahuje žádný pokyn, co se přenáší dál, a scénář 2 začíná vlastní úplnou přípravou hráče s jiným hrdinou (Gem). Ověření mimo tuto knihu: Kniha misí základní hry (s. 19, „Finishing the Mission After Each Scenario“) popisuje, jak se balíček přenáší do dalšího scénáře kampaně, a vrací hrdinu na úroveň 1; tato kniha ten postup neopakuje ani na něj neodkazuje, takže není uvedeno, zda tu platí.
+
+# mb-rampart/final-peace tile note 2
+Dungeon Starting tile.
+~ Startovní dílek Kobek.
+
+# mb-rampart/final-peace tile note 3
+Rampart Starting tile; already discovered; the player's Hero starts on its center field.
+~ Startovní dílek Rampart; už je objevený; hrdina hráče začíná na jeho prostředním políčku.
+
+# mb-rampart/final-peace tile note 5
+Dungeon Near tiles (both).
+~ Blízké dílky Kobek (oba).
+
+# mb-rampart/final-peace factions
+Player: faction Rampart with the Faction Hero Gem (both fixed). Opponent: AI-controlled Necropolis with two forces listed as Enemy Heroes - Lord Fayette's Guards and Lord Fayette.
+~ Hráč: frakce Rampart s hrdinou Gem (obojí pevně určeno). Soupeř: Nekropole řízená AI, dvě vojska uvedená jako nepřátelští hrdinové – Lord Fayette's Guards (stráže Lorda Fayette) a Lord Fayette.
+
+# mb-rampart/final-peace map layout
+Eleven face-down tiles in three colour-outlined groups. Rampart group (green, top, 5 tiles): the Starting tile S4 (hero portrait and 'S4' label) with one Far tile at its upper left and one at its upper right - both touch S4 but not each other; one Near tile at the lower right of S4, touching S4 and the right-hand Far tile; the second Near tile further to the right, touching the right-hand Far tile and the first Near tile. Necropolis group (dark outline, middle right, 3 tiles): one Near tile directly below the lower Rampart Near tile and touching it - the only contact between these two groups; the second Necropolis Near tile at its upper right; the Necropolis Starting tile at its lower left. Dungeon group (purple outline, bottom left, 3 tiles): the Dungeon Starting tile above two Near tiles lying side by side, the three enclosing a one-hex hole. The Dungeon group touches no other tile.
+~ Jedenáct dílků lícem dolů ve třech skupinách s barevným obrysem. Skupina Rampart (zelená, nahoře, 5 dílků): startovní dílek S4 (portrét hrdiny a popisek „S4“), jeden daleký dílek vlevo nahoře od něj a jeden vpravo nahoře – oba se dotýkají S4, ale ne sebe navzájem; jeden blízký dílek vpravo dole od S4 se dotýká S4 a pravého dalekého dílku; druhý blízký dílek leží dál vpravo a dotýká se pravého dalekého dílku a prvního blízkého dílku. Skupina Nekropole (tmavý obrys, uprostřed vpravo, 3 dílky): jeden blízký dílek leží přímo pod dolním blízkým dílkem Rampart a dotýká se ho – to je jediný dotyk mezi těmito dvěma skupinami; druhý blízký dílek Nekropole leží vpravo nahoře od něj a startovní dílek Nekropole vlevo dole od něj. Skupina Kobek (fialový obrys, vlevo dole, 3 dílky): startovní dílek Kobek leží nad dvěma blízkými dílky, které jsou vedle sebe; tyto tři dílky obklopují mezeru o velikosti jednoho políčka. Skupina Kobek se nedotýká žádného jiného dílku.
+
+# mb-rampart/final-peace bonus
+Bonus - choose one: +8 Gold; +4 Building Materials; Search (2) the Spell deck, twice. No difficulty level is chosen in the setup; a story section later raises the difficulty level of every Combat encounter by one for the rest of the scenario.
+~ Bonus – vyberte si jeden: +8 zlatých; +4 stavební materiály; dvakrát Nahlédněte (2) do balíčku kouzel. Obtížnost se při přípravě nevolí; část příběhu později zvýší obtížnost všech soubojů o jednu úroveň až do konce scénáře.
+
+# mb-rampart/final-peace enemies
+AI faction: Necropolis. Listed as Enemy Heroes: Lord Fayette's Guards and Lord Fayette. Lord Fayette's Guards Army: a Pack of Skeletons, a Pack of Vampires, a Pack of Zombies, a Few Liches. Lord Fayette's Army: a Pack of Zombies, a Pack of Vampires, a Pack of Liches, a Pack of Dread Knights. AI decks: Lord Fayette's Guards 5 Might cards; Lord Fayette 3 Might and 2 Magic cards. Lord Fayette's Spell deck: 2 × Stone skin (capitalisation as printed). No skill card. The Guards are represented by one Necropolis Faction Hero model and are not on the map at the start; no model or placement is given for Lord Fayette.
+~ Frakce AI: Nekropole. Jako nepřátelští hrdinové jsou uvedeni Lord Fayette's Guards (stráže Lorda Fayette) a Lord Fayette. Armáda Lord Fayette's Guards: tlupa kostlivců, tlupa upírů, tlupa zombií, hrstka lichů. Armáda Lorda Fayette: tlupa zombií, tlupa upírů, tlupa lichů, tlupa děsivých rytířů. Balíčky AI: Lord Fayette's Guards 5 karet síly; Lord Fayette 3 karty síly a 2 karty magie. Balíček kouzel Lorda Fayette: 2 × Stone skin (velikost písmen podle knihy). Žádná karta dovednosti. Lord Fayette's Guards představuje jedna figurka hrdiny frakce Nekropole, která na začátku není na mapě; pro Lorda Fayette není uvedena figurka ani umístění.
+
+# mb-rampart/final-peace rule 1
+The Rampart Starting tile is already discovered; the player's Hero starts on its center field.
+~ Startovní dílek Rampart je už objevený; hrdina hráče začíná na jeho prostředním políčku.
+
+# mb-rampart/final-peace rule 5
+A story event fires when a Hero steps onto an Obelisk field for the first time.
+~ Když hrdina poprvé vstoupí na políčko s Obeliskem, spustí se příběhová událost.
+
+# mb-rampart/final-peace rule 6
+Opening story section (round 1): stepping onto an Obelisk of the Rampart Near tile leads to the section 'One Scheme After Another'.
+~ Úvodní část příběhu (1. kolo): vstup na Obelisk na blízkém dílku Rampart vede k části „One Scheme After Another“.
+
+# mb-rampart/final-peace rule 7
+Opening story section (round 1): entering the Town field of the Necropolis Starting tile starts a Combat against Lord Fayette's Guards Army, whose side gets three Wall cards and one Gate card; after winning it, the section 'Old Friends' is read.
+~ Úvodní část příběhu (1. kolo): vstup na políčko města na startovním dílku Nekropole spustí souboj s armádou Lord Fayette's Guards; její strana dostane tři karty hradby a jednu kartu brány. Po vítězství si přečtěte část „Old Friends“.
+
+# mb-rampart/final-peace rule 8
+'One Scheme After Another': one Necropolis Near tile is discovered, followed by the two Dungeon Near tiles.
+~ „One Scheme After Another“: objevte jeden blízký dílek Nekropole a potom dva blízké dílky Kobek.
+
+# mb-rampart/final-peace rule 9
+'Old Friends': from now on the Obelisks work as a two-way teleport - stepping onto one on a Necropolis Near tile moves the Hero to the Obelisk of the Dungeon Near tile, and the other way round.
+~ „Old Friends“: Obelisky od této chvíle fungují jako teleport ve dvou směrech – vstup na Obelisk na blízkém dílku Nekropole přesune hrdinu k Obelisku na blízkém dílku Kobek a naopak.
+
+# mb-rampart/final-peace rule 10
+'Old Friends': from that turn all Combat encounters on the map are one difficulty level higher until the scenario ends (Field Difficulty Level Table, Core Rulebook p. 35).
+~ „Old Friends“: od toho tahu mají všechny souboje na mapě až do konce scénáře o jednu úroveň vyšší obtížnost (Tabulka obtížnosti setkání dle políček, pravidla základní hry, s. 35).
+
+# mb-rampart/final-peace rule 11
+'Old Friends': entering the Town field of the Dungeon Starting tile starts the Combat against Lord Fayette's Army, whose side gets three Wall cards, one Gate card and one Arrow Tower; after winning it, the closing section 'Last Duty' is read.
+~ „Old Friends“: vstup na políčko města na startovním dílku Kobek spustí souboj s armádou Lorda Fayette; její strana dostane tři karty hradby, jednu kartu brány a jednu střílnu. Po vítězství si přečtěte závěrečnou část „Last Duty“.
+
+# mb-rampart/final-peace loss 3
+Not all Enemy Armies are defeated before the end of round 13.
+~ Do konce 13. kola nejsou poražené všechny nepřátelské armády.
+
+# mb-rampart/final-peace round limit
+13 rounds. The Win/Lose box requires all Enemy Armies to be defeated before the end of round 13; the round-13 timed event words the deadline as Lord Fayette having to be vanquished by the end of that round.
+~ 13 kol. Podle rámečku Win/Lose musí být do konce 13. kola poražené všechny nepřátelské armády; časovaná událost 13. kola uvádí lhůtu tak, že do konce tohoto kola musí být poražen Lord Fayette.
+
+# mb-rampart/final-peace event 1
+Read the story section 'One Last Service' (it contains the opening instructions listed under the additional rules).
+~ Přečtěte si část příběhu „One Last Service“ (obsahuje úvodní pokyny uvedené v dalších pravidlech).
+
+# mb-rampart/final-peace event 2
+Read the story section 'Fond Memories' (narrative only, no instructions).
+~ Přečtěte si část příběhu „Fond Memories“ (jen vyprávění, žádné pokyny).
+
+# mb-rampart/final-peace event 3
+Only if the section 'Old Friends' has not been read: Lord Fayette's Guards Army is placed in the center of the Necropolis Starting tile and a Few Dread Knights are added to it.
+~ Jen pokud jste nečetli část „Old Friends“: armádu Lord Fayette's Guards umístěte doprostřed startovního dílku Nekropole a přidejte k ní hrstku děsivých rytířů.
+
+# mb-rampart/final-peace event 4
+If Lord Fayette has not been vanquished by the end of this round, the scenario is lost.
+~ Pokud Lord Fayette není do konce tohoto kola poražen, scénář je prohraný.
+
+# mb-rampart/final-peace event 5
+Read the story section 'Last Duty'.
+~ Přečtěte si část příběhu „Last Duty“.
+
+# mb-rampart/final-peace component 1
+Necropolis unit cards: Skeletons, Zombies, Vampires, Liches, Dread Knights
+~ karty jednotek Nekropole: kostlivci, zombie, upíři, lichové, děsiví rytíři
+
+# mb-rampart/final-peace component 2
+Wall cards (3), Gate card (1), Arrow Tower card (1)
+~ karty hradby (3), karta brány (1), karta střílny (1)
+
+# mb-rampart/final-peace component 3
+AI cards (Might, Magic); Spell card Stone skin (2)
+~ karty AI (síla, magie); karta kouzla Stone skin (2)
+
+# mb-rampart/final-peace component 4
+One Necropolis Faction Hero model (Lord Fayette's Guards)
+~ jedna figurka hrdiny frakce Nekropole (Lord Fayette's Guards)
+
+# mb-rampart/final-peace component 5
+Necropolis tiles S1, N1, N4; Dungeon tiles S2, N2, N5
+~ dílky Nekropole S1, N1, N4; dílky Kobek S2, N2, N5
+
+# mb-rampart/agents-of-vengeance tile note 4
+Necropolis Far tiles: choose 2 of the 3 listed IDs.
+~ Daleké dílky Nekropole: vyberte 2 ze 3 uvedených ID.
+
+# mb-rampart/agents-of-vengeance tile note 7
+Printed as 'Central Map tile' with the Dragon Utopia: choose 1 of the 2 listed IDs. Set aside 'for the timed event'; not part of the starting map.
+~ V knize jako „Central Map tile“ s Dračí utopií: vyberte 1 ze 2 uvedených ID. Odložte ho stranou „pro časovanou událost“; není součástí výchozí mapy.
+
+# mb-rampart/agents-of-vengeance factions
+Player: faction Rampart; the Faction Hero line names both Gem and Gelu. Opponent: AI-controlled Necropolis with the Enemy Heroes Charna, Galthran and Vidomina.
+~ Hráč: frakce Rampart; řádek s hrdinou frakce uvádí oba hrdiny, Gem i Gelu. Soupeř: Nekropole řízená AI, nepřátelští hrdinové Charna, Galthran a Vidomina.
+
+# mb-rampart/agents-of-vengeance map layout
+Ten face-down tiles in two colour-outlined groups that interlock. Rampart group (green, upper half, 5 tiles): the Starting tile S4 at the top centre (hero portrait, 'S4' label beneath it); one Far tile at its lower left and one at its lower right, each touching S4; below each Far tile one Rampart Near tile that touches this Far tile but neither S4 nor the other Near tile. The space directly below S4 is empty. Necropolis group (dark outline, lower half, 5 tiles): the Starting tile in the centre, touching both Rampart Near tiles above it; one Necropolis Far tile at the far left and one at the far right, each touching the Rampart Near tile on its side; two Necropolis Near tiles at the bottom, each touching the Necropolis Starting tile and the Far tile on its side. A one-hex hole remains on each side between these tiles. The set-aside Center tile is not shown.
+~ Deset dílků lícem dolů ve dvou skupinách s barevným obrysem, které do sebe zapadají. Skupina Rampart (zelená, horní polovina, 5 dílků): startovní dílek S4 nahoře uprostřed (portrét hrdiny, pod ním popisek „S4“); jeden daleký dílek vlevo dole od něj a jeden vpravo dole od něj, oba se dotýkají S4; pod každým dalekým dílkem jeden blízký dílek Rampart, který se dotýká tohoto dalekého dílku, ale ne S4 ani druhého blízkého dílku. Místo přímo pod S4 je prázdné. Skupina Nekropole (tmavý obrys, dolní polovina, 5 dílků): startovní dílek uprostřed se dotýká obou blízkých dílků Rampart nad sebou; jeden daleký dílek Nekropole leží úplně vlevo a jeden úplně vpravo, každý se dotýká blízkého dílku Rampart na své straně; dole leží dva blízké dílky Nekropole, každý se dotýká startovního dílku Nekropole a dalekého dílku na své straně. Na každé straně zůstává mezi těmito dílky mezera o velikosti jednoho políčka. Odložený středový dílek zakreslený není.
+
+# mb-rampart/agents-of-vengeance bonus
+Bonus - choose one: +2 Valuables; Search (4) the Artifact deck; Reinforce two of your units. No difficulty level is chosen in the setup; for the whole scenario all Combat encounters on Necropolis Map tiles are one difficulty level higher (Field Difficulty Level Table, Core Rulebook p. 35).
+~ Bonus – vyberte si jeden: +2 cennosti; Nahlédněte (4) do balíčku artefaktů; posilte dvě své jednotky. Obtížnost se při přípravě nevolí; po celý scénář mají všechny souboje na dílcích mapy Nekropole o jednu úroveň vyšší obtížnost (Tabulka obtížnosti setkání dle políček, pravidla základní hry, s. 35).
+
+# mb-rampart/agents-of-vengeance enemies
+AI faction: Necropolis. Enemy Heroes: Charna, Galthran, Vidomina. Charna's Army: a Pack of Zombies, a Pack of Wraiths, a Pack of Liches, a Few Vampires. Galthran's Army: a Pack of Vampires, a Pack of Liches, a Pack of Zombies, a Few Dread Knights. Vidomina's Army: a Pack of Skeletons, a Pack of Dread Knights, a Pack of Ghost Dragons, a Pack of Liches. AI decks: Charna 4 Might cards; Galthran 4 Might cards; Vidomina 4 Magic and 3 Skill cards. Vidomina's Spell deck: 2 × Haste, 2 × Cure. Vidomina's skill: the Sorcery Ability card - if Skill cards are drawn twice in a row, or the AI Hero's Spell deck has run out of spells, the player's unit with the lowest HP takes Damage equal to the Spell Power. Also to be prepared: Sandro's Specialty cards I and VI. The two Necropolis Faction Hero models stand in for Charna and Galthran (assigned freely); neither is on the map at the start. Vidomina does not move on the map.
+~ Frakce AI: Nekropole. Nepřátelští hrdinové: Charna, Galthran, Vidomina. Armáda hrdiny Charna: tlupa zombií, tlupa přízraků, tlupa lichů, hrstka upírů. Armáda hrdiny Galthran: tlupa upírů, tlupa lichů, tlupa zombií, hrstka děsivých rytířů. Armáda hrdiny Vidomina: tlupa kostlivců, tlupa děsivých rytířů, tlupa přízračných draků, tlupa lichů. Balíčky AI: Charna 4 karty síly; Galthran 4 karty síly; Vidomina 4 karty magie a 3 karty dovedností. Balíček kouzel hrdiny Vidomina: 2 × Haste, 2 × Cure. Dovednost hrdiny Vidomina: karta dovednosti Sorcery – když se dvakrát po sobě dobere karta dovedností AI nebo když v balíčku kouzel hrdiny AI dojdou kouzla, utrpí jednotka hráče s nejnižším HP poškození rovné síle kouzla. Připravte si také karty zaměření I a VI hrdiny Sandro. Hrdiny Charna a Galthran představují dvě figurky hrdinů frakce Nekropole (přiřaďte je libovolně); na začátku není na mapě ani jedna. Vidomina se po mapě nepohybuje.
+
+# mb-rampart/agents-of-vengeance rule 2
+Each visit of a Hero to an Obelisk field is said to set off a story event.
+~ Podle knihy spustí každá návštěva hrdiny na políčku s Obeliskem příběhovou událost.
+
+# mb-rampart/agents-of-vengeance rule 3
+The player moves first and Enemy Heroes afterwards; Vidomina stays where she is and never moves across the map.
+~ Nejdřív se pohybuje hráč, nepřátelští hrdinové až po něm; Vidomina zůstává na svém místě a po mapě se nikdy nepohybuje.
+
+# mb-rampart/agents-of-vengeance rule 5
+All Combat encounters on Necropolis Map tiles are one difficulty level higher (Field Difficulty Level Table, Core Rulebook p. 35).
+~ Všechny souboje na dílcích mapy Nekropole mají o jednu úroveň vyšší obtížnost (Tabulka obtížnosti setkání dle políček, pravidla základní hry, s. 35).
+
+# mb-rampart/agents-of-vengeance rule 6
+Opening story section (round 1): entering the Town field of the Necropolis Starting tile leads to the section 'Is That All?'.
+~ Úvodní část příběhu (1. kolo): vstup na políčko města na startovním dílku Nekropole vede k části „Is That All?“.
+
+# mb-rampart/agents-of-vengeance rule 7
+'Wraiths Over the Horizon' (round 3): the player chooses between losing one Movement Point and gaining Positive Morale, or gaining Negative Morale. The Necropolis Starting tile is flipped and counts as discovered. In the fight against Charna's Army her Wraiths have +1 Attack.
+~ „Wraiths Over the Horizon“ (3. kolo): hráč si vybere: buď ztratí jeden bod pohybu a získá pozitivní morálku, nebo získá negativní morálku. Otočte startovní dílek Nekropole; počítá se jako objevený. V souboji s armádou hrdiny Charna mají její přízraky +1 k útoku.
+
+# mb-rampart/agents-of-vengeance rule 8
+'Necromancer Reinforcements' (round 7): choose one - a reinforced Silver unit is flipped back to its Few side, or a Bronze unit is discarded; if the player has neither, nothing happens. Then both Necropolis Far tiles are discovered.
+~ „Necromancer Reinforcements“ (7. kolo): vyberte si jedno: otočte posílenou stříbrnou jednotku zpět na stranu hrstky, nebo odhoďte bronzovou jednotku. Pokud hráč nemá ani jednu z nich, nic se nestane. Potom objevte oba daleké dílky Nekropole.
+
+# mb-rampart/agents-of-vengeance rule 9
+'Is That All?': the prepared Center tile is added to the map so that it touches at least one Necropolis Near tile; entering its Dragon Utopia field leads to the section 'Castle Crypthome'. The player also chooses one reward: +3 Valuables, +10 Gold, or Search (4) the Artifact deck.
+~ „Is That All?“: přidejte na mapu připravený středový dílek tak, aby se dotýkal alespoň jednoho blízkého dílku Nekropole. Vstup na jeho políčko s Dračí utopií vede k části „Castle Crypthome“. Hráč si také vybere jednu odměnu: +3 cennosti, +10 zlatých, nebo Nahlédnutí (4) do balíčku artefaktů.
+
+# mb-rampart/agents-of-vengeance rule 10
+'Castle Crypthome': the fight against Vidomina's Army begins. Both Sandro's Specialty cards are placed on her Pack of Skeletons, which at once makes a free attack and still attacks normally on its initiative. With Gelu as Main Hero every enemy on the Combat board takes 1 Damage; with Gem as Main Hero one chosen enemy unit takes 3 Damage. After that the battle follows the standard rules.
+~ „Castle Crypthome“: začíná souboj s armádou hrdiny Vidomina. Na její tlupu kostlivců položte obě karty zaměření hrdiny Sandro; tato jednotka hned provede útok zdarma a podle své iniciativy pak ještě normálně útočí. Je-li hlavním hrdinou Gelu, utrpí každý nepřítel na desce bojiště 1 poškození; je-li hlavním hrdinou Gem, utrpí jedna zvolená nepřátelská jednotka 3 poškození. Potom souboj probíhá podle standardních pravidel.
+
+# mb-rampart/agents-of-vengeance win 1
+Beat the Enemy Army stationed at the Dragon Utopia.
+~ Porazte nepřátelskou armádu, která stojí v Dračí utopii.
+
+# mb-rampart/agents-of-vengeance loss 2
+By the end of round 12 the Enemy Army at the Dragon Utopia is still undefeated.
+~ Skončí 12. kolo a nepřátelská armáda v Dračí utopii ještě není poražená.
+
+# mb-rampart/agents-of-vengeance round limit
+12 rounds. If victory is not secured by the end of round 12, the scenario is lost.
+~ 12 kol. Pokud hráč do konce 12. kola nezvítězí, scénář je prohraný.
+
+# mb-rampart/agents-of-vengeance event 1
+Read the story section 'Deyjan Lords Must Be Stopped' (it contains the opening instruction listed under the additional rules).
+~ Přečtěte si část příběhu „Deyjan Lords Must Be Stopped“ (obsahuje úvodní pokyn uvedený v dalších pravidlech).
+
+# mb-rampart/agents-of-vengeance event 2
+Read the story section 'Wraiths Over the Horizon'.
+~ Přečtěte si část příběhu „Wraiths Over the Horizon“.
+
+# mb-rampart/agents-of-vengeance event 3
+Charna appears in the middle of the Necropolis Starting tile (its center field).
+~ Hrdina Charna se objeví uprostřed startovního dílku Nekropole (na jeho prostředním políčku).
+
+# mb-rampart/agents-of-vengeance event 4
+Read the story section 'Necromancer Reinforcements'.
+~ Přečtěte si část příběhu „Necromancer Reinforcements“.
+
+# mb-rampart/agents-of-vengeance event 5
+Galthran is placed on the center field of the Necropolis Far tile that is further away from the player's model; if both are equally far, the player picks one.
+~ Hrdinu Galthran postavte na prostřední políčko toho dalekého dílku Nekropole, který je dál od figurky hráče; pokud jsou oba stejně daleko, jeden si vyberte.
+
+# mb-rampart/agents-of-vengeance event 7
+Read the story section 'Far From Over'.
+~ Přečtěte si část příběhu „Far From Over“.
+
+# mb-rampart/agents-of-vengeance component 1
+Sandro's Specialty cards I and VI
+~ karty zaměření I a VI hrdiny Sandro
+
+# mb-rampart/agents-of-vengeance component 2
+Sorcery Ability card (skill of the AI Hero Vidomina)
+~ karta dovednosti Sorcery (dovednost hrdiny AI Vidomina)
+
+# mb-rampart/agents-of-vengeance component 3
+Center tile with the Dragon Utopia (C1 or C3)
+~ středový dílek s Dračí utopií (C1 nebo C3)
+
+# mb-rampart/agents-of-vengeance component 4
+Necropolis unit cards: Skeletons, Zombies, Wraiths, Vampires, Liches, Dread Knights, Ghost Dragons
+~ karty jednotek Nekropole: kostlivci, zombie, přízraky, upíři, lichové, děsiví rytíři, přízrační draci
+
+# mb-rampart/agents-of-vengeance component 5
+AI cards (Might, Magic, Skill); Spell cards Haste (2) and Cure (2)
+~ karty AI (síla, magie, dovednosti); karty kouzel Haste (2) a Cure (2)
+
+# mb-rampart/agents-of-vengeance component 7
+Necropolis tiles S1, N1, N4 and two of F1/F4/F7
+~ dílky Nekropole S1, N1, N4 a dva z F1/F4/F7

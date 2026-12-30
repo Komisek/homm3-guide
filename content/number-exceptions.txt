@@ -1,5 +1,4 @@
 # English texts whose Czech translation correctly names other numbers (one text per line).
-**Models**: with wings = Two-way. Without wings = One-way. An empty doorway is always an Exit.
 Azure units are only Neutral. You can get them only with the third Dwelling and the Diplomacy ability.
 Bronze units need the first Dwelling, Silver units the second, Gold units the third.
 No other card moves a Hero between the two layers.

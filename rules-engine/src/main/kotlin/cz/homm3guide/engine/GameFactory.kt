@@ -1,0 +1,91 @@
+// MIT License - see LICENSE in the repository root.
+// Copyright (c) 2026 Pavel Rypien
+
+package cz.homm3guide.engine
+
+import cz.homm3guide.content.ContentRepository
+import cz.homm3guide.content.GameUnit
+import cz.homm3guide.content.Lang
+import cz.homm3guide.content.LText
+import cz.homm3guide.content.Scenario
+import cz.homm3guide.content.Tier
+import cz.homm3guide.content.UnitKind
+
+/** Turns the answers of the setup wizard into a session with the starting values of the scenario. */
+class GameFactory(private val content: ContentRepository) {
+
+    fun create(id: String, now: Long, title: String, config: SetupConfig, lang: Lang = Lang.EN): GameSession {
+        val head = config.scenarioId?.let(content::scenarioHead)
+        val scenario = head?.let { content.scenario(it.id) }
+        val rounds = RoundLimit.of(scenario?.length ?: head?.length, config.difficulty)
+        val tutorial = head?.kind == "tutorial"
+        return GameSession(
+            id = id,
+            startedAt = now,
+            title = title,
+            config = config,
+            lastRound = rounds.last,
+            everyRoundPays = scenario?.roundTypes == "resource",
+            maxLevel = scenario?.maxLevel ?: Experience.MAX_LEVEL,
+            players = config.seats.map { seat -> if (tutorial) tutorialPlayer(seat, lang) else player(seat, scenario, lang) },
+        )
+    }
+
+    private fun player(seat: Seat, scenario: Scenario?, lang: Lang): PlayerState {
+        val names = seat.faction?.let(content::town)?.buildings.orEmpty().map { it.name }.toSet()
+        val army = StartingArmy(content.units, seat.faction).read(scenario?.units.orEmpty())
+        return army.fold(start(seat)) { player, (unit, pack) -> player.withUnit(unit, unit[lang], pack) }.copy(
+            experience = Experience.stepsFor(scenario?.startLevel ?: 1),
+            pool = Purse.of(scenario?.resources),
+            income = Purse.of(scenario?.income),
+            buildings = scenario?.buildings.orEmpty().map { it.en }.filter { it in names }.toSet(),
+        )
+    }
+
+    private fun tutorialPlayer(seat: Seat, lang: Lang): PlayerState {
+        fun purse(values: Map<String, Int>) = Purse(values[Resource.GOLD.id] ?: 0, values[Resource.MATERIALS.id] ?: 0, values[Resource.VALUABLES.id] ?: 0)
+        val bronze = content.units.filter { it.kind == UnitKind.FACTION && it.faction == seat.faction && it.tier == Tier.BRONZE }
+        return bronze.fold(start(seat)) { player, unit -> player.withUnit(unit, unit[lang]) }
+            .copy(pool = purse(content.tutorial.resources), income = purse(content.tutorial.income))
+    }
+
+    private fun start(seat: Seat) = PlayerState(name = seat.name, faction = seat.faction, heroId = seat.heroId, team = seat.team)
+}
+
+/**
+ * Reads the printed starting units, for example "3 x Few Bronze units" or "A Pack of Gargoyles". Lines that do not fit a
+ * known form are left out; the players add those units themselves.
+ */
+class StartingArmy(private val units: List<GameUnit>, private val faction: String?) {
+    private val own = units.filter { it.kind == UnitKind.FACTION && it.faction == faction }
+
+    fun read(lines: List<LText>): List<Pair<GameUnit, Boolean>> = lines.flatMap { read(it.en) }
+
+    private fun read(line: String): List<Pair<GameUnit, Boolean>> {
+        BY_TIER.matchEntire(line)?.let { match ->
+            val (number, side, tierName, cost) = match.destructured
+            val count = number.ifEmpty { "1" }.toInt()
+            val tier = own.filter { it.tier?.name.equals(tierName, ignoreCase = true) }
+            val chosen = when (cost) {
+                "" -> tier.takeIf { it.size == count }.orEmpty()
+                "highest" -> tier.sortedByDescending { it.recruit?.gold ?: 0 }.take(count)
+                else -> tier.sortedBy { it.recruit?.gold ?: 0 }.take(count)
+            }
+            // Equal costs would make "highest" a matter of taste: then the players choose.
+            val costs = chosen.map { it.recruit?.gold }.toSet()
+            val clear = cost.isEmpty() || tier.count { it.recruit?.gold in costs } == chosen.size
+            return if (clear) chosen.map { it to (side == "Pack") } else emptyList()
+        }
+        BY_NAME.matchEntire(line)?.let { match ->
+            val (side, name) = match.destructured
+            val unit = own.firstOrNull { it.name == name } ?: return emptyList()
+            return listOf(unit to (side == "Pack"))
+        }
+        return emptyList()
+    }
+
+    private companion object {
+        val BY_TIER = Regex("(?:(\\d+) ?[x×] ?)?(?:[Aa] )?(Few|Pack) (?:of )?(?:the )?(Bronze|Silver|Gold) units?(?: with the (highest|lowest) Recruitment cost)?")
+        val BY_NAME = Regex("(?:[Aa] )?(Few|Pack) (?:of )?(.+)")
+    }
+}

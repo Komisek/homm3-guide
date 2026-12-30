@@ -1,0 +1,56 @@
+# What an expansion adds to the table when its rules are used. Counts come from the content guides
+# (analysis/data/components.json); the generator compares them. take: family | count | English | Czech
+
+=== rampart
+take: ai-cards | 12 | War Machine cards | karty War Machine (válečné stroje)
+related: rules/modules/war-machines rules/modules/permanent
+
+=== fortress
+take: ai-cards | 20 | Event cards | karty Event (události)
+related: rules/modules/events
+
+=== inferno
+take: might-magic-cards | 20 | Empowered Statistic cards | karty Empowered Statistic (posílené základní karty)
+related: rules/modules/empowered-statistics
+
+=== stronghold
+take: might-magic-cards | 20 | Spell Scroll cards | karty Spell Scroll (svitky kouzel)
+take: tokens | 11 | Time tokens | žetony Time
+take: tokens | 8 | Attack tokens | žetony Attack
+take: tokens | 6 | Corrosion tokens | žetony Corrosion
+take: tokens | 6 | Subterranean Gate tokens | žetony Subterranean Gate (brána do podzemí)
+take: tokens | 12 | Quicksand tokens | žetony Quicksand
+related: rules/modules/subterranean rules/modules/spell-scrolls rules/modules/time-tokens rules/modules/board-tokens rules/modules/status-tokens
+
+=== conflux
+take: unit-cards | 8 | Summoned Unit cards | karty Summoned Unit (vyvolané jednotky)
+take: tokens | 6 | Time tokens | žetony Time
+take: tokens | 8 | Summon tokens | žetony Summon
+take: tokens | 12 | Monolith tokens | žetony Monolith
+take: tokens | 2 | Fire Wall tokens | žetony Fire Wall
+related: rules/modules/schools rules/modules/summon rules/modules/monoliths rules/modules/elemental rules/modules/time-tokens
+
+=== cove
+take: ai-cards | 4 | War Machine cards | karty War Machine (válečné stroje)
+take: tokens | 14 | Time tokens | žetony Time
+take: tokens | 6 | Weakness tokens | žetony Weakness
+take: tokens | 4 | Clone tokens | žetony Clone
+take: tokens | 3 | Whirlpool tokens | žetony Whirlpool (mořský vír)
+related: rules/modules/sea rules/modules/war-machines rules/modules/time-tokens rules/modules/status-tokens
+
+=== sg-regular
+take: ai-cards | 20 | Pandora's Box cards | karty Pandora's Box
+take: ai-cards | 10 | Town cards | karty Town (města)
+take: ai-cards | 18 | War Machine cards | karty War Machine (válečné stroje)
+take: tokens | 12 | Land Mine tokens | žetony Land Mine
+take: tokens | 4 | Force Field tokens | žetony Force Field
+take: tokens | 5 | Time tokens | žetony Time
+take: tokens | 5 | Weakness tokens | žetony Weakness
+take: tokens | 5 | Attack tokens | žetony Attack
+related: rules/modules/pandora rules/modules/random-town rules/modules/war-machines rules/modules/board-tokens rules/modules/status-tokens rules/modules/advanced-settings
+
+=== naval-battles
+take: naval | 50 | Creature Bank cards | karty Creature Bank (banky tvorů)
+take: naval | 32 | Empowered Ability cards | karty Empowered Ability (posílené dovednosti)
+take: naval | 24 | Creature Bank location tiles | dílky lokací Creature Bank
+related: rules/modules/naval rules/modules/creature-banks rules/modules/empowered-ability

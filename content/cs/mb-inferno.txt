@@ -1,0 +1,177 @@
+# Czech texts of the scope 'mb-inferno'. Format and style: docs/translation-guide.md.
+
+# mb-inferno/tale-of-two-lands tile note 1
+Orient each Starting tile so that its blocked field (the field with a yellow border on every edge) lies where the layout highlights a field.
+~ Každý startovní dílek natočte tak, aby jeho blokované políčko (políčko se žlutým okrajem na všech hranách) leželo tam, kde nákres jedno políčko zvýrazňuje.
+
+# mb-inferno/tale-of-two-lands tile note 2
+4 of the 8 must contain an Obelisk. Sort the Near tiles into a pile with an Obelisk and a pile without one, then lay them out in alternation; two Obelisk tiles must never touch.
+~ 4 z těchto 8 musí obsahovat Obelisk. Blízké dílky roztřiďte na hromádku s Obeliskem a na hromádku bez něj a pokládejte je střídavě; dva dílky s Obeliskem se nikdy nesmějí dotýkat.
+
+# mb-inferno/tale-of-two-lands tile note 3
+Placed on the map at setup as part of the printed layout.
+~ Při přípravě se pokládají na mapu jako součást natištěného rozložení.
+
+# mb-inferno/tale-of-two-lands tile note 4
+Not placed at setup: each player gets 1 of these tiles.
+~ Při přípravě se nepokládají: každý hráč dostane 1 z těchto dílků.
+
+# mb-inferno/tale-of-two-lands teams
+Two Alliances of 2 players each (2 vs. 2), fixed at the beginning and kept for the whole scenario (p5). The map has 4 starting locations in 2 starting areas (labelled AREA A and AREA B in the layout, two Starting tiles each): the teams choose their areas first, then each player picks a starting position inside the team's area. Allies win or lose together.
+~ Dvě aliance po 2 hráčích (2 proti 2), určené na začátku a platné po celý scénář (s. 5). Mapa má 4 startovní místa ve 2 startovních oblastech (na nákresu jsou označené AREA A a AREA B, v každé leží dva startovní dílky). Nejdřív si týmy vyberou oblasti, pak si každý hráč vybere startovní pozici uvnitř oblasti svého týmu. Spojenci společně vyhrají, nebo prohrají.
+
+# mb-inferno/tale-of-two-lands factions
+No faction or hero is prescribed; each player chooses a faction at the beginning of the scenario (Alliance rules, p5). The mode needs 4 players and at least one expansion (p5).
+~ Scénář nepředepisuje frakci ani hrdinu; každý hráč si na začátku scénáře vybere frakci (pravidla Aliance, s. 5). Mód potřebuje 4 hráče a alespoň jedno rozšíření (s. 5).
+
+# mb-inferno/tale-of-two-lands tile pool
+Each player gets 1 Far (II-III) tile (4 in total). The Inferno book does not say what is done with it; in the Core Mission Book (p3) such personal Far tiles are added to the map while exploring.
+~ Každý hráč dostane 1 daleký (II-III) dílek (celkem 4). Kniha Inferno neříká, co se s ním dělá; podle Knihy misí základní hry (s. 3) se takové osobní daleké dílky přidávají na mapu při objevování.
+
+# mb-inferno/tale-of-two-lands map layout
+Sixteen tiles, all face down; the four personal Far tiles are not drawn. The four Starting tiles sit in the middle like a pinwheel around a single empty field, so each of them touches two others and the diagonal pairs are separated by the gap. A white dashed outline labelled AREA A encloses the two upper Starting tiles, a red dashed outline labelled AREA B the two lower ones; each Starting tile therefore touches its ally's Starting tile and one enemy Starting tile. Around them lies a ring of eight tiles, alternately Near and Far. Each ring Near tile touches two Starting tiles (one sits between the two Area A tiles, one between the two Area B tiles, and one on each flank between an A and a B tile); each ring Far tile touches exactly one Starting tile. Four more Near tiles form the outer tips (top, right, bottom, left); each touches one ring Near tile and one ring Far tile, so the eight Near tiles form four touching pairs. Four further single-field gaps break the ring into four Far+Near pairs. Every Starting tile has one outer field highlighted with a yellow outline, showing where its blocked field must point: upper-left tile (A) - its upper-right field, next to the other A tile and the Near tile above; upper-right tile (A) - its lower-right field, next to the Area B tile below it and the Near tile on the right flank; lower-left tile (B) - its upper-left field, next to the Area A tile above it and the Near tile on the left flank; lower-right tile (B) - its lower-left field, next to the other B tile and the Near tile below. The whole picture is point-symmetric. Clockwise from the top, the twelve surrounding tiles read Near, Far, Near, Near, Far, Near, Near, Far, Near, Near, Far, Near.
+~ Šestnáct dílků, všechny lícem dolů; čtyři osobní daleké dílky zakreslené nejsou. Čtyři startovní dílky leží uprostřed jako větrník kolem jednoho prázdného políčka, takže se každý dotýká dvou dalších a dílky ležící šikmo proti sobě odděluje mezera. Bílý čárkovaný obrys s popiskem AREA A ohraničuje dva horní startovní dílky, červený čárkovaný obrys s popiskem AREA B dva dolní. Každý startovní dílek se tedy dotýká startovního dílku svého spojence a jednoho nepřátelského startovního dílku. Kolem nich leží prstenec osmi dílků, střídavě blízký a daleký. Každý blízký dílek prstence se dotýká dvou startovních dílků (jeden leží mezi oběma dílky oblasti A, jeden mezi oběma dílky oblasti B a na každém boku jeden mezi dílkem A a dílkem B). Každý daleký dílek prstence se dotýká právě jednoho startovního dílku. Další čtyři blízké dílky tvoří vnější špičky (nahoře, vpravo, dole, vlevo). Každý z nich se dotýká jednoho blízkého a jednoho dalekého dílku prstence, takže osm blízkých dílků tvoří čtyři dotýkající se dvojice. Další čtyři mezery o velikosti jednoho políčka dělí prstenec na čtyři dvojice daleký + blízký. Každý startovní dílek má jedno vnější políčko zvýrazněné žlutým obrysem, který ukazuje, kam musí mířit jeho blokované políčko: levý horní dílek (A) - jeho pravé horní políčko, vedle druhého dílku A a blízkého dílku nad ním; pravý horní dílek (A) - jeho pravé dolní políčko, vedle dílku oblasti B pod ním a blízkého dílku na pravém boku; levý dolní dílek (B) - jeho levé horní políčko, vedle dílku oblasti A nad ním a blízkého dílku na levém boku; pravý dolní dílek (B) - jeho levé dolní políčko, vedle druhého dílku B a blízkého dílku pod ním. Celý nákres je středově souměrný. Po směru hodinových ručiček odshora jde dvanáct okolních dílků v tomto pořadí: blízký, daleký, blízký, blízký, daleký, blízký, blízký, daleký, blízký, blízký, daleký, blízký.
+
+# mb-inferno/tale-of-two-lands rule 1
+The 4 starting locations form 2 starting areas. First each team takes an area, then each player takes one of the positions inside the team's area.
+~ 4 startovní místa tvoří 2 startovní oblasti. Nejdřív si každý tým vezme jednu oblast, pak si každý hráč vezme jednu z pozic uvnitř oblasti svého týmu.
+
+# mb-inferno/tale-of-two-lands rule 2
+Optional balance recommendation: remove the cards, or ignore the effects, that let Heroes cross the yellow borders (obstacles on the map), for example 'Angel Wings'.
+~ Nepovinné doporučení pro vyváženou hru: vyřaďte karty, které hrdinům dovolují překročit žluté okraje (překážky na mapě), například „Angel Wings“, nebo jejich efekty ignorujte.
+
+# mb-inferno/tale-of-two-lands rule 3
+A player who visits an Obelisk gains Positive Morale (one Morale icon is printed).
+~ Hráč, který navštíví Obelisk, získá pozitivní morálku (vytištěn je jeden symbol morálky).
+
+# mb-inferno/tale-of-two-lands rule 4
+A player who pays gold to defend their Faction Town may use their Might and Magic deck in that Combat (orientation: in the Core Rulebook, p17, an army brought in for 8 gold fights without cards from hand).
+~ Hráč, který zaplatí zlato za obranu města své frakce, smí v tomto souboji použít svůj balíček síly a magie (pro srovnání: podle pravidel základní hry, s. 17, bojuje armáda povolaná za 8 zlatých bez karet z ruky).
+
+# mb-inferno/tale-of-two-lands rule 5
+The general Alliance rules on p5 apply: allies may exchange artifacts when their Heroes are on adjacent fields, may exchange resources freely during either ally's turn without adjacency, and may not Flag a location already Flagged by their ally.
+~ Platí obecná pravidla Aliance ze s. 5: spojenci si smějí vyměňovat artefakty, když jejich hrdinové stojí na sousedních políčkách. Suroviny si smějí volně vyměňovat v tahu kteréhokoli z nich, i když spolu hrdinové nesousedí. Nesmějí obsadit lokaci, kterou už obsadil jejich spojenec.
+
+# mb-inferno/tale-of-two-lands win 1
+The Alliance Controls 12 tiles at the end of a round. Control of a tile means: one of its Mines or Settlements carries your Flag and no Enemy Hero stands anywhere on the tile.
+~ Aliance na konci kola ovládá 12 dílků. Dílek ovládáte, když máte obsazený některý jeho důl nebo některou jeho Osadu a nikde na dílku nestojí nepřátelský hrdina.
+
+# mb-inferno/tale-of-two-lands win 2
+Or: the Alliance takes an enemy Town and keeps Control of it through the following 2 rounds.
+~ Nebo: aliance dobude nepřátelské město a udrží si nad ním kontrolu po celá následující 2 kola.
+
+# mb-inferno/tale-of-two-lands win 3
+If both Alliances meet the victory conditions, the game is a draw.
+~ Pokud podmínky vítězství splní obě aliance, hra končí remízou.
+
+# mb-inferno/tale-of-two-lands loss 1
+Not listed separately: the opposing Alliance alone meets a victory condition (implied; allies share victory and defeat, p5).
+~ Není uvedeno zvlášť: podmínku vítězství splní jen soupeřící aliance (vyplývá to nepřímo; spojenci vítězství i porážku sdílejí, s. 5).
+
+# mb-inferno/tale-of-two-lands loss 2
+If neither Alliance meets the victory conditions when the game ends, both Alliances lose.
+~ Pokud na konci hry nesplňuje podmínky vítězství žádná aliance, prohrávají obě.
+
+# mb-inferno/tale-of-two-lands round limit
+Printed under 'Round Tracker' (p7): if the victory condition is met, the game ends with round 11. If a player Flags an enemy Town in round 10 or 11, the game is extended to the end of round 12 or 13 respectively (apparently so that the 2-round hold can be completed). At the end, both teams meeting the conditions means a draw; no team meeting them means both Alliances lose.
+~ Uvedeno pod nadpisem „Round Tracker“ (s. 7): je-li splněna podmínka vítězství, hra končí 11. kolem. Když hráč obsadí nepřátelské město v 10. nebo 11. kole, hra se prodlouží do konce 12., respektive 13. kola (zřejmě proto, aby bylo možné udržet město celá 2 kola). Pokud na konci splňují podmínky oba týmy, je to remíza. Pokud je nesplňuje žádný tým, prohrávají obě aliance.
+
+# mb-inferno/tale-of-two-lands event 1 trigger
+start of rounds 4 and 9
+~ začátek 4. a 9. kola
+
+# mb-inferno/tale-of-two-lands event 1
+Every player rolls 1 Resource die and resolves it.
+~ Každý hráč hodí 1 kostkou surovin a vyhodnotí ji.
+
+# mb-inferno/manifest-destiny tile note 2
+3 of the 6 must contain an Obelisk. Sort the Near tiles into a pile with an Obelisk and a pile without one, then lay them out in alternation; two Obelisk tiles must never touch.
+~ 3 z těchto 6 musí obsahovat Obelisk. Blízké dílky roztřiďte na hromádku s Obeliskem a na hromádku bez něj a pokládejte je střídavě; dva dílky s Obeliskem se nikdy nesmějí dotýkat.
+
+# mb-inferno/manifest-destiny tile pool
+Each player gets 2 Far (II-III) tiles (6 in total). The Inferno book does not say what is done with them; in the Core Mission Book (p3) such personal Far tiles are added to the map while exploring.
+~ Každý hráč dostane 2 daleké (II-III) dílky (celkem 6). Kniha Inferno neříká, co se s nimi dělá; podle Knihy misí základní hry (s. 3) se takové osobní daleké dílky přidávají na mapu při objevování.
+
+# mb-inferno/manifest-destiny map layout
+Nine tiles, all face down; no Far tiles are drawn. The three Starting tiles lie in the middle and all touch one another (left, upper right, bottom). The six Near tiles surround them in three touching pairs. Three of them sit in the notches between two Starting tiles and touch both (top: left and upper-right Starting tile; right: upper-right and bottom Starting tile; lower left: bottom and left Starting tile). The other three touch one Starting tile only (upper left: left tile; upper right: upper-right tile; bottom: bottom tile). Each Starting tile thus touches both enemy Starting tiles and three Near tiles. A yellow-outlined field on each Starting tile shows where its blocked field must point - always toward one of the shared Near tiles: upper-right tile - its upper-left field (toward the top Near tile); left tile - its lower-left field (toward the lower-left Near tile); bottom tile - its right field (toward the right Near tile). The arrangement has three-fold rotational symmetry.
+~ Devět dílků, všechny lícem dolů; daleké dílky zakreslené nejsou. Tři startovní dílky leží uprostřed a všechny se navzájem dotýkají (vlevo, vpravo nahoře, dole). Obklopuje je šest blízkých dílků ve třech dotýkajících se dvojicích. Tři z nich leží v zářezech mezi dvěma startovními dílky a dotýkají se obou (nahoře: levého a pravého horního startovního dílku; vpravo: pravého horního a dolního startovního dílku; vlevo dole: dolního a levého startovního dílku). Zbylé tři se dotýkají jen jednoho startovního dílku (vlevo nahoře: levého; vpravo nahoře: pravého horního; dole: dolního). Každý startovní dílek se tak dotýká obou nepřátelských startovních dílků a tří blízkých dílků. Žlutě orámované políčko na každém startovním dílku ukazuje, kam musí mířit jeho blokované políčko - vždy k jednomu ze společných blízkých dílků: pravý horní dílek - jeho levé horní políčko (k hornímu blízkému dílku); levý dílek - jeho levé dolní políčko (k levému dolnímu blízkému dílku); dolní dílek - jeho pravé políčko (k pravému blízkému dílku). Rozložení je otočně souměrné: po každém otočení o třetinu kruhu vypadá stejně.
+
+# mb-inferno/manifest-destiny win 1
+Control 7 tiles at the end of a round. Control of a tile means: one of its Mines or Settlements carries your Flag and no Enemy Hero stands anywhere on the tile.
+~ Ovládejte na konci kola 7 dílků. Dílek ovládáte, když máte obsazený některý jeho důl nebo některou jeho Osadu a nikde na dílku nestojí nepřátelský hrdina.
+
+# mb-inferno/manifest-destiny win 2
+Or: take an enemy Town and keep Control of it through the following 2 rounds.
+~ Nebo: dobuďte nepřátelské město a udržte si nad ním kontrolu po celá následující 2 kola.
+
+# mb-inferno/manifest-destiny win 3
+Every player who meets the victory conditions wins (more than one winner is possible).
+~ Vítězí každý hráč, který splní podmínky vítězství (vítězů může být víc).
+
+# mb-inferno/manifest-destiny loss 1
+Every player who does not meet the victory conditions loses.
+~ Každý hráč, který podmínky vítězství nesplní, prohrává.
+
+# mb-inferno/manifest-destiny loss 2
+No elimination rule is printed in the scenario. The Inferno book has no general Clash rules; the universal ones (elimination after 3 rounds without a Town or Settlement, etc.) are printed only in the Core Mission Book (p4), which this book never refers to.
+~ Pravidlo o vyřazení hráče ve scénáři uvedeno není. Kniha Inferno nemá obecná pravidla módu Střet; ta společná (vyřazení po 3 kolech bez města nebo Osady atd.) jsou jen v Knize misí základní hry (s. 4), na kterou tato kniha nikde neodkazuje.
+
+# mb-inferno/manifest-destiny round limit
+Printed under 'Round Tracker' (p9): if the victory condition is met, the game ends with round 12. If a player Flags an enemy Town in round 11 or 12, the game is extended to the end of round 13 or 14 respectively. All players who meet the victory conditions win; all others lose.
+~ Uvedeno pod nadpisem „Round Tracker“ (s. 9): je-li splněna podmínka vítězství, hra končí 12. kolem. Když hráč obsadí nepřátelské město v 11. nebo 12. kole, hra se prodlouží do konce 13., respektive 14. kola. Všichni hráči, kteří splňují podmínky vítězství, vítězí; všichni ostatní prohrávají.
+
+# mb-inferno/manifest-destiny event 1
+Each Hero gains 1 Movement Point.
+~ Každý hrdina získá 1 bod pohybu.
+
+# mb-inferno/carpe-diem tile note 2
+2 of the 4 must contain an Obelisk. Sort the Near tiles into a pile with an Obelisk and a pile without one, then lay them out in alternation; two Obelisk tiles must never touch.
+~ 2 z těchto 4 musí obsahovat Obelisk. Blízké dílky roztřiďte na hromádku s Obeliskem a na hromádku bez něj a pokládejte je střídavě; dva dílky s Obeliskem se nikdy nesmějí dotýkat.
+
+# mb-inferno/carpe-diem tile note 3
+The Center tile with the Random Town; drawn face down. No tile ID is given.
+~ Středový dílek s lokací Random Town (náhodné město); na nákresu leží lícem dolů. ID dílku kniha neuvádí.
+
+# mb-inferno/carpe-diem factions
+No faction or hero is prescribed for the players. Because of the Random Town, at least 1 faction must remain unused in the game (p12); its Unit cards supply the town's garrison (p3).
+~ Scénář nepředepisuje hráčům frakci ani hrdinu. Kvůli lokaci Random Town (náhodné město) musí ve hře zůstat alespoň 1 frakce nepoužitá (s. 12); z jejích karet jednotek se skládá posádka města (s. 3).
+
+# mb-inferno/carpe-diem tile pool
+Each player gets 2 Far (II-III) tiles (4 in total). The Inferno book does not say what is done with them; in the Core Mission Book (p3) such personal Far tiles are added to the map while exploring.
+~ Každý hráč dostane 2 daleké (II-III) dílky (celkem 4). Kniha Inferno neříká, co se s nimi dělá; podle Knihy misí základní hry (s. 3) se takové osobní daleké dílky přidávají na mapu při objevování.
+
+# mb-inferno/carpe-diem map layout
+Seven tiles, all face down; no Far tiles are drawn. The Center tile (back VI-VII) is in the middle. The two Starting tiles lie diagonally below it, to the lower left and lower right; each touches the Center tile directly, but they do not touch each other. Above each Starting tile is a Near tile that touches the Center tile and that Starting tile; further out is a second Near tile that touches the same Starting tile and the first Near tile but not the Center tile. Each player's side is thus a cluster of one Starting and two Near tiles, and the two sides are connected only through the Center tile. The yellow-outlined field on each Starting tile (where its blocked field must point) is the one at the junction with its two Near tiles - the upper-left field of the left tile and the upper-right field of the right tile - i.e. on the side away from the Center tile. The picture is mirror-symmetric.
+~ Sedm dílků, všechny lícem dolů; daleké dílky zakreslené nejsou. Středový dílek (rub VI-VII) je uprostřed. Dva startovní dílky leží šikmo pod ním, vlevo dole a vpravo dole. Každý se přímo dotýká středového dílku, ale navzájem se nedotýkají. Nad každým startovním dílkem leží blízký dílek, který se dotýká středového dílku i tohoto startovního dílku. Dál od středu leží druhý blízký dílek, který se dotýká téhož startovního dílku a prvního blízkého dílku, ale ne středového dílku. Strana každého hráče je tedy skupina jednoho startovního a dvou blízkých dílků a obě strany spojuje jen středový dílek. Žlutě orámované políčko na každém startovním dílku (tam musí mířit jeho blokované políčko) leží na styku s jeho dvěma blízkými dílky: na levém dílku je to levé horní políčko, na pravém dílku pravé horní políčko, tedy na straně odvrácené od středového dílku. Nákres je zrcadlově souměrný.
+
+# mb-inferno/carpe-diem rule 3
+A Hero that is on the Center tile may not enter the enemy Starting tile.
+~ Hrdina, který je na středovém dílku, nesmí vstoupit na nepřátelský startovní dílek.
+
+# mb-inferno/carpe-diem rule 5
+The Random Town follows the New Elements rules (p3, p12): when the Center tile is discovered each player rolls 2 Resource dice and the highest total picks an unused faction as defender; the default garrison is 1 Pack of a Bronze unit, 2 Packs of Silver units and 2 Few of Gold units; moving onto the town starts a siege Combat without the 'Arrow Tower' card; the first player to Flag it gains 10 Gold at once and it then yields 10 Gold each Resource round.
+~ Random Town (náhodné město) se řídí pravidly nových prvků (New Elements, s. 3 a 12). Když je objeven středový dílek, hodí každý hráč 2 kostkami surovin a ten s nejvyšším součtem vybere nepoužitou frakci jako obránce. Základní posádka je 1 tlupa bronzové jednotky, 2 tlupy stříbrných jednotek a 2 hrstky zlatých jednotek. Vstup do města zahájí souboj s obléháním bez karty střílny. První hráč, který město obsadí, získá hned 10 zlatých; město pak dává 10 zlatých v každém Výrobním kole.
+
+# mb-inferno/carpe-diem win 1
+Be the player who conquers the Random Town that lies on the Center tile.
+~ Buďte tím, kdo dobude Random Town (náhodné město) na středovém dílku.
+
+# mb-inferno/carpe-diem loss 1
+None printed. The only stated outcome besides a win is the draw at the end of round 14; that the other player loses when the Random Town is conquered is implied, not stated.
+~ Podmínky prohry kniha neuvádí. Kromě vítězství zmiňuje jen remízu na konci 14. kola. Že po dobytí Random Town (náhodného města) druhý hráč prohrává, vyplývá jen nepřímo, výslovně to uvedeno není.
+
+# mb-inferno/carpe-diem round limit
+If nobody has conquered the Random Town by the end of round 14, the game ends in a draw.
+~ Pokud do konce 14. kola nikdo nedobude Random Town (náhodné město), hra končí remízou.
+
+# mb-inferno/carpe-diem event 1
+The second player's Main Hero gains 1 Movement Point.
+~ Hlavní hrdina druhého hráče získá 1 bod pohybu.
+
+# mb-inferno/carpe-diem component 1
+Center Map tile with the Random Town
+~ středový dílek mapy s lokací Random Town (náhodné město)
+
+# mb-inferno/carpe-diem component 2
+Unit cards of a faction that is not in the game (Random Town garrison)
+~ karty jednotek frakce, která není ve hře (posádka lokace Random Town)

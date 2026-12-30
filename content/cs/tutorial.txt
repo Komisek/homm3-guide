@@ -1,0 +1,605 @@
+# Czech texts of the scope 'tutorial'. Format and style: docs/translation-guide.md.
+
+# side 1
+Necropolis player (always first in turn order)
+~ Hráč za Nekropoli (v pořadí tahů vždy první)
+
+# side 2
+Dungeon player (always second in turn order)
+~ Hráč za Kobky (v pořadí tahů vždy druhý)
+
+# choice of sides
+Factions and Heroes are fixed by the scenario. To decide who plays which, each player rolls 2 Resource dice and the one who 'rolls higher' picks a faction.
+~ Frakce a hrdiny určuje scénář. O tom, kdo bude hrát za kterou, rozhodne hod: každý hráč hodí 2 kostkami surovin a kdo „hodí víc“, vybere si frakci.
+
+# component 1
+Necropolis Starting Map tile (S1)
+~ startovní dílek mapy Nekropole (S1)
+
+# component 2
+Dungeon Starting Map tile (S2)
+~ startovní dílek mapy Kobek (S2)
+
+# component 3
+Far (II–III) Map tiles F4, F5, F7, F8
+~ daleké (II–III) dílky mapy F4, F5, F7, F8
+
+# component 4
+Near (IV–V) Map tiles N1, N2
+~ blízké (IV–V) dílky mapy N1, N2
+
+# component 5
+Combat board
+~ deska bojiště
+
+# component 6
+Neutral Unit cards, sorted into Bronze, Silver, Gold and Azure decks
+~ karty neutrálních jednotek roztříděné do bronzového, stříbrného, zlatého a azurového balíčku
+
+# component 7
+Arrow Tower card
+~ karta střílny
+
+# component 8
+Wall/Gate cards
+~ karty hradby a brány
+
+# component 9
+Resource tokens: Gold, Building Materials, Valuables
+~ žetony surovin: zlato, stavební materiály, cennosti
+
+# component 10
+Black cubes
+~ černé kostičky
+
+# component 11
+Damage tokens
+~ žetony poškození
+
+# component 12
+Movement tokens (arrow, green side = available, brown side = spent)
+~ žetony pohybu (šipka, zelená strana = k dispozici, hnědá strana = utracený)
+
+# component 14
+Paralysis/Defense tokens (double-sided)
+~ žetony ochromení/obrany (oboustranné)
+
+# component 15
+Hero cards: Mutare (reverse Alamar) and Tamika (reverse Sandro)
+~ karty hrdinů: Mutare (na druhé straně Alamar) a Tamika (na druhé straně Sandro)
+
+# component 16
+Specialty cards, three per Hero (numerals I, IV, VI): 'Dragons' for Mutare, 'Dread Knights' for Tamika
+~ karty zaměření, tři na hrdinu (číslice I, IV, VI): „Dragons“ pro hrdinu Mutare, „Dread Knights“ pro hrdinku Tamika
+
+# component 17
+Town boards: Dungeon and Necropolis
+~ desky měst: Kobky a Nekropole
+
+# component 18
+Building tiles of both Town boards
+~ dílky budov obou desek měst
+
+# component 19
+Faction-coloured Town action tokens: Population, Building (called Build on p20), Spell Book
+~ žetony městských akcí v barvě frakce: populace, výstavba (Building, na s. 20 nazvaný Build), kniha kouzel
+
+# component 20
+Faction cubes: 20 Purple (Dungeon) and 20 Gray (Necropolis)
+~ kostičky frakcí: 20 fialových (Kobky) a 20 šedých (Nekropole)
+
+# component 21
+Hero models, one per faction
+~ figurky hrdinů, jedna na frakci
+
+# component 22
+Unit cards, seven double-sided per faction (3 Bronze, 2 Silver, 2 Gold)
+~ karty jednotek, sedm oboustranných na frakci (3 bronzové, 2 stříbrné, 2 zlaté)
+
+# component 23
+Round tracker
+~ počítadlo kol
+
+# component 24
+Astrologers Proclaim cards
+~ hvězdářské vyhlášky
+
+# component 25
+Spell cards (one deck)
+~ karty kouzel (jeden balíček)
+
+# component 26
+Artifact cards (one deck)
+~ karty artefaktů (jeden balíček)
+
+# component 27
+Ability cards (one deck)
+~ karty dovedností (jeden balíček)
+
+# component 28
+Statistic cards in four piles: Attack, Defense, Power, Knowledge
+~ základní karty ve čtyřech hromádkách: útok, obrana, moc, vědomosti
+
+# component 29
+Custom dice
+~ speciální kostky
+
+# component 30
+Reference material kept to hand: Core Rulebook, Core Mission Book, double-sided Player's Aid sheet
+~ příručky po ruce: pravidla základní hry, Kniha misí základní hry, oboustranná přehledová karta
+
+# tile S1
+Necropolis Starting tile. Face up at one end of the tile chain (bottom right in the p6 diagram). Tamika's model stands on its centre field, the Town.
+~ Startovní dílek Nekropole. Leží lícem nahoru na jednom konci řetězu dílků (na nákresu na s. 6 vpravo dole). Na jeho prostředním políčku, tedy ve městě, stojí figurka hrdinky Tamika.
+
+# tile S2
+Dungeon Starting tile. Face up at the other end of the chain (top left in the p6 diagram). Mutare's model stands on its centre field, the Town.
+~ Startovní dílek Kobek. Leží lícem nahoru na druhém konci řetězu (na nákresu na s. 6 vlevo nahoře). Na jeho prostředním políčku, tedy ve městě, stojí figurka hrdiny Mutare.
+
+# tile F4
+Face down, shuffled with the other Far (II–III) tiles; fills one of the four II–III positions of the chain (which one is unknown until discovered).
+~ Lícem dolů, zamíchaný s ostatními dalekými (II–III) dílky. Leží na jednom ze čtyř míst II–III v řetězu (na kterém, se neví, dokud ho neobjevíte).
+
+# tile F5
+Face down, shuffled with the other Far (II–III) tiles; fills one of the four II–III positions of the chain.
+~ Lícem dolů, zamíchaný s ostatními dalekými (II–III) dílky. Leží na jednom ze čtyř míst II–III v řetězu.
+
+# tile N1
+Face down, shuffled with the other Near (IV–V) tile; fills one of the two IV–V positions in the middle of the chain.
+~ Lícem dolů, zamíchaný s druhým blízkým (IV–V) dílkem. Leží na jednom ze dvou míst IV–V uprostřed řetězu.
+
+# setup 1 title
+Map Tiles
+~ Dílky mapy
+
+# setup 1
+Take the eight tiles S1, S2, F4, F5, F7, F8, N1 and N2. Mix the Far (II–III) tiles and the Near (IV–V) tiles face down so that nobody knows which is which, and lay everything out as in the diagram: a chain with the two Starting tiles face up at its ends. Every tile has its letter-number code printed on one field of its face.
+~ Vezměte osm dílků S1, S2, F4, F5, F7, F8, N1 a N2. Daleké (II–III) a blízké (IV–V) dílky zamíchejte lícem dolů, aby nikdo nevěděl, který je který. Všechno vyložte podle nákresu do řetězu, na jehož koncích leží lícem nahoru dva startovní dílky. Každý dílek má na jednom políčku líce vytištěný kód z písmene a čísla.
+
+# setup 2 title
+Combat Board
+~ Deska bojiště
+
+# setup 2
+Put the Combat board next to the map.
+~ Položte desku bojiště vedle mapy.
+
+# setup 3 title
+Neutral Units
+~ Neutrální jednotky
+
+# setup 3
+Sort the Neutral Unit cards by the tier shown on their backs into four decks: Bronze, Silver, Gold, Azure. They are not shuffled at this point (that happens after the scripted round, p23).
+~ Karty neutrálních jednotek roztřiďte podle stupně na rubu do čtyř balíčků: bronzový, stříbrný, zlatý, azurový. Teď je nemíchejte (zamíchají se až po předepsaném kole, s. 23).
+
+# setup 4 title
+Wall and Gate Cards
+~ Karty hradby a brány
+
+# setup 4
+Put the Arrow Tower card and the Wall/Gate cards beside the Combat board.
+~ Kartu střílny a karty hradby a brány položte vedle desky bojiště.
+
+# setup 5 title
+Tokens
+~ Žetony
+
+# setup 5
+Make separate piles that both players can reach: the three kinds of resource tokens (Gold, Building Materials, Valuables), the Black cubes, and the Damage, Morale, Movement (green/brown arrow) and Paralysis/Defense tokens.
+~ Vytvořte oddělené hromádky, na které oba hráči dosáhnou: tři druhy žetonů surovin (zlato, stavební materiály, cennosti), černé kostičky a žetony poškození, morálky, pohybu (zelená/hnědá šipka) a ochromení/obrany.
+
+# setup 6 title
+Factions, step 1
+~ Frakce, krok 1
+
+# setup 6
+Take the Hero cards with Mutare (Dungeon) and Tamika (Necropolis) face up; their reverse sides, Alamar and Sandro, are not used.
+~ Vezměte karty hrdinů tak, aby nahoře byla strana Mutare (Kobky) a strana Tamika (Nekropole). Druhé strany, Alamar a Sandro, se nepoužívají.
+
+# setup 7 title
+Factions, step 2
+~ Frakce, krok 2
+
+# setup 7
+Find the three Specialty cards of each Hero. They show the Hero's portrait at the bottom left, a Roman numeral (I, IV or VI) at the bottom right and the same specialty name as the Hero card.
+~ Najděte tři karty zaměření každého hrdiny. Vlevo dole mají portrét hrdiny, vpravo dole římskou číslici (I, IV nebo VI) a nesou stejný název zaměření jako karta hrdiny.
+
+# setup 8 title
+Factions, step 3
+~ Frakce, krok 3
+
+# setup 8
+Get out the two Town boards (Necropolis and Dungeon) together with the Building tiles that belong to them; each colour-coded board has its faction's name on the back.
+~ Připravte si dvě desky měst (Nekropole a Kobky) a dílky budov, které k nim patří. Desky jsou barevně odlišené a na zadní straně mají název své frakce.
+
+# setup 9 title
+Factions, step 4
+~ Frakce, krok 4
+
+# setup 9
+Clear both Town boards of Building tiles, leaving in place only the tile that shows the Bronze symbol; keep the removed tiles nearby.
+~ Sundejte z obou desek měst dílky budov. Nechte jen dílek s bronzovým symbolem. Sundané dílky mějte poblíž.
+
+# setup 10 title
+Factions, step 5
+~ Frakce, krok 5
+
+# setup 10
+Put each faction's Population, Building and Spell Book tokens into their slots along the bottom of its Town board.
+~ Žetony populace, výstavby a knihy kouzel každé frakce vložte do výřezů podél spodního okraje její desky města.
+
+# setup 11 title
+Factions, step 6
+~ Frakce, krok 6
+
+# setup 11
+Set aside the faction cubes: 20 Purple for the Dungeon, 20 Gray for the Necropolis.
+~ Připravte si kostičky frakcí: 20 fialových pro Kobky, 20 šedých pro Nekropoli.
+
+# setup 12 title
+Factions, step 7
+~ Frakce, krok 7
+
+# setup 12
+Choose one Hero model per faction (they are faction-coloured) and stand it on the centre field of that faction's Starting tile.
+~ Pro každou frakci vyberte jednu figurku hrdiny (figurky mají barvu frakce). Postavte ji na prostřední políčko startovního dílku této frakce.
+
+# setup 13 title
+Factions, step 8
+~ Frakce, krok 8
+
+# setup 13
+Look out the seven double-sided Unit cards of each faction (3 Bronze, 2 Silver, 2 Gold). They have a border in the faction colour and their Pack side is foiled (holographic).
+~ Najděte sedm oboustranných karet jednotek každé frakce (3 bronzové, 2 stříbrné, 2 zlaté). Okraj mají v barvě frakce a strana tlupy má lesklou (holografickou) fólii.
+
+# setup 14 title
+Factions, step 9
+~ Frakce, krok 9
+
+# setup 14
+Place the Round tracker nearby with a Black cube on its slot '1'.
+~ Poblíž položte počítadlo kol a do jeho výřezu „1“ dejte černou kostičku.
+
+# setup 15 title
+Factions, step 10
+~ Frakce, krok 10
+
+# setup 15
+Shuffle the Astrologers Proclaim cards and put them face down where both players can reach them.
+~ Hvězdářské vyhlášky zamíchejte a položte lícem dolů tak, aby na ně oba hráči dosáhli.
+
+# setup 16 title
+Factions, step 11
+~ Frakce, krok 11
+
+# setup 16
+Divide the Spell, Artifact and Ability cards into three decks by type (a picture shows the three card faces). The Statistic cards are split by type as well, which gives four piles: Attack, Defense, Power, Knowledge.
+~ Karty kouzel, artefaktů a dovedností rozdělte podle druhu do tří balíčků (obrázek ukazuje líc všech tří druhů). Podle druhu rozdělte i základní karty. Vzniknou čtyři hromádky: útok, obrana, moc, vědomosti.
+
+# setup 17 title
+Factions, step 12
+~ Frakce, krok 12
+
+# setup 17
+Build each Hero's 9-card starting deck of Might & Magic from the cards pictured on the top half of the Hero card, topped up with 'Magic Arrow' cards to nine. Mutare: 2 Attack, 2 Defense, 1 Power, 1 Knowledge, Tactics, the 'Dragons' Specialty card numbered I, 1 Magic Arrow. Tamika: 1 Attack, 2 Defense, 2 Power, 1 Knowledge, Offense, the 'Dread Knights' Specialty card numbered I, 1 Magic Arrow. A playtip says to return the unused Statistic cards to the box.
+~ Sestavte každému hrdinovi startovní balíček síly a magie z 9 karet. Vezměte karty vyobrazené na horní polovině karty hrdiny a doplňte je kartami Magický šíp do devíti. Mutare: 2 x útok, 2 x obrana, 1 x moc, 1 x vědomosti, Tactics, karta zaměření „Dragons“ s číslicí I, 1 x Magický šíp. Tamika: 1 x útok, 2 x obrana, 2 x moc, 1 x vědomosti, Offense, karta zaměření „Dread Knights“ s číslicí I, 1 x Magický šíp. Tip v knížce radí vrátit nepoužité základní karty do krabice.
+
+# setup 18 title
+Factions, step 13
+~ Frakce, krok 13
+
+# setup 18
+Put a faction cube on the leftmost slot of the level tracker on each Hero card: both Heroes start at level I.
+~ Na každé kartě hrdiny dejte kostičku frakce do výřezu ukazatele úrovně úplně vlevo: oba hrdinové začínají na úrovni I.
+
+# setup 19 title
+Factions, step 14
+~ Frakce, krok 14
+
+# setup 19
+Record the starting income by putting faction cubes on the income slots in the lower right part of both Town boards: 10 Gold, 2 Building Materials, 1 Valuable.
+~ Vyznačte startovní příjem. Na obou deskách měst dejte kostičky frakce do výřezů příjmu v pravé dolní části: 10 zlatých, 2 stavební materiály, 1 cennost.
+
+# setup 20 title
+Factions, step 15
+~ Frakce, krok 15
+
+# setup 20
+Give each player 15 Gold, 4 Building Materials and 1 Valuable (the tokens come in different denominations).
+~ Dejte každému hráči 15 zlatých, 4 stavební materiály a 1 cennost (žetony mají různé hodnoty).
+
+# setup 21 title
+Factions, step 16
+~ Frakce, krok 16
+
+# setup 21
+Give each player the three Bronze Unit cards of their faction, Few side up (the non-holographic side without '#Pack'). These starting units form the player's unit deck and are kept apart from the faction's other Unit cards. The tier symbol is in the upper right corner of a Unit card.
+~ Dejte každému hráči tři karty bronzových jednotek jeho frakce stranou hrstky nahoru (strana bez holografické fólie a bez nápisu „#Pack“). Tyto startovní jednotky tvoří hráčův balíček jednotek a leží odděleně od ostatních karet jednotek frakce. Symbol stupně je v pravém horním rohu karty jednotky.
+
+# setup 22 title
+Decks
+~ Balíčky
+
+# setup 22
+Shuffle the Spell, Artifact and Ability decks. Turn the top card of each face up beside it as that deck's discard pile; these piles identify the decks and may never be empty.
+~ Zamíchejte balíčky kouzel, artefaktů a dovedností. Vrchní kartu každého balíčku otočte vedle něj lícem nahoru jako jeho odhazovací hromádku. Podle těchto hromádek se balíčky poznají. Odhazovací hromádky nikdy nesmějí být prázdné.
+
+# setup 23 title
+Dice
+~ Kostky
+
+# setup 23
+Put the 8 custom dice within reach. Each player rolls 2 Resource dice and the higher roller chooses a faction. Whoever plays the Necropolis goes first.
+~ Dejte na dosah 8 speciálních kostek. Každý hráč hodí 2 kostkami surovin a kdo hodí víc, vybere si frakci. Kdo hraje za Nekropoli, začíná.
+
+# setup 24 title
+Setup overview
+~ Přehled přípravy
+
+# setup 24
+Compare the table with the full-page photo, whose callouts (I–VIII and 1–16) repeat the step numbers.
+~ Porovnejte stůl s celostránkovou fotografií. Popisky na ní (I–VIII a 1–16) opakují čísla kroků.
+
+# first round 1
+The Necropolis player opens the round and will do so in every later round as well.
+~ Kolo zahajuje hráč za Nekropoli. Začínat bude i v každém dalším kole.
+
+# first round 2
+Draw cards. Normally you draw up to your hand limit at the start of a turn; for the tutorial the player draws the whole 9-card deck instead.
+~ Doberte karty. Běžně na začátku tahu dobíráte do limitu karet v ruce. Pro výuku si místo toho vezměte celý balíček 9 karet.
+
+# first round 3
+Take three green Movement tokens for the Hero's three Movement Points. Each step to a neighbouring field costs 1 MP. A Hero may not cross the yellow lines on the Starting tiles and may not enter fields outlined in bold yellow.
+~ Vezměte si tři zelené žetony pohybu za tři body pohybu hrdiny. Každý krok na sousední políčko stojí 1 bod pohybu. Hrdina nesmí překročit žluté čáry na startovních dílcích ani vstoupit na políčka se silným žlutým okrajem.
+
+# first round 4
+Move Tamika from the Town to the neighbouring field with the treasure chest and flip one Movement token to its brown side; it stays spent until the next round.
+~ Přesuňte hrdinku Tamika z města na sousední políčko s truhlou a otočte jeden žeton pohybu na hnědou stranu. Do dalšího kola zůstane utracený.
+
+# first round 5
+Read the field: the chest symbol promises a Treasure die roll, but the Roman numeral I means a level I Neutral Army guards it and must be beaten in Combat first.
+~ Přečtěte si políčko: symbol truhly slibuje hod kostkou pokladu. Římská číslice I ale znamená, že ho hlídá neutrální armáda úrovně I. Tu musíte nejdřív porazit v souboji.
+
+# first round 6
+Set up Combat on the 4×5 Combat board. As the attacker the player deploys first, before any Neutral Unit is revealed: all three units go into the Backline of one side (the picture shows Zombies, Wraiths and Skeletons side by side, one end space left empty). Later the player may use Frontline and Backline freely, never the centerline, with at most five units.
+~ Připravte souboj na desce bojiště 4×5. Hráč je útočník, a proto rozmisťuje první, dřív než se odhalí jakákoli neutrální jednotka. Všechny tři jednotky dá do zadní linie jedné strany (na obrázku stojí vedle sebe zombie, přízraky a kostlivci, jedno krajní pole je volné). Později smí volně používat přední i zadní linii, nikdy ne prostřední řadu (centerline), a mít nejvýš pět jednotek.
+
+# first round 7
+Determine the defenders. Normally random cards are drawn from the Neutral Unit decks; here the players search the Bronze Neutral Unit deck for 'Harpies' and place the card as pictured, in the Frontline of the opposite side.
+~ Určete obránce. Běžně se berou náhodné karty z balíčků neutrálních jednotek. Tady hráči v bronzovém balíčku neutrálních jednotek vyhledají harpyje (Harpies) a kartu položí podle obrázku do přední linie na protější straně.
+
+# first round 8
+Start the Combat round. Every unit activates once, highest Initiative first (a note explains ties). The Neutral Harpies have Initiative 8 and go first; a Purple Dungeon cube marks them as activated, because the opponent controls Neutral Units, without being allowed to play own cards for them.
+~ Začněte klání. Každá jednotka se aktivuje jednou, nejvyšší iniciativa první (shodu vysvětluje poznámka). Neutrální harpyje mají iniciativu 8 a jsou na řadě první. Jako aktivované je označí fialová kostička Kobek, protože neutrální jednotky ovládá soupeř. Vlastní karty za ně hrát nesmí.
+
+# first round 9
+A Ground or Flying unit may travel as many as three spaces before attacking an enemy beside it. Move the Harpies next to the Wraiths; movement is orthogonal only (the picture shows two spaces forward across the centerline and one sideways, ending in front of the Wraiths).
+~ Pozemní nebo létající jednotka se smí přesunout až o tři pole a pak zaútočit na nepřítele vedle sebe. Přesuňte harpyje vedle přízraků. Pohyb je jen svislý a vodorovný, ne šikmý (obrázek ukazuje dvě pole dopředu přes prostřední řadu a jedno do strany, harpyje skončí před přízraky).
+
+# first round 10
+Before the attack is rolled, play both Defense Statistic cards on the Wraiths and lay them beside the board. Their top half is an Instant effect giving one friendly unit +1 defense. Cards cannot be played once the die has been rolled.
+~ Než se hodí kostkou útoku, zahrajte na přízraky obě základní karty obrany a položte je vedle desky. Jejich horní polovina je okamžitý efekt, který dá jedné spřátelené jednotce +1 k obraně. Jakmile je hozeno, karty už hrát nelze.
+
+# first round 11
+Resolve the attack: roll one red Attack die (-1, 0 or +1) and add it to the attack value, giving 1, 2 or 3; subtract the Wraiths' defense, 0 on the card plus 2 from the cards. Only a +1 roll puts one Damage token on the Wraiths; without the two cards that roll would have dealt 3 damage and destroyed them, as they have only 3 HP.
+~ Vyhodnoťte útok: hoďte jednou červenou kostkou útoku (-1, 0 nebo +1) a přičtěte ji k hodnotě útoku. Vyjde 1, 2 nebo 3. Odečtěte obranu přízraků, 0 na kartě jednotky plus 2 ze zahraných karet. Jen hod +1 přidá přízrakům jeden žeton poškození. Bez těch dvou karet by tento hod způsobil 3 poškození a zničil je, protože mají jen 3 HP.
+
+# first round 12
+Read the Harpies' ability, marked with the Attack Action symbol: it applies when the unit makes its first attack in its activation. Normally an attacked neighbour strikes back (Retaliation); these Harpies suffer no Retaliation and may return to their starting space, so move them back.
+~ Přečtěte si schopnost harpyjí označenou symbolem útočné akce: platí, když jednotka ve své aktivaci útočí poprvé. Běžně napadený soused vrátí úder (odvetný útok). Proti těmto harpyjím se odvetný útok neprovádí a smějí se vrátit na své výchozí pole, takže je přesuňte zpět.
+
+# first round 13
+The Harpies' activation is over: Instant cards played during it go to their owner's discard pile. Start the Necropolis discard pile with the two Defense cards.
+~ Aktivace harpyjí skončila. Okamžité karty zahrané během ní jdou na odhazovací hromádku svého majitele. Dvěma kartami obrany založte odhazovací hromádku Nekropole.
+
+# first round 14
+Activate the Wraiths, next in Initiative order, and mark them with a Gray cube. Their ability carries the Activation symbol and is applied at the start of the activation: remove one damage from the Wraiths.
+~ Aktivujte přízraky, další v pořadí podle iniciativy, a označte je šedou kostičkou. Jejich schopnost má symbol aktivační akce a uplatní se na začátku aktivace: odstraňte z přízraků jedno poškození.
+
+# first round 15
+Move the Wraiths (Flying: up to 3 spaces, may pass through units) next to the Harpies. Before rolling, play the Attack card and then the 'Dread Knights' Specialty card, choosing its top ability, for +1 attack each. The Wraiths now attack with 5, enough against the Harpies' 4 HP and no defense even on a -1 roll.
+~ Přesuňte přízraky vedle harpyjí (létající: až o 3 pole, smějí proletět přes jednotky). Před hodem zahrajte kartu útoku a potom kartu zaměření „Dread Knights“, u které zvolte horní schopnost. Každá dá +1 k útoku. Přízraky teď mají útok 5. To na harpyje se 4 HP a bez obrany stačí i při hodu -1.
+
+# first round 16
+Roll the Attack die and put that many Damage tokens on the Harpies. With damage at least equal to their HP they are destroyed; their card starts the discard pile beside the Bronze Neutral Unit deck. The Attack card and the Specialty card go to the Necropolis discard pile.
+~ Hoďte kostkou útoku a dejte na harpyje odpovídající počet žetonů poškození. Dosáhne-li poškození aspoň jejich HP, jsou zničeny. Jejich karta založí odhazovací hromádku vedle bronzového balíčku neutrálních jednotek. Karta útoku a karta zaměření jdou na odhazovací hromádku Nekropole.
+
+# first round 17
+With no enemy unit left the Combat is won at once. Surviving units go back to the player's unit deck and all cubes and tokens return to their piles. Tamika earns 1 Experience because the enemy was of her own level: her tracker cube moves one step to the right, diagonally. Two Experience make a level. A playtip warns that every additional Combat round costs a Movement Point.
+~ Nezbyla žádná nepřátelská jednotka, a tak je souboj hned vyhraný. Přeživší jednotky se vrátí do hráčova balíčku jednotek a všechny kostičky a žetony na své hromádky. Hrdinka Tamika získá 1 zkušenost, protože nepřítel měl stejnou úroveň: kostička na jejím ukazateli úrovně se posune o jeden krok doprava, šikmo. Dvě zkušenosti jsou jedna úroveň. Tip v knížce upozorňuje, že každé další klání stojí bod pohybu.
+
+# first round 18
+Loot the chest. Normally a Treasure die is rolled; for the tutorial the result is declared to be Experience. Put a Black cube on the field to show it is now empty, and move the tracker cube another step: Tamika is level II.
+~ Vezměte si obsah truhly. Běžně se hází kostkou pokladu. Pro výuku se prohlásí, že padla zkušenost. Dejte na políčko černou kostičku, aby bylo vidět, že je teď prázdné, a posuňte kostičku na ukazateli úrovně o další krok: hrdinka Tamika je na úrovni II.
+
+# first round 19
+Level II is a silver level (II, III, V, VII), which grants an Ability card through a Search (2) of the Ability deck: look at the top two cards, keep one and discard the other, or take the top card of that deck's discard pile instead. The card goes straight into the hand. If the discard pile was emptied, turn the next deck card face up to replace it.
+~ Úroveň II patří ke stříbrným úrovním (II, III, V, VII). Ty dávají kartu dovednosti: Nahlédněte (2) do balíčku dovedností. Podívejte se na dvě vrchní karty, jednu si nechte a druhou odhoďte. Nebo si místo toho vezměte vrchní kartu odhazovací hromádky tohoto balíčku. Karta jde rovnou do ruky. Pokud se tím hromádka vyprázdnila, nahraďte ji další kartou balíčku otočenou lícem nahoru.
+
+# first round 20
+Side note: a card gained this way can be used immediately; once played it joins the player's discard pile, which is reshuffled into a new deck when the deck is empty and a card must be drawn. For icons the reader is pointed to the Player's Aid in the back of the Core Rulebook, which lists most of them.
+~ Poznámka na okraj: takto získanou kartu můžete hned použít. Po zahrání jde na odhazovací hromádku hráče. Když je balíček prázdný a máte dobrat kartu, zamíchejte hromádku jako nový balíček. U ikon knížka odkazuje na přehledovou kartu (Player's Aid) na konci pravidel základní hry, kde je většina z nich.
+
+# first round 21
+Spend the second MP to enter the neighbouring field showing the Ongoing symbol and the Building Materials symbol. A level I Neutral Army guards it, but Tamika's level is now higher than the field's difficulty, so this is a Quick Combat: the guards count as beaten immediately, nothing is set up on the Combat board, and no Experience is gained.
+~ Za druhý bod pohybu vstupte na sousední políčko se symbolem dlouhodobého efektu a symbolem stavebních materiálů. Hlídá ho neutrální armáda úrovně I. Hrdinka Tamika má ale teď vyšší úroveň, než je obtížnost políčka, takže jde o Rychlý souboj: stráže se hned počítají jako poražené, na desku bojiště se nic nerozmisťuje a zkušenost se nezískává.
+
+# first round 22
+Visit the field: the two symbols mark a Mine. Put a Necropolis cube on it (Flagging), move the cube on the Building Materials income track of the Town board one space to the right, and, as the first player ever to control this Mine, collect 2 Building Materials at once. The text adds that a field flagged by the enemy can be taken over (cube swapped, your income up, theirs down) and that only the first Flag pays out immediately.
+~ Navštivte políčko: tyto dva symboly označují důl. Položte na něj kostičku Nekropole (obsazení). Na desce města posuňte kostičku na ukazateli příjmu stavebních materiálů o jedno pole doprava. Protože jste vůbec první hráč, který tento důl ovládá, vezměte si hned 2 stavební materiály. Text dodává, že políčko obsazené nepřítelem lze převzít (kostička se vymění, váš příjem stoupne, jeho klesne) a že hned vyplácí jen první obsazení.
+
+# first round 23
+Spend the last MP to discover the neighbouring face-down II–III tile: flip it, turn it any way you like and put it back. Orientation and artwork need not match the neighbours, but impassable fields must not seal off the way to a tile; two pictures show a clear and a blocked path. Tip: read the field list at the end of the booklet, enter easier fields first and grab Mines early. The Necropolis turn ends.
+~ Za poslední bod pohybu objevte sousední dílek II–III, který leží lícem dolů: otočte ho, libovolně natočte a vraťte na místo. Natočení ani obrázky nemusí odpovídat sousedním dílkům, ale neprůchodná políčka nesmějí uzavřít cestu k dílku. Dva obrázky ukazují volnou a zablokovanou cestu. Tip: přečtěte si seznam políček na konci knížky, vstupujte nejdřív na snazší políčka a brzy obsazujte doly. Tah Nekropole končí.
+
+# first round 24
+The Dungeon player likewise draws all 9 cards of the deck and takes three Movement tokens.
+~ Hráč za Kobky si také vezme všech 9 karet balíčku a tři žetony pohybu.
+
+# first round 25
+Spend 1 MP to step onto the field with the Resource die symbol. Nothing guards it, so the reward is taken directly: roll one gray Resource die, take what it shows, and mark the field empty with a Black cube.
+~ Za 1 bod pohybu vstupte na políčko se symbolem kostky surovin. Nikdo ho nehlídá, a tak odměnu berete rovnou: hoďte jednou šedou kostkou surovin, vezměte si, co ukazuje, a políčko označte černou kostičkou jako prázdné.
+
+# first round 26
+Spend another MP to enter the neighbouring field marked I. Combat: place the own units first (the picture shows Evil Eyes, Troglodytes and Harpies next to each other in the Dungeon Frontline), then pick the 'Halberdiers' card out of the Bronze Neutral Unit deck and put it where the picture shows, in the Backline of the far side.
+~ Za další bod pohybu vstupte na sousední políčko označené I. Souboj: nejdřív rozmístěte vlastní jednotky (na obrázku stojí vedle sebe v přední linii Kobek zlohledi, troglodyti a harpyje). Potom v bronzovém balíčku neutrálních jednotek najděte halapartníky (Halberdiers) a kartu položte podle obrázku do zadní linie na protější straně.
+
+# first round 27
+The Dungeon Harpies (Initiative 6) activate first and get a Dungeon cube. Move them next to the Halberdiers and attack without playing cards, to see what happens when the target survives. The Halberdiers have no defense, so only the Attack die changes the damage (the picture shows a Damage token with the value 2).
+~ První se aktivují harpyje Kobek (iniciativa 6) a dostanou kostičku Kobek. Přesuňte je vedle halapartníků a zaútočte bez hraní karet, abyste viděli, co se stane, když cíl přežije. Halapartníci nemají obranu, takže poškození mění jen kostka útoku (na obrázku je žeton poškození s hodnotou 2).
+
+# first round 28
+The Halberdiers cannot be killed by this attack and stand next to the attacker, so they retaliate. A Retaliation Attack is resolved like any attack and cards may be used, but it never provokes a further Retaliation and does not set off the retaliating unit's Attack Action abilities. The Dungeon player first plays one Defense card on the Harpies; then the die is rolled for the Halberdiers. A Black cube on the Halberdiers records the Retaliation: one per unit per Combat round. A playtip adds that all cubes come off the units when a new Combat round begins.
+~ Halapartníky tento útok zabít nemůže a stojí vedle útočníka, takže vrátí úder. Odvetný útok se vyhodnocuje jako každý jiný útok a smějí se při něm používat karty. Nikdy ale nevyvolá další odvetný útok a nespustí schopnosti typu útočná akce jednotky, která vrací úder. Hráč za Kobky nejdřív zahraje na harpyje jednu kartu obrany. Potom se hodí kostkou za halapartníky. Odvetný útok připomíná černá kostička na halapartnících: každá jednotka smí provést jeden za klání. Tip v knížce dodává, že na začátku nového klání se z jednotek odstraní všechny kostičky.
+
+# first round 29
+Activate the Evil Eyes (Dungeon cube). As a Ranged unit they could shoot a distant enemy, but the player casts 'Magic Arrow' instead. Spell rules: one spell per Combat round; three effect strengths printed below the middle of the card, the top one free (a circled 0) and the others needing a given amount of spell power; any number of cards may supply that power; every Spell card can alternatively be spent to empower another spell. Magic Arrow is an Activation effect, played at the start of the own unit's activation, and deals 1, 2 or 3 damage. Unless the Harpies already dealt 3 damage, add the Power card for 2 damage.
+~ Aktivujte zlohledy (kostička Kobek). Jako střílející jednotka by mohli střílet na vzdáleného nepřítele, hráč ale místo toho sešle Magický šíp. Pravidla kouzel: jedno kouzlo za klání; pod středem karty jsou vytištěny tři síly efektu, horní je zdarma (0 v kroužku) a ostatní potřebují uvedené množství moci; moc smí dodat libovolný počet karet; každou kartu kouzla lze místo toho použít na posílení jiného kouzla. Magický šíp je aktivační efekt, hraje se na začátku aktivace vlastní jednotky a způsobí 1, 2 nebo 3 poškození. Pokud harpyje už nezpůsobily 3 poškození, přidejte kartu moci, aby šíp způsobil 2 poškození.
+
+# first round 30
+If the spell leaves the Halberdiers on 1 HP, finish them with the Evil Eyes' ranged attack, which from this position works like any other attack. Then start the Dungeon discard pile with every card just played.
+~ Nechá-li kouzlo halapartníkům 1 HP, dorazte je střelbou zlohledů. Z tohoto místa funguje jako každý jiný útok. Všemi právě zahranými kartami pak založte odhazovací hromádku Kobek.
+
+# first round 31
+The Halberdiers are destroyed and the Combat is won: their card goes to the Bronze discard pile, the Dungeon units leave the board, and Mutare gains 1 Experience (cube one step to the right).
+~ Halapartníci jsou zničeni a souboj je vyhraný: jejich karta jde na bronzovou odhazovací hromádku, jednotky Kobek opustí desku a hrdina Mutare získá 1 zkušenost (kostička o jeden krok doprava).
+
+# first round 32
+Claim the chest on this field: this time the Treasure die is really rolled and its bonus taken (for the meaning of the die icons the reader is sent to the back of the Core Rulebook). A Black cube then marks the field as empty.
+~ Vezměte si obsah truhly na tomto políčku: tentokrát se kostkou pokladu opravdu hodí a její bonus získáte (s významem ikon na kostce knížka odkazuje na konec pravidel základní hry). Černá kostička pak označí políčko jako prázdné.
+
+# first round 33
+Use the last MP to walk back into the Dungeon Town. The Dungeon turn and round 1 are over.
+~ Za poslední bod pohybu se vraťte do města Kobek. Tah Kobek i 1. kolo končí.
+
+# later rounds 1
+Round 2 begins by moving the tracker cube to '2', a space in the lower row: an Astrologers' round. Draw the top Astrologers Proclaim card, read it aloud, carry it out for both players and discard it. Tutorial allowance: a card nobody understands yet may be replaced by the next one.
+~ Na začátku 2. kola posuňte kostičku na počítadle na „2“, pole ve spodní řadě: je Hvězdářské kolo. Vezměte vrchní hvězdářskou vyhlášku, přečtěte ji nahlas, proveďte ji pro oba hráče a odhoďte. Úleva pro výuku: vyhlášku, které zatím nikdo nerozumí, smíte nahradit další.
+
+# later rounds 2
+Round 3 is a Resource round (cube back in the upper row): each player collects the income shown on the income tracks of their Town board. From then on the two round types keep alternating.
+~ 3. kolo je Výrobní kolo (kostička je zpět v horní řadě): každý hráč si vezme příjem, který ukazují ukazatele příjmu na jeho desce města. Od té chvíle se tyto dva typy kol stále střídají.
+
+# later rounds 3
+At the start of every round each player refreshes Movement Points, Town action tokens and Expert uses.
+~ Na začátku každého kola si každý hráč obnoví body pohybu, žetony městských akcí a využití pokročilých efektů.
+
+# later rounds 4
+From round 2 on the normal hand rules apply: at the start of your turn discard down to your hand size if you hold more, then discard any further cards you like, then draw up to your hand size. Hand size is 4 and grows by one at levels III, V and VII. Because nine cards were drawn in round 1, some of them will have to be discarded.
+~ Od 2. kola platí běžná pravidla pro karty v ruce: na začátku tahu odhoďte karty nad svůj limit, pokud jich máte víc. Pak odhoďte jakékoli další karty, které chcete, a nakonec doberte do limitu. Limit karet v ruce je 4 a na úrovních III, V a VII se zvýší o jednu. V 1. kole jste si vzali devět karet, takže některé z nich budete muset odhodit.
+
+# later rounds 5
+Town actions (Build, Population, Spell Book tokens) may be used at any moment outside Combat, also during the opponent's turn and right before a Combat starts. Each token is flipped when used and flips back at the start of the next round.
+~ Městské akce (žetony výstavby, populace a knihy kouzel) smíte použít kdykoli mimo souboj, i během tahu soupeře a těsně před začátkem souboje. Použitý žeton otočte. Na začátku dalšího kola se otočí zpět.
+
+# later rounds 6
+Build: add one building, pay its cost; Dwellings must be built Bronze, then Silver, then Gold. Population: recruit any number of units you can pay for and have the Dwelling for (they arrive on the Few side) and reinforce units to the Pack side if you also own the Citadel. Spell Book: needs a Mage Guild built in an earlier round; the player pays and Searches the Spell deck in the way the Town board states.
+~ Výstavba: přidejte jednu budovu a zaplaťte její cenu. Příbytky se musí stavět v pořadí bronzový, stříbrný, zlatý. Populace: naverbujte libovolný počet jednotek, které zaplatíte a pro které máte příbytek (přicházejí stranou hrstky). Máte-li i Citadelu, můžete jednotky posílit na stranu tlupy. Kniha kouzel: potřebujete Cech mágů postavený v některém dřívějším kole. Zaplaťte a Nahlédněte do balíčku kouzel tak, jak uvádí deska města.
+
+# later rounds 7
+Hiring a Secondary Hero with the Population token is not allowed in this scenario.
+~ Najmout sekundárního hrdinu za žeton populace není v tomto scénáři dovoleno.
+
+# later rounds 8
+Morale matters only for the Dungeon player, because the Necropolis faction can neither gain nor lose Morale.
+~ Morálka má význam jen pro hráče za Kobky, protože frakce Nekropole nemůže morálku získat ani ztratit.
+
+# later rounds 9
+Levelling: silver levels (II, III, V, VII) give a Search (2) of the Ability deck; gold levels IV and VI put the Hero's Specialty card of that level into the hand. Expert uses per round are shown on the Hero card and tracked with Black cubes; Tamika already has one after reaching level II.
+~ Nové úrovně: stříbrné úrovně (II, III, V, VII) dávají Nahlédnutí (2) do balíčku dovedností. Na zlatých úrovních IV a VI si vezmete do ruky kartu zaměření hrdiny pro tuto úroveň. Počet využití pokročilých efektů za kolo ukazuje karta hrdiny a sleduje se černými kostičkami. Hrdinka Tamika má po dosažení úrovně II už jedno.
+
+# later rounds 10
+Experience: 1 for beating a Neutral Army of the Hero's own level, 2 for a higher one, an immediate jump to level VII for winning a Combat that involves Azure Neutral Units; beating the other player's Main Hero also gives 1 (same level) or 2 (higher level).
+~ Zkušenost: 1 za porážku neutrální armády stejné úrovně, jakou má hrdina, 2 za porážku armády vyšší úrovně. Vítězství v souboji s azurovými neutrálními jednotkami posune hrdinu okamžitě na úroveň VII. Porážka hlavního hrdiny druhého hráče dává také 1 (stejná úroveň) nebo 2 (vyšší úroveň).
+
+# later rounds 11
+Cards may be played only on your own turn or in a Combat started against your Hero. New cards go to the hand unless told otherwise. The four effect types (Instant, Activation, Map, Ongoing) are explained, with notes on the 'Necromancy' and 'Diplomacy' Ability cards.
+~ Karty smíte hrát jen ve svém tahu, nebo v souboji zahájeném proti vašemu hrdinovi. Nové karty jdou do ruky, pokud není řečeno jinak. Knížka vysvětluje čtyři typy efektů (okamžitý, aktivační, mapový, dlouhodobý) a přidává poznámky ke kartám dovedností „Necromancy“ a „Diplomacy“.
+
+# later rounds 12
+From now on Neutral Units are drawn at random. Shuffle the four Neutral Unit decks now, leaving Harpies and Halberdiers in the Bronze discard pile. How many cards of which tier are drawn depends on the field's Roman numeral and the Field Difficulty Level Table at normal difficulty (example given: a level III field means two Bronze units and one Silver unit).
+~ Od této chvíle se neutrální jednotky berou náhodně. Teď zamíchejte čtyři balíčky neutrálních jednotek. Harpyje a halapartníky nechte na bronzové odhazovací hromádce. Kolik karet kterého stupně se bere, určuje římská číslice políčka a tabulka obtížnosti setkání dle políček pro normální obtížnost (uvedený příklad: políčko úrovně III znamená dvě bronzové jednotky a jednu stříbrnou).
+
+# later rounds 13
+The opponent controls the Neutral Units: places them (Ranged ones in the backline), must attack with them or, failing that, bring them as near to an enemy unit as they can get, and may not play cards for them. Beaten Neutral Units go to the discard pile of their deck.
+~ Neutrální jednotky ovládá soupeř: rozmístí je (střílející do zadní linie) a musí s nimi zaútočit. Pokud to nejde, musí je co nejvíc přiblížit k nepřátelské jednotce. Karty za ně hrát nesmí. Poražené neutrální jednotky jdou na odhazovací hromádku svého balíčku.
+
+# later rounds 14
+Combat can now last several rounds; cubes are cleared between rounds. Against Bronze, Silver or Gold Neutral Units only one round is free: each further round costs 1 MP, otherwise the Hero retreats to the field it came from, the enemy cards are discarded and a later visit meets a fresh Neutral Army. A player left without units against Neutral Units must retreat as well; an empty unit deck is reset to the scenario's starting units. No such limit applies against Azure Neutral Units or the other Hero.
+~ Souboj teď může trvat několik klání. Mezi nimi se kostičky odstraňují. Proti bronzovým, stříbrným nebo zlatým neutrálním jednotkám je zdarma jen jedno klání a každé další stojí 1 bod pohybu. Jinak hrdina ustoupí na políčko, odkud přišel, karty nepřítele se odhodí a při pozdější návštěvě čeká nová neutrální armáda. Ustoupit musí i hráč, kterému proti neutrálním jednotkám nezbyly žádné jednotky. Prázdný balíček jednotek se obnoví na startovní jednotky scénáře. Proti azurovým neutrálním jednotkám ani proti druhému hrdinovi žádné takové omezení neplatí.
+
+# later rounds 15
+Unit types (Ground, Flying, Ranged), the ranged combat penalty, the five ability icons, the defend action and Paralysis tokens are explained for use in later Combats.
+~ Pro pozdější souboje knížka vysvětluje typy jednotek (pozemní, létající, střílející), bojový postih střílejících jednotek, pět ikon schopností, obrannou akci a žetony ochromení.
+
+# later rounds 16
+Siege rules are optional reading for the rare case that a Hero enters the enemy Town; if the final battle happens in a Town the players may ignore them. Beating units that were sent to defend a Town for 8 Gold does not end the scenario unless the enemy Hero is defeated with them.
+~ Pravidla obléhání jsou nepovinné čtení pro vzácný případ, že hrdina vstoupí do nepřátelského města. Pokud závěrečná bitva proběhne ve městě, smějí je hráči ignorovat. Porážka jednotek, které byly poslány bránit město za 8 zlatých, scénář neukončí, ledaže je s nimi poražen i nepřátelský hrdina.
+
+# later rounds 17
+Flagging the enemy Town brings no reward in this scenario and gives no access to that Town's assets, but a player who goes three full game rounds without their Town loses.
+~ Obsazení nepřátelského města nepřináší v tomto scénáři žádnou odměnu a nezpřístupní vám, co k tomu městu patří. Hráč, který je tři celá kola bez svého města, ale prohrává.
+
+# later rounds 18
+Fields are Visitable (one use, marked with a Black cube), Revisitable or Flaggable; the booklet lists the 17 locations that can turn up on this scenario's tiles (see 'locations').
+~ Políčka jsou k objevení (jedno použití, označí se černou kostičkou), k navštěvování, nebo k vlastnění. Knížka uvádí 17 lokací, které se mohou objevit na dílcích tohoto scénáře (viz „lokace“).
+
+# tutorial only 1
+In round 1 each player draws the whole 9-card starting deck instead of drawing up to the hand limit of 4. The starting decks are therefore never shuffled, and the surplus cards have to be discarded when the normal hand rules start in round 2.
+~ V 1. kole si každý hráč vezme celý startovní balíček 9 karet, místo aby dobral do limitu 4 karet v ruce. Startovní balíčky se proto nikdy nemíchají. Přebytečné karty je nutné odhodit, až ve 2. kole začnou platit běžná pravidla pro karty v ruce.
+
+# tutorial only 2
+The Neutral Units of the two scripted Combats are picked by name from the Bronze deck ('Harpies' for the Necropolis fight, 'Halberdiers' for the Dungeon fight) and placed where the pictures show, instead of being drawn at random and placed by the controlling player.
+~ Neutrální jednotky pro dva předepsané souboje se vyhledají podle jména v bronzovém balíčku (harpyje pro souboj Nekropole, halapartníci pro souboj Kobek) a položí se podle obrázků. Neberou se náhodně a nerozmisťuje je hráč, který je ovládá.
+
+# tutorial only 3
+The four Neutral Unit decks are only sorted during setup; they are shuffled after the scripted round, with the two used cards left in the Bronze discard pile.
+~ Čtyři balíčky neutrálních jednotek se při přípravě jen roztřídí. Zamíchají se až po předepsaném kole a dvě použité karty přitom zůstanou na bronzové odhazovací hromádce.
+
+# tutorial only 4
+Tamika's Treasure die is not rolled: the players simply declare that it showed Experience, so that she reaches level II. Mutare's Treasure die later in the round is rolled normally.
+~ Za hrdinku Tamika se kostkou pokladu nehází: hráči prostě prohlásí, že padla zkušenost, aby dosáhla úrovně II. Za hrdinu Mutare se kostkou pokladu později v tomto kole hází normálně.
+
+# tutorial only 5
+Factions and Heroes are fixed (Necropolis with Tamika, Dungeon with Mutare); players only decide who takes which side.
+~ Frakce a hrdinové jsou pevně dané (Nekropole a hrdinka Tamika, Kobky a hrdina Mutare). Hráči rozhodují jen o tom, kdo si vezme kterou stranu.
+
+# tutorial only 6
+Who chooses a side is settled by each player rolling 2 Resource dice, the higher roller choosing.
+~ Kdo si vybere stranu, rozhodne hod: každý hráč hodí 2 kostkami surovin a vybírá ten, kdo hodí víc.
+
+# tutorial only 7
+The starting player is prescribed: Necropolis, in every round.
+~ Začínající hráč je předepsaný: Nekropole, a to v každém kole.
+
+# tutorial only 8
+No Starting Bonus is taken, although the scenario's difficulty is later given as normal.
+~ Počáteční bonus se nebere, i když je obtížnost scénáře později uvedena jako normální.
+
+# tutorial only 9
+An Astrologers Proclaim card whose effect the players do not yet understand may be set aside and replaced by a new draw.
+~ Hvězdářskou vyhlášku, jejímuž efektu hráči ještě nerozumějí, smějí odložit stranou a vzít místo ní novou.
+
+# tutorial only 10
+Secondary Heroes may not be hired.
+~ Sekundární hrdiny nelze najmout.
+
+# tutorial only 11
+Rules that do not matter here, surrendering to another player among them, are left out.
+~ Pravidla, na kterých tu nezáleží, jsou vynechána, mimo jiné možnost vzdát se jinému hráči.
+
+# tutorial only 12
+If the last battle is fought in a Town, the players may skip the siege rules (Walls, Gate, Arrow Tower).
+~ Pokud se poslední bitva odehraje ve městě, smějí hráči vynechat pravidla obléhání (hradby, brána, střílna).
+
+# tutorial only 13
+Flagging the enemy Town gives no reward (a scenario setting rather than a rule change).
+~ Obsazení nepřátelského města nedává odměnu (je to nastavení scénáře, ne změna pravidel).
+
+# victory
+Defeat the other player's Hero in Combat. That Combat starts when a Hero enters the field occupied by the other Hero: the attacker deploys first, then the defender, both may play cards from their hands, and Combat rounds are played until one side has no units left; the player who still has units wins the scenario (p20). If no such Combat has begun by the end of round 8, it is triggered automatically once the Dungeon player has finished that round's turn, and the Dungeon player counts as the attacker (p20). A player also loses after three full game rounds without their own Town (p26, p29). Beating units that defend a Town without their Hero (the 8 Gold defence) does not win the scenario (p25).
+~ Porazte hrdinu druhého hráče v souboji. Tento souboj začíná, když hrdina vstoupí na políčko, na kterém stojí druhý hrdina: nejdřív rozmisťuje útočník, potom obránce, oba smějí hrát karty z ruky a klání se hrají, dokud jedné straně nezbude žádná jednotka. Hráč, který ještě jednotky má, vyhrává scénář (s. 20). Pokud do konce 8. kola žádný takový souboj nezačal, spustí se automaticky, jakmile hráč za Kobky dokončí svůj tah v tomto kole. Jako útočník se počítá hráč za Kobky (s. 20). Hráč prohrává také po třech celých kolech bez vlastního města (s. 26, s. 29). Porážka jednotek, které brání město bez svého hrdiny (obrana za 8 zlatých), k vítězství ve scénáři nestačí (s. 25).
+
+# round limit
+No fixed last round is printed. The final Combat is forced after the Dungeon player's turn in round 8 if it has not started earlier (p20). The Round tracker pictured on p8 and p19 has slots 1 to 16.
+~ Pevné poslední kolo není vytištěno. Pokud závěrečný souboj nezačal dřív, je vynucen po tahu hráče za Kobky v 8. kole (s. 20). Počítadlo kol na obrázcích na s. 8 a s. 19 má výřezy 1 až 16.

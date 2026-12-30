@@ -17,3 +17,13 @@ Ivor is represented by one of the two Castle Faction Hero models (player's choic
 ~ Use a Castle Hero model of your choice for Ivor. Keep it beside the map until the story brings him in.
 Melodia and Thorgrim are represented by the two Castle Faction Hero models, kept beside the map until the story places them.
 ~ Use the two Castle Hero models for Melodia and Thorgrim. Keep them beside the map until the story places them.
+Only 15 Gold and 1 Valuable are listed. Building Materials are not mentioned at all (no '0 x' entry as in other scenarios), so the value is null; presumably the player starts with none.
+~ Only 15 Gold and 1 Valuable are listed. Building Materials are not mentioned at all (other scenarios print '0 x'); presumably the player starts with none.
+Paragraphs can tell the player to write down keywords and to follow further paragraphs; their content is not reproduced in this data set.
+~ Paragraphs can tell the player to write down keywords and to follow further paragraphs. Their texts are only in the book.
+Not a tile: Subterranean Gate tokens named in the NOTE under the MAP SETUP list; kept here so the count is machine-readable. The layout only shows which two tiles each token joins; the exact fields are chosen by the players under the Gate rules (p4).
+~ These are Subterranean Gate tokens, not tiles. The layout only shows which two tiles each token joins; the players choose the exact fields under the Gate rules (p4).
+Not a tile: Subterranean Gate token(s) named in the NOTE under the MAP SETUP list; kept here so the count is machine-readable. The layout shows which two tiles each token joins. Here: N3 and N5.
+~ These are Subterranean Gate tokens, not tiles. The layout shows which two tiles each token joins. Here: N3 and N5.
+Not a tile: Subterranean Gate token(s) named in the NOTE under the MAP SETUP list; kept here so the count is machine-readable. The layout shows which two tiles each token joins. Here: Center tile <-> one Subterranean tile, and one surface Near tile <-> the other Subterranean tile.
+~ These are Subterranean Gate tokens, not tiles. The layout shows which two tiles each token joins. Here: the Center tile and one Subterranean tile, and one surface Near tile and the other Subterranean tile.

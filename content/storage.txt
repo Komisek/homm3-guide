@@ -218,6 +218,7 @@ title: Five sealed card packs
 title.cs: Pět zapečetěných balíčků karet
 confidence: photo
 layer: 3
+state: sealed
 s The labels are read, the cards inside are not checked one by one.
 ~ Popisky jsou přečtené, karty uvnitř nejsou ověřené po jedné.
 - Stronghold, Conflux and Cove: one pack each
@@ -230,6 +231,7 @@ title: Four token sheets
 title.cs: Čtyři archy žetonů
 confidence: photo
 layer: 3
+state: unpunched
 s Not punched out yet.
 ~ Zatím nevyloupané.
 - Resources, damage, attack/weakness, time, movement, morale, whirlpools, force fields, gates, monoliths and other markers

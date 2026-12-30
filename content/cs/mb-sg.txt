@@ -1,0 +1,1437 @@
+# Czech texts of the scope 'mb-sg'. Format and style: docs/translation-guide.md.
+
+# mb-sg/savaging-the-scavengers tile note 1
+Dungeon Starting tile; drawn face-down in the layout
+~ Startovní dílek Kobek; na nákresu leží lícem dolů
+
+# mb-sg/savaging-the-scavengers tile note 2
+Dungeon Far tiles; which one goes to which position is not specified
+~ Daleké dílky Kobek; který patří na které místo, kniha neuvádí
+
+# mb-sg/savaging-the-scavengers tile note 3
+Dungeon Near tiles; which one goes to which position is not specified
+~ Blízké dílky Kobek; který patří na které místo, kniha neuvádí
+
+# mb-sg/savaging-the-scavengers factions
+The player must play the Dungeon faction with the hero Mutare (this scenario offers no hero choice). The two AI enemies, Caomham and Preuet (AI faction printed as Dungeon), are represented on the map by the two Castle Faction Hero models.
+~ Musíte hrát za frakci Kobky s hrdinou Mutare (tento scénář výběr hrdiny nenabízí). Dva nepřátele AI, hrdiny Caomham a Preuet (jako frakce AI jsou uvedeny Kobky), zastupují na mapě dvě figurky hrdinů Hradu.
+
+# mb-sg/savaging-the-scavengers map layout
+Six tiles, all drawn face-down (backs only, no tile IDs). The Starting tile (I) is in the middle of a vertical arrangement. One Far tile hangs below it and carries the hero portrait on its lowest field - the player's start. Two more Far tiles sit above the Starting tile, to the upper left and upper right. The two Near tiles form the top row: one nested above and between the two upper Far tiles, the other further right, above the right-hand Far tile. The player's own Town is therefore on a tile they have to reach and capture first.
+~ Šest dílků, všechny zakreslené lícem dolů (jen ruby, bez ID dílků). Startovní dílek (I) leží uprostřed svislé sestavy. Pod ním je jeden daleký dílek a na jeho nejnižším políčku je portrét hrdiny - tam začínáte. Další dva daleké dílky leží nad startovním dílkem, vlevo nahoře a vpravo nahoře. Dva blízké dílky tvoří horní řadu: jeden je vklíněný nahoře mezi dva horní daleké dílky, druhý leží dál vpravo, nad pravým dalekým dílkem. Vaše vlastní město tedy leží na dílku, na který se nejdřív musíte dostat a který musíte dobýt.
+
+# mb-sg/savaging-the-scavengers resources note
+Printed as 'Starting Resources: None'.
+~ V knize stojí „Starting Resources: None“ (žádné startovní suroviny).
+
+# mb-sg/savaging-the-scavengers income note
+No income line is printed. An additional rule forbids producing any resources (and recruiting through Town buildings) until the Town on the Starting tile has been conquered; what the capture yields is listed in the spoiler-flagged items.
+~ Řádek s příjmem v knize není. Další pravidlo zakazuje produkovat jakékoli suroviny (a verbovat v budovách města), dokud není dobyto město na startovním dílku. Co jeho dobytí přinese, najdete v položkách označených jako spoiler.
+
+# mb-sg/savaging-the-scavengers unit 1
+A Few Troglodytes
+~ hrstka troglodytů
+
+# mb-sg/savaging-the-scavengers unit 2
+A Few Harpies
+~ hrstka harpyjí
+
+# mb-sg/savaging-the-scavengers unit 3
+A Few Evil Eyes
+~ hrstka zlohledů
+
+# mb-sg/savaging-the-scavengers bonus
+Choose one of three bonuses: add A Few Medusas to the army; or Reinforce the Troglodytes and the Harpies; or Search (4) the Artifact deck. No difficulty-level variants are printed.
+~ Vyberte si jeden ze tří bonusů: přidejte do armády hrstku medúz; nebo posilte troglodyty a harpyje; nebo Nahlédněte (4) do balíčku artefaktů. Varianty podle obtížnosti kniha neuvádí.
+
+# mb-sg/savaging-the-scavengers enemies
+AI faction: Dungeon. Enemy Heroes: Caomham and Preuet. Caomham's army: a Neutral Army one level higher than the player's Hero level, plus 1 Arrow Tower card, 3 Wall cards and 1 Gate card. Preuet's army: A Few Black Dragons and 2 random Silver-tier Neutral Units (footnote: look the card up in the relevant Neutral Unit deck before the scenario). AI decks: Caomham 2 Might + 2 Magic cards; Preuet 2 Might + 2 Magic cards. Enemy Spell deck: 2 Fire Shield + 2 Blind Spell cards - one deck shared by all AI enemies and reset after each Combat. No difficulty modifiers are printed.
+~ Frakce AI: Kobky. Nepřátelští hrdinové: Caomham a Preuet. Armáda hrdiny Caomham: neutrální armáda o jednu úroveň vyšší, než je úroveň vašeho hrdiny, a k ní 1 karta střílny, 3 karty hradby a 1 karta brány. Armáda hrdiny Preuet: hrstka černých draků a 2 náhodné neutrální jednotky stříbrného stupně (poznámka pod čarou: kartu si před scénářem vyhledejte v příslušném balíčku neutrálních jednotek). Balíčky AI: Caomham 2 karty síly + 2 karty magie; Preuet 2 karty síly + 2 karty magie. Nepřátelský balíček kouzel: 2 karty kouzla Fire Shield + 2 karty kouzla Blind - jeden balíček společný pro všechny nepřátele AI, po každém souboji se obnoví. Úpravy podle obtížnosti kniha neuvádí.
+
+# mb-sg/savaging-the-scavengers rule 1
+The two Castle Faction Hero models stand in for Caomham and Preuet; they wait beside the map until the timed events bring them in.
+~ Hrdiny Caomham a Preuet zastupují dvě figurky hrdinů Hradu. Čekají vedle mapy, dokud je do hry nepřivedou časované události.
+
+# mb-sg/savaging-the-scavengers rule 2
+The Dungeon Hero starts on the empty field of the Far tile at the very bottom of the layout. That empty field has to be the lowest point of the whole map; if the empty field is the tile's centre hex, the tile may be oriented freely.
+~ Hrdina Kobek začíná na prázdném políčku dalekého dílku, který je na nákresu úplně dole. Toto prázdné políčko musí být nejnižším místem celé mapy. Pokud je prázdné políčko uprostřed dílku, smíte dílek natočit libovolně.
+
+# mb-sg/savaging-the-scavengers rule 3
+The Hero's Experience Level cannot rise above Level 4.
+~ Úroveň zkušenosti hrdiny nemůže stoupnout nad úroveň 4.
+
+# mb-sg/savaging-the-scavengers rule 4
+Gold-tier Dwellings cannot be built.
+~ Zlaté příbytky nelze postavit.
+
+# mb-sg/savaging-the-scavengers rule 5
+Until the Town has been conquered, the player can neither Recruit through Town buildings nor produce resources.
+~ Dokud není město dobyto, nemůžete verbovat v budovách města ani produkovat suroviny.
+
+# mb-sg/savaging-the-scavengers rule 6
+No second (Secondary) Hero may be recruited.
+~ Druhého (sekundárního) hrdinu nelze naverbovat.
+
+# mb-sg/savaging-the-scavengers rule 7
+Caomham never moves.
+~ Hrdina Caomham se nikdy nepohybuje.
+
+# mb-sg/savaging-the-scavengers rule 8
+Preuet moves after the player's turn has ended.
+~ Hrdina Preuet se pohybuje po skončení vašeho tahu.
+
+# mb-sg/savaging-the-scavengers rule 9
+Visiting an Obelisk gives the player nothing.
+~ Za návštěvu Obelisku nic nezískáte.
+
+# mb-sg/savaging-the-scavengers rule 10
+All borders printed on the Dungeon Starting tile are ignored.
+~ Všechny okraje vytištěné na startovním dílku Kobek ignorujte.
+
+# mb-sg/savaging-the-scavengers rule 11
+The Town on the Starting tile is defended by a level III Neutral Army. Capturing it gives: a Bronze Dwelling, a City Hall, +25 Gold, +6 Building Materials, +3 Valuables and a production of 15 Gold (printed in red inside the first story section, p6).
+~ Město na startovním dílku brání neutrální armáda úrovně III. Za jeho dobytí získáte: bronzový příbytek, Radnici, +25 zlatých, +6 stavebních materiálů, +3 cennosti a produkci 15 zlatých (vytištěno červeně v první části příběhu, s. 6).
+
+# mb-sg/savaging-the-scavengers win 1
+Defeat both Enemy Heroes, Caomham and Preuet.
+~ Porazte oba nepřátelské hrdiny, Caomham a Preuet.
+
+# mb-sg/savaging-the-scavengers loss 2
+Reaching the end of round 11 (printed under Timed Events, not in the Lose line).
+~ Skončí 11. kolo (uvedeno u časovaných událostí, ne v řádku o prohře).
+
+# mb-sg/savaging-the-scavengers round limit
+At the end of the 11th round the player loses the scenario outright.
+~ Na konci 11. kola scénář rovnou prohrajete.
+
+# mb-sg/savaging-the-scavengers event 1
+Read the story section "The Weak Must Fall".
+~ Přečtěte si část příběhu „The Weak Must Fall“.
+
+# mb-sg/savaging-the-scavengers event 2 trigger
+round 1 - inside story section "The Weak Must Fall"
+~ 1. kolo - v části příběhu „The Weak Must Fall“
+
+# mb-sg/savaging-the-scavengers event 2
+The section reveals that the Town on the Starting tile is guarded by a level III Neutral Army and lists the rewards for capturing it: a Bronze Dwelling, a City Hall, +25 Gold, +6 Building Materials, +3 Valuables, and a production of 15 Gold.
+~ Tato část prozradí, že město na startovním dílku hlídá neutrální armáda úrovně III, a uvádí odměny za jeho dobytí: bronzový příbytek, Radnici, +25 zlatých, +6 stavebních materiálů, +3 cennosti a produkci 15 zlatých.
+
+# mb-sg/savaging-the-scavengers event 3
+Caomham's model is placed on the Obelisk nearest to the player's Main Hero. If no Obelisk has been discovered yet, Caomham appears as soon as the first Obelisk is discovered.
+~ Postavte figurku hrdiny Caomham na Obelisk, který je nejblíž vašemu hlavnímu hrdinovi. Pokud ještě žádný Obelisk není objevený, hrdina Caomham se objeví, jakmile je objeven první Obelisk.
+
+# mb-sg/savaging-the-scavengers event 4
+Among the discovered tiles, find the top-leftmost blocked field and put Preuet's model on it.
+~ Na objevených dílcích najděte blokované políčko nejvíc vlevo nahoře a postavte na něj figurku hrdiny Preuet.
+
+# mb-sg/savaging-the-scavengers event 6 trigger
+when the Town on the Starting tile is captured
+~ když dobudete město na startovním dílku
+
+# mb-sg/savaging-the-scavengers event 6
+Read the story section "Gloom Cave" (narrative only; the rewards are the ones listed in the round-1 section).
+~ Přečtěte si část příběhu „Gloom Cave“ (jen vyprávění; odměny jsou ty, které uvádí část pro 1. kolo).
+
+# mb-sg/savaging-the-scavengers event 7 trigger
+when the scenario is completed (both Enemy Heroes defeated)
+~ když je scénář dokončen (oba nepřátelští hrdinové jsou poraženi)
+
+# mb-sg/savaging-the-scavengers event 7
+Read the story section "Just Getting Started".
+~ Přečtěte si část příběhu „Just Getting Started“.
+
+# mb-sg/savaging-the-scavengers component 1
+2 Castle Faction Hero models (stand-ins for Caomham and Preuet)
+~ 2 figurky hrdinů Hradu (zastupují hrdiny Caomham a Preuet)
+
+# mb-sg/savaging-the-scavengers component 2
+Arrow Tower card (1), Wall cards (3), Gate card (1) for Caomham's army
+~ karta střílny (1), karty hradby (3), karta brány (1) pro armádu hrdiny Caomham
+
+# mb-sg/savaging-the-scavengers component 3
+Black Dragons unit card (A Few side) for Preuet's army
+~ karta jednotky černých draků (strana hrstky) pro armádu hrdiny Preuet
+
+# mb-sg/savaging-the-scavengers component 4
+Silver Neutral Unit deck (2 random units)
+~ balíček stříbrných neutrálních jednotek (2 náhodné jednotky)
+
+# mb-sg/savaging-the-scavengers component 5
+Spell cards for the Enemy Spell deck: 2 Fire Shield, 2 Blind
+~ karty kouzel pro nepřátelský balíček kouzel: 2 x Fire Shield, 2 x Blind
+
+# mb-sg/savaging-the-scavengers component 6
+AI deck cards: Might and Magic cards
+~ karty balíčku AI: karty síly a magie
+
+# mb-sg/savaging-the-scavengers component 7
+Dungeon map tiles S2, F2, F5, F8, N2, N5
+~ dílky mapy Kobek S2, F2, F5, F8, N2, N5
+
+# mb-sg/blood-of-the-dragon-father tile note 1
+Dungeon Starting tile; face-up in the layout
+~ Startovní dílek Kobek; na nákresu leží lícem nahoru
+
+# mb-sg/blood-of-the-dragon-father tile note 2
+Dungeon Far tiles
+~ Daleké dílky Kobek
+
+# mb-sg/blood-of-the-dragon-father tile note 3
+Dungeon Near tiles
+~ Blízké dílky Kobek
+
+# mb-sg/blood-of-the-dragon-father tile note 4
+Dragon Utopia Center Map tile; drawn face-up in the layout
+~ Středový dílek mapy s Dračí utopií; na nákresu leží lícem nahoru
+
+# mb-sg/blood-of-the-dragon-father factions
+The player plays the Dungeon faction and chooses one of two heroes, Mutare or Alamar. The AI side (faction printed as Dungeon) consists of the moving 'Ordwald Vanguard', represented by one of the two Castle Faction Hero models (player's pick), and the stationary 'Dragon Guardians' army at the Dragon Utopia.
+~ Hrajete za frakci Kobky a vyberete si jednoho ze dvou hrdinů, Mutare, nebo Alamar. Stranu AI (jako frakce jsou uvedeny Kobky) tvoří pohyblivý „Ordwald Vanguard“, kterého zastupuje jedna ze dvou figurek hrdinů Hradu (podle vaší volby), a nehybná armáda „Dragon Guardians“ u Dračí utopie.
+
+# mb-sg/blood-of-the-dragon-father map layout
+Seven tiles. The Dungeon Starting tile is face-up in the upper middle with the hero portrait on its central (Town) field. Three face-down Far tiles surround it: one to the upper left, one to the upper right and one to the lower right. Two face-down Near tiles lie side by side along the bottom, the right-hand one below the Starting tile and beside the lower-right Far tile. A second face-up tile - a fortress in its centre hex, i.e. the Dragon Utopia Center tile - is drawn at the far left, attached to the upper-left side of the left-hand Near tile, so it is reached from the Starting tile by way of the Near tiles. No tile IDs are printed in the picture.
+~ Sedm dílků. Startovní dílek Kobek leží lícem nahoru v horní části uprostřed a na jeho prostředním políčku (město) je portrét hrdiny. Obklopují ho tři daleké dílky lícem dolů: jeden vlevo nahoře, jeden vpravo nahoře a jeden vpravo dole. Při dolním okraji leží vedle sebe dva blízké dílky lícem dolů, pravý z nich pod startovním dílkem a vedle pravého dolního dalekého dílku. Druhý dílek lícem nahoru - s pevností na prostředním políčku, tedy středový dílek s Dračí utopií - je zakreslený úplně vlevo a přiléhá k levé horní straně levého blízkého dílku. Ze startovního dílku se k němu tedy dostanete přes blízké dílky. Na nákresu nejsou žádná ID dílků.
+
+# mb-sg/blood-of-the-dragon-father income note
+Printed only as a modifier: additional +5 Gold production (base income not stated in this book).
+~ Uvedeno jen jako úprava: dalších +5 k produkci zlata (základní příjem tato kniha neuvádí).
+
+# mb-sg/blood-of-the-dragon-father bonus
+Choose one of three bonuses: Search (3) the Artifact deck; or +4 Valuables; or Reinforce the Evil Eyes, Troglodytes and Harpies. No difficulty-level variants are printed, but from round 1 every Combat encounter on the map counts as one difficulty level higher.
+~ Vyberte si jeden ze tří bonusů: Nahlédněte (3) do balíčku artefaktů; nebo +4 cennosti; nebo posilte zlohledy, troglodyty a harpyje. Varianty podle obtížnosti kniha neuvádí, ale od 1. kola se každý souboj na mapě počítá, jako by jeho obtížnost byla o jednu úroveň vyšší.
+
+# mb-sg/blood-of-the-dragon-father enemies
+AI faction: Dungeon. Listed Enemy Heroes: Ordwald Vanguard and Dragon Guardians. Ordwald Vanguard's army: Sharpshooters (Silver tier, looked up in the Neutral Unit deck), 2 x Golems (Gold tier - keep drawing from that Neutral Unit deck until two Golems cards have turned up, then shuffle the other drawn cards back) and Enchanters (Gold tier, looked up). Dragon Guardians' army: 2 random Azure-tier Neutral Units and 1 random Gold-tier Neutral Unit, drawn from the relevant decks. AI decks: Ordwald Vanguard 3 Might + 2 Magic cards; Dragon Guardians 5 Might + 1 Skill card. Ordwald Vanguard's Spell deck: 2 Curse Spell cards. Dragon Guardians' skill: the Armorer Ability card. No Spell deck is listed for the Dragon Guardians and no difficulty modifiers are printed in the setup.
+~ Frakce AI: Kobky. Uvedení nepřátelští hrdinové: Ordwald Vanguard a Dragon Guardians. Armáda Ordwald Vanguard: Sharpshooters (stříbrný stupeň, vyhledejte v balíčku neutrálních jednotek), 2 x Golems (zlatý stupeň - z balíčku neutrálních jednotek tohoto stupně berte karty, dokud se neobjeví dvě karty Golems, a ostatní vzaté karty pak zamíchejte zpět) a Enchanters (zlatý stupeň, vyhledejte). Armáda Dragon Guardians: 2 náhodné neutrální jednotky azurového stupně a 1 náhodná neutrální jednotka zlatého stupně, vzaté z příslušných balíčků. Balíčky AI: Ordwald Vanguard 3 karty síly + 2 karty magie; Dragon Guardians 5 karet síly + 1 karta dovedností. Balíček kouzel Ordwald Vanguard: 2 karty kouzla Curse. Dovednost Dragon Guardians: karta dovednosti Armorer. Pro Dragon Guardians kniha neuvádí balíček kouzel a v přípravě nejsou žádné úpravy podle obtížnosti.
+
+# mb-sg/blood-of-the-dragon-father rule 1
+Use a Castle Hero model of your choice for the moving enemy. Keep it beside the map until the story places it.
+~ Pro pohyblivého nepřítele použijte libovolnou figurku hrdiny Hradu. Nechte ji vedle mapy, dokud ji příběh neumístí.
+
+# mb-sg/blood-of-the-dragon-father rule 2
+The Dungeon Hero starts on the Town field of the Dungeon Starting tile.
+~ Hrdina Kobek začíná na políčku města na startovním dílku Kobek.
+
+# mb-sg/blood-of-the-dragon-father rule 3
+Visiting an Obelisk stops Ordwald Vanguard from moving for one turn.
+~ Když navštívíte Obelisk, Ordwald Vanguard se jeden tah nepohybuje.
+
+# mb-sg/blood-of-the-dragon-father rule 4
+All borders on the Starting tile are ignored.
+~ Všechny okraje na startovním dílku ignorujte.
+
+# mb-sg/blood-of-the-dragon-father rule 5
+The Enemy Hero ignores everything else and heads for the Dragon Utopia by the shortest path. It does not hunt the player, but if both end up on the same field it attacks the player's Hero.
+~ Nepřátelský hrdina si ničeho jiného nevšímá a jde nejkratší cestou k Dračí utopii. Vašeho hrdinu nepronásleduje, ale pokud se oba ocitnou na stejném políčku, zaútočí na něj.
+
+# mb-sg/blood-of-the-dragon-father rule 6
+Enemy Heroes move after the player's turn has ended.
+~ Nepřátelští hrdinové se pohybují po skončení vašeho tahu.
+
+# mb-sg/blood-of-the-dragon-father rule 7
+Entering the Dragon Utopia field starts a fight against the Dragon Guardians' army.
+~ Vstup na políčko Dračí utopie zahájí souboj s armádou Dragon Guardians.
+
+# mb-sg/blood-of-the-dragon-father win 1
+Defeat the enemy army in the Dragon Utopia (the Dragon Guardians). Defeating Ordwald Vanguard is optional.
+~ Porazte nepřátelskou armádu v Dračí utopii (Dragon Guardians). Porazit Ordwald Vanguard nemusíte.
+
+# mb-sg/blood-of-the-dragon-father loss 1
+Ordwald Vanguard reaches the Dragon Utopia.
+~ Ordwald Vanguard dorazí do Dračí utopie.
+
+# mb-sg/blood-of-the-dragon-father round limit
+At the end of the 11th round the player fails the scenario.
+~ Na konci 11. kola scénář prohrajete.
+
+# mb-sg/blood-of-the-dragon-father event 1
+Read the story section "The Edge". From this turn until the end of the scenario the difficulty level of every Combat encounter on the map is raised by one (the book points to the Field Difficulty Level Table, Core Rulebook p35).
+~ Přečtěte si část příběhu „The Edge“. Od tohoto tahu do konce scénáře je obtížnost každého souboje na mapě o jednu úroveň vyšší (kniha odkazuje na tabulku obtížnosti setkání dle políček, pravidla základní hry, s. 35).
+
+# mb-sg/blood-of-the-dragon-father event 2 trigger
+round 1 - inside story section "The Edge"
+~ 1. kolo - v části příběhu „The Edge“
+
+# mb-sg/blood-of-the-dragon-father event 2
+The Hero immediately gains one level (Search (2) the Ability deck). At the end of the Main Hero's movement this round the player picks one: (a) fight a level III Neutral Army at once - it counts as the attacker and the fight can be extended without paying the MP; winning it gives a Secondary Hero; or (b) take 1 additional Movement Point and give up recruiting a Secondary Hero for the rest of the scenario.
+~ Hrdina okamžitě získá jednu úroveň (Nahlédněte (2) do balíčku dovedností). Na konci pohybu hlavního hrdiny v tomto kole vyberte jedno: (a) hned bojujte s neutrální armádou úrovně III - ta se počítá jako útočník a souboj smíte prodloužit bez placení bodů pohybu; za vítězství získáte sekundárního hrdinu; nebo (b) vezměte si 1 bod pohybu navíc a do konce scénáře se vzdejte možnosti naverbovat sekundárního hrdinu.
+
+# mb-sg/blood-of-the-dragon-father event 3
+Read the story section "Time is Running Out".
+~ Přečtěte si část příběhu „Time is Running Out“.
+
+# mb-sg/blood-of-the-dragon-father event 4 trigger
+round 4 - inside story section "Time is Running Out"
+~ 4. kolo - v části příběhu „Time is Running Out“
+
+# mb-sg/blood-of-the-dragon-father event 4
+The model for Ordwald's Vanguard is placed on the blocked field of the top-right Far tile; if that tile is still undiscovered it is discovered first.
+~ Postavte figurku Ordwald Vanguard na blokované políčko pravého horního dalekého dílku. Pokud tento dílek ještě není objevený, nejdřív ho objevte.
+
+# mb-sg/blood-of-the-dragon-father event 5
+The scenario is lost when this round ends.
+~ Když toto kolo skončí, scénář je prohraný.
+
+# mb-sg/blood-of-the-dragon-father event 6 trigger
+when the Hero enters the Dragon Utopia field
+~ když hrdina vstoupí na políčko Dračí utopie
+
+# mb-sg/blood-of-the-dragon-father event 6
+Read the story section "Dragon Guardians", then fight the Dragon Guardians' army.
+~ Přečtěte si část příběhu „Dragon Guardians“, potom bojujte s armádou Dragon Guardians.
+
+# mb-sg/blood-of-the-dragon-father event 7 trigger
+when the scenario is completed (Combat in the Dragon Utopia won)
+~ když je scénář dokončen (souboj v Dračí utopii je vyhraný)
+
+# mb-sg/blood-of-the-dragon-father event 7
+Read the closing story section, referred to as "The End of Race" (its heading reads "The End of the Race").
+~ Přečtěte si závěrečnou část příběhu. Kniha na ni odkazuje jako na „The End of Race“ (její nadpis zní „The End of the Race“).
+
+# mb-sg/blood-of-the-dragon-father component 2
+1 Castle Faction Hero model (stand-in for Ordwald Vanguard)
+~ 1 figurka hrdiny Hradu (zastupuje Ordwald Vanguard)
+
+# mb-sg/blood-of-the-dragon-father component 3
+Neutral Unit cards: Sharpshooters (Silver), 2 Golems (Gold), Enchanters (Gold)
+~ karty neutrálních jednotek: Sharpshooters (stříbrná), 2 x Golems (zlaté), Enchanters (zlatá)
+
+# mb-sg/blood-of-the-dragon-father component 4
+Azure and Gold Neutral Unit decks (random units for the Dragon Guardians)
+~ balíčky azurových a zlatých neutrálních jednotek (náhodné jednotky pro Dragon Guardians)
+
+# mb-sg/blood-of-the-dragon-father component 5
+Armorer Ability card (Dragon Guardians' skill)
+~ karta dovednosti Armorer (dovednost Dragon Guardians)
+
+# mb-sg/blood-of-the-dragon-father component 6
+Curse Spell cards (2)
+~ karty kouzla Curse (2)
+
+# mb-sg/blood-thirsty tile note 4
+Dragon Utopia Center Map tile; drawn face-down in the layout
+~ Středový dílek mapy s Dračí utopií; na nákresu leží lícem dolů
+
+# mb-sg/blood-thirsty factions
+The player plays the Dungeon faction and chooses Mutare or Alamar. Four AI enemies (faction printed as Dungeon) - First Lord, Second Lord, Third Lord and Ordwald - are represented by the four Faction Hero models of the Castle and Necropolis factions.
+~ Hrajete za frakci Kobky a vyberete si hrdinu Mutare, nebo Alamar. Čtyři nepřátele AI (jako frakce jsou uvedeny Kobky) - First Lord, Second Lord, Third Lord a Ordwald - zastupují čtyři figurky hrdinů Hradu a Nekropole.
+
+# mb-sg/blood-thirsty map layout
+Seven tiles in two rows. Bottom row from left to right: Far, Near, the face-up Dungeon Starting tile with the hero portrait on its central field, Near, Far. Top row: the Center tile (face-down, back VI-VII) above the junction of the left Near tile and the Starting tile, and the third Far tile to its right, above the junction of the Starting tile and the right Near tile. Every tile except the Starting tile is face-down; no tile IDs are printed. The outer Far tiles are the 'leftmost' and 'rightmost' Far tiles on which enemy heroes appear.
+~ Sedm dílků ve dvou řadách. Dolní řada zleva doprava: daleký, blízký, startovní dílek Kobek lícem nahoru s portrétem hrdiny na prostředním políčku, blízký, daleký. Horní řada: středový dílek (lícem dolů, rub VI-VII) nad spojem levého blízkého a startovního dílku a napravo od něj třetí daleký dílek, nad spojem startovního a pravého blízkého dílku. Všechny dílky kromě startovního leží lícem dolů; ID dílků na nákresu nejsou. Krajní daleké dílky jsou ty „nejvíc vlevo“ a „nejvíc vpravo“, na kterých se objevují nepřátelští hrdinové.
+
+# mb-sg/blood-thirsty income note
+Printed only as modifiers: additional +1 Valuable production and additional +5 Gold production (base income not stated in this book).
+~ Uvedeno jen jako úpravy: další +1 k produkci cenností a dalších +5 k produkci zlata (základní příjem tato kniha neuvádí).
+
+# mb-sg/blood-thirsty unit 2
+A Few Minotaurs
+~ hrstka minotaurů
+
+# mb-sg/blood-thirsty unit 3
+A Few Medusas
+~ hrstka medúz
+
+# mb-sg/blood-thirsty bonus
+Choose one of three bonuses: add A Few Black Dragons to the army; or add a random Dragon from the Azure deck to the army; or Reinforce the Harpies, Minotaurs and Medusas. No difficulty-level variants are printed, but from round 3 every Combat encounter on the map counts as one difficulty level higher.
+~ Vyberte si jeden ze tří bonusů: přidejte do armády hrstku černých draků; nebo přidejte do armády náhodnou jednotku draků (Dragons) z azurového balíčku; nebo posilte harpyje, minotaury a medúzy. Varianty podle obtížnosti kniha neuvádí, ale od 3. kola se každý souboj na mapě počítá, jako by jeho obtížnost byla o jednu úroveň vyšší.
+
+# mb-sg/blood-thirsty enemies
+AI faction: Dungeon. Enemy Heroes: First Lord, Second Lord, Third Lord, Ordwald. Armies - First Lord: A Pack of Troglodytes, A Pack of Evil Eyes, 1 random Gold-tier Neutral Unit. Second Lord: A Few Manticores plus 1 Neutral Army at Level 4. Third Lord: A Pack of Manticores, 1 random Gold-tier Neutral Unit, 1 Neutral Army at Level 4. Ordwald: A Pack of Manticores, 1 random Azure-tier Neutral Unit, 1 Neutral Army at Level 4. The size of each Level 4 Neutral Army follows the Field Difficulty Level Table (Core Rulebook p35). AI decks: one Lords' deck of 3 Might + 1 Magic card shared by the three Lords; Ordwald's deck 5 Might + 2 Magic cards. Spell decks: Lords' Spell deck 1 Blind + 2 Magic Arrow (shared); Ordwald's Spell deck 2 Slow + 2 Stone Skin + 1 Blind. The Lords' AI and Spell decks are reset after each Combat.
+~ Frakce AI: Kobky. Nepřátelští hrdinové: First Lord, Second Lord, Third Lord, Ordwald. Armády - First Lord: tlupa troglodytů, tlupa zlohledů, 1 náhodná neutrální jednotka zlatého stupně. Second Lord: hrstka mantikor a 1 neutrální armáda úrovně 4. Third Lord: tlupa mantikor, 1 náhodná neutrální jednotka zlatého stupně, 1 neutrální armáda úrovně 4. Ordwald: tlupa mantikor, 1 náhodná neutrální jednotka azurového stupně, 1 neutrální armáda úrovně 4. Velikost každé neutrální armády úrovně 4 určuje tabulka obtížnosti setkání dle políček (pravidla základní hry, s. 35). Balíčky AI: jeden balíček lordů (3 karty síly + 1 karta magie), společný pro všechny tři lordy; balíček hrdiny Ordwald: 5 karet síly + 2 karty magie. Balíčky kouzel: balíček lordů 1 x Blind + 2 x Magický šíp (společný); balíček hrdiny Ordwald 2 x Slow + 2 x Stone Skin + 1 x Blind. Balíček AI i balíček kouzel lordů se po každém souboji obnoví.
+
+# mb-sg/blood-thirsty rule 1
+Use the four Hero models of Castle and Necropolis for the four Enemy Heroes. Keep them beside the map until you need them.
+~ Pro čtyři nepřátelské hrdiny použijte čtyři figurky hrdinů Hradu a Nekropole. Nechte je vedle mapy, dokud je nebudete potřebovat.
+
+# mb-sg/blood-thirsty rule 3
+Borders on the Starting tile are ignored.
+~ Okraje na startovním dílku ignorujte.
+
+# mb-sg/blood-thirsty rule 4
+At the Dragon Utopia the player may Recruit Dragons - any one Dragons unit from the Azure Neutral Units deck - at the price printed on the card. Gold-tier Dwellings are required for this, and the army may never hold more than two Dragon units.
+~ V Dračí utopii smíte naverbovat draky - libovolnou jednu jednotku draků (Dragons) z balíčku azurových neutrálních jednotek - za cenu vytištěnou na kartě. Potřebujete k tomu zlatý příbytek a v armádě nikdy nesmíte mít víc než dvě jednotky draků.
+
+# mb-sg/blood-thirsty rule 5
+Defeating an Enemy Hero gives half a level of Experience.
+~ Za porážku nepřátelského hrdiny získáte půl úrovně zkušenosti.
+
+# mb-sg/blood-thirsty rule 6
+The player cannot use Manticores units.
+~ Jednotky mantikor nemůžete používat.
+
+# mb-sg/blood-thirsty rule 7
+Visiting an Obelisk stops all Enemies from moving for one turn; each Obelisk does this only once.
+~ Když navštívíte Obelisk, žádný nepřítel se jeden tah nepohybuje. Každý Obelisk takto působí jen jednou.
+
+# mb-sg/blood-thirsty rule 8
+Each Combat triggered with the enemy AI is fought against the next army in a fixed order: First Lord's, Second Lord's, Third Lord's, then Ordwald's Army.
+~ Při každém souboji s nepřátelskou AI bojujete s další armádou v pevném pořadí: First Lord, Second Lord, Third Lord, potom Ordwald.
+
+# mb-sg/blood-thirsty win 1
+Survive all Enemy Hero attacks (printed wording; the four enemy armies are met in the fixed order First Lord, Second Lord, Third Lord, Ordwald).
+~ Přežijte všechny útoky nepřátelských hrdinů (tak to říká kniha; se čtyřmi nepřátelskými armádami se utkáte v pevném pořadí First Lord, Second Lord, Third Lord, Ordwald).
+
+# mb-sg/blood-thirsty loss 1
+Losing a Combat.
+~ Prohra v souboji.
+
+# mb-sg/blood-thirsty round limit
+Not defined. The scenario 'plays out over 10 rounds', but there is no 10th-round timed event and the Lose line contains no time limit, so the book does not say what happens when round 10 ends.
+~ Není určen. Scénář se podle knihy „hraje 10 kol“, ale pro 10. kolo není žádná časovaná událost a řádek o prohře neobsahuje časový limit. Kniha tedy neříká, co se stane, když 10. kolo skončí.
+
+# mb-sg/blood-thirsty event 1
+Read the story section "No Time to Rest".
+~ Přečtěte si část příběhu „No Time to Rest“.
+
+# mb-sg/blood-thirsty event 2 trigger
+round 1 - inside story section "No Time to Rest"
+~ 1. kolo - v části příběhu „No Time to Rest“
+
+# mb-sg/blood-thirsty event 2
+The player draws cards and immediately fights the first Enemy Army, without being allowed to buy units or do anything else beforehand. After that Combat the Hero at once gains two levels of Experience (Search (2) the Ability deck, twice); the half-level bonus from the Additional Rules is not added for this fight.
+~ Doberte karty a hned bojujte s první nepřátelskou armádou; předtím nesmíte kupovat jednotky ani dělat nic jiného. Po tomto souboji hrdina okamžitě získá dvě úrovně zkušenosti (dvakrát Nahlédněte (2) do balíčku dovedností). Bonus půl úrovně z dalších pravidel se za tento souboj nepřičítá.
+
+# mb-sg/blood-thirsty event 3
+Read the story section "Spreading the Fear". From this turn until the end of the scenario the difficulty level of every Combat encounter on the map is raised by one (pointer to the Field Difficulty Level Table, Core Rulebook p35).
+~ Přečtěte si část příběhu „Spreading the Fear“. Od tohoto tahu do konce scénáře je obtížnost každého souboje na mapě o jednu úroveň vyšší (viz tabulka obtížnosti setkání dle políček, pravidla základní hry, s. 35).
+
+# mb-sg/blood-thirsty event 4 trigger
+round 3 - inside story section "Spreading the Fear"
+~ 3. kolo - v části příběhu „Spreading the Fear“
+
+# mb-sg/blood-thirsty event 4
+Roll the Attack die, rerolling any 0. On +1 the model for the 'Dungeon Enemy Hero' goes onto the blocked field of the rightmost Far tile; on -1 onto the blocked field of the leftmost Far tile. An undiscovered tile is flipped first.
+~ Hoďte kostkou útoku, každou 0 přehoďte. Při +1 postavte figurku pro „Dungeon Enemy Hero“ (nepřátelský hrdina Kobek) na blokované políčko dalekého dílku nejvíc vpravo, při -1 na blokované políčko dalekého dílku nejvíc vlevo. Neobjevený dílek nejdřív otočte.
+
+# mb-sg/blood-thirsty event 5
+Read the story section "Counter Lie".
+~ Přečtěte si část příběhu „Counter Lie“.
+
+# mb-sg/blood-thirsty event 6 trigger
+round 5 - inside story section "Counter Lie"
+~ 5. kolo - v části příběhu „Counter Lie“
+
+# mb-sg/blood-thirsty event 6
+Same procedure as in round 3: roll the Attack die (reroll 0); +1 places the next 'Dungeon Enemy Hero' model on the blocked field of the rightmost Far tile, -1 on that of the leftmost Far tile; flip the tile first if needed.
+~ Stejný postup jako ve 3. kole: hoďte kostkou útoku (0 přehoďte). Při +1 postavte další figurku „Dungeon Enemy Hero“ (nepřátelský hrdina Kobek) na blokované políčko dalekého dílku nejvíc vpravo, při -1 na blokované políčko dalekého dílku nejvíc vlevo. Je-li třeba, dílek nejdřív otočte.
+
+# mb-sg/blood-thirsty event 7
+Read the story section "Late to the Party".
+~ Přečtěte si část příběhu „Late to the Party“.
+
+# mb-sg/blood-thirsty event 8 trigger
+round 7 - inside story section "Late to the Party"
+~ 7. kolo - v části příběhu „Late to the Party“
+
+# mb-sg/blood-thirsty event 8
+Roll the Attack die (reroll 0): +1 places the Ordwald Hero model on the blocked field of the rightmost Far tile, -1 on that of the leftmost Far tile; flip the tile first if needed. If two Enemy Hero models are already on the map, wait until one of them has been defeated and place the next Enemy Hero at the end of that round.
+~ Hoďte kostkou útoku (0 přehoďte). Při +1 postavte figurku hrdiny Ordwald na blokované políčko dalekého dílku nejvíc vpravo, při -1 na blokované políčko dalekého dílku nejvíc vlevo. Je-li třeba, dílek nejdřív otočte. Pokud už na mapě stojí dvě figurky nepřátelských hrdinů, počkejte, až bude jeden z nich poražen, a dalšího nepřátelského hrdinu postavte na konci kola, ve kterém se to stane.
+
+# mb-sg/blood-thirsty event 9 trigger
+when the scenario is completed
+~ když je scénář dokončen
+
+# mb-sg/blood-thirsty event 9
+Read the story section "Queen of Nighon".
+~ Přečtěte si část příběhu „Queen of Nighon“.
+
+# mb-sg/blood-thirsty component 2
+4 Faction Hero models (the Castle and Necropolis hero models) as stand-ins for the enemies
+~ 4 figurky hrdinů frakcí (hrdinové Hradu a Nekropole), které zastupují nepřátele
+
+# mb-sg/blood-thirsty component 3
+Attack die
+~ kostka útoku
+
+# mb-sg/blood-thirsty component 4
+Azure Neutral Unit deck (Dragons for the bonus, for recruiting at the Dragon Utopia and for Ordwald's army) and Gold Neutral Unit deck
+~ balíček azurových neutrálních jednotek (draci pro bonus, pro verbování v Dračí utopii a pro armádu hrdiny Ordwald) a balíček zlatých neutrálních jednotek
+
+# mb-sg/blood-thirsty component 5
+Dungeon unit cards used by the enemies: Troglodytes, Evil Eyes, Manticores
+~ karty jednotek Kobek, které používají nepřátelé: troglodyti, zlohledi, mantikory
+
+# mb-sg/blood-thirsty component 6
+Spell cards: Blind (2 in total), Magic Arrow (2), Slow (2), Stone Skin (2)
+~ karty kouzel: Blind (celkem 2), Magický šíp (2), Slow (2), Stone Skin (2)
+
+# mb-sg/target tile note 1
+Necropolis (S1) is the player's tile, face-up at the top; Dungeon (S2) and Castle (S3) are drawn face-down at the two bottom ends and take the enemy models
+~ Nekropole (S1) je váš dílek a leží nahoře lícem nahoru; Kobky (S2) a Hrad (S3) jsou zakreslené lícem dolů na obou dolních koncích a přijdou na ně figurky nepřátel
+
+# mb-sg/target tile note 2
+4 random tiles from the Core Box, chosen from F1-F9
+~ 4 náhodné dílky ze základní krabice, vybrané z F1-F9
+
+# mb-sg/target tile note 3
+3 random tiles from the Core Box, chosen from N1-N6
+~ 3 náhodné dílky ze základní krabice, vybrané z N1-N6
+
+# mb-sg/target factions
+The player plays the Necropolis faction and chooses Sandro or Tamika. The two AI enemies, Shiva and Jeddite (AI faction printed as 'Undefined'), are represented by the two Dungeon Faction Hero models; which model is which enemy is only settled during play (by the player at an Obelisk, or by a die roll on first contact).
+~ Hrajete za frakci Nekropole a vyberete si hrdinu Sandro, nebo Tamika. Dva nepřátele AI, hrdiny Shiva a Jeddite (jako frakce AI je uvedeno „Undefined“), zastupují dvě figurky hrdinů Kobek. Která figurka je který nepřítel, se rozhodne až během hry (určíte to vy u Obelisku, nebo to při prvním setkání určí hod kostkou).
+
+# mb-sg/target map layout
+Ten tiles forming an upside-down Y. The Necropolis Starting tile is face-up at the top with the hero portrait on its centre. Two Far tiles hang below it side by side, and a single Near tile below those forms the junction. From there the map forks into two mirror-image arms running down-left and down-right: each arm is a Near tile, then a Far tile, then a face-down Starting tile (back I) at its bottom end. Everything except the Necropolis Starting tile is face-down; no tile IDs are printed.
+~ Deset dílků ve tvaru obráceného písmene Y. Startovní dílek Nekropole leží nahoře lícem nahoru a uprostřed je na něm portrét hrdiny. Pod ním visí vedle sebe dva daleké dílky a pod nimi tvoří rozcestí jeden blízký dílek. Odtud se mapa větví na dvě zrcadlově stejná ramena, jedno vede vlevo dolů a druhé vpravo dolů. Každé rameno tvoří blízký dílek, potom daleký dílek a na dolním konci startovní dílek lícem dolů (rub I). Všechno kromě startovního dílku Nekropole leží lícem dolů; ID dílků na nákresu nejsou.
+
+# mb-sg/target income note
+No income or production line is printed for this scenario.
+~ Pro tento scénář kniha neuvádí žádný řádek s příjmem ani s produkcí.
+
+# mb-sg/target unit 1
+A Few Skeletons
+~ hrstka kostlivců
+
+# mb-sg/target unit 2
+A Few Zombies
+~ hrstka zombií
+
+# mb-sg/target bonus
+Choose one of three bonuses: Reinforce the Zombies; or Search (3) the Artifact deck; or draw cards from the Spell deck until a Spell card that deals damage turns up, take that card into hand and discard the other drawn cards. No difficulty-level variants are printed.
+~ Vyberte si jeden ze tří bonusů: posilte zombie; nebo Nahlédněte (3) do balíčku artefaktů; nebo berte karty z balíčku kouzel, dokud se neobjeví karta kouzla, které způsobuje poškození; tu si vezměte do ruky a ostatní vzaté karty odhoďte. Varianty podle obtížnosti kniha neuvádí.
+
+# mb-sg/target enemies
+AI faction: printed as 'Undefined'. Enemy Heroes: Shiva and Jeddite. Shiva's army: 1 Neutral Army at the same level as the player's Hero level (unit count per the Field Difficulty Level Table, Core Rulebook p35) plus 1 Nomads unit (Silver tier, looked up in the Neutral Unit deck). Jeddite's army: A Pack of Evil Eyes, A Pack of Minotaurs, A Pack of Medusas. AI decks: Shiva 5 Might cards; Jeddite 1 Might + 2 Magic + 2 Skill cards. Jeddite's Spell deck: 1 Stone Skin + 2 Magic Arrow. Jeddite's skill: 'Resurrection VI', a Specialty card of the Dungeon hero Alamar - each time an AI card calls for a skill, a black cube is put on that card; whenever a unit of Jeddite's army is about to drop to 0 HP from another unit's attack, one cube is removed and the card's effect is used. From round 6 Jeddite's army gains A Few Manticores and Shiva's army one more Gold-tier unit.
+~ Frakce AI: v knize je „Undefined“. Nepřátelští hrdinové: Shiva a Jeddite. Armáda hrdiny Shiva: 1 neutrální armáda stejné úrovně, jakou má váš hrdina (počet jednotek podle tabulky obtížnosti setkání dle políček, pravidla základní hry, s. 35), a 1 jednotka Nomads (stříbrný stupeň, vyhledejte v balíčku neutrálních jednotek). Armáda hrdiny Jeddite: tlupa zlohledů, tlupa minotaurů, tlupa medúz. Balíčky AI: Shiva 5 karet síly; Jeddite 1 karta síly + 2 karty magie + 2 karty dovedností. Balíček kouzel hrdiny Jeddite: 1 x Stone Skin + 2 x Magický šíp. Dovednost hrdiny Jeddite: „Resurrection VI“, karta zaměření hrdiny Alamar z frakce Kobky - pokaždé, když karta AI vyžaduje dovednost, položte na tuto kartu černou kostičku; kdykoli má některá jednotka z armády hrdiny Jeddite klesnout útokem jiné jednotky na 0 HP, odeberte jednu kostičku a použijte efekt karty. Od 6. kola přibude do armády hrdiny Jeddite hrstka mantikor a do armády hrdiny Shiva jedna další jednotka zlatého stupně.
+
+# mb-sg/target rule 1
+The player's Hero starts on the centre field of the Necropolis Starting tile.
+~ Váš hrdina začíná na prostředním políčku startovního dílku Nekropole.
+
+# mb-sg/target rule 2
+The two Dungeon Faction Hero models represent the Enemy Heroes; they are placed at random on the two remaining Starting tiles.
+~ Nepřátelské hrdiny zastupují dvě figurky hrdinů Kobek. Rozmístěte je náhodně na dva zbývající startovní dílky.
+
+# mb-sg/target rule 5
+An Obelisk lets the player decide which model stands for which enemy.
+~ U Obelisku smíte určit, která figurka zastupuje kterého nepřítele.
+
+# mb-sg/target rule 6
+Jeddite's skill card is tracked with black cubes: +1 cube whenever an AI card says to use a skill; a cube is spent to apply 'Resurrection VI' when one of Jeddite's units would fall to 0 HP from another unit's attack.
+~ Kartu dovednosti hrdiny Jeddite sledujte pomocí černých kostiček: +1 kostička pokaždé, když karta AI říká, že se má použít dovednost. Když by některá jednotka hrdiny Jeddite klesla útokem jiné jednotky na 0 HP, utratí se jedna kostička a použije se „Resurrection VI“.
+
+# mb-sg/target win 1
+Defeat both Enemy Heroes (Shiva and Jeddite).
+~ Porazte oba nepřátelské hrdiny (Shiva a Jeddite).
+
+# mb-sg/target loss 1
+Losing even one Combat.
+~ Prohra byť jen v jednom souboji.
+
+# mb-sg/target loss 2
+Reaching the end of round 8 (printed under Timed Events, not in the Lose line).
+~ Skončí 8. kolo (uvedeno u časovaných událostí, ne v řádku o prohře).
+
+# mb-sg/target round limit
+At the end of the 8th round the player fails the scenario.
+~ Na konci 8. kola scénář prohrajete.
+
+# mb-sg/target event 1
+Read the story section "Dear Jeddite...".
+~ Přečtěte si část příběhu „Dear Jeddite...“.
+
+# mb-sg/target event 2
+A Few Manticores are added to Jeddite's army, and one additional Gold-tier unit is added to Shiva's army.
+~ Do armády hrdiny Jeddite přidejte hrstku mantikor a do armády hrdiny Shiva jednu další jednotku zlatého stupně.
+
+# mb-sg/target event 4 trigger
+when the Hero enters a field with an Obelisk
+~ když hrdina vstoupí na políčko s Obeliskem
+
+# mb-sg/target event 4
+Read the story section "Do It Yourself": the player chooses which model represents which enemy, and the "They Never Learn" passage is then skipped.
+~ Přečtěte si část příběhu „Do It Yourself“: vyberete, která figurka zastupuje kterého nepřítele, a pasáž „They Never Learn“ pak přeskočíte.
+
+# mb-sg/target event 5 trigger
+when the Hero and an Enemy Hero are on the same Map tile
+~ když jsou váš hrdina a nepřátelský hrdina na stejném dílku mapy
+
+# mb-sg/target event 5
+Read the story section "They Never Learn".
+~ Přečtěte si část příběhu „They Never Learn“.
+
+# mb-sg/target event 6 trigger
+inside story section "They Never Learn" (first time the Hero enters the same Map tile as an enemy Hero)
+~ v části příběhu „They Never Learn“ (když hrdina poprvé vstoupí na stejný dílek mapy jako nepřátelský hrdina)
+
+# mb-sg/target event 6
+Roll an Attack die, rerolling any 0: on +1 the enemy on this tile is Shiva and the other one is Jeddite; on -1 this enemy is Jeddite and the other one is Shiva.
+~ Hoďte kostkou útoku, každou 0 přehoďte. Při +1 je nepřítel na tomto dílku Shiva a ten druhý Jeddite; při -1 je tento nepřítel Jeddite a ten druhý Shiva.
+
+# mb-sg/target event 7 trigger
+when the scenario is completed (both Combats against the enemies won)
+~ když je scénář dokončen (oba souboje s nepřáteli jsou vyhrané)
+
+# mb-sg/target event 7
+Read the story section "Rise and Shine".
+~ Přečtěte si část příběhu „Rise and Shine“.
+
+# mb-sg/target component 1
+2 Dungeon Faction Hero models (stand-ins for Shiva and Jeddite)
+~ 2 figurky hrdinů Kobek (zastupují hrdiny Shiva a Jeddite)
+
+# mb-sg/target component 2
+Starting tiles of two other factions: Dungeon (S2) and Castle (S3)
+~ startovní dílky dvou dalších frakcí: Kobky (S2) a Hrad (S3)
+
+# mb-sg/target component 3
+Specialty card 'Resurrection VI' of the Dungeon hero Alamar, with black cubes as counters
+~ karta zaměření „Resurrection VI“ hrdiny Alamar z frakce Kobky a černé kostičky jako počítadlo
+
+# mb-sg/target component 5
+Nomads Neutral Unit card (Silver) and the Gold Neutral Unit deck (round-6 reinforcement)
+~ karta neutrální jednotky Nomads (stříbrná) a balíček zlatých neutrálních jednotek (posila v 6. kole)
+
+# mb-sg/target component 6
+Dungeon unit cards used by Jeddite: Evil Eyes, Minotaurs, Medusas, Manticores
+~ karty jednotek Kobek, které používá hrdina Jeddite: zlohledi, minotauři, medúzy, mantikory
+
+# mb-sg/target component 7
+Spell cards: 1 Stone Skin, 2 Magic Arrow
+~ karty kouzel: 1 x Stone Skin, 2 x Magický šíp
+
+# mb-sg/master tile note 1
+Necropolis (S1): the player's tile, face-up at the bottom right; Dungeon (S2): face-up at the top left, Ethric's start
+~ Nekropole (S1): váš dílek, leží vpravo dole lícem nahoru; Kobky (S2): leží vlevo nahoře lícem nahoru, začíná tam hrdina Ethric
+
+# mb-sg/master tile note 2
+Necropolis Far tiles
+~ Daleké dílky Nekropole
+
+# mb-sg/master tile note 3
+4 random tiles from the Core Box, chosen from N1-N6
+~ 4 náhodné dílky ze základní krabice, vybrané z N1-N6
+
+# mb-sg/master factions
+The player plays the Necropolis faction and chooses Sandro or Tamika. Two AI enemies (faction printed as 'Undefined'): Ethric, represented by one of the two Dungeon Faction Hero models, and Ivor, represented by one of the two Castle Faction Hero models; the player picks which model of each pair to use.
+~ Hrajete za frakci Nekropole a vyberete si hrdinu Sandro, nebo Tamika. Dva nepřátelé AI (jako frakce je uvedeno „Undefined“): hrdinu Ethric zastupuje jedna ze dvou figurek hrdinů Kobek a hrdinu Ivor jedna ze dvou figurek hrdinů Hradu. Kterou figurku z každé dvojice použijete, si vyberete.
+
+# mb-sg/master map layout
+Nine tiles. Both Starting tiles are face-up: the Dungeon tile in the top-left corner (no portrait; Ethric's model starts there) and the Necropolis tile in the bottom-right corner with the hero portrait. A diagonal chain of three face-down Far tiles runs between them from upper left to lower right. Three face-down Near tiles are grouped above and to the right of that chain (one in the middle, one at the top right, one on the right edge just above the Necropolis tile); the fourth Near tile lies apart at the bottom left, below the first Far tile. No tile IDs are printed.
+~ Devět dílků. Oba startovní dílky leží lícem nahoru: dílek Kobek v levém horním rohu (bez portrétu; začíná tam figurka hrdiny Ethric) a dílek Nekropole v pravém dolním rohu s portrétem hrdiny. Mezi nimi vede zleva shora doprava dolů šikmý řetěz tří dalekých dílků lícem dolů. Tři blízké dílky lícem dolů leží nad tímto řetězem a vpravo od něj (jeden uprostřed, jeden vpravo nahoře, jeden na pravém okraji těsně nad dílkem Nekropole). Čtvrtý blízký dílek leží stranou vlevo dole, pod prvním dalekým dílkem. ID dílků na nákresu nejsou.
+
+# mb-sg/master resources note
+The printed line lists only 3 Building Materials and 2 Valuables - no Gold entry at all, i.e. the scenario starts without Gold as printed (the story has the hero's gold stolen).
+~ Řádek v knize uvádí jen 3 stavební materiály a 2 cennosti - zlato v něm vůbec není. Podle knihy tedy scénář začíná bez zlata (v příběhu je hrdinovi zlato ukradeno).
+
+# mb-sg/master unit 3
+A Few Wraiths
+~ hrstka přízraků
+
+# mb-sg/master bonus
+Choose one of three bonuses: +5 Valuables; or +9 Building Materials; or build the Cover of Darkness Town Building for free. No difficulty-level variants are printed.
+~ Vyberte si jeden ze tří bonusů: +5 cenností; nebo +9 stavebních materiálů; nebo zdarma postavte městskou budovu Cover of Darkness. Varianty podle obtížnosti kniha neuvádí.
+
+# mb-sg/master enemies
+AI faction: printed as 'Undefined'. Enemy Heroes: Ivor and Ethric. Ivor's army: a Nomads unit (Silver tier, looked up in the Neutral Unit deck) plus a Neutral Army at the same level as the player's Hero level (unit count per the Field Difficulty Level Table, Core Rulebook p35). Ethric's army: A Pack of Minotaurs and A Pack of Medusas; it grows by A Pack of Evil Eyes in round 4 and by A Few Manticores in round 6. AI decks: Ivor 4 Might + 1 Skill card; Ethric 2 Might + 3 Magic cards. Ethric's Spell deck: 2 Stone Skin + 1 Magic Arrow. Ivor's skill: the Archery Ability card - in every Combat the first activation by an AI card resolves its Basic effect, every later activation its Expert effect.
+~ Frakce AI: v knize je „Undefined“. Nepřátelští hrdinové: Ivor a Ethric. Armáda hrdiny Ivor: jednotka Nomads (stříbrný stupeň, vyhledejte v balíčku neutrálních jednotek) a neutrální armáda stejné úrovně, jakou má váš hrdina (počet jednotek podle tabulky obtížnosti setkání dle políček, pravidla základní hry, s. 35). Armáda hrdiny Ethric: tlupa minotaurů a tlupa medúz; ve 4. kole se rozroste o tlupu zlohledů a v 6. kole o hrstku mantikor. Balíčky AI: Ivor 4 karty síly + 1 karta dovedností; Ethric 2 karty síly + 3 karty magie. Balíček kouzel hrdiny Ethric: 2 x Stone Skin + 1 x Magický šíp. Dovednost hrdiny Ivor: karta dovednosti Archery - v každém souboji se při první aktivaci kartou AI vyhodnotí její běžný efekt, při každé další aktivaci její pokročilý efekt.
+
+# mb-sg/master rule 1
+Use a Dungeon Hero model of your choice for Ethric. It starts on the top-leftmost Starting tile.
+~ Pro hrdinu Ethric použijte libovolnou figurku hrdiny Kobek. Začíná na startovním dílku nejvíc vlevo nahoře.
+
+# mb-sg/master rule 2
+Use a Castle Hero model of your choice for Ivor. Keep it beside the map until the story brings him in.
+~ Pro hrdinu Ivor použijte libovolnou figurku hrdiny Hradu. Nechte ji vedle mapy, dokud ji do hry nepřivede příběh.
+
+# mb-sg/master rule 3
+The Necropolis Hero starts on the Town field of the bottom-rightmost (Necropolis) Starting tile.
+~ Hrdina Nekropole začíná na políčku města na startovním dílku nejvíc vpravo dole (Nekropole).
+
+# mb-sg/master rule 4
+The Hero's Experience Level cannot rise above Level 5.
+~ Úroveň zkušenosti hrdiny nemůže stoupnout nad úroveň 5.
+
+# mb-sg/master rule 6
+Ivor's Archery skill: first activation in a Combat uses the Basic effect, further activations the Expert effect.
+~ Dovednost Archery hrdiny Ivor: při první aktivaci v souboji platí běžný efekt, při každé další aktivaci pokročilý efekt.
+
+# mb-sg/master win 1
+Defeat both Enemy Heroes (Ivor and Ethric).
+~ Porazte oba nepřátelské hrdiny (Ivor a Ethric).
+
+# mb-sg/master loss 1
+Reaching the end of the 10th round.
+~ Skončí 10. kolo.
+
+# mb-sg/master loss 2
+Losing the player's Faction Town.
+~ Ztráta města vaší frakce.
+
+# mb-sg/master round limit
+At the end of the 10th round the player fails the scenario (stated both in the Lose line and as a timed event).
+~ Na konci 10. kola scénář prohrajete (uvedeno v řádku o prohře i jako časovaná událost).
+
+# mb-sg/master event 1
+Read the story section "Dreadful Times".
+~ Přečtěte si část příběhu „Dreadful Times“.
+
+# mb-sg/master event 2 trigger
+round 1 - inside story section "Dreadful Times"
+~ 1. kolo - v části příběhu „Dreadful Times“
+
+# mb-sg/master event 2
+The Hero immediately gains one level of Experience (Search (2) the Ability deck).
+~ Hrdina okamžitě získá jednu úroveň zkušenosti (Nahlédněte (2) do balíčku dovedností).
+
+# mb-sg/master event 3 trigger
+round 4 (printed as '4rd Round')
+~ 4. kolo (v knize vytištěno „4rd Round“)
+
+# mb-sg/master event 3
+Read the story section "A Message from V" and add A Pack of Evil Eyes to Ethric's army.
+~ Přečtěte si část příběhu „A Message from V“ a přidejte do armády hrdiny Ethric tlupu zlohledů.
+
+# mb-sg/master event 4 trigger
+round 4 - inside story section "A Message from V"
+~ 4. kolo - v části příběhu „A Message from V“
+
+# mb-sg/master event 4
+Ivor's model is placed on the nearest discovered Obelisk; if no Obelisk is on the map yet, he appears when one is discovered.
+~ Postavte figurku hrdiny Ivor na nejbližší objevený Obelisk. Pokud na mapě ještě žádný Obelisk není, hrdina se objeví, až bude nějaký objeven.
+
+# mb-sg/master event 5
+Add A Few Manticores to Ethric's army.
+~ Přidejte do armády hrdiny Ethric hrstku mantikor.
+
+# mb-sg/master event 7 trigger
+when one of the Enemy Heroes is defeated
+~ když je jeden z nepřátelských hrdinů poražen
+
+# mb-sg/master event 7
+Read the story section "You Are in Love".
+~ Přečtěte si část příběhu „You Are in Love“.
+
+# mb-sg/master event 8 trigger
+inside story section "You Are in Love"
+~ v části příběhu „You Are in Love“
+
+# mb-sg/master event 8
+If Ethric's model is still on the map, it stops advancing on the player's Hero and returns to its Town. A Combat against it in its Town adds Walls, Gate and Arrow Tower cards to its side of the Combat board. The player may pay 10 Gold to impose a movement penalty on Ethric, whose model can then move only 2 spaces each round.
+~ Pokud je figurka hrdiny Ethric ještě na mapě, přestane postupovat k vašemu hrdinovi a vrací se do svého města. Při souboji s ní v jejím městě přidejte na její stranu desky bojiště karty hradby, brány a střílny. Smíte zaplatit 10 zlatých a uvalit na hrdinu Ethric postih k pohybu: jeho figurka se pak smí pohnout jen o 2 políčka za kolo.
+
+# mb-sg/master event 9
+Read the story section "Path to Deyja".
+~ Přečtěte si část příběhu „Path to Deyja“.
+
+# mb-sg/master component 1
+1 Dungeon Faction Hero model (Ethric) and 1 Castle Faction Hero model (Ivor)
+~ 1 figurka hrdiny Kobek (Ethric) a 1 figurka hrdiny Hradu (Ivor)
+
+# mb-sg/master component 2
+Dungeon Starting tile (S2)
+~ startovní dílek Kobek (S2)
+
+# mb-sg/master component 3
+Nomads Neutral Unit card (Silver)
+~ karta neutrální jednotky Nomads (stříbrná)
+
+# mb-sg/master component 4
+Archery Ability card (Ivor's skill)
+~ karta dovednosti Archery (dovednost hrdiny Ivor)
+
+# mb-sg/master component 5
+Walls, Gate and Arrow Tower cards (quantities not printed)
+~ karty hradby, brány a střílny (počty kniha neuvádí)
+
+# mb-sg/master component 6
+Dungeon unit cards used by Ethric: Minotaurs, Medusas, Evil Eyes, Manticores
+~ karty jednotek Kobek, které používá hrdina Ethric: minotauři, medúzy, zlohledi, mantikory
+
+# mb-sg/master component 7
+Spell cards: 2 Stone Skin, 1 Magic Arrow
+~ karty kouzel: 2 x Stone Skin, 1 x Magický šíp
+
+# mb-sg/duke-alarice tile note 1
+Necropolis Starting tile; face-up at the bottom right
+~ Startovní dílek Nekropole; leží vpravo dole lícem nahoru
+
+# mb-sg/duke-alarice tile note 2
+2 Necropolis Far tiles, chosen from F1, F4, F7
+~ 2 daleké dílky Nekropole, vybrané z F1, F4, F7
+
+# mb-sg/duke-alarice tile note 3
+1 Necropolis Near tile, chosen from N1, N4; the layout labels its position 'N1 or N4' (the Near tile next to the Far tiles)
+~ 1 blízký dílek Nekropole, vybraný z N1, N4; nákres označuje jeho místo „N1 or N4“ (blízký dílek vedle dalekých dílků)
+
+# mb-sg/duke-alarice tile note 4
+2 Castle Near tiles; the layout labels both positions next to the Center tile 'N3 or N6'
+~ 2 blízké dílky Hradu; nákres označuje obě místa vedle středového dílku „N3 or N6“
+
+# mb-sg/duke-alarice tile note 5
+Dragon Utopia Center Map tile; drawn face-up at the far left
+~ Středový dílek mapy s Dračí utopií; na nákresu leží lícem nahoru úplně vlevo
+
+# mb-sg/duke-alarice factions
+The player plays the Necropolis faction and chooses Sandro or Tamika. Three AI enemies (faction printed as 'Undefined'): Thorgrim and Melodia, represented by the two Castle Faction Hero models, and Duke Alarice, who has no model and is fought through a story trigger at the Dragon Utopia.
+~ Hrajete za frakci Nekropole a vyberete si hrdinu Sandro, nebo Tamika. Tři nepřátelé AI (jako frakce je uvedeno „Undefined“): hrdinové Thorgrim a Melodia, které zastupují dvě figurky hrdinů Hradu, a Duke Alarice, který nemá figurku (souboj s ním spustí příběh u Dračí utopie).
+
+# mb-sg/duke-alarice map layout
+Seven tiles in a bent chain. The Necropolis Starting tile is face-up at the bottom right with the hero portrait. Two face-down Far tiles lead from it up and to the left to a face-down Near tile labelled 'N1 or N4'. Beyond that tile the path splits into an upper and a lower face-down Near tile, each labelled 'N3 or N6', and both of them border the Dragon Utopia Center tile, which is drawn face-up at the far left. The three red labels are the only tile IDs in the picture.
+~ Sedm dílků v lomeném řetězu. Startovní dílek Nekropole leží vpravo dole lícem nahoru a je na něm portrét hrdiny. Od něj vedou nahoru a doleva dva daleké dílky lícem dolů k blízkému dílku lícem dolů s popiskem „N1 or N4“. Za tímto dílkem se cesta dělí na horní a dolní blízký dílek, oba lícem dolů a oba s popiskem „N3 or N6“. Oba sousedí se středovým dílkem s Dračí utopií, který je zakreslený úplně vlevo lícem nahoru. Tři červené popisky jsou jediná ID dílků na nákresu.
+
+# mb-sg/duke-alarice income note
+Printed only as modifiers: additional +2 Building Materials production and additional +5 Gold production (base income not stated in this book).
+~ Uvedeno jen jako úpravy: další +2 k produkci stavebních materiálů a dalších +5 k produkci zlata (základní příjem tato kniha neuvádí).
+
+# mb-sg/duke-alarice unit 2
+A Few Liches
+~ hrstka lichů
+
+# mb-sg/duke-alarice bonus
+Choose one of three bonuses: add A Few Vampires to the army; or +4 Building Materials; or +2 Valuables. No difficulty-level variants are printed.
+~ Vyberte si jeden ze tří bonusů: přidejte do armády hrstku upírů; nebo +4 stavební materiály; nebo +2 cennosti. Varianty podle obtížnosti kniha neuvádí.
+
+# mb-sg/duke-alarice enemies
+AI faction: printed as 'Undefined'. Enemy Heroes: Thorgrim, Melodia and Duke Alarice. Thorgrim and Melodia use the same army: A Few Griffins, A Few Crusaders, Sharpshooters (Silver tier) and Enchanters (Gold tier). Duke Alarice's army: A Pack of Crusaders, 2 x Mummies (Silver tier), Sharpshooters (Silver tier) and Enchanters (Gold tier). The neutral units are looked up in the relevant Neutral Unit decks before the scenario. AI decks: Thorgrim 3 Might + 1 Magic card; Melodia 1 Might + 3 Magic cards; Duke Alarice 6 Might cards. Thorgrim and Melodia share one Spell deck of 2 Bless + 1 Magic Arrow, reset after each Combat encounter; no Spell deck is listed for Duke Alarice.
+~ Frakce AI: v knize je „Undefined“. Nepřátelští hrdinové: Thorgrim, Melodia a Duke Alarice. Hrdinové Thorgrim a Melodia používají stejnou armádu: hrstka gryfů, hrstka křižáků, Sharpshooters (stříbrný stupeň) a Enchanters (zlatý stupeň). Armáda hrdiny Duke Alarice: tlupa křižáků, 2 x Mummies (stříbrný stupeň), Sharpshooters (stříbrný stupeň) a Enchanters (zlatý stupeň). Neutrální jednotky si před scénářem vyhledejte v příslušných balíčcích neutrálních jednotek. Balíčky AI: Thorgrim 3 karty síly + 1 karta magie; Melodia 1 karta síly + 3 karty magie; Duke Alarice 6 karet síly. Hrdinové Thorgrim a Melodia mají společný balíček kouzel (2 x Bless + 1 x Magický šíp), který se po každém souboji obnoví. Pro hrdinu Duke Alarice kniha žádný balíček kouzel neuvádí.
+
+# mb-sg/duke-alarice rule 1
+Use the two Castle Hero models for Melodia and Thorgrim. Keep them beside the map until the story places them.
+~ Pro hrdiny Melodia a Thorgrim použijte dvě figurky hrdinů Hradu. Nechte je vedle mapy, dokud je příběh neumístí.
+
+# mb-sg/duke-alarice rule 2
+Duke Alarice is never placed on the map; the battle against him is triggered by the story.
+~ Hrdina Duke Alarice se na mapu nikdy nestaví; souboj s ním spustí příběh.
+
+# mb-sg/duke-alarice rule 3
+The Necropolis Hero starts on the Town field of the bottom-rightmost Starting tile.
+~ Hrdina Nekropole začíná na políčku města na startovním dílku nejvíc vpravo dole.
+
+# mb-sg/duke-alarice rule 4
+The Enemy Hero ignores the AI Movement rules but keeps 3 MP: it goes straight for the nearest player model along the shortest path.
+~ Nepřátelský hrdina ignoruje pravidla pohybu AI, ale má dál 3 body pohybu: jde nejkratší cestou rovnou k nejbližší figurce hráče.
+
+# mb-sg/duke-alarice rule 6
+Defeating an Enemy Hero is rewarded with either 6 Gold or 2 Valuables.
+~ Za porážku nepřátelského hrdiny získáte buď 6 zlatých, nebo 2 cennosti.
+
+# mb-sg/duke-alarice rule 7
+An Obelisk gives 10 Gold and allows the player's Hero to enter the Dragon Utopia (no entry without an Obelisk visit).
+~ Obelisk dává 10 zlatých a dovoluje vašemu hrdinovi vstoupit do Dračí utopie (bez návštěvy Obelisku do ní vstoupit nesmíte).
+
+# mb-sg/duke-alarice win 1
+Beat every Enemy Hero, and win the Combat in the Dragon Utopia.
+~ Porazte všechny nepřátelské hrdiny a vyhrajte souboj v Dračí utopii.
+
+# mb-sg/duke-alarice loss 1
+Reaching the end of the 11th round.
+~ Skončí 11. kolo.
+
+# mb-sg/duke-alarice round limit
+At the end of the 11th round the player fails the scenario (stated both in the Lose line and as a timed event).
+~ Na konci 11. kola scénář prohrajete (uvedeno v řádku o prohře i jako časovaná událost).
+
+# mb-sg/duke-alarice event 1
+Read the story section "Ruling from the Shadows".
+~ Přečtěte si část příběhu „Ruling from the Shadows“.
+
+# mb-sg/duke-alarice event 2 trigger
+round 1 - inside story section "Ruling from the Shadows"
+~ 1. kolo - v části příběhu „Ruling from the Shadows“
+
+# mb-sg/duke-alarice event 4 trigger
+when the Hero enters a field with a Settlement
+~ když hrdina vstoupí na políčko s Osadou
+
+# mb-sg/duke-alarice event 4
+Read the story section "Stop, Lord Alarice!".
+~ Přečtěte si část příběhu „Stop, Lord Alarice!“.
+
+# mb-sg/duke-alarice event 5 trigger
+inside story section "Stop, Lord Alarice!"
+~ v části příběhu „Stop, Lord Alarice!“
+
+# mb-sg/duke-alarice event 5
+That Settlement produces gold: the player's Gold production rises by 10.
+~ Tato Osada produkuje zlato: vaše produkce zlata se zvýší o 10.
+
+# mb-sg/duke-alarice event 6 trigger
+after the second Near tile has been discovered
+~ po objevení druhého blízkého dílku
+
+# mb-sg/duke-alarice event 6
+Read the story section "Duke's Dirty Tactics".
+~ Přečtěte si část příběhu „Duke's Dirty Tactics“.
+
+# mb-sg/duke-alarice event 7 trigger
+inside story section "Duke's Dirty Tactics"
+~ v části příběhu „Duke's Dirty Tactics“
+
+# mb-sg/duke-alarice event 7
+The remaining Near tiles are discovered (printed as 'the remaining two') and both Castle Hero models are placed, one on the middle hex of each of those tiles. Once the player has finished their move, the two start moving towards the player's nearest Hero model. The section repeats that an Obelisk must be visited before the Dragon Utopia can be entered.
+~ Objevte zbývající blízké dílky (v knize „zbývající dva“) a postavte obě figurky hrdinů Hradu, po jedné na prostřední políčko každého z těchto dílků. Jakmile dokončíte svůj pohyb, začnou se oba hrdinové pohybovat k vaší nejbližší figurce hrdiny. Tato část opakuje, že před vstupem do Dračí utopie musíte navštívit Obelisk.
+
+# mb-sg/duke-alarice event 8 trigger
+after the Hero enters the Dragon Utopia field
+~ poté, co hrdina vstoupí na políčko Dračí utopie
+
+# mb-sg/duke-alarice event 8
+Read the story section "Last Words" (leads into the battle against Duke Alarice's army).
+~ Přečtěte si část příběhu „Last Words“ (vede k souboji s armádou hrdiny Duke Alarice).
+
+# mb-sg/duke-alarice event 9 trigger
+inside story section "Last Words"
+~ v části příběhu „Last Words“
+
+# mb-sg/duke-alarice event 9
+Before the Combat starts, one of the two Mummies units is placed on the player's own side of the Combat board, in a free space of the first or second row of the player's Faction units; that Mummies unit attacks before any other unit.
+~ Před začátkem souboje postavte jednu ze dvou jednotek Mummies na svou vlastní stranu desky bojiště, na volné pole v první nebo druhé řadě jednotek vaší frakce. Tato jednotka Mummies útočí dřív než všechny ostatní jednotky.
+
+# mb-sg/duke-alarice event 10 trigger
+when the scenario is completed (fight in the Dragon Utopia won)
+~ když je scénář dokončen (souboj v Dračí utopii je vyhraný)
+
+# mb-sg/duke-alarice event 10
+Read the story section "My Last Words".
+~ Přečtěte si část příběhu „My Last Words“.
+
+# mb-sg/duke-alarice component 2
+2 Castle Faction Hero models (Thorgrim and Melodia)
+~ 2 figurky hrdinů Hradu (Thorgrim a Melodia)
+
+# mb-sg/duke-alarice component 3
+Castle Near tiles N3 and N6
+~ blízké dílky Hradu N3 a N6
+
+# mb-sg/duke-alarice component 4
+Neutral Unit cards: Sharpshooters (Silver), Enchanters (Gold), 2 x Mummies (Silver)
+~ karty neutrálních jednotek: Sharpshooters (stříbrná), Enchanters (zlatá), 2 x Mummies (stříbrné)
+
+# mb-sg/duke-alarice component 5
+Castle unit cards used by the enemies: Griffins, Crusaders
+~ karty jednotek Hradu, které používají nepřátelé: gryfové, křižáci
+
+# mb-sg/duke-alarice component 6
+Spell cards: 2 Bless, 1 Magic Arrow
+~ karty kouzel: 2 x Bless, 1 x Magický šíp
+
+# mb-sg/crystal-dragons tile note 1
+Tower Starting tile; face-up at the bottom
+~ Startovní dílek Tower; leží dole lícem nahoru
+
+# mb-sg/crystal-dragons tile note 2
+3 random tiles from the Core Box or the SG Box, chosen from F1-F9 and #F1-#F3
+~ 3 náhodné dílky ze základní krabice nebo z krabice SG, vybrané z F1-F9 a #F1-#F3
+
+# mb-sg/crystal-dragons tile note 3
+Castle Near tiles
+~ Blízké dílky Hradu
+
+# mb-sg/crystal-dragons factions
+The player plays the Tower faction and chooses Dracon or Solmyr. The opposition consists of AI-run neutral dragon armies fought at map locations; no enemy hero models are used and no AI faction is printed.
+~ Hrajete za frakci Tower a vyberete si hrdinu Dracon, nebo Solmyr. Proti vám stojí neutrální dračí armády řízené AI, se kterými se bojuje v lokacích na mapě. Figurky nepřátelských hrdinů se nepoužívají a frakci AI kniha neuvádí.
+
+# mb-sg/crystal-dragons map layout
+Six tiles. The Tower Starting tile is face-up at the bottom with the hero portrait on its centre field. Two face-down Far tiles sit above it to the left and right, and the third Far tile lies above and between those two. The two face-down Near tiles occupy the top corners, to the upper left and upper right of the third Far tile. No tile IDs are printed in the picture.
+~ Šest dílků. Startovní dílek Tower leží dole lícem nahoru a na jeho prostředním políčku je portrét hrdiny. Nad ním leží vlevo a vpravo dva daleké dílky lícem dolů a třetí daleký dílek je nad nimi, mezi oběma. Dva blízké dílky lícem dolů zabírají horní rohy, vlevo nahoře a vpravo nahoře od třetího dalekého dílku. Na nákresu nejsou žádná ID dílků.
+
+# mb-sg/crystal-dragons unit 1
+A Few Gremlins
+~ hrstka jednotky Gremlins
+
+# mb-sg/crystal-dragons unit 2
+A Few Gargoyles
+~ hrstka jednotky Gargoyles
+
+# mb-sg/crystal-dragons bonus
+Choose one of three bonuses: +2 Valuables; or add A Few Iron Golems to the army; or Reinforce the Gremlins and Gargoyles. No difficulty-level variants are printed.
+~ Vyberte si jeden ze tří bonusů: +2 cennosti; nebo přidejte do armády hrstku jednotky Iron Golems; nebo posilte jednotky Gremlins a Gargoyles. Varianty podle obtížnosti kniha neuvádí.
+
+# mb-sg/crystal-dragons enemies
+No AI faction or enemy hero is printed; the enemy is called 'Crystal Dragon'. Crystal Dragon army: 1 x Crystal Dragons (Azure tier) and Sharpshooters (Silver tier), both looked up in the relevant Neutral Unit decks before the scenario. AI deck: 3 Might + 2 Magic cards. Spell deck: 3 Magic Arrow Spell cards. The army is fought when the Hero enters an Obelisk field. No difficulty modifiers are printed.
+~ Frakci AI ani nepřátelského hrdinu kniha neuvádí; nepřítel se jmenuje „Crystal Dragon“. Armáda Crystal Dragon: 1 x Crystal Dragons (azurový stupeň) a Sharpshooters (stříbrný stupeň); obojí si před scénářem vyhledejte v příslušných balíčcích neutrálních jednotek. Balíček AI: 3 karty síly + 2 karty magie. Balíček kouzel: 3 karty kouzla Magický šíp. S touto armádou bojujete, když hrdina vstoupí na políčko s Obeliskem. Úpravy podle obtížnosti kniha neuvádí.
+
+# mb-sg/crystal-dragons rule 1
+The Tower Hero starts on the centre field of the Tower Starting tile.
+~ Hrdina frakce Tower začíná na prostředním políčku startovního dílku Tower.
+
+# mb-sg/crystal-dragons rule 2
+Visiting an Obelisk triggers a special event (the fight against the Crystal Dragon army).
+~ Návštěva Obelisku spustí zvláštní událost (souboj s armádou Crystal Dragon).
+
+# mb-sg/crystal-dragons rule 3
+No Near tile may be discovered until every Far tile on the map has been discovered.
+~ Dokud nejsou objevené všechny daleké dílky na mapě, nesmíte objevit žádný blízký dílek.
+
+# mb-sg/crystal-dragons win 1
+Visit an Obelisk and win the battle against the enemy waiting there (the Crystal Dragon army).
+~ Navštivte Obelisk a vyhrajte souboj s nepřítelem, který tam čeká (armáda Crystal Dragon).
+
+# mb-sg/crystal-dragons loss 1
+The player's hero loses one battle.
+~ Váš hrdina prohraje jeden souboj.
+
+# mb-sg/crystal-dragons loss 2
+Time runs out: the player has until the end of the 9th round.
+~ Vyprší čas: máte ho do konce 9. kola.
+
+# mb-sg/crystal-dragons round limit
+At the end of the 9th round the player fails the scenario (stated both in the Lose line and as a timed event).
+~ Na konci 9. kola scénář prohrajete (uvedeno v řádku o prohře i jako časovaná událost).
+
+# mb-sg/crystal-dragons event 1
+Read the story section "Great Heritage Equals Great Expectations" (narrative briefing; no game instruction).
+~ Přečtěte si část příběhu „Great Heritage Equals Great Expectations“ (úvodní vyprávění; žádný herní pokyn).
+
+# mb-sg/crystal-dragons event 2
+Read the story section "Getting Closer".
+~ Přečtěte si část příběhu „Getting Closer“.
+
+# mb-sg/crystal-dragons event 3 trigger
+round 4 - inside story section "Getting Closer"
+~ 4. kolo - v části příběhu „Getting Closer“
+
+# mb-sg/crystal-dragons event 3
+The player gains 2 Valuables.
+~ Získáte 2 cennosti.
+
+# mb-sg/crystal-dragons event 5
+Read the story section "My First Challenge" and fight the Crystal Dragon army.
+~ Přečtěte si část příběhu „My First Challenge“ a bojujte s armádou Crystal Dragon.
+
+# mb-sg/crystal-dragons component 1
+Tower faction components of this box, including the Tower Starting tile #S1
+~ komponenty frakce Tower z této krabice včetně startovního dílku Tower #S1
+
+# mb-sg/crystal-dragons component 2
+Neutral Unit cards: Crystal Dragons (Azure) and Sharpshooters (Silver)
+~ karty neutrálních jednotek: Crystal Dragons (azurová) a Sharpshooters (stříbrná)
+
+# mb-sg/crystal-dragons component 4
+Random Far tiles from F1-F9 (Core Box) and #F1-#F3 (SG Box)
+~ náhodné daleké dílky z F1-F9 (základní krabice) a #F1-#F3 (krabice SG)
+
+# mb-sg/crystal-dragons component 5
+Spell cards: 3 Magic Arrow
+~ karty kouzel: 3 x Magický šíp
+
+# mb-sg/rust-dragons tile note 1
+Tower Starting tile; face-up at the bottom right
+~ Startovní dílek Tower; leží vpravo dole lícem nahoru
+
+# mb-sg/rust-dragons tile note 2
+Tower Far tile
+~ Daleký dílek Tower
+
+# mb-sg/rust-dragons tile note 3
+Fortress Far tiles (Fortress expansion)
+~ Daleké dílky Fortress (rozšíření Fortress)
+
+# mb-sg/rust-dragons tile note 4
+Necropolis Near tiles
+~ Blízké dílky Nekropole
+
+# mb-sg/rust-dragons map layout
+Six tiles in a zig-zag column. The Tower Starting tile is face-up at the bottom right with the hero portrait on its centre field. The three face-down Far tiles climb from it: the first up and to the left, the second up and to the right, the third up and to the left again. The two face-down Near tiles are at the top: one to the left of the uppermost Far tile, the other to its upper right. No tile IDs are printed, so the picture does not show which Far position takes #F2, F14 or F15.
+~ Šest dílků v klikatém sloupci. Startovní dílek Tower leží vpravo dole lícem nahoru a na jeho prostředním políčku je portrét hrdiny. Od něj stoupají tři daleké dílky lícem dolů: první nahoru doleva, druhý nahoru doprava, třetí zase nahoru doleva. Dva blízké dílky lícem dolů jsou nahoře: jeden vlevo od nejvyššího dalekého dílku, druhý vpravo nahoře od něj. ID dílků na nákresu nejsou, takže není vidět, na kterou pozici dalekého dílku patří #F2, F14 nebo F15.
+
+# mb-sg/rust-dragons unit 1
+A Pack of Gargoyles
+~ tlupa jednotky Gargoyles
+
+# mb-sg/rust-dragons unit 2
+A Pack of Iron Golems
+~ tlupa jednotky Iron Golems
+
+# mb-sg/rust-dragons unit 3
+A Few Magi
+~ hrstka jednotky Magi
+
+# mb-sg/rust-dragons bonus
+Choose one of two bonuses: +5 Building Materials; or Reinforce the Magi unit. No difficulty-level variants are printed; a scripted increase of the combat difficulty level occurs during the story (see the spoiler-flagged timed events).
+~ Vyberte si jeden ze dvou bonusů: +5 stavebních materiálů; nebo posilte jednotku Magi. Varianty podle obtížnosti kniha neuvádí; obtížnost soubojů se zvýší předem danou událostí v průběhu příběhu (viz časované události označené jako spoiler).
+
+# mb-sg/rust-dragons enemies
+No AI faction or enemy hero is printed; the enemies are three armies. Rust Dragons' First Army: 1 x Rust Dragons (Azure tier). Second Army: 1 x Rust Dragons (Azure tier) + 1 x Gold Golems (Gold tier). Third Army: 2 x Rust Dragons (Azure tier) + 2 x Gold Golems (Gold tier). The cards are looked up in the relevant Neutral Unit decks before the scenario. All three armies share one AI deck of 3 Might + 2 Magic cards and one Spell deck of 2 Curse Spell cards; the deck is reset after each Combat.
+~ Frakci AI ani nepřátelského hrdinu kniha neuvádí; nepřáteli jsou tři armády. První armáda Rust Dragons: 1 x Rust Dragons (azurový stupeň). Druhá armáda: 1 x Rust Dragons (azurový stupeň) + 1 x Gold Golems (zlatý stupeň). Třetí armáda: 2 x Rust Dragons (azurový stupeň) + 2 x Gold Golems (zlatý stupeň). Karty si před scénářem vyhledejte v příslušných balíčcích neutrálních jednotek. Všechny tři armády mají společný balíček AI (3 karty síly + 2 karty magie) a společný balíček kouzel (2 karty kouzla Curse); balíček se po každém souboji obnoví.
+
+# mb-sg/rust-dragons rule 1
+The book states that the scenario is playable with the Fortress expansion and that players without it should skip the scenario.
+~ Kniha uvádí, že scénář lze hrát s rozšířením Fortress a že hráči, kteří ho nemají, mají scénář přeskočit.
+
+# mb-sg/rust-dragons rule 3
+Every time the Hero enters a field with a Mine, the matching story section is read.
+~ Pokaždé, když hrdina vstoupí na políčko s dolem, přečtěte si příslušnou část příběhu.
+
+# mb-sg/rust-dragons rule 4
+The Gem Pond cannot be entered before 3 Mines have been captured.
+~ Na políčko s Diamantovým jezírkem nelze vstoupit, dokud neobsadíte 3 doly.
+
+# mb-sg/rust-dragons rule 5
+Each defeated Rust Dragons army gives 1 Valuable and half an Experience level.
+~ Každá poražená armáda Rust Dragons dává 1 cennost a půl úrovně zkušenosti.
+
+# mb-sg/rust-dragons win 1
+Capture all Mines and the Gem Pond, defeating the armies that defend them.
+~ Obsaďte všechny doly a Diamantové jezírko a porazte armády, které je brání.
+
+# mb-sg/rust-dragons loss 2
+Time runs out: the player has until the end of the 11th round.
+~ Vyprší čas: máte ho do konce 11. kola.
+
+# mb-sg/rust-dragons round limit
+The player has until the end of the 11th round; running out of time fails the scenario (stated in the Lose line only - there is no 11th-round timed event).
+~ Máte čas do konce 11. kola. Když vyprší, scénář prohrajete (uvedeno jen v řádku o prohře - časovaná událost pro 11. kolo neexistuje).
+
+# mb-sg/rust-dragons event 1 trigger
+when the Hero enters the field with a Mine on the Tower Starting tile
+~ když hrdina vstoupí na políčko s dolem na startovním dílku Tower
+
+# mb-sg/rust-dragons event 1
+Read the story section "A Task Worthy of the Hero!" (the only entry in the printed Timed Events list; no round-based events exist).
+~ Přečtěte si část příběhu „A Task Worthy of the Hero!“ (jediná položka v seznamu časovaných událostí v knize; události vázané na kolo neexistují).
+
+# mb-sg/rust-dragons event 2 trigger
+when the Hero enters a field with a Mine (first Mine section)
+~ když hrdina vstoupí na políčko s dolem (část o prvním dolu)
+
+# mb-sg/rust-dragons event 2
+Read the story section "The First Mine".
+~ Přečtěte si část příběhu „The First Mine“.
+
+# mb-sg/rust-dragons event 3 trigger
+inside story section "The First Mine"
+~ v části příběhu „The First Mine“
+
+# mb-sg/rust-dragons event 3
+No fight is called for at this Mine.
+~ U tohoto dolu kniha žádný souboj nepožaduje.
+
+# mb-sg/rust-dragons event 4 trigger
+when the Hero enters another field with a Mine
+~ když hrdina vstoupí na další políčko s dolem
+
+# mb-sg/rust-dragons event 4
+Read the story section "The Second Mine".
+~ Přečtěte si část příběhu „The Second Mine“.
+
+# mb-sg/rust-dragons event 5 trigger
+inside story section "The Second Mine"
+~ v části příběhu „The Second Mine“
+
+# mb-sg/rust-dragons event 5
+Fight the Rust Dragons' First Army with a Paralysis token placed on the Rust Dragons unit. After it, every Combat encounter on the map is one difficulty level higher (pointer to the Field Difficulty Level Table, Core Rulebook p35).
+~ Bojujte s první armádou Rust Dragons; na jednotku Rust Dragons položte žeton ochromení. Potom je obtížnost každého souboje na mapě o jednu úroveň vyšší (viz tabulka obtížnosti setkání dle políček, pravidla základní hry, s. 35).
+
+# mb-sg/rust-dragons event 6
+Read the story section "The Third Mine".
+~ Přečtěte si část příběhu „The Third Mine“.
+
+# mb-sg/rust-dragons event 7 trigger
+inside story section "The Third Mine"
+~ v části příběhu „The Third Mine“
+
+# mb-sg/rust-dragons event 7
+Choose one: downgrade one of your units from 'A Pack' to 'A Few' and gain a Positive Morale token, or gain Negative Morale. Then fight the Rust Dragons' Second Army. After the fight the Gem Pond field may be entered.
+~ Vyberte jedno: oslabte jednu svou jednotku z tlupy na hrstku a získejte žeton pozitivní morálky, nebo získejte negativní morálku. Potom bojujte s druhou armádou Rust Dragons. Po souboji smíte vstoupit na políčko s Diamantovým jezírkem.
+
+# mb-sg/rust-dragons event 8 trigger
+when the Hero enters the field with the Gem Pond
+~ když hrdina vstoupí na políčko s Diamantovým jezírkem
+
+# mb-sg/rust-dragons event 8
+Read the story section "The Final Confrontation".
+~ Přečtěte si část příběhu „The Final Confrontation“.
+
+# mb-sg/rust-dragons event 9 trigger
+inside story section "The Final Confrontation"
+~ v části příběhu „The Final Confrontation“
+
+# mb-sg/rust-dragons event 9
+Fight the Rust Dragons' Third Army.
+~ Bojujte se třetí armádou Rust Dragons.
+
+# mb-sg/rust-dragons component 1
+Fortress Far tiles F14 and F15 (Fortress expansion)
+~ daleké dílky Fortress F14 a F15 (rozšíření Fortress)
+
+# mb-sg/rust-dragons component 2
+Tower tiles #S1 and #F2
+~ dílky Tower #S1 a #F2
+
+# mb-sg/rust-dragons component 3
+Necropolis Near tiles N1 and N4
+~ blízké dílky Nekropole N1 a N4
+
+# mb-sg/rust-dragons component 4
+Neutral Unit cards: Rust Dragons (Azure) and Gold Golems (Gold) - two of each are called for in the Third Army
+~ karty neutrálních jednotek: Rust Dragons (azurová) a Gold Golems (zlatá) - třetí armáda vyžaduje od každé dvě
+
+# mb-sg/rust-dragons component 5
+Paralysis token
+~ žeton ochromení
+
+# mb-sg/rust-dragons component 6
+Morale tokens (Positive/Negative Morale)
+~ žetony morálky (pozitivní/negativní morálka)
+
+# mb-sg/rust-dragons component 7
+Spell cards: 2 Curse
+~ karty kouzel: 2 x Curse
+
+# mb-sg/faerie-dragons tile note 1
+Tower Starting tile; face-up in the centre
+~ Startovní dílek Tower; leží uprostřed lícem nahoru
+
+# mb-sg/faerie-dragons tile note 2
+Far tiles 'with Settlements': Necropolis (F1), Dungeon (F2), Castle (F3), Rampart (F10)
+~ Daleké dílky „s Osadami“: Nekropole (F1), Kobky (F2), Hrad (F3), Rampart (F10)
+
+# mb-sg/faerie-dragons tile note 3
+Far tiles 'without Settlements': Tower
+~ Daleké dílky „bez Osad“: Tower
+
+# mb-sg/faerie-dragons tile note 4
+Near tile 'with a Pandora's Box': Castle
+~ Blízký dílek „s Pandora's Box“: Hrad
+
+# mb-sg/faerie-dragons map layout
+Eight tiles: the Tower Starting tile is face-up in the centre with the hero portrait, ringed by seven face-down tiles. The single Near tile is at the top; the six Far tiles occupy the upper-left, upper-right, left, right, lower-left and lower-right positions. According to the MAP SETUP the six Far tiles are mixed and laid face-down in any order, so the positions of the four Settlement tiles are unknown at the start. No tile IDs are printed in the picture.
+~ Osm dílků: startovní dílek Tower leží uprostřed lícem nahoru a je na něm portrét hrdiny, kolem něj je sedm dílků lícem dolů. Jediný blízký dílek je nahoře; šest dalekých dílků zabírá místa vlevo nahoře, vpravo nahoře, vlevo, vpravo, vlevo dole a vpravo dole. Podle přípravy mapy (MAP SETUP) se šest dalekých dílků zamíchá a položí lícem dolů v libovolném pořadí, takže na začátku nevíte, kde leží čtyři dílky s Osadou. Na nákresu nejsou žádná ID dílků.
+
+# mb-sg/faerie-dragons bonus
+Choose one of two bonuses: +4 Valuables; or Reinforce the Magi unit. No difficulty-level variants are printed; a scripted increase of the combat difficulty level occurs during the story (see the spoiler-flagged timed events).
+~ Vyberte si jeden ze dvou bonusů: +4 cennosti; nebo posilte jednotku Magi. Varianty podle obtížnosti kniha neuvádí; obtížnost soubojů se zvýší předem danou událostí v průběhu příběhu (viz časované události označené jako spoiler).
+
+# mb-sg/faerie-dragons enemies
+No AI faction or enemy hero is printed; the enemies are three armies. Faerie Dragons' First Army: Faerie Dragons (Azure tier). Second Army: Faerie Dragons (Azure tier) + Trolls (Gold tier). Third Army: 2 x Faerie Dragons (Azure tier) + Trolls (Gold tier). The cards are looked up in the relevant Neutral Unit decks before the scenario. AI deck: 5 Might cards. No Spell deck and no skill are listed.
+~ Frakci AI ani nepřátelského hrdinu kniha neuvádí; nepřáteli jsou tři armády. První armáda Faerie Dragons: Faerie Dragons (azurový stupeň). Druhá armáda: Faerie Dragons (azurový stupeň) + Trolls (zlatý stupeň). Třetí armáda: 2 x Faerie Dragons (azurový stupeň) + Trolls (zlatý stupeň). Karty si před scénářem vyhledejte v příslušných balíčcích neutrálních jednotek. Balíček AI: 5 karet síly. Balíček kouzel ani dovednost kniha neuvádí.
+
+# mb-sg/faerie-dragons rule 1
+The book states that the scenario is playable with the Rampart expansion and that players without it should skip the scenario.
+~ Kniha uvádí, že scénář lze hrát s rozšířením Rampart a že hráči, kteří ho nemají, mají scénář přeskočit.
+
+# mb-sg/faerie-dragons rule 2
+The six Far tiles are mixed and placed face-down in whatever order the player likes.
+~ Šest dalekých dílků zamíchejte a položte lícem dolů v pořadí, jaké chcete.
+
+# mb-sg/faerie-dragons rule 4
+After the first Settlement has been captured, every time the Hero enters another Settlement the matching story section is read.
+~ Po dobytí první Osady si pokaždé, když hrdina vstoupí do další Osady, přečtěte příslušnou část příběhu.
+
+# mb-sg/faerie-dragons win 1
+Take every Settlement on the map, then win the fight at the Pandora's Box.
+~ Obsaďte všechny Osady na mapě a potom vyhrajte souboj u lokace Pandora's Box.
+
+# mb-sg/faerie-dragons loss 2
+Time runs out: the player has until the end of the 13th round.
+~ Vyprší čas: máte ho do konce 13. kola.
+
+# mb-sg/faerie-dragons round limit
+The player has until the end of the 13th round; running out of time fails the scenario (stated in the Lose line only - there is no 13th-round timed event).
+~ Máte čas do konce 13. kola. Když vyprší, scénář prohrajete (uvedeno jen v řádku o prohře - časovaná událost pro 13. kolo neexistuje).
+
+# mb-sg/faerie-dragons event 1
+Read the story section "Mischievous Faerie Dragon!" (heading printed without the exclamation mark).
+~ Přečtěte si část příběhu „Mischievous Faerie Dragon!“ (nadpis je v knize bez vykřičníku).
+
+# mb-sg/faerie-dragons event 2 trigger
+round 1 - inside story section "Mischievous Faerie Dragon"
+~ 1. kolo - v části příběhu „Mischievous Faerie Dragon“
+
+# mb-sg/faerie-dragons event 2
+No Map tile may be discovered before the Hero has entered a field showing the Treasure-die icon; entering such a field triggers the next section.
+~ Dokud hrdina nevstoupí na políčko se symbolem kostky pokladu, nesmíte objevit žádný dílek mapy. Vstup na takové políčko spustí další část příběhu.
+
+# mb-sg/faerie-dragons event 3 trigger
+when the Hero enters a field with the Treasure-die icon
+~ když hrdina vstoupí na políčko se symbolem kostky pokladu
+
+# mb-sg/faerie-dragons event 3
+Read the story section "The First Encounter...?".
+~ Přečtěte si část příběhu „The First Encounter...?“.
+
+# mb-sg/faerie-dragons event 4 trigger
+inside story section "The First Encounter...?"
+~ v části příběhu „The First Encounter...?“
+
+# mb-sg/faerie-dragons event 4
+Choose one: roll two Treasure dice and keep one of the results, or gain Positive Morale and one extra Movement Point.
+~ Vyberte jedno: hoďte dvěma kostkami pokladu a jeden z výsledků si nechte, nebo získejte pozitivní morálku a jeden bod pohybu navíc.
+
+# mb-sg/faerie-dragons event 5 trigger
+when the first Settlement is conquered
+~ když je dobyta první Osada
+
+# mb-sg/faerie-dragons event 5
+Read the story section "Good Advice".
+~ Přečtěte si část příběhu „Good Advice“.
+
+# mb-sg/faerie-dragons event 6 trigger
+inside story section "Good Advice"
+~ v části příběhu „Good Advice“
+
+# mb-sg/faerie-dragons event 6
+Choose one: gain one Movement Point and then Negative Morale (and skip the rest of that passage), or lose one Movement Point in the next turn but discover two map tiles of your choice.
+~ Vyberte jedno: získejte jeden bod pohybu a potom negativní morálku (a zbytek této pasáže přeskočte), nebo v příštím tahu ztraťte jeden bod pohybu, ale objevte dva libovolné dílky mapy.
+
+# mb-sg/faerie-dragons event 7 trigger
+when the Hero enters the next Settlement field (second Settlement)
+~ když hrdina vstoupí na další políčko s Osadou (druhá Osada)
+
+# mb-sg/faerie-dragons event 7
+Read the story section "A Shimmer", and after the fight "The Illusion".
+~ Přečtěte si část příběhu „A Shimmer“ a po souboji část „The Illusion“.
+
+# mb-sg/faerie-dragons event 8 trigger
+inside story sections "A Shimmer" / "The Illusion"
+~ v částech příběhu „A Shimmer“ / „The Illusion“
+
+# mb-sg/faerie-dragons event 8
+Fight the Faerie Dragons' First Army with a Paralysis token placed on the Faerie Dragons unit. Once this combat is over, every Combat encounter on the map is one difficulty level higher for the rest of the scenario (pointer to the Field Difficulty Level Table, Core Rulebook p35).
+~ Bojujte s první armádou Faerie Dragons; na jednotku Faerie Dragons položte žeton ochromení. Po tomto souboji je obtížnost každého souboje na mapě o jednu úroveň vyšší až do konce scénáře (viz tabulka obtížnosti setkání dle políček, pravidla základní hry, s. 35).
+
+# mb-sg/faerie-dragons event 9 trigger
+when the Hero enters the next Settlement field (third Settlement)
+~ když hrdina vstoupí na další políčko s Osadou (třetí Osada)
+
+# mb-sg/faerie-dragons event 9
+Read the story section "The Third Encounter".
+~ Přečtěte si část příběhu „The Third Encounter“.
+
+# mb-sg/faerie-dragons event 10 trigger
+inside story section "The Third Encounter"
+~ v části příběhu „The Third Encounter“
+
+# mb-sg/faerie-dragons event 10
+The army guarding this Settlement is fought normally; the section names no Faerie Dragons army.
+~ S armádou, která hlídá tuto Osadu, bojujte jako obvykle; tato část nejmenuje žádnou armádu Faerie Dragons.
+
+# mb-sg/faerie-dragons event 11 trigger
+when the Hero enters the next Settlement field (fourth Settlement)
+~ když hrdina vstoupí na další políčko s Osadou (čtvrtá Osada)
+
+# mb-sg/faerie-dragons event 11
+Read the story section "The Last Oppressed Settlement".
+~ Přečtěte si část příběhu „The Last Oppressed Settlement“.
+
+# mb-sg/faerie-dragons event 12 trigger
+inside story section "The Last Oppressed Settlement"
+~ v části příběhu „The Last Oppressed Settlement“
+
+# mb-sg/faerie-dragons event 12
+Fight the Faerie Dragons' Second Army.
+~ Bojujte s druhou armádou Faerie Dragons.
+
+# mb-sg/faerie-dragons event 13 trigger
+when the Hero enters the field with the Pandora's Box
+~ když hrdina vstoupí na políčko s lokací Pandora's Box
+
+# mb-sg/faerie-dragons event 13
+Read the story section "The Last Talk".
+~ Přečtěte si část příběhu „The Last Talk“.
+
+# mb-sg/faerie-dragons event 14 trigger
+inside story section "The Last Talk"
+~ v části příběhu „The Last Talk“
+
+# mb-sg/faerie-dragons event 14
+Fight the Faerie Dragons' Third Army.
+~ Bojujte se třetí armádou Faerie Dragons.
+
+# mb-sg/faerie-dragons component 1
+Rampart Far tile F10 (Rampart expansion)
+~ daleký dílek Rampart F10 (rozšíření Rampart)
+
+# mb-sg/faerie-dragons component 2
+Tower tiles #S1, #F2 and #F3
+~ dílky Tower #S1, #F2 a #F3
+
+# mb-sg/faerie-dragons component 3
+Far tiles F1 (Necropolis), F2 (Dungeon), F3 (Castle) and the Castle Near tile N3 with a Pandora's Box
+~ daleké dílky F1 (Nekropole), F2 (Kobky), F3 (Hrad) a blízký dílek Hradu N3 s lokací Pandora's Box
+
+# mb-sg/faerie-dragons component 4
+Neutral Unit cards: Faerie Dragons (Azure; two are called for in the Third Army) and Trolls (Gold)
+~ karty neutrálních jednotek: Faerie Dragons (azurová; třetí armáda vyžaduje dvě) a Trolls (zlatá)
+
+# mb-sg/faerie-dragons component 7
+2 Treasure dice
+~ 2 kostky pokladu
+
+# mb-sg/faerie-dragons component 8
+AI deck cards: 5 Might cards
+~ karty balíčku AI: 5 karet síly
+
+# mb-sg/azure-dragons tile note 1
+Tower Starting tile; face-up at the bottom left
+~ Startovní dílek Tower; leží vlevo dole lícem nahoru
+
+# mb-sg/azure-dragons tile note 2
+Tower Far tiles (printed as '#F1-#F3')
+~ Daleké dílky Tower (v knize vytištěno „#F1-#F3“)
+
+# mb-sg/azure-dragons tile note 3
+Near tiles 'with Obelisks': Castle (N3), Necropolis (N4), Dungeon (N5)
+~ Blízké dílky „s Obelisky“: Hrad (N3), Nekropole (N4), Kobky (N5)
+
+# mb-sg/azure-dragons tile note 4
+Dragon Utopia Center Map tile; drawn face-down at the top right
+~ Středový dílek mapy s Dračí utopií; na nákresu leží lícem dolů vpravo nahoře
+
+# mb-sg/azure-dragons map layout
+Eight tiles spreading from the bottom left to the top right. The Tower Starting tile is face-up in the bottom-left corner with the hero portrait on its centre field. The three face-down Far tiles are grouped around it: one above it, one to its right and one further up and to the right. The three face-down Near tiles follow to the right - two on a lower line with the third above and between them - and the Center tile (face-down, back VI-VII) is at the top right, beside the upper Near tile. No tile IDs are printed in the picture.
+~ Osm dílků, které se táhnou zleva zdola doprava nahoru. Startovní dílek Tower leží lícem nahoru v levém dolním rohu a na jeho prostředním políčku je portrét hrdiny. Kolem něj jsou tři daleké dílky lícem dolů: jeden nad ním, jeden vpravo od něj a jeden dál nahoře vpravo. Doprava navazují tři blízké dílky lícem dolů - dva v nižší řadě a třetí nad nimi, mezi oběma. Středový dílek (lícem dolů, rub VI-VII) je vpravo nahoře, vedle horního blízkého dílku. Na nákresu nejsou žádná ID dílků.
+
+# mb-sg/azure-dragons unit 2
+A Pack of Magi
+~ tlupa jednotky Magi
+
+# mb-sg/azure-dragons bonus
+Choose one of three bonuses: Search (3) the Ability deck; or Search (3) the Spell deck; or Search (3) the Artifact deck. No difficulty-level variants are printed, but once the first Obelisk is taken every Combat encounter on the map counts as one difficulty level higher until the end of the scenario.
+~ Vyberte si jeden ze tří bonusů: Nahlédněte (3) do balíčku dovedností; nebo Nahlédněte (3) do balíčku kouzel; nebo Nahlédněte (3) do balíčku artefaktů. Varianty podle obtížnosti kniha neuvádí, ale po obsazení prvního Obelisku se každý souboj na mapě počítá až do konce scénáře, jako by jeho obtížnost byla o jednu úroveň vyšší.
+
+# mb-sg/azure-dragons enemies
+No AI faction or enemy hero is printed; four enemy armies are listed. Crystal Dragons' Army: Crystal Dragons (Azure tier). Black Dragons' Army: A Few Black Dragons. Azure Dragons' Army: Azure Dragons (Azure tier). Dragons' Army: Crystal Dragons (Azure tier) + A Few Black Dragons + Azure Dragons (Azure tier). The neutral cards are looked up in the relevant Neutral Unit deck before the scenario. All enemies share one AI deck of 3 Might + 2 Magic cards and one Spell deck of 2 Stone Skin + 2 Magic Arrow; both are reset after each fight. The three single-unit armies are fought at the three Obelisks (each once, player's pick); by elimination the combined Dragons' Army is the one in the Dragon Utopia, although the book does not say so in as many words.
+~ Frakci AI ani nepřátelského hrdinu kniha neuvádí; jmenuje čtyři nepřátelské armády. Armáda Crystal Dragons: Crystal Dragons (azurový stupeň). Armáda Black Dragons: hrstka černých draků. Armáda Azure Dragons: Azure Dragons (azurový stupeň). Armáda Dragons: Crystal Dragons (azurový stupeň) + hrstka černých draků + Azure Dragons (azurový stupeň). Neutrální karty si před scénářem vyhledejte v příslušném balíčku neutrálních jednotek. Všichni nepřátelé mají společný balíček AI (3 karty síly + 2 karty magie) a společný balíček kouzel (2 x Stone Skin + 2 x Magický šíp); oba se po každém souboji obnoví. Se třemi armádami o jedné jednotce bojujete u tří Obelisků (s každou jednou, podle vaší volby). Vylučovací metodou vychází, že spojená armáda Dragons je ta v Dračí utopii, ale kniha to výslovně neříká.
+
+# mb-sg/azure-dragons rule 2
+Each time the Hero enters a field with an Obelisk a fight follows against the Crystal Dragon army, the Black Dragon army or the Azure Dragon army; each of the three can be picked only once.
+~ Pokaždé, když hrdina vstoupí na políčko s Obeliskem, následuje souboj s armádou Crystal Dragons, Black Dragons, nebo Azure Dragons. Každou z těchto tří armád smíte zvolit jen jednou.
+
+# mb-sg/azure-dragons rule 3
+After taking control of an Obelisk the player chooses a reward: 2 Valuables or 7 Gold.
+~ Když ovládnete Obelisk, vyberte si odměnu: 2 cennosti, nebo 7 zlatých.
+
+# mb-sg/azure-dragons rule 4
+After the first Obelisk has been taken, the difficulty level of every Combat encounter on the map rises by one until the end of the scenario (pointer to the Field Difficulty Level Table, Core Rulebook p35).
+~ Po obsazení prvního Obelisku je až do konce scénáře obtížnost každého souboje na mapě o jednu úroveň vyšší (viz tabulka obtížnosti setkání dle políček, pravidla základní hry, s. 35).
+
+# mb-sg/azure-dragons rule 5
+The Dragon Utopia cannot be entered before all Obelisks are under the player's control.
+~ Do Dračí utopie nelze vstoupit, dokud neovládáte všechny Obelisky.
+
+# mb-sg/azure-dragons win 1
+Visit the three Obelisks, then beat the army in the Dragon Utopia.
+~ Navštivte tři Obelisky a potom porazte armádu v Dračí utopii.
+
+# mb-sg/azure-dragons event 1
+Read the story section "The Final Challenge" (narrative only; no game instruction).
+~ Přečtěte si část příběhu „The Final Challenge“ (jen vyprávění; žádný herní pokyn).
+
+# mb-sg/azure-dragons event 3
+Read the story section "Feeling Hollow".
+~ Přečtěte si část příběhu „Feeling Hollow“.
+
+# mb-sg/azure-dragons component 2
+Tower tiles #S1 and #F1-#F3
+~ dílky Tower #S1 a #F1-#F3
+
+# mb-sg/azure-dragons component 3
+Near tiles with Obelisks: N3 (Castle), N4 (Necropolis), N5 (Dungeon)
+~ blízké dílky s Obelisky: N3 (Hrad), N4 (Nekropole), N5 (Kobky)
+
+# mb-sg/azure-dragons component 4
+Neutral Unit cards: Crystal Dragons and Azure Dragons (both Azure tier)
+~ karty neutrálních jednotek: Crystal Dragons a Azure Dragons (obě azurového stupně)
+
+# mb-sg/azure-dragons component 5
+Black Dragons unit card (A Few side)
+~ karta jednotky černých draků (strana hrstky)
+
+# mb-sg/azure-dragons component 6
+Spell cards: 2 Stone Skin, 2 Magic Arrow
+~ karty kouzel: 2 x Stone Skin, 2 x Magický šíp

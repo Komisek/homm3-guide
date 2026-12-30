@@ -1,0 +1,105 @@
+# Czech texts of the scope 'tournament'. Format and style: docs/translation-guide.md.
+
+# tournament/last-chance tile note 1
+Starting (I) Map tile
+~ startovní (I) dílek mapy
+
+# tournament/last-chance tile note 2
+Near (IV-V) Map tile; 2 of the 4 must contain an Obelisk
+~ blízký (IV-V) dílek mapy; 2 ze 4 musí obsahovat Obelisk
+
+# tournament/last-chance tile note 3
+Far (II-III) Map tile
+~ daleký (II-III) dílek mapy
+
+# tournament/last-chance map layout
+The Map Setup picture shows only the middle of the map: two Near tiles lying face down (dark starry backs marked 'IV-V'), touching along one side, with the right-hand tile shifted up by half a tile so that the two interlock. The players lay these first; the starting player then turns them face up and may rotate them (p.3, step 3). All other tiles are added by the players under the 'Building the Scenario Map' rules: Near tiles first, then the two Starting tiles as far apart as possible, then the Far tiles.
+~ Obrázek přípravy mapy (Map Setup) ukazuje jen střed mapy: dva blízké dílky ležící lícem dolů (tmavý hvězdný rub s označením „IV-V“), které se dotýkají jednou stranou. Pravý dílek je posunutý o půl dílku nahoru, takže do sebe zapadají. Tyto dílky pokládají hráči první. Začínající hráč je pak otočí lícem nahoru a smí je natočit (s. 3, krok 3). Všechny ostatní dílky přidávají hráči podle pravidel pro stavbu mapy („Building the Scenario Map“): nejdřív blízké dílky, potom dva startovní dílky co nejdál od sebe a nakonec daleké dílky.
+
+# tournament/last-chance unit
+3 × A Few Bronze units
+~ 3 × hrstka bronzové jednotky
+
+# tournament/last-chance rule 1
+A Hero who visits an Obelisk gains a Morale token.
+~ Hrdina, který navštíví Obelisk, získá žeton morálky.
+
+# tournament/last-chance rule 2
+The seven Additional Rules for all tournament scenarios also apply (cards removed, one-time redraw, second player's Morale token, extra Morale action, Removed Artifacts pile, Redwood Observatory).
+~ Platí také sedm dalších pravidel pro všechny turnajové scénáře (karty vyndané ze hry, jednorázová výměna ruky, žeton morálky druhého hráče, akce morálky navíc, hromádka vyřazených artefaktů, Sekvojová rozhledna).
+
+# tournament/last-chance end
+The scenario's Victory Condition is for one of a player's Heroes to defeat the opponent's Main Hero. The moment that happens the game ends and both players count Victory Points. If no Main Hero has fallen when round 8 is over, the game stops there and Victory Points are counted as well. In both cases the winner is the player with more Victory Points (p.3); defeating the Main Hero is worth 4 VP but does not decide the game by itself.
+~ Podmínka vítězství scénáře: jeden z hráčových hrdinů porazí hlavního hrdinu soupeře. V tu chvíli hra končí a oba hráči spočítají vítězné body. Pokud do konce 8. kola žádný hlavní hrdina nepadl, hra tím končí a vítězné body se také spočítají. V obou případech vyhrává hráč s více vítěznými body (s. 3). Porážka hlavního hrdiny má hodnotu 4 vítězných bodů, sama ale o hře nerozhoduje.
+
+# tournament/the-great-race tile note 3
+Center (VI-VII) Map tile with the Dragon Utopia field
+~ středový (VI-VII) dílek mapy s políčkem Dračí utopie
+
+# tournament/the-great-race map layout
+The Map Setup picture shows a single Center tile lying face up in the middle of the table. Its middle field is marked VII and carries a large fortress-like building; several outer fields are marked VI, and the outer field on the right has a solid yellow border, which the Core Rulebook (p.18) uses for a Blocked field. The tile list calls it the Center tile 'with the Dragon Utopia field'; the picture does not label which field that is. Since the list contains exactly 1 Center tile and the picture shows exactly 1, the pictured tile is evidently the listed one. The 4 Near, 2 Starting and 4 Far tiles are placed around it by the players under the page 3 rules.
+~ Obrázek přípravy mapy (Map Setup) ukazuje jediný středový dílek, který leží lícem nahoru uprostřed stolu. Jeho prostřední políčko je označené VII a stojí na něm velká stavba podobná pevnosti. Několik vnějších políček je označeno VI. Vnější políčko vpravo má plný žlutý okraj, kterým pravidla základní hry (s. 18) značí blokované políčko. Seznam dílků uvádí středový dílek „s políčkem Dračí utopie“. Na obrázku není vyznačeno, které políčko to je. Seznam obsahuje přesně 1 středový dílek a obrázek ukazuje přesně 1, takže jde zjevně o tentýž dílek. 4 blízké, 2 startovní a 4 daleké dílky umístí hráči kolem něj podle pravidel na straně 3.
+
+# tournament/the-great-race rule 1
+On visiting an Obelisk a player chooses one of 3 actions: gain a Morale token, roll 1 Resource die, or roll 1 Treasure die.
+~ Při návštěvě Obelisku si hráč vybere jednu ze 3 akcí: získat žeton morálky, hodit 1 kostkou surovin, nebo hodit 1 kostkou pokladu.
+
+# tournament/the-great-race rule 2
+At the end of the game, the player who controls the Dragon Utopia gains 3 Victory Points.
+~ Na konci hry získá 3 vítězné body hráč, který ovládá Dračí utopii.
+
+# tournament/the-great-race rule 3
+The seven Additional Rules for all tournament scenarios also apply.
+~ Platí také sedm dalších pravidel pro všechny turnajové scénáře.
+
+# tournament/the-great-race end
+The game heads for its end as soon as the Dragon Utopia is captured for the first time: one more round is played, after which the game is over and Victory Points are added up. If the Dragon Utopia is still uncaptured when round 11 is over, the game stops there and Victory Points are counted. The winner is the player with more Victory Points (p.3).
+~ Hra se blíží ke konci, jakmile je poprvé obsazena Dračí utopie: odehraje se ještě jedno kolo, potom hra končí a sečtou se vítězné body. Pokud Dračí utopii do konce 11. kola nikdo neobsadil, hra tím končí a vítězné body se spočítají. Vyhrává hráč s více vítěznými body (s. 3).
+
+# tournament/unexpected-inheritance tile note 2
+Near (IV-V) Map tile with an Obelisk
+~ blízký (IV-V) dílek mapy s Obeliskem
+
+# tournament/unexpected-inheritance tile note 3
+Near (IV-V) Map tile without an Obelisk
+~ blízký (IV-V) dílek mapy bez Obelisku
+
+# tournament/unexpected-inheritance tile note 4
+Center (VI-VII) Map tile 'with the Grail and Dragon Utopia field' (as printed)
+~ středový (VI-VII) dílek mapy „s políčkem Grálu a Dračí utopie“ (tak je to vytištěno)
+
+# tournament/unexpected-inheritance map layout
+The Map Setup picture shows two Center tiles face up, touching along one side, the right-hand tile shifted up by half a tile so that the two interlock. The left tile is the same tile, in the same orientation, as the one pictured for 'The Great Race' on page 6 (fortress-like building on the middle field marked VII), which that scenario calls the tile with the Dragon Utopia field; by elimination the right tile is the one with the Grail, but neither field is labelled in the picture. Each tile has one field with a solid yellow border, which the Core Rulebook (p.18) uses for a Blocked field. The Core box holds exactly 2 Center tiles (Core Rulebook p.3), so the 2 listed Center tiles are the 2 pictured ones. The 4 Near, 2 Starting and 6 Far tiles are placed around them by the players under the page 3 rules.
+~ Obrázek přípravy mapy (Map Setup) ukazuje dva středové dílky lícem nahoru, které se dotýkají jednou stranou. Pravý dílek je posunutý o půl dílku nahoru, takže do sebe zapadají. Levý dílek je stejný a stejně natočený jako dílek na obrázku scénáře The Great Race na straně 6 (stavba podobná pevnosti na prostředním políčku označeném VII). Ten scénář ho nazývá dílkem s políčkem Dračí utopie. Vylučovací metodou je pravý dílek ten s Grálem, ale ani jedno z těchto políček není na obrázku označené. Každý dílek má jedno políčko s plným žlutým okrajem, kterým pravidla základní hry (s. 18) značí blokované políčko. V základní krabici jsou přesně 2 středové dílky (pravidla základní hry, s. 3), takže 2 středové dílky ze seznamu jsou ty 2 na obrázku. 4 blízké, 2 startovní a 6 dalekých dílků umístí hráči kolem nich podle pravidel na straně 3.
+
+# tournament/unexpected-inheritance rule 1
+On visiting an Obelisk a player chooses one of 2 actions: roll 1 Resource die and 1 Treasure die, pick one of the two results and gain its bonus while ignoring the other die; or Search (2) the Artifact deck.
+~ Při návštěvě Obelisku si hráč vybere jednu ze 2 akcí: hodit 1 kostkou surovin a 1 kostkou pokladu, vybrat jeden ze dvou výsledků, získat jeho bonus a druhou kostku ignorovat; nebo Nahlédnout (2) do balíčku artefaktů.
+
+# tournament/unexpected-inheritance rule 2
+A player may not visit the Grail field until that player has visited at least 2 different Obelisks, or until the Grail token has been taken at least once by any hero.
+~ Hráč nesmí navštívit políčko s Grálem, dokud sám nenavštíví alespoň 2 různé Obelisky, nebo dokud některý hrdina alespoň jednou nevezme žeton Grálu.
+
+# tournament/unexpected-inheritance rule 3
+Taking the Grail token costs a Hero 2 Movement Points, spent on the Grail field.
+~ Vzít žeton Grálu stojí hrdinu 2 body pohybu, které utratí na políčku s Grálem.
+
+# tournament/unexpected-inheritance rule 4
+A Hero who defeats a Hero carrying the Grail token takes the token.
+~ Hrdina, který porazí hrdinu nesoucího žeton Grálu, si žeton vezme.
+
+# tournament/unexpected-inheritance rule 5
+If a Neutral Army defeats the Hero carrying the Grail token, the token is put on the hex where that Hero was defeated.
+~ Když neutrální armáda porazí hrdinu nesoucího žeton Grálu, položí se žeton na políčko, kde byl tento hrdina poražen.
+
+# tournament/unexpected-inheritance rule 6
+If the Hero carrying the Grail token surrenders during Combat, the token is put on the hex where that Hero surrendered.
+~ Když se hrdina nesoucí žeton Grálu v souboji vzdá, položí se žeton na políčko, kde se tento hrdina vzdal.
+
+# tournament/unexpected-inheritance rule 7
+At the end of the scenario a player gains 3 Victory Points if they control the Dragon Utopia / if a Hero of theirs holds the Grail token (printed as two bullets under one sentence).
+~ Na konci scénáře získá hráč 3 vítězné body, pokud ovládá Dračí utopii / pokud jeho hrdina drží žeton Grálu (vytištěno jako dvě odrážky pod jednou větou).
+
+# tournament/unexpected-inheritance end
+The check is made at the end of every round: once the Dragon Utopia has been captured and the Grail token has been taken, both players play one more round, after which the game ends and Victory Points are counted. If that state has not been reached when round 14 is over, the game stops there and Victory Points are counted. The winner is the player with more Victory Points (p.3).
+~ Na konci každého kola se kontroluje, zda už byla obsazena Dračí utopie a zda už někdo vzal žeton Grálu. Jakmile platí obojí, odehrají oba hráči ještě jedno kolo. Potom hra končí a spočítají se vítězné body. Pokud tento stav nenastal do konce 14. kola, hra tím končí a vítězné body se spočítají. Vyhrává hráč s více vítěznými body (s. 3).

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "f68517123081",
+ "version": "ed09484956b9",
  "files": [
   "articles.json",
   "components.json",
@@ -9,6 +9,7 @@
   "glossary.json",
   "heroes.json",
   "locations.json",
+  "modules.json",
   "phrases.json",
   "products.json",
   "rulings.json",

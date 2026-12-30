@@ -13,11 +13,18 @@ Capture the enemy Town.
 ~ Dobijte soupeřovo město.
 ```
 
+Nobody has to type the English lines. `tools/cs_todo.py` numbers the texts of a scope and writes the file:
+
 ```
-tools/cs_todo.py                  # how much is open, per scope
-tools/cs_todo.py mb-core          # the open texts of one scope, ready to be filled in
-tools/cs_todo.py --check mb-core  # checks content/cs/mb-core.txt: unknown lines, numbers, open texts
+python3 tools/cs_todo.py                        # how much is open, per scope
+python3 tools/cs_todo.py mb-core                # the open texts of one scope, each with its number
+python3 tools/cs_todo.py --fill mb-core FILE    # takes lines "NUMBER ~ Czech text" into content/cs/mb-core.txt
+python3 tools/cs_todo.py --check mb-core        # unknown lines, different numbers, open texts
+python3 tools/cs_todo.py --all mb-core          # everything with its Czech version, for proofreading
 ```
+
+A line that is filled in again replaces the older version. `content/cs/common.txt` holds the texts that occur in more than
+one scope. After a change run `python3 tools/build_content.py`.
 
 Never change the English line: it is the key. One English text has one Czech version everywhere in the app.
 
@@ -34,6 +41,9 @@ Never change the English line: it is the key. One English text has one Czech ver
   English. Exceptions are the official Czech words below. Write a noun before an English name when it helps with
   declension: *karta Curse*, *jednotka Phoenixes*, *dílek Rampart*.
 * Remarks such as "not stated in the book" become *kniha to neuvádí*.
+* Lists of armies keep their order and numbers: *2 x tlupa jednotky Vampires (upíři)* is not needed, *2 x tlupa upírů* is
+  fine for the 21 units with an official Czech name, *2 x tlupa jednotky Pikemen* for all others.
+* Ordinals: *3. kolo*, *na začátku 3. kola*, *ve 3. kole*. Never write a number as a word when the English line has a digit.
 
 ## Official Czech words
 
@@ -87,6 +97,16 @@ Take them from `analysis/data/glossary.json` (checked against the Czech Rulebook
 | Mission Book, Rulebook, Player's Aid | Kniha misí, pravidla, přehledová karta |
 | timed event, additional rule | časovaná událost, další pravidlo |
 | Magic Arrow | Magický šíp |
+| Wall card, Gate card, Arrow Tower card | karta hradby, karta brány, karta střílny |
+| AI card, AI deck, AI Spell deck | karta AI, balíček AI, balíček kouzel AI |
+| Might / Magic / Skill (AI cards) | karty síly / magie / dovedností |
+| enemy army, guards | nepřátelská armáda, stráže |
+| starting deck, starting Ability | startovní balíček, startovní dovednost |
+| Hero card, Hero model | karta hrdiny, figurka hrdiny |
+| Resource Pool | zásoba surovin |
+| Player Setup, AI setup | příprava hráče, příprava AI |
+| Core Rulebook, Core Game Mission Book | pravidla základní hry, Kniha misí základní hry |
+| p. 19 | s. 19 |
 
 Only the 21 units of Castle, Dungeon and Necropolis have official Czech names in the glossary (Skeletons = kostlivci,
 Vampires = upíři, Black Dragons = černí draci ...). Use them, declined as needed. All other units stay English.

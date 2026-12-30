@@ -26,6 +26,17 @@ DATA = ROOT / "analysis" / "data"
 CONTENT = ROOT / "content"
 SCREENS = {"symbols", "locations", "units", "towns", "tiles", "campaigns", "heroes", "tutorial", "glossary", "scenarios"}
 SCHEMA_VERSION = 1
+# Field names and checking remarks inside the texts of analysis/data, and what the reader sees instead.
+WORDING = [(re.compile(pattern), text) for pattern, text in [
+    (r"see the conditional entries in timed_events|see the timed_events entries flagged as spoilers",
+     "see the spoilers under the timed events"),
+    (r"recorded as a spoiler item in additional_rules", "listed as a spoiler under the additional rules"),
+    (r"the spoiler item in additional_rules", "the spoiler under the additional rules"),
+    (r"recorded under starting_income", "listed with the starting income"),
+    (r"round_limit_rule", "the round limit"),
+    (r"\b(under|see) (timed|additional)_(events|rules)", r"\1 the \2 \3"),
+    (r"\s*(All t|The t|T)ile counts( in the picture| in both pictures)? match the (MAP SETUP )?lists?( \([^)]*\))?\.", ""),
+]]
 
 
 def load(name: str):
@@ -81,6 +92,8 @@ class Phrasebook:
             english = self.fixes[english][0]
             if english == "-":
                 return None
+        for pattern, wording in WORDING:
+            english = pattern.sub(wording, english)
         self.total[scope] += 1
         self.seen.setdefault(scope, {}).setdefault(english, path)
         if english in self.pairs:
@@ -307,7 +320,7 @@ class Builder:
             result.append(compact({
                 "id": u["id"], "name": u["name"], "nameCs": names.get(u["name"]), "kind": u["kind"],
                 "faction": u["faction"], "product": u["product"], "tier": u["tier"], "type": u["unit_type"],
-                "side": u["side_shown"], "attack": u["attack"], "defense": u["defense"], "hp": u["hp"],
+                "side": "few" if u["side_shown"].startswith("few") else "single", "attack": u["attack"], "defense": u["defense"], "hp": u["hp"],
                 "initiative": u["initiative"], "recruit": money(u.get("recruit_cost")),
                 "reinforce": money(u.get("reinforce_cost")),
                 "ability": self.tr("abilities", u["id"], ability.get("summary_en")),
@@ -432,19 +445,35 @@ class Builder:
 
     # ------------------------------------------------------------------ setup, tables, engine data
 
+    def _takes(self, record: Record) -> list[dict]:
+        takes = []
+        for take in record.lists.get("take", []):
+            cells = [c.strip() for c in take.split("|")]
+            if len(cells) != 4:
+                raise ContentError(f"{record.file}:{record.line}: 'take' needs four parts")
+            family, count, en, cs = cells
+            if family not in self.family_ids:
+                raise ContentError(f"{record.file}:{record.line}: unknown storage family '{family}'")
+            takes.append(compact({"family": family, "count": None if count == "?" else int(count),
+                                  "label": localized(en, cs)}))
+        return takes
+
+    def modules(self) -> None:
+        """What an expansion adds to the table. The counts must be those of its content guide."""
+        printed = {p["product"]: [s.get("total") for s in p["sections"]] for p in self.files["components"]["products"]}
+        result = []
+        for record in read_records(CONTENT / "modules.txt"):
+            takes = self._takes(record)
+            for take in takes:
+                if take["count"] not in printed[record.id]:
+                    raise ContentError(f"{record.file}:{record.line}: {record.id} has no component section with {take['count']} pieces")
+            result.append({"id": record.id, "take": takes, "related": record.words("related")})
+        self.files["modules"] = result
+
     def setup(self) -> None:
         steps = []
         for record in read_records(CONTENT / "setup.txt"):
-            takes = []
-            for take in record.lists.get("take", []):
-                cells = [c.strip() for c in take.split("|")]
-                if len(cells) != 4:
-                    raise ContentError(f"{record.file}:{record.line}: 'take' needs four parts")
-                family, count, en, cs = cells
-                if family not in self.family_ids:
-                    raise ContentError(f"{record.file}:{record.line}: unknown storage family '{family}'")
-                takes.append(compact({"family": family, "count": None if count == "?" else int(count),
-                                      "label": localized(en, cs)}))
+            takes = self._takes(record)
             steps.append(compact({
                 "id": record.id, "n": int(record.head["n"]) if "n" in record.head else None,
                 "title": record.text("title"), "slot": record.head.get("slot"),
@@ -543,7 +572,9 @@ class Builder:
             "trade": rates,
             "startingBonus": {b["level"].lower(): self.tr("tables", f"starting bonus {b['level']}", b["text"])
                               for b in core["difficulty"]["starting_bonus"]},
-            "victoryPoints": [{"text": text, "points": vp} for text, vp in victory],
+            # "per": so many are needed for the points; "once": counts at most one time.
+            "victoryPoints": [compact({"text": text, "points": vp, "per": 2 if text["en"].startswith("Every 2") else None,
+                                       "once": vp >= 3 or None}) for text, vp in victory],
         }
 
     def storage(self) -> None:
@@ -562,7 +593,8 @@ class Builder:
                 box = next(b for b in boxes if name.startswith(b["id"] + "/"))
                 box["units"].append(compact({
                     "id": name, "title": r.text("title"), "confidence": r.head["confidence"],
-                    "layer": int(r.head["layer"]), "tray": r.head.get("tray"), "blocks": self.blocks(r),
+                    "layer": int(r.head["layer"]), "tray": r.head.get("tray"), "state": r.head.get("state"),
+                    "blocks": self.blocks(r),
                 }))
         units = {u["id"] for b in boxes for u in b["units"]}
         for r in records:
@@ -610,6 +642,11 @@ class Builder:
     def scenarios(self) -> None:
         index = load("scenario-index.json")["entries"]
         slips = {r.id: r for r in read_records(CONTENT / "slips.txt")}
+        self.extras: dict[str, dict] = {}
+        for id_, key, value in read_rows(CONTENT / "scenario-extras.txt", 3):
+            if key not in ("startLevel", "maxLevel", "roundTypes"):
+                raise ContentError(f"content/scenario-extras.txt: unknown key '{key}'")
+            self.extras.setdefault(id_, {})[key] = int(value) if value.isdigit() else value
         books: dict[str, list] = {}
         for path in sorted((DATA / "scenarios").glob("mb-*.json")):
             data = json.loads(path.read_text(encoding="utf-8"))
@@ -644,6 +681,8 @@ class Builder:
         self.files["scenario-index"] = listing
         for book, scenarios in books.items():
             self.files[f"scenarios/{book}"] = [self._scenario(book, s, slips.get(s["id"])) for s in scenarios]
+        if self.extras:
+            raise ContentError(f"content/scenario-extras.txt: unknown scenarios {sorted(self.extras)}")
 
     def _scenario(self, book: str, s: dict, slip: Record | None) -> dict:
         def tr(path: str, value):
@@ -655,7 +694,7 @@ class Builder:
         tiles = []
         for i, t in enumerate(s["map"]["tiles"]):
             count = t["count"]
-            by_players = {k.split("_")[0]: v for k, v in count.items()} if isinstance(count, dict) else None
+            by_players = {k.split("_")[0]: v for k, v in count.items() if k[0].isdigit()} if isinstance(count, dict) else None
             for id_ in t.get("ids") or []:
                 if id_ not in self.tile_ids:
                     raise ContentError(f"{book}: {s['id']} names unknown tile '{id_}'")
@@ -686,7 +725,7 @@ class Builder:
                        for i, e in enumerate(s["timed_events"])],
             "special": many("component", s.get("special_components")),
             "carry": tr("campaign", s.get("campaign_carry_over")),
-            "slips": self.blocks(slip) if slip else [],
+            "slips": self.blocks(slip) if slip else [], **self.extras.pop(s["id"], {}),
             "open": [compact({"t": squash(i["description"]), "c": f"{book}:{i['pdf_page']}" if i.get("pdf_page") else None,
                               "spoiler": bool(i.get("spoiler")) or None})
                      for i in s.get("issues") or [] if i["kind"] not in ("typo", "other", "layout-mismatch")],
@@ -713,6 +752,12 @@ class Builder:
                     result.append(cite)
             return result
 
+        takes = {int(n): families.split() for n, families in read_rows(CONTENT / "tutorial-takes.txt", 2)}
+        known = {f["family"] for f in self.files["storage"]["families"]}
+        for n, families in takes.items():
+            if n not in {s["n"] for s in data["setup_steps"]} or not known.issuperset(families):
+                raise ContentError(f"content/tutorial-takes.txt: unknown step or family in '{n} | {' '.join(families)}'")
+
         self.files["tutorial"] = {
             "id": data["id"], "title": localized(data["title"], "Úvodní scénář"),
             "players": {"min": data["players"]["min"], "max": data["players"]["max"]},
@@ -726,7 +771,7 @@ class Builder:
             "decks": [{"player": d["player"], "cards": [{"name": c["name"], "count": c["count"]} for c in d["cards"]]}
                       for d in data["starting_decks"]],
             "resources": data["starting_resources"]["per_player"], "income": data["starting_income"]["per_player"],
-            "setup": [compact({"n": s["n"], "title": tr(f"setup {s['n']} title", re.sub(r"^[IVX]+\.\s*", "", s["label"])),
+            "setup": [compact({"n": s["n"], "take": takes.get(s["n"]), "title": tr(f"setup {s['n']} title", re.sub(r"^[IVX]+\.\s*", "", s["label"])),
                                "t": tr(f"setup {s['n']}", s["text"]), "c": cites(s)}) for s in data["setup_steps"]],
             "round": [compact({"n": s["n"], "who": s["who"].split(" ")[0], "t": tr(f"first round {s['n']}", s["text"]),
                                "exception": s.get("tutorial_exception"), "c": cites(s)}) for s in data["scripted_round"]],
@@ -776,7 +821,7 @@ class Builder:
                 return f"screen:{link}"
             raise ContentError(f"{where}: broken link '{link}'")
 
-        for name in ("articles", "rulings", "locations", "symbols", "setup"):
+        for name in ("articles", "rulings", "locations", "symbols", "setup", "modules"):
             items = self.files[name]["articles"] if name == "articles" else self.files[name]
             for item in items:
                 if "related" in item:
@@ -814,6 +859,7 @@ class Builder:
         self.trays()
         self.storage()
         self.setup()
+        self.modules()
         self.tables()
         self.scenarios()
         self.tutorial()

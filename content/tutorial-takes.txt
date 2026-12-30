@@ -1,0 +1,17 @@
+# Component families for the setup steps of the Introduction Scenario: step | families of content/storage.txt
+1 | map-tiles
+2 | combat-board
+3 | neutral-cards
+4 | fortification
+5 | tokens cubes
+6 | hero-cards
+7 | might-magic-cards
+8 | town-boards
+10 | tokens
+11 | cubes
+12 | models
+13 | unit-cards
+14 | round-tracker cubes
+15 | astrologers
+16 | might-magic-cards
+23 | dice

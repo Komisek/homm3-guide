@@ -96,6 +96,8 @@ page of the PDF. Examples: `RB30` Core Rulebook p. 30, `AA3` Additional Attachme
 | `storage.txt` | the default storage profile: boxes, trays, packing order, gaps, confidence labels |
 | `locations.txt`, `symbols.txt` | map locations and symbols |
 | `products.txt`, `sources.txt`, `groups.txt`, `tables.txt` | names and labels |
+| `modules.txt` | what an expansion adds to the table when its rules are used |
+| `scenario-extras.txt`, `tutorial-takes.txt` | facts from a scenario's text in a form the app can calculate with; what the Introduction Scenario takes from the boxes |
 | `aliases.txt`, `glossary-extra.txt` | other words for the search; expansion terms without a verified Czech form |
 | `slips.txt`, `en-fixes.txt` | known slips in scenarios; corrected or dropped English texts of the data |
 | `cs/*.txt` | Czech texts for everything that comes from `analysis/data` |
@@ -115,3 +117,5 @@ page of the PDF. Examples: `RB30` Core Rulebook p. 30, `AA3` Additional Attachme
   only where the exact word decides, marked as quotes.
 * No official artwork, card images, scans, component photos, PDF pages or logos.
 * Nothing is guessed. What the data marks as unknown or uncertain is shown that way.
+* The storage profile says where a component lies, how sure that is (`confidence`) and in what state (`state: sealed`,
+  `state: unpunched`). It never says more than the records of phase 1.

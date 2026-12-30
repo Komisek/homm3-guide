@@ -1,0 +1,14 @@
+# Facts from the text of a scenario in a form the app can calculate with: scenario | key | value
+# The text itself (with its page) stays in the rules of the same scenario.
+# startLevel: level of the Main Hero at the start. maxLevel: Experience stops there.
+# roundTypes: "resource" when every round is a Resource round.
+mb-core/all-for-one | startLevel | 3
+mb-core/homecoming | maxLevel | 4
+mb-core/homecoming | roundTypes | resource
+mb-core/guardian-angels | maxLevel | 5
+mb-core/steadwicks-liberation | startLevel | 2
+mb-sg/savaging-the-scavengers | maxLevel | 4
+mb-sg/target | maxLevel | 4
+mb-sg/master | maxLevel | 5
+mb-conflux/troubled-walking-on-clouds | maxLevel | 4
+mb-conflux/dancing-in-water-and-fire | maxLevel | 5

@@ -1,0 +1,549 @@
+# Czech texts of the scope 'abilities'. Format and style: docs/translation-guide.md.
+
+# core/castle/griffins
+May perform an unlimited number of Retaliation Attacks.
+~ Smí provést neomezený počet odvetných útoků.
+
+# core/castle/archangels
+When Combat begins, draw 1 card.
+~ Na začátku souboje doberte 1 kartu.
+
+# core/castle/champions
+If your Hero is on a field with Stables, this unit's Reinforcement cost is reduced by 6 gold.
+~ Stojí-li váš hrdina na políčku se Stájí, je cena posílení této jednotky o 6 zlatých nižší.
+
+# core/dungeon/harpies
+After the enemy's Retaliation Attack, this unit can return to the space from which it moved to attack.
+~ Po nepřítelově odvetném útoku se může vrátit na pole, ze kterého vyrazila k útoku.
+
+# core/dungeon/medusas
+After the Retaliation Attack, roll an Attack die; on a "0" the target receives the status shown by an inline spider/insect-like icon.
+~ Po odvetném útoku hoďte kostkou útoku; při „0“ získá cíl stav, který karta ukazuje ikonou podobnou pavoukovi.
+
+# core/dungeon/minotaurs
+If you resolve a "-1" on the Attack die, draw a card.
+~ Když na kostce útoku vyhodnotíte „-1“, doberte kartu.
+
+# core/dungeon/black-dragons
+Reduce damage taken by this unit from the source shown by an inline wand-with-sparkles icon by 2, to a minimum of 0.
+~ Snižuje poškození ze zdroje, který karta ukazuje ikonou hůlky s jiskrami, o 2, nejméně na 0.
+
+# core/necropolis/wraiths
+Remove up to 1 damage marker from this unit.
+~ Odstraňte z této jednotky až 1 poškození.
+
+# core/necropolis/zombies
+If the attacker resolves a "+1" on the Attack die, this unit gains +1 Defense (shield icon).
+~ Když útočník na kostce útoku vyhodnotí „+1“, získá tato jednotka +1 k obraně.
+
+# core/necropolis/vampires
+Ignores the Retaliation Attack.
+~ Ignoruje odvetný útok.
+
+# core/necropolis/dread-knights
+When the enemy retaliates after this unit's attack, the enemy rolls 2 Attack dice and resolves the lower result.
+~ Když nepřítel po útoku této jednotky provádí odvetný útok, hází 2 kostkami útoku a vyhodnotí nižší výsledek.
+
+# core/necropolis/ghost-dragons
+Discard the enemy's token of the kind shown by an inline winged (bird/eagle-shaped) icon.
+~ Odhoďte nepřítelův žeton, který karta ukazuje okřídlenou ikonou (tvar ptáka nebo orla).
+
+# core/neutral/halberdiers
+Allied units adjacent to this unit are treated as if they had a Defense token.
+~ Spojenecké jednotky sousedící s touto jednotkou se berou, jako by měly žeton obrany.
+
+# core/neutral/halflings
+Rolls 2 Attack dice and resolves the higher one; ignores combat penalties.
+~ Hází 2 kostkami útoku a vyhodnotí vyšší výsledek; ignoruje bojové postihy.
+
+# core/neutral/marksmen
+If the target is a non-adjacent unit, this unit attacks that target again.
+~ Pokud cíl s touto jednotkou nesousedí, zaútočí na něj znovu.
+
+# core/neutral/peasants
+At the start of every Resource round the owner gains 3 gold.
+~ Na začátku každého Výrobního kola získá majitel 3 zlaté.
+
+# core/neutral/rogues
+Once during your turn you may look at the top card of any deck, then return it to the top or the bottom of that deck.
+~ Jednou během svého tahu se smíte podívat na vrchní kartu libovolného balíčku. Pak ji vraťte navrch, nebo naspod tohoto balíčku.
+
+# core/neutral/skeletons
+After defeating Skeletons, a player who controls a Hero marked with a skull icon immediately Reinforces 1 of their bronze-star units.
+~ Po porážce kostlivců hráč, který ovládá hrdinu s ikonou lebky, hned posílí 1 svou bronzovou jednotku.
+
+# core/neutral/troglodytes
+This unit ignores the effects of the status shown by an inline spider/insect-like icon.
+~ Ignoruje účinky stavu, který karta ukazuje ikonou podobnou pavoukovi.
+
+# core/neutral/wraiths
+Remove up to 2 damage markers from this unit.
+~ Odstraňte z této jednotky až 2 poškození.
+
+# core/neutral/zombies
+If the attacker resolves a "0" or a "+1" on an Attack die, this unit gains +1 Defense (shield icon).
+~ Když útočník na kostce útoku vyhodnotí „0“ nebo „+1“, získá tato jednotka +1 k obraně.
+
+# core/neutral/evil-eyes
+Ignores the combat penalty against adjacent units.
+~ Ignoruje bojový postih proti sousedícím jednotkám.
+
+# core/neutral/harpies
+Ignores the Retaliation Attack; this unit can return to the space from which it moved to attack.
+~ Ignoruje odvetný útok; může se vrátit na pole, ze kterého vyrazila k útoku.
+
+# core/neutral/crusaders
+During any attack, roll 2 Attack dice and resolve the higher outcome.
+~ Při každém útoku hází 2 kostkami útoku a vyhodnotí vyšší výsledek.
+
+# core/neutral/liches
+Choose a unit adjacent to the target and attack it too; for that attack this unit's Attack is 2.
+~ Vyberte jednotku sousedící s cílem a zaútočte i na ni; při tomto útoku má tato jednotka útok 2.
+
+# core/neutral/medusas
+Two abilities: (chain icon) ignores the combat penalty against adjacent units; (banner icon) the target receives the status shown by an inline spider/insect-like icon.
+~ Dvě schopnosti: (ikona řetězu) ignoruje bojový postih proti sousedícím jednotkám; (ikona praporu) cíl získá stav, který karta ukazuje ikonou podobnou pavoukovi.
+
+# core/neutral/minotaurs
+Reroll this unit's "-1" outcome on the Attack die.
+~ Výsledek „-1“ na kostce útoku této jednotky přehoďte.
+
+# core/neutral/mummies
+Two abilities: (axe icon) ignore the result on the Attack die; (chain icon) whenever this unit is attacked, the opponent's Attack die is set to "-1".
+~ Dvě schopnosti: (ikona sekery) ignorujte výsledek kostky útoku; (ikona řetězu) kdykoli je tato jednotka napadena, nastaví se soupeřova kostka útoku na „-1“.
+
+# core/neutral/nomads
+At the end of your turn, move your Hero's model to an adjacent empty field.
+~ Na konci svého tahu přesuňte figurku svého hrdiny na sousední prázdné políčko.
+
+# core/neutral/sharpshooters
+Ignores the combat penalties.
+~ Ignoruje bojové postihy.
+
+# core/neutral/vampires
+Ignores the enemy's Retaliation Attack, then removes up to 2 damage markers from this unit.
+~ Ignoruje nepřítelův odvetný útok; potom z této jednotky odstraňte až 2 poškození.
+
+# core/neutral/diamond-golems
+Reduce any damage from spells by 3, to a minimum of 0.
+~ Snižuje poškození z kouzel o 3, nejméně na 0.
+
+# core/neutral/gold-golems
+Reduce any damage from spells by 2, to a minimum of 0.
+~ Snižuje poškození z kouzel o 2, nejméně na 0.
+
+# core/neutral/trolls
+Remove up to 3 damage markers from this unit.
+~ Odstraňte z této jednotky až 3 poškození.
+
+# core/neutral/archangels
+When attacking Arch Devils, this unit gains +2 Attack.
+~ Při útoku na jednotku Arch Devils má +2 k útoku.
+
+# core/neutral/black-dragons
+Attacks 2 spaces in a line: the first attack resolves normally, the second has 2 Attack.
+~ Útočí na 2 pole v přímce: první útok se vyhodnotí běžně, při druhém má útok 2.
+
+# core/neutral/champions
+Two abilities: (axe icon) roll 2 Attack dice and apply both outcomes; (chain icon) reroll all of this unit's "-1" rolls.
+~ Dvě schopnosti: (ikona sekery) hoďte 2 kostkami útoku a použijte oba výsledky; (ikona řetězu) přehoďte všechny výsledky „-1“ této jednotky.
+
+# core/neutral/dread-knights
+When this unit is targeted by a Retaliation Attack, it gains +1 Defense (shield icon).
+~ Je-li cílem odvetného útoku, získá +1 k obraně.
+
+# core/neutral/enchanters
+Remove up to 2 damage markers from a friendly unit; otherwise Enchanters gain +1 Attack.
+~ Odstraňte ze spřátelené jednotky až 2 poškození; jinak získá jednotka Enchanters +1 k útoku.
+
+# core/neutral/ghost-dragons
+After its attack roll 1 Attack die; on a "0" the target must immediately move away 1 space.
+~ Po útoku hoďte 1 kostkou útoku; při „0“ se cíl musí hned vzdálit o 1 pole.
+
+# core/neutral/manticores
+On a "0" or a "+1" outcome on the enemy's Attack die, this unit gains +1 Defense (shield icon).
+~ Když nepřítel na kostce útoku vyhodnotí „0“ nebo „+1“, získá tato jednotka +1 k obraně.
+
+# core/neutral/azure-dragons
+Two abilities: (axe icon) if you resolve a "-1" on the Attack die, the target gains the status shown by a spider/insect-like icon; (chain icon) ignore any <wand icon> effects and damage from Specialty.
+~ Dvě schopnosti: (ikona sekery) když na kostce útoku vyhodnotíte „-1“, získá cíl stav, který karta ukazuje ikonou podobnou pavoukovi; (ikona řetězu) ignoruje všechny účinky s ikonou hůlky a poškození ze zaměření.
+
+# core/neutral/crystal-dragons
+At the start of every Resource round the owner gains 2 valuables (red crystal icon).
+~ Na začátku každého Výrobního kola získá majitel 2 cennosti.
+
+# tower-sg/tower/gargoyles
+Passive: immune to all Spell effects of the kind marked with a circular-arrow icon.
+~ Pasivní: imunní vůči všem účinkům kouzel s ikonou kruhové šipky.
+
+# tower-sg/tower/iron-golems
+Passive: spell damage (sword-with-red-drop icon) taken by this unit is lowered by 1, never below 0.
+~ Pasivní: snižuje poškození z kouzel o 1, nejméně na 0.
+
+# tower-sg/tower/genies
+Discard 3 cards from your deck; one spell (wand icon) among the cards discarded this way goes to your hand.
+~ Odhoďte 3 karty ze svého balíčku; jedno kouzlo z nich si vezměte do ruky.
+
+# tower-sg/tower/magi
+This unit ignores combat penalties.
+~ Ignoruje bojové postihy.
+
+# tower-sg/tower/nagas
+This unit ignores Retaliation Attacks.
+~ Ignoruje odvetný útok.
+
+# tower-sg/tower/titans
+Passive: effects of the kind marked with a circular-arrow icon do not affect this unit.
+~ Pasivní: účinky s ikonou kruhové šipky na tuto jednotku nepůsobí.
+
+# tower-sg/neutral/dragon-flies
+Whoever makes a Retaliation Attack against Dragon Flies does it with -1 Attack (crossed-swords icon).
+~ Odvetný útok proti jednotce Dragon Flies má -1 k útoku.
+
+# tower-sg/neutral/dwarves
+Passive: when a Spell or Specialty card targets this unit, roll 1 Attack die; a "+1" result cancels that card's effect.
+~ Pasivní: když na tuto jednotku cílí karta kouzla nebo zaměření, hoďte 1 kostkou útoku; při „+1“ se účinek karty zruší.
+
+# tower-sg/neutral/elves
+Against a non-adjacent target, a "-1" or "0" result lets this unit attack the same target once more.
+~ Pokud cíl s touto jednotkou nesousedí, smí na něj při „-1“ nebo „0“ zaútočit ještě jednou.
+
+# tower-sg/neutral/gargoyles
+Passive: immune to the effect represented by a spiky emblem icon (the icon also used on the Basilisks cards).
+~ Pasivní: imunní vůči účinku, který karta ukazuje ikonou ostnatého znaku (stejná je na kartách Basilisks).
+
+# tower-sg/neutral/iron-golems
+Passive: spell damage (sword-with-red-drop icon) against this unit is lowered by 2, never below 0.
+~ Pasivní: snižuje poškození z kouzel o 2, nejméně na 0.
+
+# tower-sg/neutral/magi
+Ignores combat penalties. Once it has attacked, the enemy must discard a random card or one bearing a small emblem icon.
+~ Ignoruje bojové postihy. Po jejím útoku musí nepřítel odhodit náhodnou kartu, nebo kartu s malou ikonou znaku.
+
+# tower-sg/neutral/basilisks
+Having attacked, roll 1 Attack die; a "0" result puts the spiky-emblem status (icon also on Gargoyles) on the target.
+~ Po útoku hoďte 1 kostkou útoku; při „0“ získá cíl stav, který karta ukazuje ikonou ostnatého znaku (stejná je na kartě Gargoyles).
+
+# tower-sg/neutral/dendroids
+Passive: an enemy unit whose activation begins adjacent to this unit is not allowed to move.
+~ Pasivní: nepřátelská jednotka, která na začátku své aktivace sousedí s touto jednotkou, se nesmí pohnout.
+
+# tower-sg/neutral/genies
++1 Attack (crossed-swords icon) whenever the unit it attacks is Efreet.
+~ Při útoku na jednotku Efreet má +1 k útoku.
+
+# tower-sg/neutral/gorgons
+Having attacked, roll 2 Attack dice; two "-1" results drop the attacked unit's HP (health icon) to 0.
+~ Po útoku hoďte 2 kostkami útoku; dva výsledky „-1“ sníží HP napadené jednotky na 0.
+
+# tower-sg/neutral/pegasi
+Passive: each time an enemy casts a spell (wand icon), that enemy also discards one additional card bearing a small emblem icon.
+~ Pasivní: kdykoli nepřítel sešle kouzlo, odhodí navíc jednu kartu s malou ikonou znaku.
+
+# tower-sg/neutral/unicorns
+The target receives the status shown by a small W/crown-shaped emblem icon (wording: target "is [icon]").
+~ Cíl získá stav, který karta ukazuje malou ikonou ve tvaru W nebo koruny (na kartě: cíl „je [ikona]“).
+
+# tower-sg/neutral/wyverns
+Having attacked, roll 1 Attack die; a "0" result inflicts 1 damage (sword-with-red-drop icon) on the target unit.
+~ Po útoku hoďte 1 kostkou útoku; při „0“ dostane cíl 1 poškození.
+
+# tower-sg/neutral/gold-dragons
+Attacks 2 spaces in a line; the first attack is resolved as usual, the second one is made with 3 Attack (crossed-swords icon).
+~ Útočí na 2 pole v přímce: první útok se vyhodnotí běžně, při druhém má útok 3.
+
+# tower-sg/neutral/hydras
+This unit ignores Retaliation Attack and may attack up to 2 adjacent enemy units.
+~ Ignoruje odvetný útok a smí zaútočit až na 2 sousedící nepřátelské jednotky.
+
+# tower-sg/neutral/titans
+Passive: no combat penalty against adjacent units. Second ability: +2 Attack whenever the unit it attacks is Black Dragons.
+~ Pasivní: ignoruje bojový postih proti sousedícím jednotkám. Druhá schopnost: při útoku na černé draky má +2 k útoku.
+
+# rampart/rampart/gold-dragons
+Attacks 2 spaces in a line; the first attack is resolved as usual, the second one is made with 2 Attack (crossed-swords icon).
+~ Útočí na 2 pole v přímce: první útok se vyhodnotí běžně, při druhém má útok 2.
+
+# rampart/rampart/unicorns
+Passive: damage (sword-with-red-drop icon) from spells (wand icon) against this unit is lowered by 1, never below 0.
+~ Pasivní: snižuje poškození z kouzel o 1, nejméně na 0.
+
+# rampart/neutral/faerie-dragons
+Deals 2 damage (sword-with-red-drop icon) to a selected unit; it is a spell (wand icon) that is not counted against your spell limit.
+~ Způsobí 2 poškození vybrané jednotce; je to kouzlo, které se nepočítá do vašeho limitu kouzel.
+
+# rampart/war-machine/ammo-cart
+Your ranged (bow icon) units suffer no combat penalties and get +2 initiative (running-figure icon).
+~ Vaše střílející jednotky ignorují bojové postihy a mají +2 k iniciativě.
+
+# rampart/war-machine/ballista
+When each Combat round begins, the enemy unit with the lowest initiative (running-figure icon) takes 1 damage (sword-with-red-drop icon).
+~ Na začátku každého klání dostane nepřátelská jednotka s nejnižší iniciativou 1 poškození.
+
+# rampart/war-machine/first-aid-tent
+One time per Combat round, take 1 damage (sword-with-red-drop icon) off a unit of yours that you select.
+~ Jednou za klání odstraňte 1 poškození z jedné své jednotky podle výběru.
+
+# fortress/fortress/dragon-flies
+Strips from the target every effect of the circular-arrow-icon kind that the enemy player played on it.
+~ Odstraní z cíle všechny účinky s ikonou kruhové šipky, které na něj zahrál nepřátelský hráč.
+
+# fortress/fortress/basilisks
+When the Attack die shows "-1", the attacked unit gets a token of the spiky-emblem kind (icon also on the neutral Basilisks/Gargoyles cards).
+~ Při „-1“ na kostce útoku dostane napadená jednotka žeton, který karta ukazuje ikonou ostnatého znaku (stejná je na neutrálních kartách Basilisks a Gargoyles).
+
+# fortress/fortress/hydras
+This unit ignores the Retaliation Attack.
+~ Ignoruje odvetný útok.
+
+# fortress/fortress/wyverns
+Put 1 faction cube on the target; at the start of each of its activations, take the cube off to inflict 1 damage (sword-with-red-drop icon).
+~ Dejte na cíl 1 kostičku frakce; na začátku každé jeho aktivace ji odeberte a cíl dostane 1 poškození.
+
+# fortress/neutral/rust-dragons
+When the Attack die shows "-1", the attacked unit's Defense (shield icon) is lowered by 2, never below 0.
+~ Při „-1“ na kostce útoku se obrana napadené jednotky sníží o 2, nejméně na 0.
+
+# inferno/inferno/efreet
+Passive: takes no damage (sword-with-red-drop icon) from Magic Arrows.
+~ Pasivní: nedostává poškození z Magických šípů.
+
+# inferno/neutral/cerberi
+Ignores Retaliation Attacks; in addition, another enemy unit adjacent to Cerberi takes 1 damage (sword-with-red-drop icon).
+~ Ignoruje odvetný útok; navíc dostane 1 poškození jiná nepřátelská jednotka, která sousedí s jednotkou Cerberi.
+
+# inferno/neutral/familiars
+Passive: each time an enemy casts a spell (wand icon) from hand, that enemy has to discard 1 card from hand.
+~ Pasivní: kdykoli nepřítel sešle kouzlo z ruky, musí odhodit 1 kartu z ruky.
+
+# inferno/neutral/magogs
+If the attacked target is not adjacent to Magogs, a unit adjacent to that target also takes 1 damage (sword-with-red-drop icon).
+~ Pokud napadený cíl nesousedí s jednotkou Magogs, dostane 1 poškození i jednotka, která s cílem sousedí.
+
+# inferno/neutral/arch-devils
++2 Attack (crossed-swords icon) whenever the unit it attacks is Archangels.
+~ Při útoku na archanděly má +2 k útoku.
+
+# inferno/neutral/efreet
+Passive: takes no damage (sword-with-red-drop icon) from Magic Arrows or from spells of the Fire School of Magic.
+~ Pasivní: nedostává poškození z Magických šípů ani z kouzel školy ohně.
+
+# stronghold/stronghold/ogres
+Put a +1 Attack token on a chosen ground or flying unit for 2 Combat rounds.
+~ Dejte na vybranou pozemní nebo létající jednotku na 2 klání žeton Attack „+1“.
+
+# stronghold/stronghold/behemoths
+Lowers the target's Defense by 1 (minimum 0).
+~ Snižuje obranu cíle o 1, nejméně na 0.
+
+# stronghold/stronghold/cyclopes
+This unit can destroy the Gate or a Wall.
+~ Může zničit bránu nebo hradbu.
+
+# stronghold/neutral/wolf-raiders
+Attacks the same target a second time; the second attack comes after the target retaliates (if possible).
+~ Zaútočí na stejný cíl podruhé; druhý útok následuje až po odvetném útoku cíle (je-li možný).
+
+# stronghold/neutral/ogres
+Put a +2 Attack token on a chosen ground or flying unit for 2 Combat rounds.
+~ Dejte na vybranou pozemní nebo létající jednotku na 2 klání žeton Attack „+2“.
+
+# stronghold/neutral/thunderbirds
+Right after its attack and before any Retaliation, roll 1 Attack die: on a "0" or "+1" the target takes 1 damage.
+~ Hned po útoku a před případným odvetným útokem hoďte 1 kostkou útoku; při „0“ nebo „+1“ dostane cíl 1 poškození.
+
+# stronghold/neutral/behemoths
+Lowers the target's Defense by 2 (minimum 0); after the attack, place 1 Corrosion token on the target.
+~ Snižuje obranu cíle o 2, nejméně na 0; po útoku dejte na cíl 1 žeton Corrosion.
+
+# stronghold/neutral/cyclopes
+This unit can destroy a Wall, the Gate, or the Arrow Tower.
+~ Může zničit hradbu, bránu nebo střílnu.
+
+# conflux/conflux/magic-elementals
+Ignores Retaliation Attacks; attacks all adjacent units.
+~ Ignoruje odvetný útok; útočí na všechny sousedící jednotky.
+
+# conflux/conflux/phoenixes
+Once per Combat: when its HP drops to 0, set it to 1 instead. Also immune to Fire Magic spells.
+~ Jednou za souboj: klesne-li její HP na 0, nastavte ho místo toho na 1. Je také imunní vůči kouzlům magie ohně.
+
+# conflux/neutral/ice-elementals
+Immune to Magic Arrow and to Water Magic; this unit deals elemental damage.
+~ Imunní vůči Magickému šípu a magii vody; způsobuje elementální poškození.
+
+# conflux/neutral/storm-elementals
+Immune to Magic Arrow and to Air Magic; this unit deals elemental damage.
+~ Imunní vůči Magickému šípu a magii vzduchu; způsobuje elementální poškození.
+
+# conflux/neutral/energy-elementals
+Immune to Magic Arrow and to Fire Magic; this unit deals elemental damage.
+~ Imunní vůči Magickému šípu a magii ohně; způsobuje elementální poškození.
+
+# conflux/neutral/magma-elementals
+Immune to Magic Arrow and to Earth Magic; this unit deals elemental damage.
+~ Imunní vůči Magickému šípu a magii země; způsobuje elementální poškození.
+
+# conflux/neutral/enchanters
+Remove up to 2 damage from a friendly unit; otherwise Enchanters gain +1 Attack.
+~ Odstraňte ze spřátelené jednotky až 2 poškození; jinak získá jednotka Enchanters +1 k útoku.
+
+# conflux/neutral/magic-elementals
+Immune to Magic Arrow; this unit deals elemental damage.
+~ Imunní vůči Magickému šípu; způsobuje elementální poškození.
+
+# conflux/neutral/phoenixes
+Once per Combat: when its HP drops to 0, set it to 1 instead. Also immune to Fire Magic.
+~ Jednou za souboj: klesne-li její HP na 0, nastavte ho místo toho na 1. Je také imunní vůči magii ohně.
+
+# cove/cove/sorceresses
+Put a "-2" Weakness token on any one unit for 2 Combat rounds.
+~ Dejte na jednu libovolnou jednotku na 2 klání žeton Weakness „-2“.
+
+# cove/cove/haspids
++2 Attack if, during this Combat, this unit was flipped from the Pack side to the Few side.
+~ Má +2 k útoku, pokud se v tomto souboji otočila z tlupy na hrstku.
+
+# cove/neutral/oceanids
+Ignores all effects and damage from Water Magic.
+~ Ignoruje všechny účinky i poškození z magie vody.
+
+# cove/neutral/ayssids
+If the target drops to 0 HP, then after resolving the sword-and-banner-icon step (if applicable) the Ayssids may attack another adjacent unit.
+~ Klesne-li HP cíle na 0, smí jednotka Ayssids zaútočit na další sousedící jednotku. Nejdřív se vyhodnotí krok s ikonou meče a praporu (pokud nastane).
+
+# cove/neutral/sorceresses
+After the attack, put a "-1" Weakness token on the target for 2 Combat rounds.
+~ Po útoku dejte na cíl na 2 klání žeton Weakness „-1“.
+
+# cove/neutral/haspids
+Put 1 faction cube on the target; when that target activates, remove the cube to inflict 1 damage on it.
+~ Dejte na cíl 1 kostičku frakce; až se cíl aktivuje, odeberte ji a cíl dostane 1 poškození.
+
+# cove/neutral/nix
+This unit cannot take more than 5 damage from a single attack.
+~ Z jednoho útoku nemůže dostat víc než 5 poškození.
+
+# cove/war-machine/cannon
+At the beginning of each Combat round you may spend 1 crown-icon resource to deal 2 damage to 1 enemy unit.
+~ Na začátku každého klání smíte utratit 1 symbol koruny a způsobit 2 poškození 1 nepřátelské jednotce.
+
+# sg-regular/dungeon/manticores
+Puts 1 faction cube on the target; when that target activates, the cube is removed to inflict 1 damage (sword-with-red-drop icon).
+~ Dejte na cíl 1 kostičku frakce; až se cíl aktivuje, odeberte ji a cíl dostane 1 poškození.
+
+# sg-regular/neutral/air-elemental
+Immune to Magic Arrow and to Air Magic spells (wand icon); any damage this unit deals is elemental damage.
+~ Imunní vůči Magickému šípu a kouzlům magie vzduchu; způsobuje elementální poškození.
+
+# sg-regular/neutral/leprechaun
+When it attacks it rolls 2 Attack dice and resolves the higher result.
+~ Při útoku hází 2 kostkami útoku a vyhodnotí vyšší výsledek.
+
+# sg-regular/neutral/fangarm
+Unaffected by every spell effect (wand icon) and Specialty effect, except damage (sword-with-red-drop icon).
+~ Ignoruje všechny účinky kouzel a zaměření kromě poškození.
+
+# sg-regular/neutral/fire-elemental
+Immune to Magic Arrow and to Fire Magic spells (wand icon); any damage this unit deals is elemental damage.
+~ Imunní vůči Magickému šípu a kouzlům magie ohně; způsobuje elementální poškození.
+
+# sg-regular/neutral/satyrs
+Once per turn an Attack die is rolled; a "+1" result grants Positive Morale (printed as a yellow eagle icon).
+~ Jednou za tah hoďte kostkou útoku; „+1“ dává pozitivní morálku.
+
+# sg-regular/neutral/sharpshooters
+This unit ignores the combat penalties.
+~ Ignoruje bojové postihy.
+
+# sg-regular/neutral/steel-golems
+Damage this unit takes from spells (wand icon) or from a Specialty is lowered by 2, but never below 0.
+~ Snižuje poškození z kouzel nebo ze zaměření o 2, nejméně na 0.
+
+# sg-regular/neutral/water-elemental
+Immune to Magic Arrow and to Water Magic spells (wand icon); any damage this unit deals is elemental damage.
+~ Imunní vůči Magickému šípu a kouzlům magie vody; způsobuje elementální poškození.
+
+# sg-regular/neutral/earth-elemental
+Immune to Magic Arrow and to Earth Magic spells (wand icon); any damage this unit deals is elemental damage.
+~ Imunní vůči Magickému šípu a kouzlům magie země; způsobuje elementální poškození.
+
+# sg-regular/war-machine/ammo-cart
+Combat penalties are ignored by your ranged units (bow icon), which also get +2 Initiative (running-figure icon).
+~ Vaše střílející jednotky ignorují bojové postihy a mají +2 k iniciativě.
+
+# sg-regular/war-machine/ballista
+Each Combat round start: deals 1 damage to an enemy unit with the lowest Initiative (running-figure icon).
+~ Na začátku každého klání dostane nepřátelská jednotka s nejnižší iniciativou 1 poškození.
+
+# sg-regular/war-machine/cannon
+Each Combat round start: you can spend 1 Expert use (crown icon) to deal 2 damage to 1 enemy unit.
+~ Na začátku každého klání smíte utratit 1 využití pokročilého efektu a způsobit 2 poškození 1 nepřátelské jednotce.
+
+# sg-regular/war-machine/catapult
+Each Combat round start: may pay 1 Building Materials (stone-pile icon) for 1 damage to each of 2 adjacent targets (any mix: units, Walls, the Gate).
+~ Na začátku každého klání smíte zaplatit 1 stavební materiál a způsobit 1 poškození každému ze 2 sousedících cílů (libovolná kombinace: jednotky, hradby, brána).
+
+# sg-regular/war-machine/first-aid-tent
+Once per Combat round, take 1 damage (sword-with-red-drop icon) off one of your units.
+~ Jednou za klání odstraňte 1 poškození z jedné své jednotky podle výběru.
+
+# naval-battles/creature-bank/dragon-flies
+Retaliation Attacks made against Dragon Flies get -2 Attack (crossed-swords icon).
+~ Odvetný útok proti jednotce Dragon Flies má -2 k útoku.
+
+# naval-battles/creature-bank/dwarves
+While Stacked, this unit counts as having a Defense token on it.
+~ Se žetonem Stack: bere se, jako by na ní byl žeton obrany.
+
+# naval-battles/creature-bank/familiars
+While Stacked: each time the enemy casts a spell, their spell power (book-with-star icon) drops by 1, to a minimum of 0.
+~ Se žetonem Stack: kdykoli nepřítel sešle kouzlo, sníží se moc jeho kouzla o 1, nejméně na 0.
+
+# naval-battles/creature-bank/griffins
+The number of Retaliation Attacks this unit can make is unlimited.
+~ Smí provést neomezený počet odvetných útoků.
+
+# naval-battles/creature-bank/medusas
+Ignores the Retaliation Attack; if this unit is Stacked, its target gains a Paralysis token (Medusa-head icon).
+~ Ignoruje odvetný útok; má-li žeton Stack, dostane její cíl žeton ochromení.
+
+# naval-battles/creature-bank/skeletons
+Once per Combat: instead of dropping to 0, this unit's HP (yellow cross icon) is set to 1.
+~ Jednou za souboj: klesne-li její HP na 0, nastavte ho místo toho na 1.
+
+# naval-battles/creature-bank/vampires
+After its attack, all damage (sword-with-red-drop icon) is removed from this unit.
+~ Po útoku z ní odstraňte všechno poškození.
+
+# naval-battles/creature-bank/water-elementals
+This unit is immune to Magic Arrow.
+~ Imunní vůči Magickému šípu.
+
+# naval-battles/creature-bank/wraiths
+Each time this unit attacks, the enemy has to discard 1 card from hand, if possible.
+~ Kdykoli zaútočí, musí nepřítel odhodit 1 kartu z ruky, je-li to možné.
+
+# naval-battles/creature-bank/zombies
+This unit gains +1 Defense (shield icon) when the attacker resolves a "+1" on an Attack die against it.
+~ Když útočník na kostce útoku vyhodnotí „+1“, získá tato jednotka +1 k obraně.
+
+# naval-battles/creature-bank/black-dragons
+While Stacked, this unit gains +3 Attack (crossed-swords icon).
+~ Se žetonem Stack: má +3 k útoku.
+
+# naval-battles/creature-bank/diamond-golems
+Any damage (sword-with-red-drop icon) this unit takes from spells is reduced by 3, to a minimum of 0.
+~ Snižuje poškození z kouzel o 3, nejméně na 0.
+
+# naval-battles/creature-bank/faerie-dragons
+The enemy cannot cast spells while this unit is Stacked.
+~ Se žetonem Stack: nepřítel nesmí sesílat kouzla.
+
+# naval-battles/creature-bank/gold-dragons
+Its attack covers 2 spaces in a line: the first attack is resolved as normal, the second has 3 Attack (crossed-swords icon).
+~ Útočí na 2 pole v přímce: první útok se vyhodnotí běžně, při druhém má útok 3.
+
+# naval-battles/creature-bank/gold-golems
+Any damage (sword-with-red-drop icon) this unit takes from spells is reduced by 2, to a minimum of 0.
+~ Snižuje poškození z kouzel o 2, nejméně na 0.

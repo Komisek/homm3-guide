@@ -34,3 +34,8 @@ Newest milestone at the bottom. Times are not logged; the git history has them.
   - Copied-text check against the plain text of the official books (local only): runs of 13 or more equal words are only lists of armies,
     cards or tile IDs. Sentences that came close were reworded.
   - Texts that come from the phase 1 data (scenarios, FAQ, tutorial, unit abilities) start in English. Czech versions go to `content/cs/`.
+- [done] `content-model` and `rules-engine`, plain Kotlin, 87 JVM tests.
+  - `content-model`: classes for all 34 generated files, loader, normaliser for Czech and English, search query, scoring, snippets,
+    search documents (campaign spoilers are never indexed). Every link, citation and ID of the shipped content is resolved in a test.
+  - `rules-engine`: rounds, income, Experience, Morale, trade, Neutral Unit draws, combat with initiative and damage preview, setup plan for all
+    72 scenarios with box and tray, put-away list, rulings with the table's choice, tournament score, campaign progress.
