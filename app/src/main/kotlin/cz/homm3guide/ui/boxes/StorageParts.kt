@@ -1,0 +1,155 @@
+// MIT License - see LICENSE in the repository root.
+// Copyright (c) 2026 Pavel Rypien
+
+package cz.homm3guide.ui.boxes
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.AssistChip
+import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.unit.dp
+import cz.homm3guide.R
+import cz.homm3guide.content.Confidence
+import cz.homm3guide.content.StorageFamily
+import cz.homm3guide.content.UserPlace
+import cz.homm3guide.engine.PlannedPlace
+import cz.homm3guide.engine.PlannedTake
+import cz.homm3guide.ui.LocalApp
+import cz.homm3guide.ui.LocalGuide
+import cz.homm3guide.ui.components.Banner
+import cz.homm3guide.ui.components.BannerKind
+import cz.homm3guide.ui.components.GuideIcon
+import cz.homm3guide.ui.components.GuideSheet
+import cz.homm3guide.ui.nav.LocalNavigator
+import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.text
+
+/** How sure a storage place is. The app never shows a place without it. */
+@Composable
+fun confidenceName(confidence: Confidence): String = stringResource(
+    when (confidence) {
+        Confidence.PHOTO -> R.string.confidence_photo
+        Confidence.INVENTORY -> R.string.confidence_inventory
+        Confidence.INFERRED -> R.string.confidence_inferred
+        Confidence.UNKNOWN -> R.string.confidence_unknown
+        Confidence.USER -> R.string.confidence_user
+    },
+)
+
+@Composable
+fun stateName(state: String?): String? = when (state) {
+    "sealed" -> stringResource(R.string.state_sealed)
+    "unpunched" -> stringResource(R.string.state_unpunched)
+    else -> null
+}
+
+/** "Box 1 › Tray TM1", or null when the profile knows no box. */
+@Composable
+fun placeName(family: StorageFamily): String? {
+    val profile = LocalGuide.current.profile
+    val box = profile.box(family.box) ?: return null
+    val units = family.units.mapNotNull(profile::unit)
+    return listOfNotNull(text(box.title), units.map { text(it.title) }.joinToString(", ").ifEmpty { null }).joinToString(" › ")
+}
+
+/** Something to take from a box: what, how many, and from where. */
+@Composable
+fun TakeRow(take: PlannedTake) {
+    var recording by rememberSaveable { mutableStateOf<String?>(null) }
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        GuideIcon("box", tint = MaterialTheme.colorScheme.primary, size = 20.dp, modifier = Modifier.padding(top = 2.dp))
+        Column(Modifier.weight(1f)) {
+            val label = text(take.label)
+            Text(if (take.count == null) label else "${take.count} × $label", style = MaterialTheme.typography.bodyLarge)
+            for (place in take.places) PlaceLine(place, onRecord = { recording = place.family.family })
+            if (take.places.isEmpty()) Text(stringResource(R.string.place_unknown), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+    recording?.let { RecordPlaceSheet(it) { recording = null } }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun PlaceLine(place: PlannedPlace, onRecord: () -> Unit) {
+    val navigator = LocalNavigator.current
+    val profile = LocalGuide.current.profile
+    val unit = place.units.singleOrNull()
+    // The cavity codes belong to the tray, so only the place of that tray is named.
+    val name = if (place.cavity != null && unit != null) {
+        listOfNotNull(profile.box(place.family.box)?.let { text(it.title) }, text(unit.title), stringResource(R.string.place_cavity, place.cavity.orEmpty())).joinToString(" › ")
+    } else {
+        placeName(place.family)
+    }
+    FlowRow(verticalArrangement = Arrangement.Center) {
+        if (name != null) {
+            val route = if (unit != null) Route.Place(unit.id) else Route.Component(place.family.family)
+            Text(
+                "$name (${confidenceName(place.family.confidence)})",
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.clip(MaterialTheme.shapes.extraSmall).clickable(role = Role.Button) { navigator.open(route) }.padding(vertical = 4.dp),
+            )
+        }
+        if (place.units.isEmpty()) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                if (name == null) Text(stringResource(R.string.place_unknown), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(end = 4.dp))
+                TextButton(onClick = onRecord, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.place_record)) }
+            }
+        }
+    }
+}
+
+/** Where a family of components lies at home, in the words of the user. It takes the place of what the profile says. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun RecordPlaceSheet(family: String, onClose: () -> Unit) {
+    val app = LocalApp.current
+    val guide = LocalGuide.current
+    val known = guide.profile.family(family).firstOrNull() ?: return onClose()
+    val old = guide.data.places.firstOrNull { it.family == family }
+    var box by rememberSaveable { mutableStateOf(old?.box ?: guide.profile.box(known.box)?.title?.get(guide.lang).orEmpty()) }
+    var place by rememberSaveable { mutableStateOf(old?.place.orEmpty()) }
+    GuideSheet(stringResource(R.string.place_record_title), onClose) {
+        Text(text(known.title), style = MaterialTheme.typography.titleMedium)
+        OutlinedTextField(box, { box = it }, Modifier.fillMaxWidth(), label = { Text(stringResource(R.string.place_box)) }, singleLine = true)
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            for (title in guide.profile.boxes.map { text(it.title) }) AssistChip(onClick = { box = title }, label = { Text(title) })
+        }
+        OutlinedTextField(place, { place = it }, Modifier.fillMaxWidth(), label = { Text(stringResource(R.string.place_inside)) })
+        if (guide.profile.family(family).size > 1) Banner(stringResource(R.string.place_replaces), kind = BannerKind.CAUTION)
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Button(enabled = box.isNotBlank() && place.isNotBlank(), onClick = {
+                app.launch { user.save(UserPlace(family, box, place)) }
+                onClose()
+            }) { Text(stringResource(R.string.save)) }
+            if (old != null) {
+                TextButton(onClick = {
+                    app.launch { user.deletePlace(family) }
+                    onClose()
+                }) { Text(stringResource(R.string.delete)) }
+            }
+            TextButton(onClick = onClose) { Text(stringResource(R.string.cancel)) }
+        }
+    }
+}

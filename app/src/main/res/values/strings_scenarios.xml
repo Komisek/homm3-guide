@@ -98,7 +98,6 @@
     <string name="tutorial_resume">Back to the running game</string>
     <string name="tutorial_setup">Setup</string>
     <string name="tutorial_round">The first round</string>
-    <string name="tutorial_done">%1$d of %2$d steps done</string>
     <string name="tutorial_later">Later rounds</string>
     <string name="tutorial_deviations">Different from the normal rules</string>
     <string name="tutorial_deviations_about">The booklet simplifies some things. In a normal game these rules apply differently.</string>

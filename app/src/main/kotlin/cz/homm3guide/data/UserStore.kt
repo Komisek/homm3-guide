@@ -7,12 +7,17 @@ import cz.homm3guide.content.StorageProfile
 import cz.homm3guide.content.UserPlace
 import cz.homm3guide.engine.CampaignEntry
 import cz.homm3guide.engine.CampaignProgress
+import cz.homm3guide.engine.CardValues
 import cz.homm3guide.engine.GameSession
 import cz.homm3guide.engine.RulingChoice
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.serialization.SerializationException
+import kotlinx.serialization.builtins.MapSerializer
+import kotlinx.serialization.builtins.serializer
 import kotlinx.serialization.json.Json
 
 /** Typed access to the user's own data. */
@@ -31,6 +36,11 @@ class UserStore(private val dao: UserDao) {
 
     /** The storage profile that the user imported. */
     val ownProfile: Flow<StorageProfile?> = dao.document(OWN_PROFILE).map { row -> row?.json?.let { decode<StorageProfile>(it) } }
+
+    /** Pack sides that the user copied from their own cards, by unit. */
+    val packValues: Flow<Map<String, CardValues>> = dao.document(PACK_VALUES).map { row -> row?.json?.let { decode<Map<String, CardValues>>(it) }.orEmpty() }
+
+    private val packLock = Mutex()
 
     suspend fun save(session: GameSession, now: Long) =
         dao.replaceSession(SessionRow(session.id, now, JSON.encodeToString(GameSession.serializer(), session)))
@@ -56,12 +66,22 @@ class UserStore(private val dao: UserDao) {
     suspend fun save(profile: StorageProfile?) =
         if (profile == null) dao.deleteDocument(OWN_PROFILE) else dao.save(DocumentRow(OWN_PROFILE, JSON.encodeToString(StorageProfile.serializer(), profile)))
 
+    /** Values without a single number forget the unit again. */
+    suspend fun savePack(unit: String, values: CardValues) = packLock.withLock {
+        val before = packValues.first()
+        savePacks(if (values == CardValues()) before - unit else before + (unit to values))
+    }
+
+    suspend fun savePacks(values: Map<String, CardValues>) =
+        if (values.isEmpty()) dao.deleteDocument(PACK_VALUES) else dao.save(DocumentRow(PACK_VALUES, JSON.encodeToString(PACK_SERIALIZER, values)))
+
     suspend fun deleteEverything() {
         dao.deleteSessions()
         dao.deleteRulings()
         dao.deletePlaces()
         dao.deleteCampaigns()
         dao.deleteDocument(OWN_PROFILE)
+        dao.deleteDocument(PACK_VALUES)
     }
 
     private inline fun <reified T> decode(json: String): T? = try {
@@ -74,6 +94,9 @@ class UserStore(private val dao: UserDao) {
 
     companion object {
         private const val OWN_PROFILE = "storage-profile"
+        private const val PACK_VALUES = "pack-values"
+
+        private val PACK_SERIALIZER = MapSerializer(String.serializer(), CardValues.serializer())
 
         val JSON = Json {
             ignoreUnknownKeys = true

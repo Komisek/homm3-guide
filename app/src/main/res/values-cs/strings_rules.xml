@@ -96,6 +96,7 @@
     <string name="unit_bank">Jednotky bank tvorů</string>
     <string name="unit_machine">Válečné stroje</string>
     <string name="unit_few_side">Strana hrstka</string>
+    <string name="unit_pack_yours">Strana tlupa, z vaší karty</string>
     <string name="unit_pack_side">Stranu tlupa oficiální knihy neuvádějí. Přečtěte ji z karty.</string>
     <string name="unit_no_ability">Karta nemá zvláštní schopnost.</string>
     <string name="unit_card">Cena a karta</string>

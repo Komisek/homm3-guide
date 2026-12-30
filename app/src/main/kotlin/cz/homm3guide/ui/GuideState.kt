@@ -18,6 +18,7 @@ import cz.homm3guide.data.Settings
 import cz.homm3guide.data.UserData
 import cz.homm3guide.engine.CampaignProgress
 import cz.homm3guide.engine.RulingBook
+import cz.homm3guide.engine.UnitBook
 
 /** The content together with everything the user has chosen. A new value is made when a choice changes. */
 @Immutable
@@ -29,6 +30,9 @@ class GuideState(
 ) {
     val settings: Settings get() = data.settings
     val rulings = RulingBook(content, data.rulings)
+
+    /** The values of the unit cards, with the Pack sides that the user typed in. */
+    val units = UnitBook(content, data.packValues)
 
     /** Owned products, including the ones that are only probably there. Empty when nothing was chosen. */
     val owned: Set<String> = if (settings.owned.isEmpty()) emptySet() else settings.owned + settings.unconfirmed

@@ -113,20 +113,22 @@ fun Bullet(value: String, modifier: Modifier = Modifier, cites: List<Cite> = emp
 }
 
 @Composable
-fun NumberedLine(number: Int, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+fun NumberedLine(number: Int, modifier: Modifier = Modifier, strong: Boolean = false, content: @Composable () -> Unit) {
     Row(modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        NumberBadge(number)
+        NumberBadge(number, strong = strong)
         Box(Modifier.weight(1f).padding(top = 1.dp)) { content() }
     }
 }
 
+/** A number in a circle. [strong] is for coloured cards, where the soft colour would not be seen. */
 @Composable
-fun NumberBadge(number: Int, modifier: Modifier = Modifier) {
+fun NumberBadge(number: Int, modifier: Modifier = Modifier, strong: Boolean = false) {
+    val scheme = MaterialTheme.colorScheme
     Box(
-        modifier.defaultMinSize(26.dp, 26.dp).clip(CircleShape).background(MaterialTheme.colorScheme.primaryContainer).padding(horizontal = 5.dp),
+        modifier.defaultMinSize(26.dp, 26.dp).clip(CircleShape).background(if (strong) scheme.primary else scheme.primaryContainer).padding(horizontal = 5.dp),
         contentAlignment = Alignment.Center,
     ) {
-        Text("$number", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onPrimaryContainer)
+        Text("$number", style = MaterialTheme.typography.labelLarge, color = if (strong) scheme.onPrimary else scheme.onPrimaryContainer)
     }
 }
 

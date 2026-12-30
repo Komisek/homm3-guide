@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- How sure a place is -->
+    <string name="confidence_photo">podle fotky</string>
+    <string name="confidence_inventory">podle soupisu</string>
+    <string name="confidence_inferred">odvozeno</string>
+    <string name="confidence_unknown">není jisté</string>
+    <string name="confidence_user">váš záznam</string>
+    <string name="state_sealed">zapečetěné</string>
+    <string name="state_unpunched">ještě nevyloupané</string>
+    <string name="place_unknown">místo neznámé</string>
+    <string name="place_cavity">přihrádka %s</string>
+    <string name="place_record">Zapsat, kde to je</string>
+    <string name="place_record_title">Kde to máte?</string>
+    <string name="place_box">Krabice</string>
+    <string name="place_inside">Místo v krabici, třeba „malý sáček ve víku“</string>
+    <string name="place_replaces">Váš záznam nahradí všechna místa, která k tomu uvádí profil.</string>
+</resources>

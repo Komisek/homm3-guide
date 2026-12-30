@@ -208,21 +208,34 @@ fun tierName(tier: Tier): Int = when (tier) {
     Tier.AZURE -> R.string.tier_azure
 }
 
-/** Minus, value, plus. Every tracker uses it. [label] is what a screen reader hears together with the value. */
+/** Minus, value, plus. Every tracker uses it. [label] is what a screen reader hears together with what is [shown]. */
 @Composable
-fun Stepper(value: Int, label: String, onChange: (Int) -> Unit, modifier: Modifier = Modifier, step: Int = 1, min: Int = 0, max: Int = 999, big: Boolean = false) {
+fun Stepper(
+    value: Int,
+    label: String,
+    onChange: (Int) -> Unit,
+    modifier: Modifier = Modifier,
+    step: Int = 1,
+    min: Int = 0,
+    max: Int = 999,
+    big: Boolean = false,
+    shown: String = "$value",
+) {
     val less = stringResource(R.string.less, label)
     val more = stringResource(R.string.more_of, label)
     Row(modifier, verticalAlignment = Alignment.CenterVertically) {
         OutlinedIconButton(onClick = { onChange(-step) }, enabled = value > min, modifier = Modifier.size(48.dp)) {
             Text("−", style = MaterialTheme.typography.titleLarge, modifier = Modifier.clearAndSetSemantics { contentDescription = less })
         }
-        Text(
-            "$value",
-            style = if (big) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.titleMedium,
-            textAlign = TextAlign.Center,
-            modifier = Modifier.padding(horizontal = 4.dp).size(width = 44.dp, height = 36.dp).semantics { contentDescription = "$label: $value" },
-        )
+        Box(Modifier.padding(horizontal = 4.dp).size(width = 44.dp, height = 48.dp).semantics { contentDescription = "$label: $shown" }, contentAlignment = Alignment.Center) {
+            Text(
+                shown,
+                style = if (big) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.titleMedium,
+                textAlign = TextAlign.Center,
+                maxLines = 1,
+                modifier = Modifier.clearAndSetSemantics {},
+            )
+        }
         OutlinedIconButton(onClick = { onChange(step) }, enabled = value < max, modifier = Modifier.size(48.dp)) {
             Text("+", style = MaterialTheme.typography.titleLarge, modifier = Modifier.clearAndSetSemantics { contentDescription = more })
         }

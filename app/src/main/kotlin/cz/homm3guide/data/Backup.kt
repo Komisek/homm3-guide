@@ -6,6 +6,7 @@ package cz.homm3guide.data
 import cz.homm3guide.content.StorageProfile
 import cz.homm3guide.content.UserPlace
 import cz.homm3guide.engine.CampaignProgress
+import cz.homm3guide.engine.CardValues
 import cz.homm3guide.engine.GameSession
 import cz.homm3guide.engine.RulingChoice
 import kotlinx.coroutines.flow.first
@@ -27,6 +28,7 @@ data class Backup(
     val places: List<UserPlace> = emptyList(),
     val campaigns: List<CampaignProgress> = emptyList(),
     val profile: StorageProfile? = null,
+    val packValues: Map<String, CardValues> = emptyMap(),
 ) {
     fun toJson(): String = PRETTY.encodeToString(serializer(), this)
 
@@ -92,6 +94,7 @@ class BackupService(private val settings: SettingsStore, private val user: UserS
         places = user.places.first(),
         campaigns = user.campaigns.first().values.toList(),
         profile = user.ownProfile.first(),
+        packValues = user.packValues.first(),
     )
 
     /** Replaces all user data with the ones of the backup. */
@@ -102,6 +105,7 @@ class BackupService(private val settings: SettingsStore, private val user: UserS
         backup.places.forEach { user.save(it) }
         backup.campaigns.forEach { user.save(it) }
         backup.profile?.let { user.save(it) }
+        user.savePacks(backup.packValues)
         backup.session?.let { user.save(it, now()) }
         sessions.load()
     }

@@ -7,6 +7,15 @@ import androidx.navigation.NavGraphBuilder
 import androidx.navigation.compose.composable
 import androidx.navigation.toRoute
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.play.CombatScreen
+import cz.homm3guide.ui.play.GameScreen
+import cz.homm3guide.ui.play.GuardsScreen
+import cz.homm3guide.ui.play.NewGameScreen
+import cz.homm3guide.ui.play.PlayHome
+import cz.homm3guide.ui.play.PutAwayScreen
+import cz.homm3guide.ui.play.ScoreScreen
+import cz.homm3guide.ui.play.SetupScreen
+import cz.homm3guide.ui.play.TradeScreen
 import cz.homm3guide.ui.rules.ArticleScreen
 import cz.homm3guide.ui.rules.FaqList
 import cz.homm3guide.ui.rules.FaqScreen
@@ -58,7 +67,15 @@ fun NavGraphBuilder.rulesScreens() {
 }
 
 fun NavGraphBuilder.playScreens() {
-    composable<Route.Play> { cz.homm3guide.ui.components.Missing() }
+    composable<Route.Play> { PlayHome() }
+    composable<Route.NewGame> { NewGameScreen(it.toRoute<Route.NewGame>().scenario) }
+    composable<Route.Setup> { SetupScreen() }
+    composable<Route.Game> { GameScreen() }
+    composable<Route.Combat> { CombatScreen() }
+    composable<Route.Guards> { GuardsScreen() }
+    composable<Route.Trade> { TradeScreen() }
+    composable<Route.Score> { ScoreScreen() }
+    composable<Route.PutAway> { PutAwayScreen() }
 }
 
 fun NavGraphBuilder.scenarioScreens() {

@@ -16,6 +16,7 @@ import cz.homm3guide.data.Settings
 import cz.homm3guide.data.TextSize
 import cz.homm3guide.data.ThemeMode
 import cz.homm3guide.engine.CampaignEntry
+import cz.homm3guide.engine.CardValues
 import cz.homm3guide.engine.Difficulty
 import cz.homm3guide.engine.GameFactory
 import cz.homm3guide.engine.GameSession
@@ -100,6 +101,17 @@ class DataTest {
     }
 
     @Test
+    fun `Pack sides are kept by unit until they are emptied`() = run {
+        guide.user.savePack("a", PACK)
+        guide.user.savePack("b", CardValues(attack = 1))
+        assertEquals(mapOf("a" to PACK, "b" to CardValues(attack = 1)), guide.user.packValues.first())
+        guide.user.savePack("b", CardValues())
+        assertEquals(setOf("a"), guide.user.packValues.first().keys)
+        guide.user.savePack("a", CardValues())
+        assertTrue(guide.user.packValues.first().isEmpty())
+    }
+
+    @Test
     fun `the running game is saved after every change`() {
         run { guide.sessions.load() }
         assertNull(guide.sessions.session.value)
@@ -134,6 +146,7 @@ class DataTest {
             guide.user.save(UserPlace("family", "Box 1", "bag"))
             guide.user.save("campaign", "one", CampaignEntry(ScenarioOutcome.WON))
             guide.user.save(guide.content.storage)
+            guide.user.savePack("castle/griffins", PACK)
         }
         guide.sessions.start(game("Friday"))
         settle { run { guide.user.session.first() } != null }
@@ -144,6 +157,7 @@ class DataTest {
         assertNull(guide.sessions.session.value)
         assertTrue(run { guide.user.rulings.first().isEmpty() && guide.user.places.first().isEmpty() && guide.user.campaigns.first().isEmpty() })
         assertNull(run { guide.user.ownProfile.first() })
+        assertTrue(run { guide.user.packValues.first() }.isEmpty())
 
         val backup = Backup.parse(file)
         assertNotNull(file.take(300), backup)
@@ -154,6 +168,7 @@ class DataTest {
         assertEquals(1, run { guide.user.places.first() }.size)
         assertEquals(1, run { guide.user.campaigns.first() }.size)
         assertEquals(guide.content.storage, run { guide.user.ownProfile.first() })
+        assertEquals(mapOf("castle/griffins" to PACK), run { guide.user.packValues.first() })
     }
 
     @Test
@@ -209,5 +224,9 @@ class DataTest {
     @Test
     fun `the search knows where things lie in the boxes`() {
         assertTrue(search("kostky").hits.any { it.type == DocType.STORAGE })
+    }
+
+    private companion object {
+        val PACK = CardValues(attack = 4, defense = 1, hp = 5, initiative = 9)
     }
 }

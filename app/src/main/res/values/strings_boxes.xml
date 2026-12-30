@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- How sure a place is -->
+    <string name="confidence_photo">seen in a photo</string>
+    <string name="confidence_inventory">from the inventory</string>
+    <string name="confidence_inferred">inferred</string>
+    <string name="confidence_unknown">not certain</string>
+    <string name="confidence_user">recorded by you</string>
+    <string name="state_sealed">sealed</string>
+    <string name="state_unpunched">not punched out yet</string>
+    <string name="place_unknown">place unknown</string>
+    <string name="place_cavity">compartment %s</string>
+    <string name="place_record">Record where it is</string>
+    <string name="place_record_title">Where do you keep it?</string>
+    <string name="place_box">Box</string>
+    <string name="place_inside">Place in the box, for example “small bag in the lid”</string>
+    <string name="place_replaces">Your record replaces all places that the profile names for this.</string>
+</resources>

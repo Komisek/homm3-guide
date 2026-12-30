@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -26,9 +27,12 @@ import cz.homm3guide.content.GameUnit
 import cz.homm3guide.content.Link
 import cz.homm3guide.content.Tier
 import cz.homm3guide.content.UnitKind
+import cz.homm3guide.engine.CardValues
+import cz.homm3guide.ui.LocalApp
 import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.components.Banner
 import cz.homm3guide.ui.components.BannerKind
+import cz.homm3guide.ui.components.CardValuesSheet
 import cz.homm3guide.ui.components.CiteChips
 import cz.homm3guide.ui.components.CitedText
 import cz.homm3guide.ui.components.CostLine
@@ -153,7 +157,7 @@ fun UnitScreen(id: String) {
             )
         }
         unit.doubt?.let { doubt -> item("doubt") { Banner(text(doubt), kind = BannerKind.CAUTION) } }
-        if (unit.hasPackSide) item("pack") { Banner(stringResource(R.string.unit_pack_side), title = stringResource(R.string.side_pack)) }
+        if (unit.hasPackSide) item("pack") { PackPanel(unit) }
         item("price") { Prices(unit) }
         item("cites") {
             SectionTitle(stringResource(R.string.sources_of_text))
@@ -173,11 +177,39 @@ fun UnitScreen(id: String) {
 private fun StatPanel(unit: GameUnit) {
     Panel {
         if (unit.hasPackSide) Text(stringResource(R.string.unit_few_side), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
-            BigStat("sword", unit.attack, stringResource(R.string.attack))
-            BigStat("shield", unit.defense, stringResource(R.string.defense))
-            BigStat("heart", unit.hp, stringResource(R.string.hp))
-            BigStat("feather", unit.initiative, stringResource(R.string.initiative))
+        BigStats(unit.values)
+    }
+}
+
+@Composable
+private fun BigStats(values: CardValues) {
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
+        BigStat("sword", values.attack, stringResource(R.string.attack))
+        BigStat("shield", values.defense, stringResource(R.string.defense))
+        BigStat("heart", values.hp, stringResource(R.string.hp))
+        BigStat("feather", values.initiative, stringResource(R.string.initiative))
+    }
+}
+
+/** The Pack side is not printed in the books. Players can add the numbers of their own card. */
+@Composable
+private fun PackPanel(unit: GameUnit) {
+    val app = LocalApp.current
+    val values = LocalGuide.current.units.pack(unit.id)
+    var editing by rememberSaveable { mutableStateOf(false) }
+    val isEmpty = values == CardValues()
+    Panel {
+        Text(
+            stringResource(if (isEmpty) R.string.side_pack else R.string.unit_pack_yours),
+            style = MaterialTheme.typography.labelMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        if (isEmpty) Text(stringResource(R.string.unit_pack_side), style = MaterialTheme.typography.bodyMedium) else BigStats(values)
+        TextButton(onClick = { editing = true }) { Text(stringResource(if (isEmpty) R.string.values_enter else R.string.change)) }
+    }
+    if (editing) {
+        CardValuesSheet("${unit[LocalGuide.current.lang]} · ${stringResource(R.string.side_pack)}", stringResource(R.string.values_pack_note), values, onClose = { editing = false }) { typed ->
+            app.launch { user.savePack(unit.id, typed) }
         }
     }
 }

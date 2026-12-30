@@ -52,3 +52,15 @@ Newest milestone at the bottom. Times are not logged; the git history has them.
   - Scenario list with filters, details, campaigns with results, Battlefield, Tournament, Introduction Scenario.
   - Tests run the real app on the JVM and save pictures of the screens. They found two faults before anybody used the app: the backup file lacked
     its format marker, and the check of imported profiles refused our own bundled one.
+- [done] Play tab.
+  - One game at a time, saved after every change, with undo. Setup wizard for all scenarios, the Introduction Scenario and the Battlefield modes; it says
+    what to take and in which box and tray it lies, with the confidence of the record. A profile without places works too.
+  - Round and turn guide with the events of the scenario (campaign spoilers stay closed until they are due), trackers for level, resources, income,
+    Morale, Movement Points, moves of the Town, army, flags and notes.
+  - Combat guide: draw of the guards, order by Initiative with fair ties, damage helper with both units' abilities, Retaliation, defending, siege with the
+    Arrow Tower, Battlefield board with its Initiative token, retreat, surrender, and a result that goes into the trackers as one change.
+  - Guards, trade and Tournament score also work without a game. Put away: what is on the table, then box by box in packing order.
+  - The values of the Pack sides are not in the data (only the Few sides are pictured). The app says so and lets the players type in the
+    numbers of their own cards once; they are kept, backed up and used in every later Combat.
+  - Tests play whole games on the JVM: guards into the trackers, a siege that ends with a surrender, a Skirmish, setup to put away. They and the
+    pictures found four faults of the engine and the screens, all corrected (for example a side got a second turn after a tie when its first unit was beaten by a Retaliation).

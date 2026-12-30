@@ -79,7 +79,7 @@ fun TutorialScreen() {
         }
         item("round") {
             SectionTitle(stringResource(R.string.tutorial_round))
-            if (running != null) Text(stringResource(R.string.tutorial_done, running.tutorialDone.size, tutorial.round.size), style = MaterialTheme.typography.labelMedium)
+            if (running != null) Text(stringResource(R.string.steps_done, running.tutorialDone.size, tutorial.round.size), style = MaterialTheme.typography.labelMedium)
         }
         items(tutorial.round, key = { "round/${it.n}" }) { step ->
             StepRow(step, done = running != null && step.n in running.tutorialDone, onToggle = toggle?.let { change -> { change(step.n) } })

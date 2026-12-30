@@ -6,15 +6,18 @@ package cz.homm3guide
 import android.content.Intent
 import android.graphics.Bitmap
 import android.graphics.Canvas
+import android.graphics.Color
 import android.view.KeyEvent
 import android.view.View
 import androidx.compose.ui.test.SemanticsNodeInteraction
+import androidx.compose.ui.test.hasAnyAncestor
 import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.onLast
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
@@ -73,6 +76,19 @@ abstract class AppTest {
         compose.waitForIdle()
     }
 
+    /** Taps something that is in view already, for example in a menu, sheet or dialog. The last match is the uppermost. */
+    protected fun press(text: String) {
+        compose.onAllNodes(hasText(text)).onLast().performClick()
+        compose.waitForIdle()
+    }
+
+    /** Scrolls the list of an open picker and taps the entry. */
+    protected fun pick(text: String) {
+        compose.onNodeWithTag("pick-list").performScrollToNode(hasText(text, substring = true))
+        compose.onNode(hasText(text, substring = true) and hasAnyAncestor(hasTestTag("pick-list"))).performClick()
+        compose.waitForIdle()
+    }
+
     /** Presses the back key in the uppermost window: a sheet or dialog closes first. */
     protected fun back() {
         compose.runOnUiThread {
@@ -105,6 +121,12 @@ abstract class AppTest {
             val canvas = Canvas(bitmap)
             for (view in views) {
                 val place = IntArray(2).also(view::getLocationOnScreen)
+                // The simulated window manager leaves dialogs in the corner; a real one centres them above a dimmed screen.
+                if (view != views.first() && place.all { it == 0 } && view.height < bitmap.height) {
+                    canvas.drawColor(Color.argb(82, 0, 0, 0))
+                    place[0] = (bitmap.width - view.width) / 2
+                    place[1] = (bitmap.height - view.height) / 2
+                }
                 canvas.save()
                 canvas.translate(place[0].toFloat(), place[1].toFloat())
                 view.draw(canvas)

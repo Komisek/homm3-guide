@@ -106,7 +106,6 @@
     <string name="tutorial_resume">Zpět do rozehrané hry</string>
     <string name="tutorial_setup">Příprava</string>
     <string name="tutorial_round">První kolo</string>
-    <string name="tutorial_done">hotovo %1$d z %2$d kroků</string>
     <string name="tutorial_later">Další kola</string>
     <string name="tutorial_deviations">Rozdíly proti běžným pravidlům</string>
     <string name="tutorial_deviations_about">Knížka některé věci zjednodušuje. V běžné hře tato pravidla platí jinak.</string>

@@ -94,6 +94,7 @@
     <string name="unit_bank">Creature Bank units</string>
     <string name="unit_machine">War Machines</string>
     <string name="unit_few_side">Few side</string>
+    <string name="unit_pack_yours">Pack side, from your card</string>
     <string name="unit_pack_side">The official books do not print the Pack side of this card. Read it from the card.</string>
     <string name="unit_no_ability">No special ability is printed.</string>
     <string name="unit_card">Price and card</string>
