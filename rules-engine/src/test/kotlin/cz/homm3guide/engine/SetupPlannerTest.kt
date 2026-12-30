@@ -28,7 +28,8 @@ class SetupPlannerTest {
             }
             for (difficulty in Difficulty.entries) {
                 val plan = planner.plan(SetupConfig(head.id, seats, difficulty))
-                assertTrue("${head.id}: only ${plan.steps.size} steps", plan.steps.size >= 20)
+                val least = if (GameKind.of(head) in listOf(GameKind.ADVENTURE, GameKind.SKIRMISH)) 14 else 20
+                assertTrue("${head.id}: only ${plan.steps.size} steps", plan.steps.size >= least)
                 assertEquals(head.id, (1..plan.steps.size).toList(), plan.steps.map { it.number })
                 assertEquals("${head.id}: ids", plan.parts.size, plan.parts.map { it.id }.toSet().size)
                 for (line in plan.parts.flatMap { it.lines }) {
@@ -79,7 +80,7 @@ class SetupPlannerTest {
         assertEquals(setOf("B2"), boxes(kits[1], "town-boards"))
         val sealed = plan.step("ability-specialty").parts[1]
         assertTrue("the sealed pack is mentioned", sealed.lines.any { it.kind == LineKind.WARNING && it.text.en.contains("sealed") })
-        assertEquals(listOf("C8", "C9"), plan.step("models").parts[0].take.single().places.map { it.cavity })
+        assertEquals(listOf("C8, C9"), plan.step("models").parts[0].take.single().places.map { it.cavity })
     }
 
     @Test
@@ -138,6 +139,32 @@ class SetupPlannerTest {
         assertTrue(tiles.lines.first().text.en.contains("S1, S2, F4, F5, F7, F8, N1 and N2"))
         assertEquals("B1", tiles.take.single().places.single().family.box)
         assertTrue(plan.steps.all { step -> step.cites.isNotEmpty() })
+    }
+
+    @Test
+    fun `the Battlefield modes have a setup of their own`() {
+        val seats = listOf(castle, dungeon)
+        val adventure = planner.plan(SetupConfig("battlefield/bf-adventure-medium", seats, battlefieldBoard = true))
+        assertTrue(adventure.steps.none { it.id in listOf("map", "neutral-decks", "bonus", "astrologers", "combat-board") })
+        assertEquals(RoundLimit(13, 13), adventure.rounds)
+        assertTrue(adventure.step("bf-round").texts(LineKind.VALUE).any { "13" in it })
+        assertEquals(
+            listOf("Starting income: 10 Gold, 0 Building Materials, 0 Valuables", "Starting resources: 15 Gold, 3 Building Materials, 1 Valuables"),
+            adventure.step("bf-town").parts[0].lines.filter { it.kind == LineKind.VALUE }.map { it.text.en },
+        )
+        assertTrue("no difficulty in this mode", adventure.step("scenario").texts(LineKind.VALUE).none { "Normal" in it })
+        val models = adventure.step("bf-kit").parts[0].take.single { it.places.any { p -> p.family.family == "models" } }
+        assertEquals("all 7 unit models of the Castle", 7, models.places.sumOf { it.cavity!!.split(", ").size })
+
+        val skirmish = planner.plan(SetupConfig("battlefield/bf-skirmish-short", seats, battlefieldBoard = true))
+        assertTrue(skirmish.steps.none { it.id == "bf-town" || it.id == "bf-round" })
+        val template = skirmish.step("bf-template").parts[1].lines.filter { it.kind == LineKind.VALUE }.map { it.text.en }
+        assertTrue(template.toString(), "Hero level: 3" in template && template.any { it.startsWith("Unit cards: Bronze and Silver") })
+        assertEquals((1..skirmish.steps.size).toList(), skirmish.steps.map { it.number })
+
+        // On the board of a normal game nothing changes but the board.
+        val regular = planner.plan(SetupConfig("battlefield/bf-regular-games", seats, battlefieldBoard = true))
+        assertTrue(regular.steps.any { it.id == "map" } && regular.steps.none { it.id.startsWith("bf-") })
     }
 
     @Test

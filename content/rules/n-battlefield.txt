@@ -24,6 +24,7 @@ group: N
 title: Battlefield: setup of Adventure and Skirmish
 title.cs: Battlefield: příprava módů Adventure a Skirmish
 cites: BF4 BF5
+findings: R-35
 related: rules/battlefield/adventure rules/battlefield/skirmish rules/setup/starting-deck
 products: battlefield
 s Both modes use the Core components of two factions. Skirmish leaves out Town, map, resources and rounds.
@@ -73,8 +74,8 @@ s You share out three cards every round, build up your army and fight one battle
 ~ **Karta Combat**: vyberte jednu z jejích hodnot síly. Sečtěte útok 2 svých jednotek a 2 kostky útoku. Dosáhnete hodnoty: základní i bojová odměna. Nedosáhnete: jen základní odměna a jedna z obou jednotek dostane žeton ochromení.
 - **Event card**: do what it says. Obelisk cards get stronger with every Obelisk played. @@ BF7
 ~ **Karta Event**: proveďte, co říká. Karty Obelisk sílí s každým zahraným obeliskem.
-- **Astrologers' Round**: no card. Raise one income of your choice by a step, or roll a Resource die, raise that income and take its basic income at once (5 Gold, 2 Building Materials or 1 Valuables). @@ BF6
-~ **Hvězdářské kolo**: bez karty. Zvyšte jeden příjem podle výběru o stupeň, nebo hoďte kostkou surovin, zvyšte tento příjem a hned získejte jeho základ (5 zlatých, 2 stavební materiály nebo 1 cennost).
+- **Astrologers' Round**: no Astrologers Proclaim card. Raise one income of your choice by a step, or roll a Resource die, raise that income and take its basic income at once (5 Gold, 2 Building Materials or 1 Valuables). @@ BF6
+~ **Hvězdářské kolo**: bez hvězdářské vyhlášky. Zvyšte jeden příjem podle výběru o stupeň, nebo hoďte kostkou surovin, zvyšte tento příjem a hned získejte jeho základ (5 zlatých, 2 stavební materiály nebo 1 cennost).
 - Cards that give resources or movement or lower costs lie next to the Hero, work once and leave the game. Movement only lets you redraw Adventure cards. @@ BF6
 ~ Karty, které dávají suroviny či pohyb nebo snižují cenu, leží u hrdiny, fungují jednou a odcházejí ze hry. Pohyb slouží jen k výměně karet Adventure.
 - **Last round**: no cards are drawn. Spend what you have, then the battle starts. @@ BF6 BF8
@@ -140,6 +141,8 @@ s Units move as far as their Initiative, Ranged units move or attack, and ties a
 ~ **Pohyb**: tolik polí, kolik je iniciativa jednotky.
 - **Ranged units**: either move or attack. Combat penalty against adjacent targets and against targets 8 or more hexes away. @@ BF9 BF12
 ~ **Střílející jednotky**: buď pohyb, nebo útok. Bojový postih proti sousedícím cílům a proti cílům vzdáleným 8 a více polí.
+- **Initiative token**: the first player has it at the start of the battle, in regular games the attacker. @@ BF9 BF12
+~ **Žeton iniciativy**: na začátku bitvy ho má první hráč, v běžných hrách útočník.
 - **Same Initiative on both sides**: the side with the Initiative token goes first. After all units with this Initiative have acted, the token changes sides. @@ BF9 BF12
 ~ **Stejná iniciativa na obou stranách**: začíná strana se žetonem iniciativy. Až odehrají všechny jednotky s touto iniciativou, žeton přejde k soupeři.
 - **Cards, only Adventure and Skirmish**: after each Combat round draw 2 cards and get 1 Expert use back, up to your limit. @@ BF9

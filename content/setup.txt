@@ -1,6 +1,8 @@
 # The 22 setup steps of the Rulebook (p8-9) as a checklist. The engine merges the scenario, the players and the
 # storage profile into these steps. "take" = storage family, count per game or per player ("p"), label.
 # "slot" names the scenario values that are inserted here.
+# "modes": which games have the step: standard, adventure, skirmish. Without the line only standard games have it. The two
+# Battlefield modes have a setup of their own (Battlefield Rulebook p4); they share some steps with the standard game.
 
 === scenario
 n: 1
@@ -8,6 +10,7 @@ title: Scenario and book
 title.cs: Scénář a kniha
 cites: RB8
 take: books | 1 | Mission Book | Kniha misí
+modes: standard adventure skirmish
 slot: scenario
 s Open the Mission Book at the scenario. Keep it at hand for the map picture and the story.
 ~ Otevřete Knihu misí na stránce scénáře. Nechte ji po ruce kvůli nákresu mapy a příběhu.
@@ -18,6 +21,7 @@ title: Factions
 title.cs: Frakce
 cites: RB8
 take: dice | 1 | Resource die, if you roll for the choice | kostka surovin, pokud o výběr házíte
+modes: standard adventure skirmish
 slot: factions
 s Every player picks a free faction. If you cannot agree, the highest roll of a Resource die chooses first.
 ~ Každý hráč si vybere volnou frakci. Když se nedohodnete, vybírá první ten, kdo hodí nejvíc kostkou surovin.
@@ -29,6 +33,7 @@ title.cs: Hlavní hrdina
 cites: RB8
 perPlayer: yes
 take: hero-cards | 1 | Hero card | karta hrdiny
+modes: standard adventure skirmish
 slot: hero
 s Choose one Hero of the faction and turn the Hero card to that side.
 ~ Zvolte jednoho hrdinu frakce a otočte kartu hrdiny na jeho stranu.
@@ -48,6 +53,35 @@ slot: kit
 s Collect everything that belongs to the faction and to the chosen Hero.
 ~ Shromážděte vše, co patří k frakci a ke zvolenému hrdinovi.
 
+=== bf-kit
+title: Faction kit
+title.cs: Sada frakce
+cites: BF4
+perPlayer: yes
+modes: adventure skirmish
+take: unit-cards | 7 | Unit cards of the faction | karty jednotek frakce
+take: models | 7 | Unit models of the faction | figurky jednotek frakce
+take: cubes | 20 | faction cubes | frakční kostičky
+take: might-magic-cards | 3 | Specialty cards of the Hero | karty zaměření hrdiny
+s Collect everything that belongs to the faction and to the chosen Hero.
+~ Shromážděte vše, co patří k frakci a ke zvolenému hrdinovi.
+
+=== bf-town
+title: Town Board, income and resources
+title.cs: Deska města, příjem a suroviny
+cites: BF4
+findings: R-35
+perPlayer: yes
+modes: adventure
+take: town-boards | 1 | Town Board with its building tiles | deska města s dílky budov
+take: tokens | ? | Gold, Building Materials and Valuables tokens | žetony zlata, stavebních materiálů a cenností
+take: cubes | 3 | faction cubes for the income tracks | frakční kostičky na stupnice příjmu
+slot: goods
+s Put the Town Board in front of you, mark the income on its three tracks and take the starting resources.
+~ Položte před sebe desku města, na třech stupnicích označte příjem a vezměte si výchozí suroviny.
+! The booklet does not say which units and buildings you start with. Agree on it now. @@ BF4
+~ Knížka neříká, s jakými jednotkami a budovami začínáte. Domluvte se na tom teď.
+
 === level
 n: 5
 title: Level marker
@@ -55,6 +89,7 @@ title.cs: Ukazatel úrovně
 cites: RB8
 perPlayer: yes
 take: cubes | 1 | faction cube | frakční kostička
+modes: standard adventure skirmish
 slot: level
 s Put a faction cube on space 1 of the level track on the Hero card.
 ~ Položte frakční kostičku na pole 1 počítadla úrovně na kartě hrdiny.
@@ -119,6 +154,7 @@ title.cs: Startovní balíček: základní karty
 cites: RB9
 perPlayer: yes
 take: might-magic-cards | ? | Statistic cards | základní karty
+modes: standard adventure skirmish
 slot: statistics
 s Take as many Attack, Defense, Power and Knowledge cards as the Hero card shows.
 ~ Vezměte si tolik karet útoku, obrany, moci a vědomostí, kolik ukazuje karta hrdiny.
@@ -130,6 +166,7 @@ title.cs: Startovní balíček: Magický šíp
 cites: RB9
 perPlayer: yes
 take: might-magic-cards | ? | Magic Arrow | Magický šíp
+modes: standard adventure skirmish
 slot: arrow
 s A Hero of Might gets 1 Magic Arrow, a Hero of Magic 2. Take them from the Spell cards.
 ~ Hrdina síly dostane 1 Magický šíp, hrdina magie 2. Vezměte je z karet kouzel.
@@ -141,6 +178,7 @@ title.cs: Startovní balíček: dovednost a zaměření I
 cites: RB9 IS8
 perPlayer: yes
 take: might-magic-cards | 2 | starting Ability and Specialty card I | výchozí dovednost a karta zaměření I
+modes: standard adventure skirmish
 slot: ability
 s Take the starting Ability out of the Ability cards and add Specialty card I. Keep the cards IV and VI aside for later levels.
 ~ Z karet dovedností vyndejte výchozí dovednost a přidejte kartu zaměření I. Karty IV a VI si nechte stranou na pozdější úrovně.
@@ -151,9 +189,75 @@ title: Shuffle the 9 cards
 title.cs: Zamíchejte 9 karet
 cites: RB9 RB13
 perPlayer: yes
+modes: standard adventure skirmish
 slot: shuffle
 s You must have exactly 9 cards. Shuffle them and put the deck face down next to the Hero card.
 ~ Musíte mít přesně 9 karet. Zamíchejte je a balíček položte lícem dolů vedle karty hrdiny.
+
+=== bf-decks
+title: Ability, Artifact and Spell decks
+title.cs: Balíčky dovedností, artefaktů a kouzel
+cites: BF4
+modes: adventure skirmish
+take: might-magic-cards | ? | Ability, Artifact and Spell cards | karty dovedností, artefaktů a kouzel
+slot: shared
+s Prepare the three decks as in a normal game. Take the Ability cards Diplomacy and Logistics out of play.
+~ Připravte tři balíčky jako v běžné hře. Karty dovedností Diplomacy a Logistics vyřaďte ze hry.
+
+=== bf-template
+title: Cards and units of the template
+title.cs: Karty a jednotky podle předlohy
+cites: BF10
+findings: R-35
+perPlayer: yes
+modes: skirmish
+related: rules/battlefield/skirmish
+slot: template
+s Move the cube to the Hero level of the template. Draw the listed cards at random and add them to the starting deck.
+~ Posuňte kostičku na úroveň hrdiny z předlohy. Uvedené karty lízněte náhodně a přidejte je do startovního balíčku.
+
+=== bf-tokens
+title: Tokens and dice
+title.cs: Žetony a kostky
+cites: BF4
+modes: adventure skirmish
+take: tokens | ? | Damage, Paralysis and Defense tokens | žetony poškození, ochromení a obrany
+take: dice | ? | Attack and Resource dice, in Adventure also the Treasure dice | kostky útoku a surovin, v módu Adventure i kostky pokladu
+s Sort the tokens into piles that both players can reach. Put the dice next to them.
+~ Žetony roztřiďte na hromádky, na které dosáhnou oba hráči. Kostky položte vedle nich.
+
+=== bf-round
+title: Round tracker
+title.cs: Počítadlo kol
+cites: BF4 BF6
+modes: adventure
+take: round-tracker | 1 | Round tracker | počítadlo kol
+take: cubes | 1 | black cube | černá kostička
+slot: rounds
+s Put a black cube on space 1. The Astrologers Proclaim cards stay in the box: this mode has its own rule for these rounds.
+~ Položte černou kostičku na pole 1. Hvězdářské vyhlášky nechte v krabici: tento mód má pro hvězdářská kola vlastní pravidlo.
+
+=== bf-board
+title: Battlefield board and its decks
+title.cs: Deska Battlefield a její balíčky
+cites: BF4 BF5
+modes: adventure skirmish
+related: rules/battlefield/morale-decks
+take: battlefield-board | 1 | Battlefield board | deska Battlefield
+take: battlefield-obstacles | ? | obstacle tokens and the Initiative token | žetony překážek a žeton iniciativy
+take: battlefield-cards | ? | Positive and Negative Morale decks, in Adventure also the Adventure deck | balíčky pozitivní a negativní morálky, v módu Adventure i balíček Adventure
+s Put the board between you and the tokens next to it. Shuffle every deck on its own.
+~ Desku položte mezi sebe a žetony vedle ní. Každý balíček zamíchejte zvlášť.
+
+=== bf-first
+title: First player
+title.cs: Začínající hráč
+cites: BF4
+findings: R-35
+modes: adventure skirmish
+take: dice | 2 | Resource dice | kostky surovin
+s Each player rolls 2 Resource dice. The highest result is the first player.
+~ Každý hodí 2 kostkami surovin. Začíná nejvyšší výsledek.
 
 === shared-decks
 n: 15

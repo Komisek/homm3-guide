@@ -501,6 +501,15 @@ class Builder:
             result.append({"id": record.id, "take": takes, "related": record.words("related")})
         self.files["modules"] = result
 
+    @staticmethod
+    def _modes(record: Record) -> list[str] | None:
+        """The games that have a setup step; None stands for standard games only."""
+        modes = record.words("modes")
+        unknown = set(modes) - {"standard", "adventure", "skirmish"}
+        if unknown:
+            raise ContentError(f"{record.file}:{record.line}: unknown modes {sorted(unknown)}")
+        return modes or None
+
     def setup(self) -> None:
         steps = []
         for record in read_records(CONTENT / "setup.txt"):
@@ -508,7 +517,7 @@ class Builder:
             steps.append(compact({
                 "id": record.id, "n": int(record.head["n"]) if "n" in record.head else None,
                 "title": record.text("title"), "slot": record.head.get("slot"),
-                "perPlayer": record.head.get("perPlayer") == "yes" or None,
+                "perPlayer": record.head.get("perPlayer") == "yes" or None, "modes": self._modes(record),
                 "cites": self.cites(record), "related": record.words("related"), "rulings": record.words("findings"),
                 "take": takes, "blocks": self.blocks(record),
             }))
@@ -675,7 +684,7 @@ class Builder:
         slips = {r.id: r for r in read_records(CONTENT / "slips.txt")}
         self.extras: dict[str, dict] = {}
         for id_, key, value in read_rows(CONTENT / "scenario-extras.txt", 3):
-            if key not in ("startLevel", "maxLevel", "roundTypes", "rounds"):
+            if key not in ("startLevel", "maxLevel", "roundTypes", "rounds", "start"):
                 raise ContentError(f"content/scenario-extras.txt: unknown key '{key}'")
             self.extras.setdefault(id_, {})[key] = int(value) if value.isdigit() else value
         books: dict[str, list] = {}
@@ -700,7 +709,8 @@ class Builder:
                 "id": entry["id"], "kind": entry["kind"], "book": entry["book"], "bookProduct": entry["book_product"],
                 "number": entry["number_in_book"], "title": entry["title"], "mode": entry["mode"], "campaign": campaign,
                 "players": {"min": entry["players"]["min"], "max": entry["players"]["max"]},
-                "length": length(self._rounds(entry["id"]) or entry["length_rounds"]), "pages": pages(entry["pages"]),
+                "length": length(self._extra(entry["id"], "rounds") or entry["length_rounds"]), "pages": pages(entry["pages"]),
+                "start": self._start(self._extra(entry["id"], "start")),
                 "products": sorted(products, key=list(self.products).index), "optional": entry["products_optional"],
                 "rulings": sorted({r["finding"] for r in entry["review_refs"]} & self.ruling_ids),
                 "tiles": sum(n for n in [t.get("count") for t in entry["generic_tile_requirements"]] if isinstance(n, int)) or None,
@@ -715,14 +725,24 @@ class Builder:
         if self.extras:
             raise ContentError(f"content/scenario-extras.txt: unknown scenarios {sorted(self.extras)}")
 
-    def _rounds(self, scenario: str) -> int | None:
-        """The number of rounds of a mode whose length the data only describes in words."""
-        if "rounds" not in self.extras.get(scenario, {}):
-            return None
-        rounds = self.extras[scenario].pop("rounds")
-        if not self.extras[scenario]:
+    def _extra(self, scenario: str, key: str):
+        """Takes a value for the list of scenarios out of the extras; the remaining ones belong to the scenario itself."""
+        values = self.extras.get(scenario, {})
+        value = values.pop(key, None)
+        if value is not None and not values:
             del self.extras[scenario]
-        return rounds
+        return value
+
+    @staticmethod
+    def _start(value) -> dict | None:
+        """Starting values of a mode without a scenario page: "1 / 15-3-1 / 10-0-0" or only a level."""
+        if value is None:
+            return None
+        level, *goods = str(value).split(" / ")
+        start: dict = {"level": int(level)}
+        for name, amounts in zip(("resources", "income"), goods):
+            start[name] = dict(zip(("gold", "materials", "valuables"), map(int, amounts.split("-"))))
+        return start
 
     def _scenario(self, book: str, s: dict, slip: Record | None) -> dict:
         def tr(path: str, value):

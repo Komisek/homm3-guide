@@ -3,6 +3,7 @@
 # startLevel: level of the Main Hero at the start. maxLevel: Experience stops there.
 # roundTypes: "resource" when every round is a Resource round.
 # rounds: the length of a Battlefield mode (Battlefield Rulebook p. 6).
+# start: the starting values of a Battlefield mode, level / resources / income as Gold-Building Materials-Valuables (p. 4 and 10).
 mb-core/all-for-one | startLevel | 3
 mb-core/homecoming | maxLevel | 4
 mb-core/homecoming | roundTypes | resource
@@ -16,3 +17,9 @@ mb-conflux/dancing-in-water-and-fire | maxLevel | 5
 battlefield/bf-adventure-small | rounds | 9
 battlefield/bf-adventure-medium | rounds | 13
 battlefield/bf-adventure-large | rounds | 16
+battlefield/bf-adventure-small | start | 1 / 15-3-1 / 10-0-0
+battlefield/bf-adventure-medium | start | 1 / 15-3-1 / 10-0-0
+battlefield/bf-adventure-large | start | 1 / 15-3-1 / 10-0-0
+battlefield/bf-skirmish-large | start | 7
+battlefield/bf-skirmish-medium | start | 5
+battlefield/bf-skirmish-short | start | 3

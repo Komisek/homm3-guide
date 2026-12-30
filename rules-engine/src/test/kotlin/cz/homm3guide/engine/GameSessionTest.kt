@@ -46,6 +46,18 @@ class GameSessionTest {
     }
 
     @Test
+    fun `Expert uses follow the level and can grow for one round`() {
+        val start = session(0).players[0]
+        val used = start.withExpert(-1, table = 2).withExpert(-1, table = 2)
+        assertEquals(2, used.expertUsed)
+        assertEquals("nothing left to use", used, used.withExpert(-1, table = 2))
+        assertEquals(1, used.withExpert(1, table = 2).expertUsed)
+        val more = start.withExpert(1, table = 2)
+        assertEquals(1, more.expertBonus)
+        assertEquals(0, more.refreshed().expertBonus)
+    }
+
+    @Test
     fun `income is taken once per round`() {
         val once = session(0, 1).copy(round = 3).incomeForAll()
         assertEquals(10, once.players[0].pool.gold)
@@ -129,6 +141,21 @@ class GameSessionTest {
         assertEquals(RoundType.RESOURCE, session.copy(round = 2).roundType)
         assertEquals(4, session.maxLevel)
         assertEquals(4, session.players[0].withExperience(20, session.maxLevel).level)
+    }
+
+    @Test
+    fun `the Battlefield modes start with their printed values`() {
+        val seats = listOf(Seat("A", "Castle"), Seat("B", "Dungeon"))
+        fun start(mode: String) = factory.create("id", 0, "Battle", SetupConfig("battlefield/bf-$mode", seats, battlefieldBoard = true))
+        val adventure = start("adventure-large")
+        assertEquals(16, adventure.lastRound)
+        assertEquals(Purse(15, 3, 1), adventure.players[1].pool)
+        assertEquals(Purse(10, 0, 0), adventure.players[1].income)
+        assertTrue("the booklet names no starting units", adventure.players.all { it.army.isEmpty() })
+        val expected = mapOf("skirmish-large" to Triple(7, 7, true), "skirmish-medium" to Triple(5, 5, true), "skirmish-short" to Triple(3, 5, false))
+        for ((mode, values) in expected) {
+            for (player in start(mode).players) assertEquals(mode, values, Triple(player.level, player.army.size, player.army.all { it.pack }))
+        }
     }
 
     @Test

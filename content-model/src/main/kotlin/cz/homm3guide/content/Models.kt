@@ -407,6 +407,8 @@ data class SetupStep(
     val title: LText,
     val slot: String? = null,
     val perPlayer: Boolean = false,
+    /** The games that have this step: "standard", "adventure", "skirmish". Empty stands for standard games only. */
+    val modes: List<String> = emptyList(),
     val cites: List<Cite> = emptyList(),
     val related: List<Link> = emptyList(),
     val rulings: List<String> = emptyList(),
@@ -561,6 +563,10 @@ data class GameLength(
 @Serializable
 data class CampaignRef(val id: String, val name: String, val faction: String, val index: Int, val of: Int)
 
+/** What the players start with in a mode that has no scenario page. */
+@Serializable
+data class StartValues(val level: Int, val resources: ResourceSet? = null, val income: ResourceSet? = null)
+
 @Serializable
 data class ScenarioHead(
     val id: String,
@@ -578,6 +584,7 @@ data class ScenarioHead(
     val optional: List<String> = emptyList(),
     val rulings: List<String> = emptyList(),
     val tiles: Int? = null,
+    val start: StartValues? = null,
 ) {
     val firstPage: Int get() = pages.substringBefore('-').toInt()
     val lastPage: Int get() = pages.substringAfter('-').toInt()

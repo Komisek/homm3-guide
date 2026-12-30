@@ -307,8 +307,8 @@ s You can buy your way out of a fight against another player. Losing costs more.
 ~ Ze souboje s jiným hráčem se můžete vykoupit. Porážka stojí víc.
 - **Surrender**: only against another player, and not while you defend a Town. Say it when one of your units is activated, before it acts. Pay 10 Gold to the opponent and put your Hero in an own Town or Settlement. You keep your units. @@ RB32
 ~ **Vzdát se**: jen proti jinému hráči a ne při obraně města. Oznamte to při aktivaci své jednotky, než začne jednat. Zaplaťte soupeři 10 zlaťáků a hrdinu přesuňte do vlastního města nebo osady. Jednotky vám zůstanou.
-- **Your Main Hero is beaten by another player**: pay 5 Gold, gain Negative Morale and put the Hero in an own Town or Settlement. @@ RB32
-~ **Hlavního hrdinu porazí jiný hráč**: zaplaťte 5 zlaťáků, získejte negativní morálku a hrdinu přesuňte do vlastního města nebo osady.
+- **Your Main Hero is beaten by another player**: pay the winner 5 Gold, gain Negative Morale and put the Hero in an own Town or Settlement. @@ RB32
+~ **Hlavního hrdinu porazí jiný hráč**: zaplaťte vítězi 5 zlaťáků, získejte negativní morálku a hrdinu přesuňte do vlastního města nebo osady.
 - **You have no units left at all**: take the starting units of the scenario again. @@ RB26 IS24
 ~ **Nemáte vůbec žádné jednotky**: vezměte si znovu výchozí jednotky scénáře.
 ! Where the Hero goes after losing everything to Neutral Units is not clear: the two later booklets differ. See the ruling. @@ AA6 IS24

@@ -537,15 +537,19 @@ title.cs: Deska Battlefield: co kniha neříká
 status: undefined
 cites: BF4 BF8 BF9 BF10 BF11 BF12 AA6
 products: battlefield
-related: rules/battlefield/combat
-s Agree before the game on the number of obstacles, on who controls Neutral Units and on ties.
-~ Před hrou se domluvte na počtu překážek, na tom, kdo ovládá neutrální jednotky, a na shodách.
+related: rules/battlefield/combat rules/battlefield/setup
+s Agree before the game on the number of obstacles, on who controls Neutral Units, on ties and, in Adventure, on what you start with.
+~ Před hrou se domluvte na počtu překážek, na tom, kdo ovládá neutrální jednotky, na shodách a v módu Adventure i na tom, s čím začínáte.
 c BF8 Players place obstacles, but the number is not printed.
 ~ Hráči umisťují překážky, ale jejich počet uveden není.
 c BF11 Neutral Units may fight on this board. Who controls them is not said.
 ~ Neutrální jednotky smějí na této desce bojovat. Kdo je ovládá, se neříká.
 c BF4 The higher result on 2 Resource dice starts. There is no rule for a tie.
 ~ Začíná vyšší výsledek na 2 kostkách surovin. Pro shodu pravidlo chybí.
+c BF4 Adventure: the setup names no starting units, no starting buildings and none of the Town action tokens, although Town actions are used.
+~ Adventure: příprava neuvádí výchozí jednotky, výchozí budovy ani žetony městských akcí, přestože se městské akce používají.
+c BF10 Skirmish Medium and Short: only Bronze and Silver units are named. Whether Gold units fight is not said.
+~ Skirmish Medium a Short: jmenují se jen bronzové a stříbrné jednotky. Zda bojují i zlaté, se neříká.
 
 === R-36
 title: Tournament: when is the free redraw?

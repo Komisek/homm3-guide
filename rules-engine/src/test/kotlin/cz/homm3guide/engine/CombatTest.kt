@@ -20,6 +20,11 @@ class CombatTest {
 
     private fun CombatState.key(name: String) = fighters.first { it.name == name }.key
 
+    /** Lets the named units act one after the other. */
+    private fun CombatState.acted(vararg names: String) = names.fold(this) { state, name -> state.activated(state.key(name)) }
+
+    private val content = TestContent.repository
+
     @Test
     fun `highest initiative first, on a tie the sides alternate beginning with the attacker`() {
         val combat = combat(
@@ -30,6 +35,63 @@ class CombatTest {
         assertEquals(listOf("fast", "a1", "d1", "a2", "d2", "a3", "slow"), combat.order().map { it.name })
         assertEquals("a1", combat.activated(combat.key("fast")).next()?.name)
         assertEquals("the owner decides between equal units", listOf("fast", "a2", "d1", "a1"), combat.movedUp(combat.key("a2")).order().map { it.name }.take(4))
+    }
+
+    @Test
+    fun `a unit that is beaten after it acted has used up the turn of its side`() {
+        val start = combat(Opponent.HERO, unit(Side.ATTACKER, "a1", 6), unit(Side.ATTACKER, "a2", 6), unit(Side.DEFENDER, "d1", 6), unit(Side.DEFENDER, "d2", 6))
+        val struckBack = start.acted("a1").hit(start.key("a1"), 9).first
+        assertEquals("d1", struckBack.next()?.name)
+        val beatenEarly = start.hit(start.key("a1"), 9).first
+        assertEquals("a unit that never acted leaves its turn to the next one", "a2", beatenEarly.next()?.name)
+        assertEquals("a1", struckBack.nextRound().fighters.first { it.defeated }.name)
+        assertEquals(listOf("a2", "d1", "d2"), struckBack.nextRound().order().map { it.name })
+    }
+
+    @Test
+    fun `a change of Initiative does not move a unit that has acted`() {
+        val start = combat(Opponent.HERO, unit(Side.ATTACKER, "a", 6, pack = true, packHp = 1), unit(Side.ATTACKER, "b", 5), unit(Side.DEFENDER, "d", 5))
+            .let { state -> state.changed(state.key("a")) { it.copy(packValues = CardValues(hp = 1, initiative = 9), few = it.few.copy(initiative = 5)) } }
+        val flipped = start.acted("a").hit(start.key("a"), 1).first
+        assertFalse(flipped.fighter(start.key("a"))!!.pack)
+        assertEquals("it acted at 9 and takes no turn away at 5", listOf("a", "b", "d"), flipped.order().map { it.name })
+    }
+
+    @Test
+    fun `on the Battlefield board the holder of the Initiative token goes first and passes it on after a tie`() {
+        val start = combat(
+            Opponent.HERO,
+            unit(Side.ATTACKER, "a7", 7), unit(Side.DEFENDER, "d7", 7), unit(Side.ATTACKER, "a6", 6), unit(Side.ATTACKER, "a5", 5), unit(Side.DEFENDER, "d5", 5),
+        ).copy(battlefieldBoard = true)
+        assertEquals(Side.ATTACKER, start.acted("a7").token)
+        val tie = start.acted("a7", "d7")
+        assertEquals("the tie is over", Side.DEFENDER, tie.token)
+        assertEquals("only one side has a unit with 6, so the token stays", Side.DEFENDER, tie.acted("a6").token)
+        assertEquals("d5", tie.acted("a6").next()?.name)
+        assertEquals(Side.ATTACKER, tie.acted("a6", "d5", "a5").token)
+        assertEquals("the normal board has no token", Side.ATTACKER, start.copy(battlefieldBoard = false).acted("a7", "d7").token)
+    }
+
+    @Test
+    fun `the Arrow Tower shoots but need not be beaten`() {
+        val start = combat(Opponent.HERO, unit(Side.ATTACKER, "a", 6), unit(Side.DEFENDER, "d", 5), unit(Side.DEFENDER, "tower", 7).copy(tower = true))
+        val tower = start.fighter(start.key("tower"))!!
+        assertEquals("tower", start.next()?.name)
+        assertFalse(start.mayRetaliate(tower) || start.mayDefend(tower))
+        assertEquals(1, start.size(Side.DEFENDER))
+        assertEquals(Side.ATTACKER, start.hit(start.key("d"), 9).first.winner)
+    }
+
+    @Test
+    fun `values of a Pack side come from the players`() {
+        val army = listOf(ArmyUnit(1, "Griffins", "core/castle/griffins", pack = true), ArmyUnit(2, "Something"))
+        val typed = CardValues(attack = 4, defense = 2, hp = 6, initiative = 9)
+        val combat = CombatState(Opponent.HERO).withArmy(Side.ATTACKER, army, UnitBook(content, mapOf("core/castle/griffins" to typed)))
+        assertEquals(typed, combat.fighters.first().values)
+        assertTrue(typed.isComplete)
+        assertEquals("the printed Few side", content.unit("core/castle/griffins")?.attack, combat.fighters.first().few.attack)
+        assertFalse("nothing is made up", CombatState(Opponent.HERO).withArmy(Side.ATTACKER, army, UnitBook(content)).fighters.first().values.isComplete)
+        assertEquals(CardValues(), combat.fighters.last().values)
     }
 
     @Test
@@ -110,10 +172,10 @@ class CombatTest {
 
     @Test
     fun `the combat penalty concerns Ranged units next to the target or between backlines`() {
-        assertTrue(AttackRoll.hasPenalty(UnitType.RANGED, adjacent = true, backlineToBackline = false))
-        assertTrue(AttackRoll.hasPenalty(UnitType.RANGED, adjacent = false, backlineToBackline = true))
-        assertFalse(AttackRoll.hasPenalty(UnitType.RANGED, adjacent = false, backlineToBackline = false))
-        assertFalse(AttackRoll.hasPenalty(UnitType.GROUND, adjacent = true, backlineToBackline = false))
+        assertTrue(AttackRoll.hasPenalty(UnitType.RANGED, adjacent = true, tooFar = false))
+        assertTrue(AttackRoll.hasPenalty(UnitType.RANGED, adjacent = false, tooFar = true))
+        assertFalse(AttackRoll.hasPenalty(UnitType.RANGED, adjacent = false, tooFar = false))
+        assertFalse(AttackRoll.hasPenalty(UnitType.GROUND, adjacent = true, tooFar = false))
     }
 
     @Test
@@ -122,23 +184,27 @@ class CombatTest {
         assertNull(start.winner)
         assertEquals(Side.ATTACKER, start.hit(start.key("d"), 2).first.winner)
         assertEquals(Side.DEFENDER, start.hit(start.key("a"), 2).first.winner)
+        assertNull("without a list of the enemies nobody has won yet", start.without(start.key("d")).winner)
     }
 
     @Test
-    fun `experience after a Combat`() {
-        val guards = combat(Opponent.NEUTRAL, unit(Side.ATTACKER, "a", 6), unit(Side.DEFENDER, "d", 5)).copy(fieldLevel = 3)
-        assertEquals(1, CombatResult.of(guards, Side.ATTACKER, ownLevel = 3, opponentLevel = 3).experience)
-        assertEquals(2, CombatResult.of(guards, Side.ATTACKER, ownLevel = 2, opponentLevel = 3).experience)
-        assertEquals("Neutral Units gain nothing", 0, CombatResult.of(guards, Side.DEFENDER, 1, 3).experience)
-        assertEquals("a Secondary Hero gains nothing", 0, CombatResult.of(guards.copy(secondaryHero = true), Side.ATTACKER, 2, 3).experience)
-        val azure = combat(Opponent.NEUTRAL, unit(Side.ATTACKER, "a", 6), unit(Side.DEFENDER, "Azure Dragons", 19, tier = Tier.AZURE))
-        assertTrue(CombatResult.of(azure, Side.ATTACKER, 5, 7).straightToLevel7)
-        val hero = combat(Opponent.HERO, unit(Side.ATTACKER, "a", 6), unit(Side.DEFENDER, "d", 5))
-        assertEquals(2, CombatResult.of(hero, Side.DEFENDER, ownLevel = 2, opponentLevel = 4).experience)
-        assertEquals("beating a Secondary Hero", 0, CombatResult.of(hero, Side.ATTACKER, 2, 4, loserIsSecondary = true).experience)
-        val ai = combat(Opponent.AI_HERO, unit(Side.ATTACKER, "a", 6), unit(Side.DEFENDER, "d", 5))
-        val result = CombatResult.of(ai, Side.ATTACKER, 2, 4)
-        assertEquals(0, result.experience)
-        assertTrue(result.experienceFromScenario)
+    fun `an army is taken over from the tracker, at most five units`() {
+        val army = (1..6).map { ArmyUnit(it, "u$it", pack = it == 2) }
+        val combat = CombatState(Opponent.HERO).withArmy(Side.ATTACKER, army, UnitBook(content))
+        assertEquals(listOf(1, 2, 3, 4, 5), combat.fighters.map { it.armyKey })
+        assertTrue(combat.fighters[1].pack)
+        val again = combat.withArmy(Side.ATTACKER, army.takeLast(1), UnitBook(content)).withArmy(Side.DEFENDER, army, UnitBook(content), limit = CombatState.UNITS_IN_BATTLE)
+        assertEquals("a new army takes the place of the old one", listOf(1, 6), Side.entries.map { side -> again.fighters.count { it.side == side } })
+    }
+
+    @Test
+    fun `who may leave a Combat`() {
+        val town = CombatState(Opponent.HERO, siege = true)
+        assertTrue(town.maySurrender(Side.ATTACKER))
+        assertFalse("not while defending a Town", town.maySurrender(Side.DEFENDER))
+        assertFalse(CombatState(Opponent.AI_HERO).maySurrender(Side.ATTACKER))
+        assertTrue(CombatState(Opponent.NEUTRAL).mayRetreat)
+        assertFalse(combat(Opponent.NEUTRAL, unit(Side.DEFENDER, "Azure Dragons", 19, tier = Tier.AZURE)).mayRetreat)
+        assertFalse(town.mayRetreat)
     }
 }

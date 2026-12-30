@@ -27,7 +27,7 @@ enum class LineKind { GENERAL, VALUE, SCENARIO, WARNING, MISSING }
 
 data class PlannedLine(val kind: LineKind, val text: LText, val cite: Cite? = null)
 
-/** Where a component lies according to the storage profile. [cavity] is a code of the official tray, for example "N8". */
+/** Where a component lies according to the storage profile. [cavity] names the places in the official tray, for example "N8, N9". */
 data class PlannedPlace(val family: StorageFamily, val units: List<StorageUnit>, val cavity: String? = null) {
     val state: String? get() = units.firstNotNullOfOrNull { it.state }
 }
@@ -46,6 +46,24 @@ data class PlannedStep(
     val rulings: List<String>,
     val parts: List<PlannedPart>,
 )
+
+/** Which course a game takes. The two Battlefield modes and the Introduction Scenario have a setup of their own. */
+enum class GameKind {
+    STANDARD,
+    TUTORIAL,
+    ADVENTURE,
+    SKIRMISH;
+
+    companion object {
+        fun of(head: ScenarioHead?): GameKind = when {
+            head == null -> STANDARD
+            head.kind == "tutorial" -> TUTORIAL
+            head.id.contains("bf-adventure") -> ADVENTURE
+            head.id.contains("bf-skirmish") -> SKIRMISH
+            else -> STANDARD
+        }
+    }
+}
 
 /** The first and the last possible final round. Both are null when the book prints none. */
 data class RoundLimit(val first: Int?, val last: Int?) {
@@ -73,9 +91,11 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
 
     fun plan(config: SetupConfig): SetupPlan {
         val head = config.scenarioId?.let { requireNotNull(content.scenarioHead(it)) { "Unknown scenario '$it'" } }
-        if (head?.kind == "tutorial") return SetupPlan(tutorialSteps(head), RoundLimit(null, null))
-        val game = Game(config, head, head?.let { content.scenario(it.id) })
-        val steps = content.setup.mapNotNull { step -> game.step(step) }.mapIndexed { index, step -> step.copy(number = index + 1) }
+        val kind = GameKind.of(head)
+        if (kind == GameKind.TUTORIAL) return SetupPlan(tutorialSteps(head!!), RoundLimit(null, null))
+        val game = Game(config, kind, head, head?.let { content.scenario(it.id) })
+        val steps = content.setup.filter { kind.name.lowercase() in it.modes.ifEmpty { listOf("standard") } }
+            .mapNotNull { step -> game.step(step) }.mapIndexed { index, step -> step.copy(number = index + 1) }
         return SetupPlan(steps, game.rounds)
     }
 
@@ -89,15 +109,15 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
         return (if (firstOnly) found.take(1) else found).map { entry -> PlannedPlace(entry, entry.units.mapNotNull(storage::unit)) }
     }
 
-    /** The two Hero cavities of the faction in the official trays, if the profile has these trays. */
-    private fun heroModelPlaces(faction: String): List<PlannedPlace> {
+    /** The cavities of a faction in the official trays, for its [kind] "hero" or "unit", if the profile has these trays. */
+    private fun modelPlaces(faction: String, kind: String): List<PlannedPlace> {
         val storage = profile ?: return emptyList()
-        return content.trays.flatMap { tray -> tray.cavities.filter { it.kind == "hero" && it.group == faction }.map { tray to it } }
-            .mapNotNull { (tray, cavity) ->
-                val unit = storage.boxes.flatMap { it.units }.firstOrNull { it.tray == tray.id } ?: return@mapNotNull null
-                val family = storage.family("models").firstOrNull { unit.id in it.units } ?: return@mapNotNull null
-                PlannedPlace(family, listOf(unit), cavity.code)
-            }
+        return content.trays.mapNotNull { tray ->
+            val codes = tray.cavities.filter { it.kind == kind && it.group == faction }.map { it.code }
+            val unit = storage.boxes.flatMap { it.units }.firstOrNull { it.tray == tray.id }
+            val family = storage.family("models").firstOrNull { unit != null && unit.id in it.units }
+            if (codes.isEmpty() || unit == null || family == null) null else PlannedPlace(family, listOf(unit), codes.joinToString(", "))
+        }
     }
 
     private fun warnings(take: List<PlannedTake>): List<PlannedLine> =
@@ -147,7 +167,7 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
 
     // ------------------------------------------------------------------------------------------ all other games
 
-    private inner class Game(private val config: SetupConfig, private val head: ScenarioHead?, private val scenario: Scenario?) {
+    private inner class Game(private val config: SetupConfig, private val kind: GameKind, private val head: ScenarioHead?, private val scenario: Scenario?) {
         val rounds = RoundLimit.of(scenario?.length ?: head?.length, config.difficulty)
 
         private val book = head?.let { content.document(it.book) }
@@ -177,12 +197,14 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
         private fun part(id: String, seat: Int?, step: SetupStep): PlannedPart {
             val take = when (step.slot) {
                 "extras" -> moduleTakes()
-                "model" -> listOf(heroModel(step.take.first(), seat!!))
+                "model" -> listOf(models(step.take.first(), seat!!, "hero"))
                 "units" -> step.take.filter { it.family != "combat-board" || !config.battlefieldBoard || head != null }.map { planned(it, listOf(CORE), true) }
                 "shared", "neutrals", "ai" -> step.take.map { planned(it, products, false) }
                 "map" -> step.take.map { planned(it, tileProducts(), false) }
                 "scenario" -> step.take.map { planned(it, listOf(head?.bookProduct ?: CORE), true) }
-                else -> step.take.map { planned(it, listOf(seat?.let(factionProducts::get) ?: CORE), true) }
+                else -> step.take.map { take ->
+                    if (take.family == "models") models(take, seat!!, "unit") else planned(take, seat?.let { listOf(factionProducts[it]) } ?: products, true)
+                }
             }
             val general = step.blocks.mapNotNull { block -> block.t?.let { PlannedLine(LineKind.GENERAL, it, block.c.firstOrNull()) } }
             return PlannedPart(id, seat, general + values(step.slot, seat) + warnings(take), take)
@@ -191,8 +213,9 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
         private fun planned(take: Take, products: Collection<String>, firstOnly: Boolean) =
             PlannedTake(take.label, take.count, places(take.family, products, firstOnly))
 
-        private fun heroModel(take: Take, seat: Int): PlannedTake {
-            val cavities = config.seats[seat].faction?.let(::heroModelPlaces).orEmpty()
+        /** The models of one player: the Hero for the map, or the units for the Battlefield board. */
+        private fun models(take: Take, seat: Int, kind: String): PlannedTake {
+            val cavities = config.seats[seat].faction?.let { modelPlaces(it, kind) }.orEmpty()
             return if (cavities.isEmpty()) planned(take, listOf(factionProducts[seat]), true) else PlannedTake(take.label, take.count, cavities)
         }
 
@@ -234,6 +257,8 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
             "bonus" -> bonusLines()
             "units" -> listLines(scenario?.units, "setup.units", "setup.no-units")
             "rounds" -> roundLines()
+            "goods" -> goodsLines("setup.income", head?.start?.income) + goodsLines("setup.resources", head?.start?.resources)
+            "template" -> templateLines()
             "ai" -> scenario?.ai?.let { listOf(scenarioLine(it), value("setup.ai-models")) }.orEmpty()
             "extras" -> extraLines()
             "special" -> scenario?.rules.orEmpty().filterNot { it.spoiler }.sortedBy { PHASES.indexOf(it.phase) }.map { scenarioLine(it.t) } +
@@ -261,8 +286,21 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
             if (head == null || book == null) return listOf(value("setup.free"))
             val pages = value(if (head.firstPage == head.lastPage) "setup.page" else "setup.pages", "book" to book.title, "pages" to head.pages)
                 .copy(cite = Cite(head.book, head.firstPage, head.lastPage))
+            val title = PlannedLine(LineKind.VALUE, LText.same(head.title))
+            // The Battlefield modes know neither a difficulty nor another number of players than two.
+            if (kind != GameKind.STANDARD) return listOf(title, pages)
             val level = content.phrase("length.${config.difficulty.id}")
-            return listOf(PlannedLine(LineKind.VALUE, LText.same(head.title)), pages, value("setup.players", "n" to config.seats.size, "difficulty" to level))
+            return listOf(title, pages, value("setup.players", "n" to config.seats.size, "difficulty" to level))
+        }
+
+        /** The column of the Skirmish table for the chosen size. */
+        private fun templateLines(): List<PlannedLine> {
+            val table = content.table("skirmish") ?: return emptyList()
+            val column = table.columns.indexOfFirst { head!!.id.endsWith(it.en.lowercase()) }
+            return table.rows.map { row ->
+                val (name, value) = row.first() to row[column]
+                PlannedLine(LineKind.VALUE, LText("${name.en}: ${value.en}", "${name[Lang.CS]}: ${value[Lang.CS]}"), table.cites.firstOrNull())
+            }
         }
 
         private fun heroLines(seat: Int): List<PlannedLine> {
@@ -284,7 +322,7 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
         }
 
         private fun goodsLines(key: String, goods: ResourceSet?): List<PlannedLine> {
-            if (scenario == null) return emptyList()
+            if (scenario == null && goods == null) return emptyList()
             val unknown = content.phrase("setup.not-printed")
             fun text(value: Int?): Any = value ?: unknown
             val line = content.phrase(key, "gold" to text(goods?.gold), "bm" to text(goods?.materials), "val" to text(goods?.valuables))
@@ -301,14 +339,14 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
         }
 
         private fun roundLines(): List<PlannedLine> {
-            if (scenario == null) return emptyList()
+            if (head == null) return emptyList()
             val length = when {
                 rounds.last == null -> missing("setup.rounds-none")
                 rounds.first == rounds.last -> value("setup.rounds", "rounds" to rounds.last)
                 else -> value("setup.rounds-range", "min" to rounds.first!!, "max" to rounds.last)
             }
-            val events = scenario.events.mapNotNull { it.round }.filter { it > 1 }.distinct().sorted()
-            return listOf(length) + listOfNotNull(scenario.limit?.let(::scenarioLine)) +
+            val events = scenario?.events.orEmpty().mapNotNull { it.round }.filter { it > 1 }.distinct().sorted()
+            return listOf(length) + listOfNotNull(scenario?.limit?.let(::scenarioLine)) +
                 if (events.isEmpty()) emptyList() else listOf(value("setup.events", "rounds" to events.joinToString(", ")))
         }
 

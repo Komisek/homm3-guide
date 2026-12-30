@@ -8,8 +8,13 @@ import cz.homm3guide.content.GameUnit
 import cz.homm3guide.content.Lang
 import cz.homm3guide.content.LText
 import cz.homm3guide.content.Scenario
+import cz.homm3guide.content.ScenarioHead
 import cz.homm3guide.content.Tier
 import cz.homm3guide.content.UnitKind
+
+/** The 7 units of a faction. Dungeon has a second version of its Manticores, which is not in a normal set. */
+fun List<GameUnit>.ofFaction(faction: String?): List<GameUnit> =
+    filter { it.kind == UnitKind.FACTION && it.faction == faction }.distinctBy { it.name }
 
 /** Turns the answers of the setup wizard into a session with the starting values of the scenario. */
 class GameFactory(private val content: ContentRepository) {
@@ -18,7 +23,7 @@ class GameFactory(private val content: ContentRepository) {
         val head = config.scenarioId?.let(content::scenarioHead)
         val scenario = head?.let { content.scenario(it.id) }
         val rounds = RoundLimit.of(scenario?.length ?: head?.length, config.difficulty)
-        val tutorial = head?.kind == "tutorial"
+        val kind = GameKind.of(head)
         return GameSession(
             id = id,
             startedAt = now,
@@ -26,8 +31,15 @@ class GameFactory(private val content: ContentRepository) {
             config = config,
             lastRound = rounds.last,
             everyRoundPays = scenario?.roundTypes == "resource",
+            startsAlternate = kind == GameKind.ADVENTURE,
             maxLevel = scenario?.maxLevel ?: Experience.MAX_LEVEL,
-            players = config.seats.map { seat -> if (tutorial) tutorialPlayer(seat, lang) else player(seat, scenario, lang) },
+            players = config.seats.map { seat ->
+                when (kind) {
+                    GameKind.STANDARD -> player(seat, scenario, lang)
+                    GameKind.TUTORIAL -> tutorialPlayer(seat, lang)
+                    GameKind.ADVENTURE, GameKind.SKIRMISH -> battlefieldPlayer(seat, head!!, lang)
+                }
+            },
         )
     }
 
@@ -44,9 +56,23 @@ class GameFactory(private val content: ContentRepository) {
 
     private fun tutorialPlayer(seat: Seat, lang: Lang): PlayerState {
         fun purse(values: Map<String, Int>) = Purse(values[Resource.GOLD.id] ?: 0, values[Resource.MATERIALS.id] ?: 0, values[Resource.VALUABLES.id] ?: 0)
-        val bronze = content.units.filter { it.kind == UnitKind.FACTION && it.faction == seat.faction && it.tier == Tier.BRONZE }
+        val bronze = content.units.ofFaction(seat.faction).filter { it.tier == Tier.BRONZE }
         return bronze.fold(start(seat)) { player, unit -> player.withUnit(unit, unit[lang]) }
             .copy(pool = purse(content.tutorial.resources), income = purse(content.tutorial.income))
+    }
+
+    /**
+     * Skirmish: the units of the template (Battlefield Rulebook p10). For Medium and Short the booklet names no Gold units, so
+     * they are left to the players. Adventure: it names no starting units at all (ruling R-35).
+     */
+    private fun battlefieldPlayer(seat: Seat, head: ScenarioHead, lang: Lang): PlayerState {
+        val template = head.id.substringAfter("bf-skirmish-", "")
+        val army = content.units.ofFaction(seat.faction).filter { template == "large" || (template.isNotEmpty() && it.tier != Tier.GOLD) }
+        return army.fold(start(seat)) { player, unit -> player.withUnit(unit, unit[lang], pack = template != "short") }.copy(
+            experience = Experience.stepsFor(head.start?.level ?: 1),
+            pool = Purse.of(head.start?.resources),
+            income = Purse.of(head.start?.income),
+        )
     }
 
     private fun start(seat: Seat) = PlayerState(name = seat.name, faction = seat.faction, heroId = seat.heroId, team = seat.team)
@@ -56,8 +82,8 @@ class GameFactory(private val content: ContentRepository) {
  * Reads the printed starting units, for example "3 x Few Bronze units" or "A Pack of Gargoyles". Lines that do not fit a
  * known form are left out; the players add those units themselves.
  */
-class StartingArmy(private val units: List<GameUnit>, private val faction: String?) {
-    private val own = units.filter { it.kind == UnitKind.FACTION && it.faction == faction }
+class StartingArmy(units: List<GameUnit>, faction: String?) {
+    private val own = units.ofFaction(faction)
 
     fun read(lines: List<LText>): List<Pair<GameUnit, Boolean>> = lines.flatMap { read(it.en) }
 

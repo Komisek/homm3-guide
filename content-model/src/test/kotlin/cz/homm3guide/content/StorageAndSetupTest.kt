@@ -53,7 +53,9 @@ class StorageAndSetupTest {
 
     @Test
     fun `setup steps are numbered without gaps`() {
-        assertEquals((1..content.setup.size).toList(), content.setup.map { it.n })
+        // Steps that only the Battlefield modes have carry no number of the Rulebook.
+        assertEquals((1..25).toList(), content.setup.filter { it.modes.isEmpty() || "standard" in it.modes }.map { it.n })
+        assertTrue(content.setup.filter { it.n == null }.all { it.id.startsWith("bf-") && "standard" !in it.modes })
     }
 
     @Test

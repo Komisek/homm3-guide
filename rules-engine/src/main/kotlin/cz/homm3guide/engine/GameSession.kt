@@ -46,6 +46,7 @@ data class PlayerState(
     val usedActions: Set<TownAction> = emptySet(),
     val buildings: Set<String> = emptySet(),
     val expertUsed: Int = 0,
+    /** Uses that a card gave on top of the level table, for this round. */
     val expertBonus: Int = 0,
     val moves: Int = FixedCosts.MAIN_HERO_MOVES,
     val secondaryHero: Boolean = false,
@@ -67,6 +68,13 @@ data class PlayerState(
 
     fun withExperience(gained: Int, maxLevel: Int = Experience.MAX_LEVEL): PlayerState =
         copy(experience = Experience.add(experience, gained, maxLevel))
+
+    /** Uses or gives back one Expert effect. [table] is the number of uses that the level allows. */
+    fun withExpert(by: Int, table: Int): PlayerState = when {
+        by < 0 -> if (expertUsed < table + expertBonus) copy(expertUsed = expertUsed + 1) else this
+        expertUsed > 0 -> copy(expertUsed = expertUsed - 1)
+        else -> copy(expertBonus = expertBonus + 1)
+    }
 
     fun withPositiveMorale(): PlayerState = when {
         ignoresMorale -> this
@@ -108,6 +116,7 @@ data class PlayerState(
     fun refreshed(): PlayerState = copy(
         usedActions = emptySet(),
         expertUsed = 0,
+        expertBonus = 0,
         moves = FixedCosts.MAIN_HERO_MOVES,
         secondaryMoves = if (secondaryHero) FixedCosts.SECONDARY_HERO_MOVES else 0,
         incomeTaken = false,
@@ -140,6 +149,8 @@ data class GameSession(
     val round: Int = 1,
     val lastRound: Int? = null,
     val everyRoundPays: Boolean = false,
+    /** Battlefield Adventure: the first player starts the odd rounds, the second one the even rounds. */
+    val startsAlternate: Boolean = false,
     val maxLevel: Int = Experience.MAX_LEVEL,
     /** Ticked lines of the start-of-round checklist. */
     val roundTasks: Set<String> = emptySet(),
@@ -148,6 +159,8 @@ data class GameSession(
     val combat: CombatState? = null,
     val countdowns: List<Countdown> = emptyList(),
     val tutorialDone: Set<Int> = emptySet(),
+    /** Events of the scenario without a fixed round that have already happened, by their place in its list. */
+    val eventsDone: Set<Int> = emptySet(),
     /** Tournament or free scoring: row of the Victory Point table to how often it counts, per player. */
     val score: List<Map<Int, Int>> = emptyList(),
     /** Ticked lines of the put-away list. */
@@ -168,6 +181,8 @@ data class GameSession(
 
     fun toggledTask(id: String): GameSession = copy(roundTasks = if (id in roundTasks) roundTasks - id else roundTasks + id)
 
+    fun toggledEvent(index: Int): GameSession = copy(eventsDone = if (index in eventsDone) eventsDone - index else eventsDone + index)
+
     /** Income for everyone who has not taken it yet. */
     fun incomeForAll(): GameSession = copy(players = players.map { it.withIncome() })
 
@@ -178,21 +193,36 @@ data class GameSession(
         return after.copy(active = next ?: index)
     }
 
-    fun nextRound(): GameSession = copy(
-        round = round + 1,
-        roundTasks = emptySet(),
-        players = players.map { it.refreshed() },
-        active = turnOrder().first(),
-        countdowns = countdowns.map { it.copy(roundsLeft = (it.roundsLeft - 1).coerceAtLeast(0)) },
-    )
+    fun nextRound(): GameSession {
+        val next = copy(
+            round = round + 1,
+            roundTasks = emptySet(),
+            players = players.map { it.refreshed() },
+            countdowns = countdowns.map { it.copy(roundsLeft = (it.roundsLeft - 1).coerceAtLeast(0)) },
+        )
+        return next.copy(active = next.turnOrder().first())
+    }
 
-    /** Seats in the order of play. With two teams they alternate; inside a team the seating order is only a proposal. */
-    fun turnOrder(): List<Int> {
+    /** Seats in the order of play of this round. */
+    fun turnOrder(): List<Int> = seatOrder().let { if (startsAlternate && round % 2 == 0) it.reversed() else it }
+
+    /** With two teams the seats alternate; inside a team the seating order is only a proposal. */
+    private fun seatOrder(): List<Int> {
         val teams = players.indices.groupBy { players[it].team }.values.toList()
         if (teams.size < 2 || teams.all { it.size == 1 }) return players.indices.toList()
         val longest = teams.maxOf { it.size }
         return (0 until longest).flatMap { position -> teams.mapNotNull { it.getOrNull(position) } }
     }
+
+    /** Changes how often a row of the Victory Point table counts for a player. */
+    fun scored(index: Int, row: Int, by: Int): GameSession = copy(
+        score = players.indices.map { player ->
+            val counts = score.getOrElse(player) { emptyMap() }
+            if (player == index) counts + (row to ((counts[row] ?: 0) + by).coerceAtLeast(0)) else counts
+        },
+    )
+
+    fun toggledPacked(id: String): GameSession = copy(packed = if (id in packed) packed - id else packed + id)
 
     fun withCountdown(label: String, rounds: Int): GameSession =
         copy(countdowns = countdowns + Countdown((countdowns.maxOfOrNull { it.id } ?: 0) + 1, label, rounds))

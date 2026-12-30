@@ -20,10 +20,11 @@ enum class Difficulty(val id: String) {
     @SerialName("impossible") IMPOSSIBLE("impossible"),
 }
 
-enum class Resource(val id: String) {
-    GOLD("Gold"),
-    MATERIALS("Building Materials"),
-    VALUABLES("Valuables"),
+/** [incomeStep] is what one more Mine of this kind adds to the income. */
+enum class Resource(val id: String, val incomeStep: Int) {
+    GOLD("Gold", 5),
+    MATERIALS("Building Materials", 2),
+    VALUABLES("Valuables", 1),
 }
 
 /** Resource and Astrologers' rounds alternate; round 1 pays nothing (ruling R-05). */
