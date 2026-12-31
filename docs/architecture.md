@@ -98,7 +98,12 @@ is; below `SHORT_LINE` tables are shown row by row and numbers move below the na
 Since Android 14 large letters grow less than small ones, so a height must never be computed from one large `sp` value. `titleHeight()` shows how.
 
 The app draws up to the edges of the screen. `Frame` in `GuideApp.kt` keeps everything away from cameras and system buttons at the sides, the
-bars of the app do the same at the top and the bottom. Windows lower than 480 dp get titles of one line.
+bars of the app do the same at the top and the bottom. Windows lower than 480 dp (`isLowWindow()`), such as a phone in landscape, get titles
+of one line.
+
+Sheets are always a `GuideSheet` or a `PickSheet`, questions an `AskDialog`: they scroll, so that the last button and the whole question can be
+reached in every window. A sheet hides the message line of the page (`LocalSnackbar`). Whatever can happen while a sheet is open, such as a
+link without a browser or a full storage, is told with `tell(context, message)` instead.
 
 **An effect that needs a part of a page belongs next to that part.** `Scaffold` composes its parts later than the page around it. A page that
 asked for the focus of the field in its own header crashed when the effect came first; see `FilterField`.

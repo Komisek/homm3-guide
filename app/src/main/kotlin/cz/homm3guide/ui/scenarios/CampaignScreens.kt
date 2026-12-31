@@ -7,19 +7,13 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
-import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -28,8 +22,6 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.semantics.heading
-import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
 import cz.homm3guide.content.CampaignRef
@@ -41,10 +33,10 @@ import cz.homm3guide.engine.ScenarioOutcome
 import cz.homm3guide.ui.GuideState
 import cz.homm3guide.ui.LocalApp
 import cz.homm3guide.ui.LocalGuide
-import cz.homm3guide.ui.WithTextSize
 import cz.homm3guide.ui.components.Banner
 import cz.homm3guide.ui.components.ChoiceChips
 import cz.homm3guide.ui.components.GuideIcon
+import cz.homm3guide.ui.components.GuideSheet
 import cz.homm3guide.ui.components.Missing
 import cz.homm3guide.ui.components.NavRow
 import cz.homm3guide.ui.components.ProductTags
@@ -150,7 +142,6 @@ private fun EntryLine(entry: CampaignEntry) {
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ResultSheet(campaign: String, head: ScenarioHead, entry: CampaignEntry?, onClose: () -> Unit) {
     val guide = LocalGuide.current
@@ -164,33 +155,25 @@ private fun ResultSheet(campaign: String, head: ScenarioHead, entry: CampaignEnt
         app.launch { user.save(campaign, head.id, result) }
         onClose()
     }
-    ModalBottomSheet(onDismissRequest = onClose, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)) {
-        WithTextSize {
-            Column(
-                Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).navigationBarsPadding().padding(start = 24.dp, end = 24.dp, bottom = 24.dp),
-                verticalArrangement = Arrangement.spacedBy(8.dp),
-            ) {
-                Text(head.title, style = MaterialTheme.typography.titleLarge, modifier = Modifier.semantics { heading() })
-                ChoiceChips(
-                    options = ScenarioOutcome.entries,
-                    selected = outcome,
-                    label = { stringResource(if (it == ScenarioOutcome.WON) R.string.outcome_won else R.string.outcome_lost) },
-                    onSelect = { outcome = it },
-                )
-                SectionTitle(stringResource(R.string.difficulty))
-                ChoiceChips(Difficulty.entries, difficulty, { difficultyName(it) }, { difficulty = it }, none = true)
-                SectionTitle(stringResource(R.string.hero))
-                ChoiceChips(heroes.map { it.id }, hero, { guide.content.hero(it)?.name.orEmpty() }, { hero = it }, none = true)
-                OutlinedTextField(notes, { notes = it }, Modifier.fillMaxWidth(), label = { Text(stringResource(R.string.campaign_notes)) }, minLines = 3)
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Button(
-                        enabled = outcome != null,
-                        onClick = { outcome?.let { save(CampaignEntry(it, difficulty, hero, notes.trim(), entry?.date ?: System.currentTimeMillis())) } },
-                    ) { Text(stringResource(R.string.save)) }
-                    if (entry != null) TextButton(onClick = { save(null) }) { Text(stringResource(R.string.delete)) }
-                    TextButton(onClick = onClose) { Text(stringResource(R.string.cancel)) }
-                }
-            }
+    GuideSheet(head.title, onClose) {
+        ChoiceChips(
+            options = ScenarioOutcome.entries,
+            selected = outcome,
+            label = { stringResource(if (it == ScenarioOutcome.WON) R.string.outcome_won else R.string.outcome_lost) },
+            onSelect = { outcome = it },
+        )
+        SectionTitle(stringResource(R.string.difficulty))
+        ChoiceChips(Difficulty.entries, difficulty, { difficultyName(it) }, { difficulty = it }, none = true)
+        SectionTitle(stringResource(R.string.hero))
+        ChoiceChips(heroes.map { it.id }, hero, { guide.content.hero(it)?.name.orEmpty() }, { hero = it }, none = true)
+        OutlinedTextField(notes, { notes = it }, Modifier.fillMaxWidth(), label = { Text(stringResource(R.string.campaign_notes)) }, minLines = 3)
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Button(
+                enabled = outcome != null,
+                onClick = { outcome?.let { save(CampaignEntry(it, difficulty, hero, notes.trim(), entry?.date ?: System.currentTimeMillis())) } },
+            ) { Text(stringResource(R.string.save)) }
+            if (entry != null) TextButton(onClick = { save(null) }) { Text(stringResource(R.string.delete)) }
+            TextButton(onClick = onClose) { Text(stringResource(R.string.cancel)) }
         }
     }
 }

@@ -3,6 +3,8 @@
 
 package cz.homm3guide.ui.components
 
+import android.content.Context
+import android.widget.Toast
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -53,8 +55,11 @@ import cz.homm3guide.R
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
 
-/** Short messages, for example "Copied". One host for the whole app. */
+/** Short messages of a page, for example "Profile loaded". One host for the whole app. A sheet hides it: what can happen while one is open needs [tell]. */
 val LocalSnackbar = staticCompositionLocalOf { SnackbarHostState() }
+
+/** A short message above everything, also above a sheet. */
+fun tell(context: Context, message: String): Toast = Toast.makeText(context, message, Toast.LENGTH_LONG).also(Toast::show)
 
 /** Shows a short message at once, in place of an older one. */
 suspend fun SnackbarHostState.tell(message: String) {
@@ -126,10 +131,14 @@ fun Screen(
     }
 }
 
-/** Two lines for a title; one in a low window, such as a phone in landscape, where the page needs the room. */
+/** A phone in landscape, for example. Whatever stands still there takes the room from the page. */
 @Composable
 @ReadOnlyComposable
-private fun titleLines(): Int = if (LocalConfiguration.current.screenHeightDp < 480) 1 else 2
+fun isLowWindow(): Boolean = LocalConfiguration.current.screenHeightDp < 480
+
+@Composable
+@ReadOnlyComposable
+private fun titleLines(): Int = if (isLowWindow()) 1 else 2
 
 /** The sizes of a title, from the largest on. */
 @Composable

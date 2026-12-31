@@ -4,6 +4,7 @@
 package cz.homm3guide.ui
 
 import android.graphics.Color
+import android.widget.Toast
 import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.animation.core.tween
@@ -47,6 +48,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -121,9 +123,16 @@ private fun Main(guide: Guide, data: UserData, controller: NavHostController) {
 /** A short message when something could not be saved. */
 @Composable
 private fun TellTrouble(guide: Guide) {
-    val snackbar = LocalSnackbar.current
+    val context = LocalContext.current
     val message = stringResource(R.string.not_saved)
-    LaunchedEffect(guide, message) { guide.notSaved.collect { snackbar.tell(message) } }
+    LaunchedEffect(guide, message) {
+        var last: Toast? = null
+        guide.notSaved.collect {
+            // Every tap can fail. The messages must not line up behind each other.
+            last?.cancel()
+            last = tell(context, message)
+        }
+    }
 }
 
 /** Applies the text size of the app on top of the one of the system. Sheets and dialogs start from the system's one again. */

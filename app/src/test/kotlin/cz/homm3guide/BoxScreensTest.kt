@@ -22,6 +22,7 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Test
 import org.robolectric.Shadows.shadowOf
+import org.robolectric.shadows.ShadowToast
 import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
 
@@ -201,7 +202,7 @@ class BoxScreensTest : AppTest() {
         shadowOf(compose.activity.contentResolver).registerInputStream(source, ByteArrayInputStream(written.toByteArray()))
         press("Načíst ze souboru")
         chooseFile(source)
-        waitFor { count("nepodařilo uložit", substring = true) > 0 }
+        waitFor { ShadowToast.getTextOfLatestToast().orEmpty().contains("nepodařilo uložit") }
         assertNull(guide.data.value!!.ownProfile)
     }
 }

@@ -3,6 +3,7 @@
 
 package cz.homm3guide
 
+import android.content.ClipboardManager
 import android.net.Uri
 import androidx.compose.ui.test.hasText
 import cz.homm3guide.content.Lang
@@ -23,6 +24,7 @@ import org.junit.Test
 import org.robolectric.RuntimeEnvironment
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowToast
 import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
 
@@ -96,6 +98,20 @@ class MoreScreensTest : AppTest() {
         picture("sources-end")
         tap("Hra na webu BoardGameGeek")
         assertEquals("https://boardgamegeek.com/boardgame/355326/heroes-of-might-and-magic-iii-the-board-game", openedLink())
+    }
+
+    @Test
+    fun `a link can be copied, and a missing browser is reported`() {
+        open(Tab.MORE)
+        tap("O aplikaci")
+        tap("Kopírovat odkaz")
+        val clipboard = compose.activity.getSystemService(ClipboardManager::class.java)
+        assertEquals("https://github.com/Komisek/homm3-guide/issues", clipboard.primaryClip?.getItemAt(0)?.text?.toString())
+        // Android 13 and newer confirm it themselves.
+        assertEquals(0, ShadowToast.shownToastCount())
+        shadowOf(compose.activity.application).checkActivities(true)
+        tap("Otevřít v prohlížeči")
+        assertEquals("V tomto zařízení není aplikace, která by odkaz otevřela.", ShadowToast.getTextOfLatestToast())
     }
 
     @Test

@@ -14,6 +14,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Test
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowToast
 import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
 
@@ -42,6 +43,14 @@ class OldAndroidTest : AppTest() {
         press("Načíst ze souboru")
         chooseFile(file)
         waitFor { guide.data.value!!.settings.profile == ProfileChoice.OWN }
+    }
+
+    @Test
+    fun `the app confirms a copied link on Android 8`() {
+        open(Tab.MORE)
+        tap("O aplikaci")
+        tap("Kopírovat odkaz")
+        assertEquals("Zkopírováno", ShadowToast.getTextOfLatestToast())
     }
 
     @Test

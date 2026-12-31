@@ -76,23 +76,40 @@ fun PickSheet(title: String, hint: String, onClose: () -> Unit, filters: @Compos
     var query by rememberSaveable { mutableStateOf("") }
     ModalBottomSheet(onDismissRequest = onClose, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)) {
         WithTextSize {
+            val top = @Composable {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text(title.asTitle(), style = MaterialTheme.typography.titleLarge, modifier = Modifier.semantics { heading() })
+                    FilterField(query, { query = it }, hint)
+                    filters()
+                }
+            }
+            val isLow = isLowWindow()
             Column(Modifier.fillMaxWidth().fillMaxHeight(0.92f).padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text(title.asTitle(), style = MaterialTheme.typography.titleLarge, modifier = Modifier.semantics { heading() })
-                FilterField(query, { query = it }, hint)
-                filters()
-                LazyColumn(Modifier.weight(1f).testTag("pick-list").navigationBarsPadding()) { list(query) }
+                if (!isLow) top()
+                LazyColumn(Modifier.weight(1f).testTag("pick-list").navigationBarsPadding()) {
+                    if (isLow) item("top") { top() }
+                    list(query)
+                }
             }
         }
     }
 }
 
-/** A question before something that cannot be taken back. */
+/** A question before something that cannot be taken back. In a low window the title is smaller and scrolls with the text, so that nobody answers without seeing it. */
 @Composable
 fun AskDialog(title: String, text: String, confirm: String, onConfirm: () -> Unit, onClose: () -> Unit) {
+    val isLow = isLowWindow()
     AlertDialog(
         onDismissRequest = onClose,
-        title = { WithTextSize { Text(title) } },
-        text = { WithTextSize { Text(text) } },
+        title = if (isLow) null else ({ WithTextSize { Text(title) } }),
+        text = {
+            WithTextSize {
+                Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    if (isLow) Text(title, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurface)
+                    Text(text)
+                }
+            }
+        },
         confirmButton = {
             WithTextSize {
                 TextButton(onClick = {

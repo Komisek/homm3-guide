@@ -8,10 +8,14 @@ import androidx.activity.compose.setContent
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsMatcher
+import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToIndex
 import androidx.core.graphics.Insets
 import androidx.core.view.ViewCompat
@@ -91,6 +95,44 @@ class EdgesTest : AppTest() {
             compose.onNodeWithTag("list").fetchSemanticsNode().boundsInRoot.height
         }
         assertEquals("", rooms.filterValues { it < dp(64) }.entries.joinToString("\n"))
+    }
+
+    @Test
+    @Config(qualifiers = "cs-rCZ-w640dp-h312dp-land-xhdpi")
+    fun `sheets and questions can be used in a low window`() = useSheets()
+
+    @Test
+    @Config(qualifiers = "cs-rCZ-w640dp-h312dp-land-xhdpi")
+    fun `sheets and questions can be used in a low window with the largest letters`() {
+        RuntimeEnvironment.setFontScale(2f)
+        runBlocking { guide.settings.update { it.copy(textSize = TextSize.LARGEST) } }
+        compose.activityRule.scenario.recreate()
+        waitForStart()
+        useSheets()
+    }
+
+    private fun useSheets() {
+        // Where a rule says so: the button that opens the document is the last thing in the sheet.
+        open(Tab.RULES)
+        tap("Souboj")
+        tap("Ochromení")
+        tap("Pravidla s. 30")
+        compose.onNodeWithText("Otevřít oficiální PDF").performScrollTo().assertIsDisplayed().performClick()
+        assertTrue(openedLink().endsWith("#page=30"))
+        back()
+
+        open(Tab.PLAY)
+        tap("Připravit hru")
+        tap("Volná hra bez scénáře")
+        pick("Brave New World")
+        find("Brave New World").assertIsDisplayed()
+
+        open(Tab.MORE)
+        tap("Nastavení")
+        tap("Smazat všechna data")
+        picture("edges-question-${compose.activity.resources.configuration.fontScale}")
+        compose.onNodeWithText("Smaže se nastavení, rozehran", substring = true).performScrollTo().assertIsDisplayed()
+        press("Smazat")
     }
 
     private fun dp(value: Int) = (value * compose.density.density).toInt()

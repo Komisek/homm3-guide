@@ -4,36 +4,27 @@
 package cz.homm3guide.ui.rules
 
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.navigationBarsPadding
-import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.items
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.semantics.heading
-import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
 import cz.homm3guide.content.Link
 import cz.homm3guide.content.MapTile
 import cz.homm3guide.ui.GuideState
 import cz.homm3guide.ui.LocalGuide
-import cz.homm3guide.ui.WithTextSize
 import cz.homm3guide.ui.components.CiteChips
 import cz.homm3guide.ui.components.Fact
+import cz.homm3guide.ui.components.GuideSheet
 import cz.homm3guide.ui.components.Panel
 import cz.homm3guide.ui.components.ProductTags
 import cz.homm3guide.ui.components.Screen
@@ -67,22 +58,16 @@ fun TilesScreen(id: String?) {
     open?.let(guide.content::tile)?.let { tile -> TileSheet(tile) { open = null } }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun TileSheet(tile: MapTile, onClose: () -> Unit) {
     val guide = LocalGuide.current
-    ModalBottomSheet(onDismissRequest = onClose) {
-        WithTextSize {
-            Column(Modifier.fillMaxWidth().navigationBarsPadding().padding(start = 24.dp, end = 24.dp, bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text(stringResource(R.string.tile_title, tile.id), style = MaterialTheme.typography.titleLarge, modifier = Modifier.semantics { heading() })
-                Fact(stringResource(R.string.tile_back), backName(tile.back))
-                tile.group?.let { Fact(stringResource(R.string.tile_set), groupTitle(guide, it)) }
-                tile.element?.let { Fact(stringResource(R.string.tile_element), elementName(it)) }
-                TagRow { ProductTags(listOf(tile.product)) }
-                tile.note?.let { Text(text(it), style = MaterialTheme.typography.bodyMedium) }
-                CiteChips(tile.cites)
-            }
-        }
+    GuideSheet(stringResource(R.string.tile_title, tile.id), onClose) {
+        Fact(stringResource(R.string.tile_back), backName(tile.back))
+        tile.group?.let { Fact(stringResource(R.string.tile_set), groupTitle(guide, it)) }
+        tile.element?.let { Fact(stringResource(R.string.tile_element), elementName(it)) }
+        TagRow { ProductTags(listOf(tile.product)) }
+        tile.note?.let { Text(text(it), style = MaterialTheme.typography.bodyMedium) }
+        CiteChips(tile.cites)
     }
 }
 

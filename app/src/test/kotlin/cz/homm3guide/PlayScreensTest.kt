@@ -5,11 +5,14 @@ package cz.homm3guide
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsNotEnabled
+import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performTextInput
 import cz.homm3guide.content.Lang
 import cz.homm3guide.engine.Difficulty
 import cz.homm3guide.engine.GameFactory
@@ -22,6 +25,7 @@ import cz.homm3guide.ui.nav.Tab
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import org.robolectric.shadows.ShadowToast
 
 class PlayScreensTest : AppTest() {
 
@@ -138,5 +142,17 @@ class PlayScreensTest : AppTest() {
         picture("game-round-3")
         compose.onNodeWithContentDescription("Vrátit poslední změnu").performClick()
         assertTrue(session.players.none { it.incomeTaken })
+    }
+
+    @Test
+    fun `a full storage is told above everything, and the game goes on`() {
+        play("mb-core/brave-new-world", Seat("Adam", "Castle", "castle/catherine-knight", 0), Seat("Bára", "Necropolis", null, 1))
+        guide.fillUp("userDatabase")
+        tap("Poznámky")
+        compose.onNode(hasSetTextAction()).performTextInput("Dlouhý večer. ".repeat(500))
+        compose.onNodeWithText("Uložit").performScrollTo().performClick()
+        waitFor { ShadowToast.shownToastCount() == 1 }
+        assertEquals("Tohle se nepodařilo uložit. Není úložiště zařízení plné?", ShadowToast.getTextOfLatestToast())
+        find("Dlouhý večer.").assertExists()
     }
 }
