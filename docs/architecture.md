@@ -1,0 +1,128 @@
+# Architecture
+
+```
+analysis/data, content/             facts from phase 1, our own texts in English and Czech
+        │   tools/build_content.py
+        ▼
+app/src/main/assets/content         34 JSON files, generated and committed
+        │
+        ▼
+content-model    plain Kotlin       classes for these files, loader, text folding, search query and ranking, part finder
+        │
+        ▼
+rules-engine     plain Kotlin       rounds, income, levels, Combat, setup list, put-away list, rulings, score
+        │
+        ▼
+app              Android            screens, search index, user data
+```
+
+Four rules hold everywhere:
+
+1. **Content is data.** No screen contains a rule. A new article, scenario or ruling needs no change in Kotlin.
+2. **The engine is pure.** Its classes are immutable, a change returns a new value, and it knows nothing about Android. That makes
+   "undo" trivial and the tests fast.
+3. **Unknown stays unknown.** What the official documents do not say is `null` or a line of the kind `MISSING`, and the screens say
+   so. There are no guessed defaults.
+4. **Offline.** The manifest has no permission. Links go to the browser of the user. AndroidX adds one technical entry,
+   `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`; it belongs to the app itself and grants nothing.
+
+## The app module
+
+One activity, Jetpack Compose, Navigation Compose with type-safe routes. No dependency injection framework and no view models: there
+are few long-living objects, and they stand in one class.
+
+| Class | Role |
+|---|---|
+| `Guide` | The parts that live as long as the process: content, settings, databases, running game, search, backup. Made in `GuideApplication`. |
+| `GuideState` | An immutable snapshot of the content, all choices of the user and the language. Screens read it from `LocalGuide`. A changed choice makes a new one. |
+| `SessionController` | The running game. `change { … }` applies a function of the engine, saves the result and remembers up to 50 earlier states for "undo". |
+| `Navigator`, `Route` | All places of the app. Links in the content and search results are translated into routes here. |
+| `Screen` | The frame of every page: title, back arrow, search, a lazy list. |
+
+| Package | Content |
+|---|---|
+| `data` | settings, databases, search index, backup, language of the app |
+| `ui/play` | setup, rounds and turns, Combat, tools, putting away |
+| `ui/rules`, `ui/scenarios`, `ui/boxes`, `ui/more`, `ui/search` | the other tabs and the search |
+| `ui/components`, `ui/icons`, `ui/theme` | shared parts, own icons and diagrams as code, colours |
+
+**Start.** `Guide.start()` parses the large content files on background threads and loads the running game, then the first screen
+appears. After that the search index is built if the content is new. Nobody waits for it, except a search that comes too early.
+
+## User data
+
+| Data | Place |
+|---|---|
+| settings, owned products | DataStore `settings` |
+| running game, table rulings, recorded places, campaign results, own storage profile, values of Pack sides | Room, `guide-user.db` |
+| search index | Room, `guide-search.db`, never backed up because it can always be made again |
+| language of the app on Android 12 and older | shared preferences; newer systems keep it themselves |
+
+* Larger values are stored as JSON. Unknown fields are ignored and missing ones get their default, so **every new field needs a default
+  value**. Then a game from an older version can still be continued.
+* `guide-user.db` works without a write-ahead log. The backup of the device copies exactly one file, and with a log the latest changes
+  would be in a second one.
+* A change of the tables of `guide-user.db` needs a migration; the schemas are in `app/schemas`. The search index is simply built anew. When
+  only its content changes in form, raise `SearchIndex.FORMAT`.
+* Restoring a backup is one transaction: it works completely or changes nothing.
+* When something cannot be saved, usually because the storage is full, the app says so and goes on. `Guide.succeeds { … }` tells whether a
+  change was saved, for messages such as "Profile loaded".
+
+## Search
+
+SQLite FTS4 finds, Kotlin ranks. Texts are folded for the index: lower case, no diacritics, ids whole and in parts (`R-05` is found as
+`r05`, `r-05` and `05`). A query word may continue and loses one common ending, so "útoku" finds "útok". Both languages are always
+searched. Exact titles come first, then other names, headings and texts. When no entry has all words, the best partial ones are shown and
+marked as such. The places of the storage profile change with the user, so they are searched directly.
+
+## Setup
+
+`SetupPlanner` puts the general steps of the Rulebook, the values of the scenario, the parts of the expansions in play and the places of
+the storage profile into one list. The kind of game decides which steps there are. The Introduction Scenario has its own steps from the
+booklet. `PutAwayPlanner` turns the same list around: only what was taken out has to go back.
+
+A **storage profile** consists of boxes with units (trays, bags, layers), families of components with their units, the packing order and
+the open points. Every record has a confidence, from "seen in a photo" to "unknown". Places that the user records lie on top of the
+profile and do not change it.
+
+## Languages
+
+Texts of the app are string resources (`values`, `values-cs`). Texts of the content are `LText(en, cs)`; a missing Czech text falls back
+to English. The two languages can be set separately, because the cards on the table may be in the other one.
+
+## Look
+
+Pages adapt to the width of a line in relation to the size of the letters, not to the kind of device. `lineWidth()` tells how much room there
+is; below `SHORT_LINE` tables are shown row by row and numbers move below the names. From 640 dp on, the tabs stand at the side.
+
+Since Android 14 large letters grow less than small ones, so a height must never be computed from one large `sp` value. `titleHeight()` shows how.
+
+## Tests
+
+| Module | What is tested |
+|---|---|
+| `content-model` | The files that are really shipped: strict parsing, every link, citation and id, box places, search in both languages |
+| `rules-engine` | Rules against the official tables, all 72 scenarios in every difficulty, whole Combats, summaries, rulings |
+| `app` | The real app on the JVM with Robolectric: every page in four looks, whole games, search, backup, full storage, oldest Android |
+
+`./gradlew testDebugUnitTest` runs them all; see [building.md](building.md).
+
+## Where to change what
+
+| Task | Place |
+|---|---|
+| add or correct a text | `content/`, then `tools/build_content.py`; see [content-pipeline.md](content-pipeline.md) |
+| add a kind of content | `tools/build_content.py`, `Models.kt`, `ContentRepository`, `SearchDocuments` |
+| add a page | `Route`, `Graph.kt`, and `everyRoute()` in the tests; a test fails when a route is missing there |
+| add a value to a running game | `GameSession` or `PlayerState`, with a default |
+| add an icon | `GuideIcons.kt`; own drawings only |
+
+## Decisions
+
+* **FTS4, not FTS5.** Room supports only FTS3 and FTS4. The ranking that FTS5 would bring is done in Kotlin, where it can prefer the language of the
+  reader and exact ids.
+* **Generated content is committed.** A clean checkout builds without Python, and a change of the content is visible in the history.
+* **One running game.** Two games at the same time do not happen at one table, and one is simpler to use. A game can be kept as a backup file.
+* **Pinned library versions.** They fit Android Gradle Plugin 8.9.1 and are updated together, not one by one.
+* **Pack sides are typed in by the players.** The official documents show only the Few side of faction units. A number that is not in them must not
+  come from us.

@@ -37,10 +37,15 @@ whose English original no longer exists.
 * the committed files are up to date;
 * no private remarks, file paths or quotes from the working files got in;
 * every English and Czech pair holds the same numbers. Reviewed exceptions are listed in `content/number-exceptions.txt`;
-* all links lead somewhere.
+* all links lead somewhere;
+* no Czech text uses a word of `content/wrong-terms.txt`, for which the official Czech Rulebook has another one;
+* the project holds no PDF, scan, photo or font. Screenshots of the app itself in `docs/screenshots` are the only pictures.
 
 With `--against DIR… --run N` it also compares our texts with the plain text of the official books and lists runs of N or
 more equal words. The books are not part of this repository, so this check only works on a machine that has them.
+
+`tools/check_links.py` is separate, because it goes online. It asks the servers whether the linked documents still exist and have
+the size and date of the registry. Run it by hand before a release; it sends nothing but the requests themselves.
 
 ## Authored files
 
@@ -102,6 +107,7 @@ page of the PDF. Examples: `RB30` Core Rulebook p. 30, `AA3` Astrologers Answer 
 | `modules.txt` | what an expansion adds to the table when its rules are used |
 | `scenario-extras.txt`, `tutorial-takes.txt` | facts from a scenario's text in a form the app can calculate with (levels, rounds, `start` for a different starting position); what the Introduction Scenario takes from the boxes |
 | `aliases.txt`, `glossary-extra.txt` | other words for the search; expansion terms without a verified Czech form |
+| `number-exceptions.txt`, `wrong-terms.txt` | lists for the checks: texts whose numbers may differ between the languages; Czech words to avoid |
 | `slips.txt`, `en-fixes.txt` | known slips in scenarios; corrected or dropped English texts of the data |
 | `cs/*.txt` | Czech texts for everything that comes from `analysis/data` |
 

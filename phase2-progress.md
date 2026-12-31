@@ -71,7 +71,7 @@ Newest milestone at the bottom. Times are not logged; the git history has them.
     where the part lies. Catalogue by product with counts, pages and the nine slips of the guides.
   - Places can be recorded everywhere ("recorded by you"); what nobody knows is a list with the reason and the smallest fix.
   - Profile: none, the example, or a file from another owner; export and import through the file picker of the system, without any permission.
-  - 864 of the 1397 parts keep their printed English name, because there is no official Czech one.
+  - 863 of the 1397 parts keep their printed English name, because there is no official Czech one.
 - [done] More tab, and a walk through the whole app.
   - Settings (language of the app and of the content, text size, theme, defaults), products with presets, table rulings, sources with the day of the last
     check, About with the required sentence in both languages, licences of all 114 libraries generated from the build itself.
@@ -86,3 +86,16 @@ Newest milestone at the bottom. Times are not logged; the git history has them.
   - A test that failed once in many runs led to a fault in closing the app's databases in the middle of work (only tests close them). Fixed and repeated under load.
   - Android lint: no error; unused texts removed, wrong Czech plurals ("1-6 hráči") corrected.
   - 187 tests: 50 in `content-model`, 82 in `rules-engine`, 55 in `app`.
+- [done] Documentation, and corrections found while writing it.
+  - `README.md` and `README.cs.md` with pictures of the app itself (drawn by a test, no official artwork), `CHANGELOG.md`, `docs/building.md`,
+    `docs/architecture.md`, `docs/ROADMAP.md`, `content/README.md` with the notice.
+  - The backup of the device would have missed the latest changes: Android copies one database file, the changes were in a second one. A test proved it;
+    now everything is in one file.
+  - Restoring a backup is one step that works completely or changes nothing. "Loaded" is only said after it was saved.
+  - Setup and Introduction Scenario open at the next open step again after a break.
+  - A player without a faction read "choose a Hero of not chosen yet" in the setup. Corrected.
+  - New checks: no pictures, scans or PDFs in the project; no Czech word that differs from the official term; `tools/check_links.py` asks by hand whether the
+    official documents still exist (all 44 PDFs do, unchanged; four web pages do not answer programs).
+  - Any JDK from 17 on works; before, two modules insisted on exactly 17.
+  - The optimised release build works (2.5 MB, unsigned, no permission of the platform, no pictures inside).
+  - 193 tests: 50 in `content-model`, 83 in `rules-engine`, 60 in `app`.

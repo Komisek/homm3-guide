@@ -108,6 +108,9 @@ Take them from `analysis/data/glossary.json` (checked against the Czech Rulebook
 | Core Rulebook, Core Game Mission Book | pravidla základní hry, Kniha misí základní hry |
 | p. 19 | s. 19 |
 
+`content/wrong-terms.txt` lists words that come to mind first but are not the official ones, such as *zranění* for damage.
+`tools/check_content.py` reports them.
+
 Only the 21 units of Castle, Dungeon and Necropolis have official Czech names in the glossary (Skeletons = kostlivci,
 Vampires = upíři, Black Dragons = černí draci ...). Use them, declined as needed. All other units stay English.
 Words of the expansions without an official Czech name (War Machine, Spell Scroll, Monolith, Whirlpool, Creature Bank,
