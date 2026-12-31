@@ -7,6 +7,7 @@ import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.Color
 import android.graphics.Rect
+import androidx.core.graphics.createBitmap
 import cz.homm3guide.content.PictureArea
 import cz.homm3guide.content.PictureBook
 import cz.homm3guide.content.PictureDocument
@@ -196,7 +197,7 @@ class PictureLoader(
     }
 
     private fun withDrawing(pdf: PageDrawer, page: Int, scale: Double, place: Rect, use: (Bitmap) -> Unit) {
-        val bitmap = Bitmap.createBitmap(place.width(), place.height(), Bitmap.Config.ARGB_8888)
+        val bitmap = createBitmap(place.width(), place.height())
         try {
             // A page has no colour of its own where nothing is printed.
             bitmap.eraseColor(Color.WHITE)

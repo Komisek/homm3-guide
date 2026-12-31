@@ -123,6 +123,12 @@ class MoreScreensTest : AppTest() {
         find("Neoficiální fanouškovský průvodce.").assertExists()
         find(ATTRIBUTION).assertExists()
         find("licence MIT, Copyright (c) 2026 Pavel Rypien.").assertExists()
+        find("Obrázky karet, žetonů, dílků, desek a figurek: © Archon Studio. Nejsou součástí aplikace.").assertExists()
+        for (site in guide.content.pictures.sites) {
+            find(site.name).assertExists()
+            find(site.note[Lang.CS]).assertExists()
+        }
+        find("naše vlastní kresby").assertExists()
         find("nejsou to oficiální pravidla").assertExists()
         tap("Celý text licence MIT")
         find("Permission is hereby granted, free of charge, to any person").assertExists()

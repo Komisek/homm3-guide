@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- First screen of the tab -->
     <string name="settings">Nastavení</string>
     <string name="settings_about">Jazyk, vzhled, obtížnost, obrázky, vaše data</string>
@@ -88,10 +88,15 @@
     <string name="about_content">Obsah</string>
     <string name="about_content_value">%1$s, oficiální dokumenty ke dni %2$s</string>
     <string name="about_licences">Dvě licence</string>
-    <string name="about_code">Kód aplikace: licence MIT, Copyright (c) 2026 Pavel Rypien.</string>
+    <!-- The (c) stands in the licence like this. -->
+    <string name="about_code" tools:ignore="TypographyOther">Kód aplikace: licence MIT, Copyright (c) 2026 Pavel Rypien.</string>
     <string name="about_code_button">Celý text licence MIT</string>
     <string name="about_game">Herní obsah: veškerý herní obsah, názvy a materiály patří společnosti Archon Studio. Texty v této aplikaci jsou naše vlastní shrnutí, nejsou to oficiální pravidla.</string>
     <string name="about_game_button">Celý text upozornění</string>
+    <string name="about_pictures">Obrázky</string>
+    <string name="about_pictures_game">Obrázky karet, žetonů, dílků, desek a figurek: © Archon Studio. Nejsou součástí aplikace. Když o ně požádáte, aplikace je ve vašem zařízení vystřihne z veřejných PDF vydavatele.</string>
+    <string name="about_pictures_site">Strany Tlupa na kartách jednotek mohou být z webu %1$s. %2$s</string>
+    <string name="about_pictures_own">Ikony, schémata, mapy a náčrty: naše vlastní kresby vytvořené pro tuto aplikaci.</string>
     <string name="about_downloads">Oficiální soubory ke stažení</string>
     <string name="about_mistake">Našli jste chybu?</string>
     <string name="about_mistake_text">Nahlaste ji na stránce projektu. Uveďte obrazovku a pokud možno i stranu oficiální knihy.</string>

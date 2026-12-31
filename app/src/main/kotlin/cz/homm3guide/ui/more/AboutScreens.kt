@@ -29,6 +29,8 @@ import cz.homm3guide.ui.components.Screen
 import cz.homm3guide.ui.components.SectionTitle
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.picturesInUse
+import cz.homm3guide.ui.text
 
 private const val ISSUES = "https://github.com/Komisek/homm3-guide/issues"
 
@@ -59,6 +61,15 @@ fun AboutScreen() {
         item("licences") { SectionTitle(stringResource(R.string.about_licences)) }
         item("code") { LicencePanel(stringResource(R.string.about_code), stringResource(R.string.about_code_button)) { navigator.open(Route.Licence(LegalText.MIT.name)) } }
         item("game") { LicencePanel(stringResource(R.string.about_game), stringResource(R.string.about_game_button)) { navigator.open(Route.Licence(LegalText.NOTICE.name)) } }
+        item("pictures") {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                SectionTitle(stringResource(R.string.about_pictures))
+                Text(stringResource(R.string.about_pictures_game), style = MaterialTheme.typography.bodyLarge)
+                for (site in content.pictures.sites) Text(stringResource(R.string.about_pictures_site, site.name, text(site.note)), style = MaterialTheme.typography.bodyLarge)
+                Text(stringResource(R.string.about_pictures_own), style = MaterialTheme.typography.bodyLarge)
+                NavRow(stringResource(R.string.pictures), onClick = { navigator.open(Route.Pictures) }, subtitle = picturesInUse(), icon = "picture")
+            }
+        }
         item("sources") {
             Column {
                 SectionTitle(stringResource(R.string.sources))
