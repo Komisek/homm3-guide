@@ -114,6 +114,7 @@ private fun reason(problem: PictureProblem): String = stringResource(
         PictureProblem.BROKEN -> R.string.pictures_trouble_broken
         PictureProblem.NO_SPACE -> R.string.pictures_trouble_space
         PictureProblem.INSECURE -> R.string.pictures_trouble_insecure
+        PictureProblem.UNEXPECTED -> R.string.pictures_trouble_unexpected
     },
 )
 

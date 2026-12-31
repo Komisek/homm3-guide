@@ -7,6 +7,7 @@ import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.Color
 import android.graphics.Rect
+import android.util.Log
 import androidx.core.graphics.createBitmap
 import cz.homm3guide.content.PictureArea
 import cz.homm3guide.content.PictureBook
@@ -89,6 +90,12 @@ class PictureLoader(
             } catch (error: IOException) {
                 coroutineContext.ensureActive()
                 problems[errand.id] = if (isFull()) PictureProblem.NO_SPACE else PictureProblem.BROKEN
+            } catch (error: CancellationException) {
+                throw error
+            } catch (error: RuntimeException) {
+                // Some devices fail in ways that nobody expects. That may cost this document, but not the others and not the app.
+                Log.w(TAG, "The pictures of ${errand.id} failed", error)
+                problems[errand.id] = PictureProblem.UNEXPECTED
             }
             finished += errand.bytes
         }
@@ -136,6 +143,7 @@ class PictureLoader(
         val pages = book.of(document).mapValues { (_, areas) -> if (isKnown) areas.filter { it.first in wanted } else areas }.filterValues { it.isNotEmpty() }
         val wrong = mutableListOf<String>()
         val right = mutableListOf<String>()
+        var isThrough = false
         try {
             tools.open(file).use { pdf ->
                 if (pdf.pages != document.pages) throw PictureTrouble(if (isKnown) PictureProblem.BROKEN else PictureProblem.CHANGED, "${pdf.pages} pages")
@@ -143,7 +151,6 @@ class PictureLoader(
                     coroutineContext.ensureActive()
                     onPage(index, pages.size)
                     if (!isKnown && !hasSize(pdf.size(page), document)) throw PictureTrouble(PictureProblem.CHANGED, "size of page $page")
-                    val cutOut = mutableListOf<String>()
                     draw(pdf, document, page, areas) { id, area, bitmap ->
                         val print = Look.of(bitmap)
                         // The rectangles of a known file are right. It can only happen that the device could not draw it.
@@ -151,22 +158,22 @@ class PictureLoader(
                         if (!isRight) {
                             wrong += id
                         } else {
-                            cutOut += id
                             if (id in wanted) save(id, bitmap)
+                            right += id
                         }
                     }
-                    right += cutOut
-                    if (isKnown) store.publish(cutOut)
+                    if (isKnown) store.publish(right)
                 }
             }
+            isThrough = true
         } catch (error: IOException) {
             coroutineContext.ensureActive()
             throw PictureTrouble(if (isFull()) PictureProblem.NO_SPACE else PictureProblem.BROKEN, error.message.orEmpty())
         } catch (_: OutOfMemoryError) {
             throw PictureTrouble(PictureProblem.BROKEN, "not enough memory for a page")
-        } catch (error: PictureTrouble) {
-            store.delete(right.filter { !isKnown && it in wanted })
-            throw error
+        } finally {
+            // Without the last page nobody knows whether a new edition still looks the same.
+            if (!isThrough && !isKnown) store.delete(right.filter { it in wanted })
         }
         if (wrong.size > (right.size + wrong.size) * MOST_WRONG) {
             store.delete(right.filter { it in wanted })
@@ -247,6 +254,9 @@ class PictureLoader(
     }
 
     private fun looksRight(file: File, source: WebPicture): Boolean {
+        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+        BitmapFactory.decodeFile(file.path, bounds)
+        if (bounds.outWidth.toLong() * bounds.outHeight > MOST_PIXELS) return false
         val bitmap = BitmapFactory.decodeFile(file.path) ?: return false
         val ratio = bitmap.width.toFloat() / bitmap.height * source.size[1] / source.size[0]
         return (abs(ratio - 1) < 0.03f && Look.isSame(Look.of(bitmap), source.print)).also { bitmap.recycle() }
@@ -309,6 +319,9 @@ class PictureLoader(
     companion object {
         /** Marks the pictures of the community for a product, for example "web-core". */
         const val WEB = "web-"
+
+        /** The name in the log of the device, for errors that nobody expected. */
+        const val TAG = "Pictures"
         private const val QUALITY = 88
 
         /** What has to stay free on the device. */
@@ -321,6 +334,9 @@ class PictureLoader(
         private const val MOST_WRONG = 0.1
         private const val SIZE_TOLERANCE = 2.0
         private const val MOST_GONE = 3
+
+        /** A picture of the community that needs more than 32 MB of memory is of no use. The ones that we know have 0.8 million pixels. */
+        private const val MOST_PIXELS = 8_000_000
         private const val MOST_TRIES = 3
         private const val PROGRESS = 256 * 1024
         private const val REST_BETWEEN_PICTURES = 150L

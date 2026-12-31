@@ -4,9 +4,12 @@
 package cz.homm3guide.pictures
 
 import android.graphics.Bitmap
+import android.graphics.BitmapFactory
 import android.graphics.Color
 import cz.homm3guide.content.PictureBook
+import java.io.ByteArrayOutputStream
 import java.io.File
+import java.io.IOException
 import java.util.concurrent.CopyOnWriteArrayList
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
@@ -17,6 +20,7 @@ import kotlinx.coroutines.cancel
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withTimeout
@@ -67,7 +71,7 @@ class PictureDownloadTest {
     }
 
     /** The app after a start of the process. */
-    private fun start(book: PictureBook = SmallBook.book, version: String = "1"): Pictures {
+    private fun start(book: PictureBook = SmallBook.book, version: String = "1", networks: Networks = this.networks): Pictures {
         val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default).also { scopes += it }
         val tools = PictureTools({ Fetcher("Test") }, { pages(it) }, { space }, { pauses += it })
         return Pictures(folder.root, { book }, { version }, onlyFree, networks, keeper, tools, scope).also { runBlocking { it.prepare() } }
@@ -388,6 +392,29 @@ class PictureDownloadTest {
     }
 
     @Test
+    fun `a new edition that breaks in the middle leaves nothing behind`() {
+        server.files[SmallBook.path("other")] = SmallBook.bytes("other", "second")
+        drawing("other") { page -> if (page == 2) throw IOException("damaged") }
+        val pictures = start()
+        assertEquals(mapOf("other" to PictureProblem.BROKEN), pictures.get("rampart").problems)
+        assertEquals(emptySet<String>(), pictures.available.value)
+        assertEquals("nor after a restart", emptySet<String>(), start().available.value)
+    }
+
+    /** Something happens on the pages of one document. All others are drawn as usual. */
+    private fun drawing(id: String, before: (page: Int) -> Unit) {
+        pages = { file ->
+            val usual = FakePages(SmallBook.book, SmallBook.documentOf(file))
+            object : PageDrawer by usual {
+                override fun draw(page: Int, scale: Float, left: Int, top: Int, into: Bitmap) {
+                    if (file.name == "$id.pdf") before(page)
+                    usual.draw(page, scale, left, top, into)
+                }
+            }
+        }
+    }
+
+    @Test
     fun `pages that this device cannot draw are not shown as empty pictures`() {
         pages = { file -> object : PageDrawer by FakePages(SmallBook.book, SmallBook.documentOf(file)) {
             override fun draw(page: Int, scale: Float, left: Int, top: Int, into: Bitmap) = into.eraseColor(Color.WHITE)
@@ -405,6 +432,37 @@ class PictureDownloadTest {
         val pictures = start()
         assertEquals(mapOf("other" to PictureProblem.BROKEN), pictures.get("rampart").problems)
         assertTrue(folder.root.walk().none { it.extension == "pdf" || it.extension == "tries" })
+    }
+
+    @Test
+    fun `an error that nobody expects costs only the document in which it happens`() {
+        drawing("rules") { throw UnsupportedOperationException("test") }
+        val pictures = start()
+        assertEquals(mapOf("rules" to PictureProblem.UNEXPECTED), pictures.get("core").problems)
+        assertEquals(coreIds.filter { !it.startsWith("rules/") }.toSet(), pictures.available.value)
+        assertTrue(folder.root.walk().none { it.extension == "pdf" || it.extension == "tries" })
+    }
+
+    @Test
+    fun `a device that forbids the connection does not end the app`() {
+        val pictures = start(networks = FakeNetworks { throw SecurityException("test") })
+        val order = pictures.get("core")
+        assertEquals(listOf("rules", "guide", "web-core").associateWith { PictureProblem.UNEXPECTED }, order.problems)
+        assertFalse(order.isActive)
+        assertEquals(emptySet<String>(), pictures.available.value)
+    }
+
+    @Test
+    fun `a device that keeps its network to itself does not end the app at every start`() {
+        val silent = object : Networks { override val way = flow<Way?> { throw SecurityException("test") } }
+        val pictures = start(networks = silent)
+        assertEquals(mapOf("rules" to PictureProblem.UNEXPECTED, "other" to PictureProblem.UNEXPECTED), pictures.get("core", "rampart").problems)
+        assertEquals("release", keeper.calls.last())
+        assertFalse(start(networks = silent).status.value.order.isActive)
+        assertEquals(emptyList<String>(), server.requests)
+        // The next try can be a better one.
+        assertEquals(emptyMap<String, PictureProblem>(), start().get("core", "rampart").problems)
+        assertEquals(coreIds.size + 19, start().available.value.size)
     }
 
     @Test
@@ -438,13 +496,25 @@ class PictureDownloadTest {
 
     @Test
     fun `a changed picture of the community is left out`() {
-        val bitmap = Bitmap.createBitmap(80, 112, Bitmap.Config.ARGB_8888).apply { eraseColor(Color.BLACK) }
-        @Suppress("DEPRECATION")
-        server.files["/assets/pack-2.webp"] = java.io.ByteArrayOutputStream().also { bitmap.compress(Bitmap.CompressFormat.WEBP, 100, it) }.toByteArray()
+        server.files["/assets/pack-2.webp"] = webp(Bitmap.createBitmap(80, 112, Bitmap.Config.ARGB_8888).apply { eraseColor(Color.BLACK) })
         val pictures = start()
         val order = pictures.get("core")
         assertEquals(setOf("fans/pack-2.webp"), order.refused)
         assertEquals(coreIds - "fans/pack-2.webp", pictures.available.value)
+    }
+
+    @Suppress("DEPRECATION")
+    private fun webp(bitmap: Bitmap): ByteArray = ByteArrayOutputStream().also { bitmap.compress(Bitmap.CompressFormat.WEBP, 80, it) }.toByteArray()
+
+    @Test
+    fun `a picture of the community that would fill the memory is left out`() {
+        val usual = BitmapFactory.decodeByteArray(SmallBook.webFile, 0, SmallBook.webFile.size)
+        server.files["/assets/pack-2.webp"] = webp(Bitmap.createScaledBitmap(usual, 800, 1120, true))
+        server.files["/assets/pack-3.webp"] = webp(Bitmap.createScaledBitmap(usual, 2800, 3920, true))
+        val pictures = start()
+        val order = pictures.get("core")
+        assertEquals("a better picture is welcome, a huge one is not", setOf("fans/pack-3.webp"), order.refused)
+        assertEquals(coreIds - "fans/pack-3.webp", pictures.available.value)
     }
 
     // ------------------------------------------------------------------------------------------ stop, restart, delete
@@ -526,6 +596,19 @@ class PictureDownloadTest {
         restarted.get("rampart")
         assertEquals(listOf("/files/other.pdf"), server.requests)
         assertEquals(19, restarted.available.value.size)
+    }
+
+    @Test
+    fun `a picture that is deleted while it is read is simply not there`() {
+        val pictures = start()
+        pictures.get("rampart")
+        // A folder exists too, but it cannot be opened: just like a file that goes away in this very moment.
+        val file = folder.root.walk().first { it.extension == "jpg" }
+        assertTrue(file.delete() && file.mkdir())
+        val gone = pictures.available.value.filter { runBlocking { pictures.load(it, 100, 100) } == null }
+        assertEquals(1, gone.size)
+        waitFor { gone.single() !in pictures.available.value }
+        assertEquals(18, pictures.available.value.size)
     }
 
     @Test

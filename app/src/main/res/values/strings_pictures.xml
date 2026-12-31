@@ -54,6 +54,7 @@
     <string name="pictures_trouble_broken">the file is damaged, or this device cannot draw it.</string>
     <string name="pictures_trouble_space">there is not enough free storage on the device.</string>
     <string name="pictures_trouble_insecure">the server wanted to switch to an unencrypted connection.</string>
+    <string name="pictures_trouble_unexpected">an unexpected error on this device.</string>
     <!-- The card on the first screen -->
     <string name="pictures_card_title">Would you like to see pictures of the game?</string>
     <string name="pictures_card_text">Every step then shows which cards, tokens and tiles to take and what they look like. The app downloads them from the official PDFs of the publisher and keeps them on this device only.</string>

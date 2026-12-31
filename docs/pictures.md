@@ -245,14 +245,17 @@ moves over to mobile data. When the network goes away, the download waits and go
 **Interruptions.** A file is continued with `Range` and `If-Range`, so parts of two editions never get mixed. A broken connection or a busy server is tried again after 2, 10 and 30 seconds,
 or after the time that the server asks for. The publisher's site can show a waiting room at busy times: its web page is recognised, and its cookie
 is kept in memory for the next try. After that the document counts as failed, the others go on, and "Try again" loads only what is missing.
-A document that has ended the app three times while it was drawn is given up, so that it cannot block the start of the app.
+A document that has ended the app three times while it was drawn is given up, so that it cannot block the start of the app. An error that nobody expected counts as a problem of
+the document in which it happens ("an unexpected error on this device"); it never ends the app, because the stored order would run into it again at every start. Its cause is in the log
+of the device under `Pictures`.
 
 **Safety.** Only `https` addresses are asked, also after a redirect; `usesCleartextTraffic` is off. The app identifies itself as `HoMM3Guide/<version> (Android)` and
 sends nothing about the user. A cookie that a site sets goes back only to this site and is forgotten with the end of the download. A file that is much larger than expected is refused.
 
 **Checks.** A file with the registered SHA-256 is trusted. Any other file must be a PDF with the same number and size of pages, and every picture is compared with its
 fingerprint. When more than a tenth differ, the whole document is refused ("another edition"). Single different pictures are left out, and the app shows its
-stand-in instead. So a changed layout never leads to wrong pictures. Pictures from the wiki are checked in the same way.
+stand-in instead. So a changed layout never leads to wrong pictures. Pictures from the wiki are checked in the same way, and one that would need more than 32 MB of memory is
+left out.
 
 **Cache.** The pictures lie in `noBackupFilesDir/pictures`, which Android never puts into a backup. The name of a file is a hash of the format of the crop map, the
 SHA-256 of the document, the page, the rectangle and the scale. A new crop map therefore finds only the pictures that have not changed; all others are deleted at the

@@ -3,16 +3,19 @@
 
 package cz.homm3guide.pictures
 
+import android.util.Log
 import android.util.LruCache
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import cz.homm3guide.content.PictureBook
 import cz.homm3guide.content.PicturePack
 import java.io.File
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.cancelAndJoin
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -92,19 +95,21 @@ class Pictures(
         var count = 0
         var bytes = 0L
         for (document in pack.documents) {
-            val missing = idsByDocument.getValue(document.id).count { it !in available && it !in order.refused }
+            val missing = idsByDocument.getValue(document.id).count { isMissing(it, available, order) }
             if (missing > 0) bytes += document.bytes
             count += missing
         }
         if (withWeb) {
             for ((id, picture) in pack.web) {
-                if (id in available || id in order.refused) continue
+                if (!isMissing(id, available, order)) continue
                 count++
                 bytes += picture.bytes
             }
         }
         return Missing(count, bytes)
     }
+
+    private fun isMissing(id: String, available: Set<String>, order: PictureOrder) = id !in available && id !in order.refused
 
     /** [bytes] is what has to be loaded, not what stays on the device. */
     data class Missing(val count: Int, val bytes: Long)
@@ -185,20 +190,38 @@ class Pictures(
         state.update { it.copy(step = PictureStep.Waiting(), fraction = 0f) }
         work = scope.launch(Dispatchers.IO) {
             val order = state.value.order
-            // Watches the settings and the network, and ends together with the loading.
-            val watching = Job(coroutineContext[Job])
             val outcome = try {
-                launch(watching) { onlyFree.distinctUntilChanged().collect(keeper::keep) }
-                val ways = combine(networks.way, onlyFree) { way, free -> way?.takeIf { it.isFree || !free } }.stateIn(this + watching)
-                val loader = PictureLoader(book, store, loading, ways, tools) { step, fraction -> state.update { it.copy(step = step, fraction = fraction) } }
-                loader.run(book.packs.filter { it.id in order.running }, order.withWeb, order.refused)
-            } finally {
-                watching.cancel()
+                bring(order)
+            } catch (error: CancellationException) {
+                throw error
+            } catch (error: Exception) {
+                // For example some devices refuse to tell about their network. This must not end the app: the order would do the same at every start.
+                Log.w(PictureLoader.TAG, "The download failed", error)
+                PictureLoader.Outcome(unfinished(order).associateWith { PictureProblem.UNEXPECTED }, order.refused)
             }
             save { it.copy(running = emptySet(), problems = outcome.problems, refused = outcome.refused) }
             state.update { it.copy(step = null) }
             keeper.release()
         }
+    }
+
+    private suspend fun bring(order: PictureOrder): PictureLoader.Outcome = coroutineScope {
+        // Watches the settings and the network, and ends together with the loading.
+        val watching = Job(coroutineContext[Job])
+        try {
+            launch(watching) { onlyFree.distinctUntilChanged().collect(keeper::keep) }
+            val ways = combine(networks.way, onlyFree) { way, free -> way?.takeIf { it.isFree || !free } }.stateIn(this + watching)
+            val loader = PictureLoader(book, store, loading, ways, tools) { step, fraction -> state.update { it.copy(step = step, fraction = fraction) } }
+            loader.run(book.packs.filter { it.id in order.running }, order.withWeb, order.refused)
+        } finally {
+            watching.cancel()
+        }
+    }
+
+    /** What stands for every pack of an order that is not complete: its first document with missing pictures, or its pictures of the community. */
+    private fun unfinished(order: PictureOrder): List<String> = book.packs.filter { it.id in order.running }.mapNotNull { pack ->
+        val isMissing = { id: String -> isMissing(id, store.available.value, order) }
+        pack.documents.firstOrNull { idsByDocument.getValue(it.id).any(isMissing) }?.id ?: (PictureLoader.WEB + pack.id).takeIf { order.withWeb && pack.web.keys.any(isMissing) }
     }
 
     // ------------------------------------------------------------------------------------------ showing

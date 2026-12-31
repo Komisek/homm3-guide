@@ -31,6 +31,9 @@ enum class PictureProblem(val isPassing: Boolean = false) {
 
     /** The server wanted to send us to an address without encryption. */
     INSECURE,
+
+    /** An error that nobody has thought of. */
+    UNEXPECTED,
 }
 
 class PictureTrouble(val problem: PictureProblem, detail: String = "", /** Milliseconds that the server asks to wait. */ val wait: Long = 0) : Exception("$problem $detail")

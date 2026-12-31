@@ -56,6 +56,7 @@
     <string name="pictures_trouble_broken">soubor je poškozený, nebo ho toto zařízení neumí vykreslit.</string>
     <string name="pictures_trouble_space">v zařízení není dost volného místa.</string>
     <string name="pictures_trouble_insecure">server chtěl přejít na nešifrované spojení.</string>
+    <string name="pictures_trouble_unexpected">v zařízení nastala neočekávaná chyba.</string>
     <!-- The card on the first screen -->
     <string name="pictures_card_title">Chcete vidět i obrázky hry?</string>
     <string name="pictures_card_text">U každého kroku pak uvidíte, které karty, žetony a dílky vzít a jak vypadají. Aplikace je stáhne z oficiálních PDF vydavatele a uloží jen do tohoto zařízení.</string>

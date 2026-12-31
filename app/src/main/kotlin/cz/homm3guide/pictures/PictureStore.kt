@@ -74,8 +74,14 @@ class PictureStore(private val folder: File, private val book: PictureBook) {
      * deleted, so that the picture counts as missing and the next download brings it again.
      */
     fun read(id: String, width: Int, height: Int): Bitmap? {
-        val file = files[id]?.takeIf { it.exists() } ?: return null.also { present.update { it - id } }
-        val bitmap = if (isWhole(file)) decode(file, width, height) else null
+        val file = files[id] ?: return null
+        val bitmap = try {
+            if (isWhole(file)) decode(file, width, height) else null
+        } catch (_: IOException) {
+            // It is not there, or it was deleted in this very moment.
+            present.update { it - id }
+            return null
+        }
         if (bitmap == null) delete(listOf(id))
         return bitmap
     }
