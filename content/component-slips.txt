@@ -1,0 +1,12 @@
+# Captions and totals of the Content Guides that do not fit what the page shows. The catalogue names such a part after its
+# picture (see the single parts in component-names.txt), and these notes say what the guide prints instead.
+# A note for a page that analysis/data/components.json also remarks on replaces that remark.
+# product | page | English | Czech
+rampart | 3 | The captions print Offense and Armorer, but the pictures show the cards Artillery and First Aid. The app follows the pictures. | V popiscích je Offense a Armorer, ale na obrázcích jsou karty Artillery a First Aid. Aplikace se řídí obrázky.
+inferno | 17 | The captions print F13, F14 and F15, but the tiles in the pictures are marked F16, F17 and F18. F13-F15 are the Far tiles of Fortress. | V popiscích je F13, F14 a F15, ale dílky na obrázcích jsou označené F16, F17 a F18. F13-F15 jsou daleké dílky Fortress.
+conflux | 19 | The captions print Inferno Town Board, but the page shows the Town Board and the building tiles of Conflux. | V popiscích je Inferno Town Board, ale stránka ukazuje desku města a dílky budov frakce Conflux.
+conflux | 20 | The caption prints S5, but the tile in the picture is marked S8. S5 is the Starting tile of Fortress. | V popisku je S5, ale dílek na obrázku je označený S8. S5 je startovní dílek Fortress.
+cove | 10 | The caption prints Defense (×2), but the picture shows the card Power. The Cove Mission Book (p. 2) lists 3 Attack, 2 Power and 2 Knowledge cards. | V popisku je Defense (×2), ale na obrázku je karta Moc (Power). Kniha misí Cove (s. 2) uvádí 3 karty Útok, 2 karty Moc a 2 karty Vědomosti.
+cove | 19 | The caption prints Elemental Near Fire (N22), but N22 is an ordinary Near tile. | V popisku je Elemental Near Fire (N22), ale N22 je běžný blízký dílek.
+sg-regular | 24 | The captions call #F11, #F12 and #F13 Near tiles, but their back shows II-III: they are Far tiles. | Popisky řadí #F11, #F12 a #F13 mezi blízké dílky (Near), ale na rubu mají II-III: jsou to daleké dílky.
+sg-regular | 27 | The guide shows and names the Stronghold Mission Book. The book of this set is the Additional Content Mission Book; the app shows its cover. | Průvodce tu ukazuje a uvádí Knihu misí Stronghold. K této sadě patří Kniha misí Additional Content; aplikace ukazuje její obálku.

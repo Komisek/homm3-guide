@@ -20,13 +20,16 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
 from h3g.cites import Citations  # noqa: E402
+from h3g.maps import back_name, drawing, read_layouts  # noqa: E402
 from h3g.parts import PartNames  # noqa: E402
+from h3g.pictures import FIGURE_PLACES, PLAY_PAGES, Pictures, Sides, caption_key, share  # noqa: E402
 from h3g.text import ContentError, Record, localized, read_pairs, read_records, read_rows  # noqa: E402
 
 DATA = ROOT / "analysis" / "data"
 CONTENT = ROOT / "content"
 SCREENS = {"symbols", "locations", "units", "towns", "tiles", "campaigns", "heroes", "tutorial", "glossary", "scenarios"}
 SCHEMA_VERSION = 1
+PICTURE_FORMAT = 1  # raise it when the app must cut all pictures again, although the documents are the same
 # Field names and checking remarks inside the texts of analysis/data, and what the reader sees instead.
 WORDING = [(re.compile(pattern), text) for pattern, text in [
     (r"see the conditional entries in timed_events|see the timed_events entries flagged as spoilers",
@@ -129,6 +132,7 @@ class Builder:
         self.words = Phrasebook(czech)
         self._sources()
         self._products()
+        self._picture_sides()
 
     # ------------------------------------------------------------------ helpers
 
@@ -217,6 +221,104 @@ class Builder:
             if doc["product"] == product and doc["kind"] == "content_guide":
                 return doc["id"]
         return None
+
+    # ------------------------------------------------------------------ pictures
+
+    def _picture_sides(self) -> None:
+        """The pictures of all parts of the content guides: by section of the catalogue, and by page and caption."""
+        self.pictures = Pictures(CONTENT / "pictures")
+        self.part_pics: dict[str, list[list[str]]] = {}
+        self.card_pics: dict[tuple[str, int, str], list[list[str]]] = {}
+        # Pictures from another book for a section with one part, where the guide itself shows the wrong thing.
+        better = {place.removeprefix("part/"): f"{document}/{page}/{name}"
+                  for name, document, page, _, places, *_ in read_rows(CONTENT / "pictures" / "figures.txt", 7)
+                  for place in places.split() if place.startswith("part/")}
+        for product in load("components.json")["products"]:
+            guide = self._guide(product["id"])
+            if guide is None:
+                continue
+            sides = Sides(self.pictures, guide)
+            for section in product["sections"]:
+                found = sides.section(section["items"])
+                if section["id"] in better:
+                    if len(found) != 1:
+                        raise ContentError(f"content/pictures/figures.txt: 'part/{section['id']}' has more than one part")
+                    found = [[better.pop(section["id"])]]
+                found = [[self.pictures.use(id_) for id_ in ids] for ids in found]
+                self.part_pics[section["id"]] = found
+                for item, pics in zip(section["items"], found):
+                    if pics:
+                        key = (guide, item["pdf_page"], caption_key(item.get("name") or item.get("caption")))
+                        self.card_pics.setdefault(key, []).append(pics)
+        if better:
+            raise ContentError(f"content/pictures/figures.txt: unknown parts {sorted(better)}")
+
+    def _card(self, source: dict, caption: str) -> list[str]:
+        """Front and reverse of a part by page and caption. Equal captions of one page go by their order."""
+        key = (source["doc"], source["page"], caption_key(caption))
+        found = self.card_pics.get(key)
+        if not found:
+            raise ContentError(f"measured.json: no picture for '{caption}' on {source['doc']} page {source['page']}")
+        return found.pop(0) if len(found) > 1 else found[0]
+
+    def picture_files(self) -> None:
+        """What the app needs to cut the pictures out of the official documents."""
+        figures: dict[str, list[dict]] = {}
+        known = {f"family/{f}" for f in self.family_ids} | {f"location/{i}" for i in self.location_ids} | self.article_ids \
+            | {f"setup/{s['id']}" for s in self.files["setup"]} | {f"play/{p}" for p in PLAY_PAGES} \
+            | {f"tutorial/{letter}{s['n']}" for letter, part in (("s", "setup"), ("r", "round")) for s in self.files["tutorial"][part]} \
+            | {f"tutorial/l{n + 1}" for n in range(len(self.files["tutorial"]["later"]))}
+        for name, document, page, _, places, en, cs in read_rows(CONTENT / "pictures" / "figures.txt", 7):
+            pic = self.pictures.use(f"{document}/{page}/{name}")
+            for where in (place for place in places.split() if not place.startswith("part/")):
+                if where not in known or not FIGURE_PLACES.match(where):
+                    raise ContentError(f"content/pictures/figures.txt: '{name}' belongs to the unknown place '{where}'")
+                figures.setdefault(where, []).append({"pic": pic, "title": localized(en, cs)})
+        self.files["figures"] = figures
+
+        documents, places, pictures = [], {}, {}
+        used = sorted(self.pictures.used, key=list(self.pictures.all).index)
+        for id_ in used:
+            picture = self.pictures.all[id_]
+            document = self.pictures.documents[picture["doc"]]
+            if picture["doc"] not in places:
+                places[picture["doc"]] = len(documents)
+                source = next(d for d in self.files["sources"]["documents"] if d["id"] == picture["doc"])
+                own = [self.pictures.all[u] for u in used if u.startswith(picture["doc"] + "/")]
+                documents.append({"id": source["id"], "product": source["product"], "url": source["url"], "bytes": document["bytes"],
+                                  "sha256": document["sha256"], "pages": document["pages"], "size": document["size"],
+                                  "count": len(own), "cached": sum(p["jpeg"] for p in own)})
+            width, height = document["size"]
+            left, top, right, bottom = picture["box"]
+            pictures[id_] = compact({
+                "doc": places[picture["doc"]], "page": picture["page"] - 1,
+                "at": [share(left, width), share(top, height), share(right, width), share(bottom, height)],
+                "shape": None if picture["shape"] == "rect" else picture["shape"], "scale": picture.get("scale"), "print": picture["print"],
+            })
+        sites, web = self._web_pictures()
+        self.files["pictures"] = {"format": PICTURE_FORMAT, "documents": documents, "pictures": pictures, "sites": sites, "web": web}
+
+    def _web_pictures(self) -> tuple[list[dict], dict[str, dict]]:
+        """The Pack sides of the Unit cards, which no PDF shows well enough: addresses on a web site, nothing more."""
+        folder = CONTENT / "pictures"
+        measured = json.loads((folder / "wiki-measured.json").read_text(encoding="utf-8"))
+        records = read_records(folder / "sites.txt")
+        order = {r.id: n for n, r in enumerate(records)}
+        units = {u["id"]: u for u in self.files["units"]}
+        web = {}
+        for unit, site, name in read_rows(folder / "wiki.txt", 3):
+            if unit not in units or units[unit]["side"] != "few":
+                raise ContentError(f"content/pictures/wiki.txt: '{unit}' is no unit with a Pack side")
+            id_ = f"{site}/{name}"
+            web[id_] = {"site": order[site], "file": name, "product": units[unit]["product"], **measured.pop(id_)}
+            units[unit]["pack"] = id_
+        if measured:
+            raise ContentError(f"content/pictures/wiki-measured.json: not in wiki.txt: {sorted(measured)}")
+        if missing := [u["id"] for u in units.values() if u["side"] == "few" and "pack" not in u]:
+            raise ContentError(f"content/pictures/wiki.txt: no picture of the Pack side of {missing}")
+        sites = [{"id": r.id, "name": r.text("name"), "home": r.head["home"], "files": r.head["files"], "checked": r.head["checked"],
+                  "note": localized(r.blocks[0].en, r.blocks[0].cs)} for r in records]
+        return sites, web
 
     # ------------------------------------------------------------------ glossary and aliases
 
@@ -360,6 +462,7 @@ class Builder:
                 "factoryPrice": prices.get("cost_gold_left_group_gate_icon") or (prices.get("cost_left_half") or {}).get("gold"),
                 "tradingPostPrice": prices.get("cost_gold_right_group_house_icon") or (prices.get("cost_right_half") or {}).get("gold"),
                 "copies": u["copies"], "cites": self.citations.from_source(u["source"], u["id"]),
+                "pics": self._card(u["source"], u["caption_as_printed"]),
             }))
         self.files["units"] = result
 
@@ -371,6 +474,12 @@ class Builder:
             for face in faces:
                 other[face] = [f for f in faces if f != face]
         cards = {c["card"]: c for c in data["cards"]}
+        captions = {h["id"]: h for h in data["heroes"]}
+        sides = {}
+        for card in data["cards"]:
+            front, reverse = card["faces"]
+            sides[front], sides[reverse] = self._card(captions[front]["source"], captions[front]["caption_as_printed"]), None
+            sides[reverse] = sides[front][::-1]
         result = []
         for h in data["heroes"]:
             result.append(compact({
@@ -381,7 +490,7 @@ class Builder:
                 "otherSide": (other.get(h["id"]) or [None])[0],
                 "pairVerified": cards.get(h["card"], {}).get("pairing_verified_on_physical_card", False),
                 "cites": self.citations.from_source(h["source"], h["id"]),
-                "uncertain": h.get("uncertain_fields") or [],
+                "uncertain": h.get("uncertain_fields") or [], "pics": sides[h["id"]],
             }))
         self.files["heroes"] = result
 
@@ -393,20 +502,30 @@ class Builder:
             tracks = t["income_tracks"]
             values = {k: tracks.get(k) for k in ("gold", "building_materials", "valuables")}
             certain = all(isinstance(v, list) for v in values.values())
+            pics = self._card(t["source"], t["caption_as_printed"])
+            tiles = self._building_tiles(t)
             result.append(compact({
                 "faction": t["faction"], "nameCs": factions.get(t["faction"]), "product": t["product"],
                 "cites": self.citations.from_source(t["source"], t["faction"]),
                 "buildings": [compact({
                     "name": b["name"], "slot": b["slot"], "cost": money(b["cost"]),
-                    "uncertain": b.get("uncertain_fields") or [],
+                    "uncertain": b.get("uncertain_fields") or [], "pics": tiles[b["slot"] - 1],
                 }) for b in t["building_tiles"]],
                 "income": {"gold": values["gold"], "materials": values["building_materials"],
                            "valuables": values["valuables"]} if certain else None,
-                "incomeState": income_state(tracks, certain),
+                "incomeState": income_state(tracks, certain), "pics": pics,
             }))
             self.factions[t["faction"]] = t["product"]
         self.files["towns"] = result
         self.faction_names = {t["faction"]: t.get("nameCs") or t["faction"] for t in result}
+
+    def _building_tiles(self, town: dict) -> list[list[str]]:
+        """Front and reverse of the seven Building tiles. The guide shows them in the order of their places on the Town Board."""
+        guide, caption = town["source"]["doc"], caption_key(town["caption_as_printed"]) + " tiles"
+        found = next(pics[0] for (doc, _, key), pics in self.card_pics.items() if doc == guide and key == caption)
+        if len(found) != 14:
+            raise ContentError(f"measured.json: {len(found)} pictures of the Building tiles of {town['faction']}, expected 14")
+        return [[found[n], found[n + 7]] for n in range(7)]
 
     def tiles(self) -> None:
         result = []
@@ -415,7 +534,7 @@ class Builder:
                 "id": t["id"], "product": t["product"], "kind": t["kind"], "back": t["back"],
                 "group": t["faction_or_group_as_captioned"], "element": t.get("element"),
                 "note": self.tr("tiles", t["id"], t.get("caption_note")),
-                "cites": self.citations.from_source(t["source"], t["id"]),
+                "cites": self.citations.from_source(t["source"], t["id"]), "pics": self._card(t["source"], t["caption"]),
             }))
         self.tile_ids = {t["id"] for t in result}
         self.files["tiles"] = result
@@ -431,17 +550,39 @@ class Builder:
                 "id": record.id, "name": title, "category": record.head["category"],
                 "icon": record.head["icon"], "cites": self.cites(record), "products": self.product_list(record),
                 "rulings": record.words("findings"), "related": record.words("related"),
-                "blocks": self.blocks(record),
+                "blocks": self.blocks(record), "pics": self._location_pictures(record),
             }))
         self.location_ids = {r["id"] for r in result}
         self.files["locations"] = result
 
+    def _location_pictures(self, record: Record) -> list[str]:
+        """The pictures with the name of the location as their heading, from every book that the entry cites."""
+        name = caption_key(record.head["title"].removesuffix(" (Creature Bank)"))
+        found = []
+        for cite in self.cites(record):
+            document = cite.split(":")[0]
+            for (doc, _, title), id_ in self.pictures.titled.items():
+                if doc == document and title in (name, name + "s", "mine " + name) and id_ not in found:
+                    found.append(id_)
+        for figure, document, page, _, places, *_ in read_rows(CONTENT / "pictures" / "figures.txt", 7):
+            if not found and f"location/{record.id}" in places.split():
+                found.append(f"{document}/{page}/{figure}")
+        if not found:
+            raise ContentError(f"{record.file}:{record.line}: '{record.id}' has no picture with its name as the heading")
+        return [self.pictures.use(id_) for id_ in found]
+
     def symbols(self) -> None:
+        shown = {}
+        for name, document, page, box in read_rows(CONTENT / "pictures" / "symbols.txt", 4):
+            shown[name] = box if document == "=" else f"{document}/{page}/symbol-{name}"
+        records = read_records(CONTENT / "symbols.txt")
+        if differ := {r.id for r in records} ^ set(shown):
+            raise ContentError(f"content/pictures/symbols.txt: symbols without a partner: {sorted(differ)}")
         self.files["symbols"] = [compact({
             "id": r.id, "group": r.head["group"], "name": r.text("title"), "icon": r.head["icon"],
             "text": localized(r.blocks[0].en, r.blocks[0].cs), "cites": self.cites(r),
-            "products": self.product_list(r), "related": r.words("related"),
-        }) for r in read_records(CONTENT / "symbols.txt")]
+            "products": self.product_list(r), "related": r.words("related"), "pics": [self.pictures.use(shown[r.id])],
+        }) for r in records]
 
     def components(self) -> None:
         data = load("components.json")
@@ -458,12 +599,13 @@ class Builder:
                     return family, localized(en, cs)
             raise ContentError(f"content/component-names.txt: '{keys[-1]}' is missing")
 
-        def item(section: dict, i: dict, section_family: str) -> dict:
+        def item(section: dict, i: dict, section_family: str, pics: list[str]) -> dict:
             printed = i.get("name") or i.get("caption")
             own = f"{section['id']} > {printed}"
             family, name = named(own) if own in names else \
                 (None, localized(printed, parts.czech(printed, section["title_as_printed"].capitalize(), section_family)))
-            return compact({"name": name, "count": i.get("count"), "page": i.get("pdf_page"), "family": family})
+            return compact({"name": name, "count": i.get("count"), "page": i.get("pdf_page"),
+                            "family": family if family != section_family else None, "pics": pics})
 
         result = []
         for product in data["products"]:
@@ -471,7 +613,8 @@ class Builder:
             sections = []
             for s in product["sections"]:
                 family, title = named(s["id"], s["title_as_printed"].capitalize())
-                items = [item(s, i, family) for i in s["items"] if i.get("kind") != "reverse_side" and (i.get("name") or i.get("caption"))]
+                items = [item(s, i, family, pics) for i, pics in zip(s["items"], self.part_pics[s["id"]])
+                         if i.get("kind") != "reverse_side" and (i.get("name") or i.get("caption"))]
                 sections.append(compact({
                     "id": s["id"], "title": title, "category": s["category"], "family": family,
                     "total": s.get("printed_total"), "sum": s.get("sum_of_listed_counts"),
@@ -479,12 +622,24 @@ class Builder:
                     "cites": [f"{guide}:{pages(s['pdf_pages'])}"] if guide and s.get("pdf_pages") else [],
                 }))
             result.append({"product": product["id"], "sections": sections})
+        slips = {(product, int(page)): localized(en, cs)
+                 for product, page, en, cs in read_rows(CONTENT / "component-slips.txt", 4)}
         issues = [compact({"product": i["product"], "page": i["pdf_page"],
-                           "text": self.tr("components", i["id"], i["assessment"])})
+                           "text": slips.pop((i["product"], i["pdf_page"]), None) or self.tr("components", i["id"], i["assessment"])})
                   for i in data["publisher_caption_issues"]]
+        issues += [{"product": product, "page": page, "text": text} for (product, page), text in slips.items()]
+        order = [p["id"] for p in data["products"]]
+        issues.sort(key=lambda i: (order.index(i["product"]), i["page"]))
         if unknown := set(names) - used:
             raise ContentError(f"content/component-names.txt: not in the guides: {sorted(unknown)}")
         self.files["components"] = {"products": result, "issues": issues}
+        # The leaflets of the Regular Stretch Goals show the Pack side of all seven units of a faction, only very small.
+        for section in (s for p in result for s in p["sections"] if s["id"].startswith("sg-regular/unit-leaflet")):
+            for item in section["items"]:
+                name = item["name"] if isinstance(item["name"], str) else item["name"]["en"]
+                for unit in self.files["units"]:
+                    if unit["kind"] == "faction_unit" and name == f"{unit['faction']} Unit leaflet":
+                        unit["leaflet"] = item["pics"][1]
 
     def trays(self) -> None:
         names = {key: localized(en, cs) for key, en, cs in read_rows(CONTENT / "tray-names.txt", 3)}
@@ -503,8 +658,24 @@ class Builder:
                 "product": c.get("product"), "unit": unit and unit["id"], "note": self.tr("trays", f"{tray} {c['code']}", c.get("note")),
             })
 
-        self.files["trays"] = [{"id": t["id"], "box": t["box"], "guide": t["guide"], "page": t["page"],
-                                "cavities": [cavity(t["id"], c) for c in t["cavities"]]} for t in load("trays.json")["trays"]]
+        pictures = {row[0]: row[1:] for row in read_rows(CONTENT / "pictures" / "trays.txt", 5)}
+        result = []
+        for t in load("trays.json")["trays"]:
+            document, page, _, places = pictures.pop(t["id"])
+            id_ = f"{document}/{page}/tray-{t['id'].lower()}"
+            left, top, right, bottom = self.pictures.all[id_]["box"]
+            spots: dict[str, list[list[int]]] = {}
+            for place in places.split():
+                code, _, point = place.partition("=")
+                x, y = map(float, point.split(","))
+                spots.setdefault(code, []).append([share(x - left, right - left), share(y - top, bottom - top)])
+            if differ := set(spots) ^ {c["code"] for c in t["cavities"]}:
+                raise ContentError(f"content/pictures/trays.txt: {t['id']}: codes without a partner: {sorted(differ)}")
+            result.append({"id": t["id"], "box": t["box"], "guide": t["guide"], "page": t["page"], "pic": self.pictures.use(id_),
+                           "cavities": [{**cavity(t["id"], c), "at": spots[c["code"]]} for c in t["cavities"]]})
+        if pictures:
+            raise ContentError(f"content/pictures/trays.txt: unknown trays {sorted(pictures)}")
+        self.files["trays"] = result
         if unknown := set(names) - used:
             raise ContentError(f"content/tray-names.txt: not in the trays: {sorted(unknown)}")
 
@@ -931,6 +1102,46 @@ class Builder:
             }))
         self.files["scenarios/tournament-book"] = scenarios
 
+    def maps(self) -> None:
+        """The drawings of the scenario maps. Every tile that a scenario lists must be drawn, unless it is not placed at the start."""
+        backs = {t["id"]: back_name(t["kind"], t["back"]) for t in self.files["tiles"]}
+        zones, layouts = read_layouts(CONTENT / "pictures" / "maps.txt")
+        lists = {s["id"]: s for name, scenarios in self.files.items() if name.startswith("scenarios/mb-") for s in scenarios}
+        result: dict[str, list[dict]] = {}
+        for layout in layouts:
+            if layout.scenario not in self.scenario_ids:
+                raise ContentError(f"{layout.where}: unknown scenario")
+            drawn = drawing(layout, self.pictures.documents[layout.document], zones, backs)
+            for players in layout.players if layout.scenario in lists else []:
+                self._same_tiles(layout.where, lists[layout.scenario], players, drawn)
+            drawn["pic"] = self.pictures.use(f"{layout.document}/{layout.page}/map")
+            result.setdefault(layout.scenario, []).append(compact(drawn))
+        for id_, scenario in lists.items():
+            shown = {n for drawn in result.get(id_, []) for n in drawn["players"]}
+            listed = {n for need in scenario["tiles"] for n in map(int, need.get("byPlayers", {}))} or \
+                set(range(scenario["players"]["min"], scenario["players"]["max"] + 1))
+            if shown != listed:
+                raise ContentError(f"content/pictures/maps.txt: {id_} needs a map for {sorted(listed)} players, there is one for {sorted(shown)}")
+        self.files["maps"] = result
+
+    @staticmethod
+    def _same_tiles(where: str, scenario: dict, players: int, drawn: dict) -> None:
+        listed: Counter[str] = Counter()
+        later: Counter[str] = Counter()  # the players keep these tiles, or an event adds them
+        for need in scenario["tiles"]:
+            if "back" not in need:
+                continue
+            count = need["byPlayers"].get(str(players), 0) if "byPlayers" in need else need.get("count", 0)
+            back = f"{need['back']}/{need['variant']}" if need.get("variant") in ("sea", "subterranean") else need["back"]
+            note = need.get("note") or ""
+            note = note if isinstance(note, str) else note["en"]
+            listed[back] += count
+            if re.match(r"Not placed|Not part|.*Set aside", note):
+                later[back] += count
+        placed = Counter(tile["back"] for tile in drawn["tiles"] if not tile.get("pale"))
+        if placed + later != listed:
+            raise ContentError(f"{where}: {dict(placed)} tiles are drawn for {players} players, the scenario lists {dict(listed)}, of these later {dict(later)}")
+
     # ------------------------------------------------------------------ links
 
     def resolve_links(self) -> None:
@@ -991,7 +1202,9 @@ class Builder:
         self.scenarios()
         self.tutorial()
         self.tournament()
+        self.maps()
         self.resolve_links()
+        self.picture_files()
 
     def write(self, out: Path) -> None:
         rendered = {f"{name}.json": json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n"

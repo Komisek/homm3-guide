@@ -186,6 +186,8 @@ data class GuideTable(
 
 // ---------------------------------------------------------------------------------------------- units, heroes, towns
 
+// "pics" are ids of pictures, see Pictures.kt: the front first, then the reverse where a document shows it.
+
 @Serializable
 data class Cost(val gold: Int = 0, val materials: Int = 0, val valuables: Int = 0) {
     operator fun plus(other: Cost) = Cost(gold + other.gold, materials + other.materials, valuables + other.valuables)
@@ -242,6 +244,11 @@ data class GameUnit(
     val tradingPostPrice: Int? = null,
     val copies: Int? = null,
     val cites: List<Cite> = emptyList(),
+    val pics: List<String> = emptyList(),
+    /** The Pack side: a picture of the community, since no official document shows one in full. */
+    val pack: String? = null,
+    /** An official picture that shows the Pack sides of the whole faction, each of them very small. */
+    val leaflet: String? = null,
 ) {
     operator fun get(lang: Lang): String = if (lang == Lang.CS) nameCs ?: name else name
 
@@ -268,6 +275,7 @@ data class Hero(
     val pairVerified: Boolean = false,
     val cites: List<Cite> = emptyList(),
     val uncertain: List<String> = emptyList(),
+    val pics: List<String> = emptyList(),
 ) {
     val isMagic: Boolean get() = affinity.equals("magic", ignoreCase = true)
 
@@ -276,7 +284,13 @@ data class Hero(
 }
 
 @Serializable
-data class Building(val name: String, val slot: Int? = null, val cost: Cost, val uncertain: List<String> = emptyList())
+data class Building(
+    val name: String,
+    val slot: Int? = null,
+    val cost: Cost,
+    val uncertain: List<String> = emptyList(),
+    val pics: List<String> = emptyList(),
+)
 
 @Serializable
 data class TownIncome(
@@ -294,6 +308,7 @@ data class Town(
     val buildings: List<Building> = emptyList(),
     val income: TownIncome? = null,
     val incomeState: String,
+    val pics: List<String> = emptyList(),
 ) {
     operator fun get(lang: Lang): String = if (lang == Lang.CS) nameCs ?: faction else faction
 }
@@ -310,6 +325,7 @@ data class MapTile(
     val element: String? = null,
     val note: LText? = null,
     val cites: List<Cite> = emptyList(),
+    val pics: List<String> = emptyList(),
 )
 
 @Serializable
@@ -323,6 +339,7 @@ data class MapLocation(
     val rulings: List<String> = emptyList(),
     val related: List<Link> = emptyList(),
     val blocks: List<Block>,
+    val pics: List<String> = emptyList(),
 )
 
 @Serializable
@@ -335,6 +352,7 @@ data class GameSymbol(
     val cites: List<Cite> = emptyList(),
     val products: List<String> = emptyList(),
     val related: List<Link> = emptyList(),
+    val pics: List<String> = emptyList(),
 )
 
 @Serializable
@@ -387,19 +405,29 @@ data class ComponentSection(
     }
 }
 
-/** [family] is only set when the part belongs somewhere else than the rest of its section. */
+/**
+ * [family] is only set when the part belongs somewhere else than the rest of its section. A set of building tiles has the fronts
+ * of all its tiles in [pics], then the reverse sides.
+ */
 @Serializable
-data class ComponentItem(val name: LText, val count: Int? = null, val page: Int? = null, val family: String? = null)
+data class ComponentItem(
+    val name: LText,
+    val count: Int? = null,
+    val page: Int? = null,
+    val family: String? = null,
+    val pics: List<String> = emptyList(),
+)
 
 @Serializable
 data class ComponentIssue(val product: String, val page: Int, val text: LText)
 
 @Serializable
-data class Tray(val id: String, val box: String, val guide: String, val page: Int, val cavities: List<Cavity>)
+data class Tray(val id: String, val box: String, val guide: String, val page: Int, val cavities: List<Cavity>, val pic: String? = null)
 
 /**
  * A place for a model in a tray insert. [group] is the faction, or the heading of the Trays Guide, which then has a
- * [groupName]. [unit] is the id of the unit card.
+ * [groupName]. [unit] is the id of the unit card. [at] are the places of its code in the picture of the tray, each as x and y in
+ * 1/10000 of the picture.
  */
 @Serializable
 data class Cavity(
@@ -411,6 +439,7 @@ data class Cavity(
     val product: String? = null,
     val unit: String? = null,
     val note: LText? = null,
+    val at: List<List<Int>> = emptyList(),
 )
 
 // ---------------------------------------------------------------------------------------------- numbers for the engine

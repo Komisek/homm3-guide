@@ -93,6 +93,22 @@ sg-regular/miniatures-p31 > Wound Tokens 3/5 | plastic-tokens | Damage tokens 3/
 sg-regular/miniatures-p31 > Paralyze/Defense Tokens | plastic-tokens | Paralysis/Defense tokens | Žetony ochromení/obrany
 sg-regular/miniatures-p31 > Retaliation Tokens | plastic-tokens | Retaliation tokens | Žetony odvetného útoku
 
+# Parts whose caption in the guide does not fit the picture, named after the picture. component-slips.txt says what is printed.
+rampart/ability-card-p3 > Offense | might-magic-cards | Artillery | Artillery
+rampart/ability-card-p3 > Armorer | might-magic-cards | First Aid | First Aid
+cove/statistics-card-p10 > Defense | might-magic-cards | Power | Moc
+inferno/map-tile-p17 > Inferno Far Tile (F13) | map-tiles | Inferno Far Tile (F16) | Inferno: daleký dílek F16
+inferno/map-tile-p17 > Inferno Far Tile (F14) | map-tiles | Inferno Far Tile (F17) | Inferno: daleký dílek F17
+inferno/map-tile-p17 > Inferno Far Tile (F15) | map-tiles | Inferno Far Tile (F18) | Inferno: daleký dílek F18
+conflux/map-tile-p20 > Conflux Starting Tile (S5) | map-tiles | Conflux Starting Tile (S8) | Conflux: startovní dílek S8
+conflux/town-board-tiles-p19 > Inferno Town Board | town-boards | Conflux Town Board | Conflux: deska města
+conflux/town-board-tiles-p19 > Inferno Town Board Tiles | town-boards | Conflux Town Board Tiles | Conflux: dílky budov
+cove/map-tile-p19 > Elemental Near Fire (N22) | map-tiles | Cove Near Tile (N22) | Cove: blízký dílek N22
+sg-regular/map-tile-p24 > Stretch Goals Near Tile (#F11) | map-tiles | Stretch Goals Far Tile (#F11) | Stretch Goals: daleký dílek #F11
+sg-regular/map-tile-p24 > Stretch Goals Near Tile (#F12) | map-tiles | Stretch Goals Far Tile (#F12) | Stretch Goals: daleký dílek #F12
+sg-regular/map-tile-p24 > Stretch Goals Near Tile (#F13) | map-tiles | Stretch Goals Far Tile (#F13) | Stretch Goals: daleký dílek #F13
+sg-regular/book-p27 > Stronghold Mission Book | books | Additional Content Mission Book | Kniha misí: Additional Content
+
 # The same for whole sections, named by their id
 naval-battles/book-p7 | naval | Books | Knihy
 naval-battles/dice-p9 | naval | Dice | Kostky

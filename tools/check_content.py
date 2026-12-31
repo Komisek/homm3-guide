@@ -9,7 +9,9 @@ Usage: tools/check_content.py [--against DIR ...]
 4. Links inside texts lead somewhere.
 5. No Czech text uses a word of content/wrong-terms.txt, for which the official Czech Rulebook has another one.
 6. The project holds no PDF, scan, photo or font. The only pictures are screenshots of the app itself, in docs/screenshots.
-7. With --against: no text shares a run of 8 or more words with the reference texts in DIR (plain .txt files of the
+7. Every unit, hero, town, building, tile, location, symbol, part of the catalogue and tray has a picture reference, every
+   scenario with a map has its drawing, and every reference leads to an area of a page or to an address of a known site.
+8. With --against: no text shares a run of 8 or more words with the reference texts in DIR (plain .txt files of the
    official books, which are not part of this project). Long lists of names are not counted.
 """
 from __future__ import annotations
@@ -108,6 +110,69 @@ def references(folders: list[Path], size: int) -> dict[int, str]:
     return runs
 
 
+def pictures(files: dict) -> tuple[list[str], dict[str, tuple[int, int]]]:
+    """What is wrong with the picture references, and for every kind of entry: how many have a picture, how many there are."""
+    data = files["pictures.json"]
+    problems, count = [], {}
+    used: set[str] = set()
+
+    def covered(kind: str, entries: list[tuple[str, list[str]]]) -> None:
+        for name, pics in entries:
+            used.update(pics)
+            if not pics:
+                problems.append(f"{kind} {name}: no picture reference")
+            problems.extend(f"{kind} {name}: unknown picture '{p}'" for p in pics if p not in data["pictures"])
+        count[kind] = (sum(1 for _, pics in entries if pics), len(entries))
+
+    units, trays = files["units.json"], files["trays.json"]
+    covered("units", [(u["id"], u.get("pics", [])) for u in units])
+    covered("heroes", [(h["id"], h.get("pics", [])) for h in files["heroes.json"]])
+    covered("towns", [(t["faction"], t.get("pics", [])) for t in files["towns.json"]])
+    covered("buildings", [(f"{t['faction']} {b['name']}", b.get("pics", [])) for t in files["towns.json"] for b in t["buildings"]])
+    covered("tiles", [(t["id"], t.get("pics", [])) for t in files["tiles.json"]])
+    covered("locations", [(x["id"], x.get("pics", [])) for x in files["locations.json"]])
+    covered("symbols", [(s["id"], s.get("pics", [])) for s in files["symbols.json"]])
+    covered("catalogue parts", [(f"{s['id']} {i['name']}", i.get("pics", [])) for p in files["components.json"]["products"]
+                                for s in p["sections"] for i in s["items"]])
+    covered("trays", [(t["id"], [t["pic"]] if "pic" in t else []) for t in trays])
+    cavities = [(f"{t['id']} {c['code']}", c.get("at", [])) for t in trays for c in t["cavities"]]
+    problems += [f"compartment {name}: no place on the picture of the tray" for name, at in cavities
+                 if not at or any(not 0 < v < 10000 for point in at for v in point)]
+    count["compartments"] = (sum(1 for _, at in cavities if at), len(cavities))
+    packs = [u for u in units if u["side"] == "few"]
+    problems += [f"unit {u['id']}: no Pack side" for u in packs if u.get("pack") not in data["web"]]
+    count["Pack sides (web site)"] = (sum(1 for u in packs if u.get("pack") in data["web"]), len(packs))
+    scenarios = [s["id"] for name, items in files.items() if name.startswith("scenarios/") for s in items]
+    maps = files["maps.json"]
+    problems += [f"scenario {id_}: no drawing of the map" for id_ in scenarios if not maps.get(id_)]
+    count["maps of scenarios"] = (sum(1 for id_ in scenarios if maps.get(id_)), len(scenarios))
+    used |= {f["pic"] for figures in files["figures.json"].values() for f in figures} | {m["pic"] for all_ in maps.values() for m in all_}
+    used |= {u["leaflet"] for u in units if "leaflet" in u}
+    problems += [f"picture {id_}: used by nothing" for id_ in sorted(set(data["pictures"]) - used)]
+    problems += [f"picture {id_}: used, but unknown" for id_ in sorted(used - set(data["pictures"]))]
+
+    registry = {d["id"]: d for d in files["sources.json"]["documents"]}
+    for document in data["documents"]:
+        known = registry.get(document["id"])
+        if not known or known["url"] != document["url"] or not re.fullmatch(r"https://archon-studio\.com/files/\S+\.pdf", document["url"]):
+            problems.append(f"document {document['id']}: no official address")
+        elif known["pages"] != document["pages"] or not re.fullmatch(r"[0-9a-f]{64}", document["sha256"]) or document["bytes"] <= 0:
+            problems.append(f"document {document['id']}: pages, size or SHA-256 are wrong")
+    for id_, picture in data["pictures"].items():
+        left, top, right, bottom = picture["at"]
+        document = data["documents"][picture["doc"]]
+        if not (0 <= left < right <= 10000 and 0 <= top < bottom <= 10000):
+            problems.append(f"picture {id_}: the area {picture['at']} is not on the page")
+        if not 0 <= picture["page"] < document["pages"] or not id_.startswith(f"{document['id']}/{picture['page'] + 1}/"):
+            problems.append(f"picture {id_}: wrong page {picture['page']}")
+        if not re.fullmatch(r"[0-9a-f]{64}", picture["print"]):
+            problems.append(f"picture {id_}: the fingerprint is broken")
+    for id_, picture in data["web"].items():
+        if not re.fullmatch(r"https://\S+/", data["sites"][picture["site"]]["files"]) or not re.fullmatch(r"[\w-]+\.webp", picture["file"]):
+            problems.append(f"picture {id_}: no address")
+    return problems, count
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--against", type=Path, nargs="*", default=[], help="folders or files with reference texts")
@@ -154,6 +219,9 @@ def main() -> int:
     for english in sorted(exceptions - used):
         problems.append(f"content/number-exceptions.txt: not needed: {english[:70]}")
 
+    found, count = pictures({name: json.loads(data) for name, data in expected.items()})
+    problems += found
+
     for name in project_files():
         if Path(name).suffix.lower() in PICTURES and not name.startswith(SCREENSHOTS):
             problems.append(f"{name}: no official or foreign pictures and documents in this project")
@@ -172,6 +240,7 @@ def main() -> int:
 
     for problem in problems:
         print("ERROR:", problem)
+    print("with a picture: " + ", ".join(f"{have}/{all_} {kind}" for kind, (have, all_) in count.items()))
     print(f"{checked} texts checked, {len(problems)} problems")
     return 1 if problems else 0
 

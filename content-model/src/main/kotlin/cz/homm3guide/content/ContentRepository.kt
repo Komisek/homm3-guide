@@ -43,6 +43,15 @@ class ContentRepository(private val source: ContentSource, private val json: Jso
     val storage: StorageProfile by file("storage.json")
     val scenarioHeads: List<ScenarioHead> by file("scenario-index.json")
     val tutorial: Tutorial by file("tutorial.json")
+
+    /** Where the pictures of the components can be found. */
+    val pictures: PictureBook by file("pictures.json")
+
+    /** Explaining pictures by the place that shows them, for example "rules/combat/siege", "setup/map" or "location/mine". */
+    val figures: Map<String, List<Figure>> by file("figures.json")
+
+    /** The drawn maps of a scenario, one for every number of players that has a map of its own. */
+    val maps: Map<String, List<ScenarioMap>> by file("maps.json")
     private val componentFile = file<ComponentCatalogue>("components.json")
     val components: ComponentCatalogue by componentFile
 
