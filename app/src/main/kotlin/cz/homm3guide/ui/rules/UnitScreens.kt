@@ -196,7 +196,7 @@ private fun UnitPictures(unit: GameUnit) {
     )
     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
         PictureRow(pictures, height = 176.dp, icon = "people", showTitles = true)
-        if (unit.hasPackSide && pack == null && unit.pics.all { isOnDevice(it) }) {
+        if (unit.pack != null && pack == null && unit.pics.all { isOnDevice(it) }) {
             val navigator = LocalNavigator.current
             Text(stringResource(R.string.unit_pack_wiki), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             TextButton(onClick = { navigator.open(Route.Pictures) }) { Text(stringResource(R.string.pictures_missing_open)) }

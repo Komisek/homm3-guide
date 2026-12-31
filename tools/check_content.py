@@ -139,7 +139,7 @@ def pictures(files: dict) -> tuple[list[str], dict[str, tuple[int, int]]]:
     problems += [f"compartment {name}: no place on the picture of the tray" for name, at in cavities
                  if not at or any(not 0 < v < 10000 for point in at for v in point)]
     count["compartments"] = (sum(1 for _, at in cavities if at), len(cavities))
-    packs = [u for u in units if u["side"] == "few"]
+    packs = [u for u in units if u["side"] == "few"] if data["sites"] else []
     problems += [f"unit {u['id']}: no Pack side" for u in packs if u.get("pack") not in data["web"]]
     count["Pack sides (web site)"] = (sum(1 for u in packs if u.get("pack") in data["web"]), len(packs))
     scenarios = [s["id"] for name, items in files.items() if name.startswith("scenarios/") for s in items]

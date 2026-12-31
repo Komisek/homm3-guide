@@ -322,8 +322,10 @@ class Builder:
         self.files["pictures"] = {"format": PICTURE_FORMAT, "documents": documents, "pictures": pictures, "sites": sites, "web": web}
 
     def _web_pictures(self) -> tuple[list[dict], dict[str, dict]]:
-        """The Pack sides of the Unit cards, which no PDF shows well enough: addresses on a web site, nothing more."""
+        """The Pack sides of the Unit cards, which no PDF shows well enough: addresses on a web site, nothing more. Without wiki.txt there are none."""
         folder = CONTENT / "pictures"
+        if not (folder / "wiki.txt").exists():
+            return [], {}
         measured = json.loads((folder / "wiki-measured.json").read_text(encoding="utf-8"))
         records = read_records(folder / "sites.txt")
         order = {r.id: n for n, r in enumerate(records)}

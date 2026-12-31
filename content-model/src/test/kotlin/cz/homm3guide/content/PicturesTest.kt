@@ -193,7 +193,8 @@ class PicturesTest {
         assertEquals(book.web.keys, withPack.map { it.pack }.toSet())
         assertEquals(book.web.size, withPack.size)
         for (unit in withPack) assertTrue(unit.id, unit.kind == UnitKind.FACTION || unit.kind == UnitKind.SUMMONED)
-        content.units.filter { it.hasPackSide }.forEach { assertNotNull("${it.id} has no picture of the Pack side", it.pack) }
+        // Either all of them or, without the site, none.
+        if (book.sites.isNotEmpty()) content.units.filter { it.hasPackSide }.forEach { assertNotNull("${it.id} has no picture of the Pack side", it.pack) }
         for ((id, picture) in book.web) {
             val site = book.sites[picture.site]
             assertEquals(id, "${site.id}/${picture.file}", id)

@@ -123,8 +123,13 @@ class KitFinderTest {
         assertEquals(listOf("? Liches, Few side up", "? Vampires, Few side up"), units("mb-core/unholy-quest", seat("Necropolis")).values.single())
         // The pictures of Pack sides come from another source. Without them the card is shown from the front.
         val pack = plan("mb-stronghold/harvest", seat("Stronghold")).step("combat-board").parts[0].take.last().parts.first()
-        assertTrue(pack.pic in content.pictures.web)
-        assertEquals(content.unit("stronghold/stronghold/goblins")!!.pics.first(), pack.instead)
+        val front = content.unit("stronghold/stronghold/goblins")!!.pics.first()
+        if (content.pictures.sites.isEmpty()) {
+            assertEquals(front to null, pack.pic to pack.instead)
+        } else {
+            assertTrue(pack.pic in content.pictures.web)
+            assertEquals(front, pack.instead)
+        }
         // A scenario without printed units shows none.
         assertTrue(plan(null, castle).step("combat-board").parts[0].take.none { it.isAtHand })
     }

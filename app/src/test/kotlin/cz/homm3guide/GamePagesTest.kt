@@ -199,7 +199,9 @@ class GamePicturesTest : GamePagesTest() {
     fun `the values of a card are typed in with the card in view`() {
         fight(games.siege().started())
         tap("Anna · Tlupa")
-        fun cards() = compose.onAllNodes(hasContentDescription("Halapartníci · Tlupa", ignoreCase = true) and !hasAnyAncestor(hasTestTag("list"))).fetchSemanticsNodes().size
+        // Without a site for the Pack sides there is only the front, and its name says so.
+        val side = if (guide.pictures.book.sites.isEmpty()) "Hrstka" else "Tlupa"
+        fun cards() = compose.onAllNodes(hasContentDescription("Halapartníci · $side", ignoreCase = true) and !hasAnyAncestor(hasTestTag("list"))).fetchSemanticsNodes().size
         assertEquals(1, cards())
         press("Zadat hodnoty z karty")
         assertEquals("the sheet for the numbers shows it again", 2, cards())

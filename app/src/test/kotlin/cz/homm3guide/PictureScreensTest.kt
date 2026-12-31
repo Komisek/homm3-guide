@@ -96,9 +96,11 @@ class PictureScreensTest : AppTest() {
         // The own products are chosen, the others are not.
         compose.onAllNodes(hasText("Rampart", substring = true) and isToggleable()).onFirst().performClick()
         compose.waitForIdle()
-        find("Obrázky z fanouškovské wiki")
-        press("Obrázky z fanouškovské wiki")
-        waitFor { !guide.data.value!!.settings.picturesFromWeb }
+        if (pictures.book.sites.isNotEmpty()) {
+            find("Obrázky z fanouškovské wiki")
+            press("Obrázky z fanouškovské wiki")
+            waitFor { !guide.data.value!!.settings.picturesFromWeb }
+        }
         load()
         assertEquals("the site of the fans is not asked", ids("core", "intro", "trays").filter { it in pictures.book.pictures }.toSet(), pictures.available.value)
     }
@@ -203,7 +205,7 @@ class PictureScreensTest : AppTest() {
         picture("pictures-page-english")
         find("Download over Wi-Fi only").assertExists()
         find("Where the pictures come from").assertExists()
-        find("The site states no licence and no terms of use.").assertExists()
+        for (site in pictures.book.sites) find(site.note.en).assertExists()
         picture("pictures-page-english-end")
     }
 }

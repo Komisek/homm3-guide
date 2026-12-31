@@ -105,7 +105,7 @@ fun UnitBadge(unit: GameUnit, pack: Boolean = false, height: Dp = 60.dp) {
 @Composable
 fun GameUnit.sides(): List<Shown> {
     val name = this[LocalGuide.current.lang]
-    val front = pics.shownAs(if (pack == null) name else "$name · ${stringResource(R.string.side_few)}")
+    val front = pics.shownAs(if (hasPackSide || pack != null) "$name · ${stringResource(R.string.side_few)}" else name)
     return listOfNotNull(front, pack?.let { Shown(it, "$name · ${stringResource(R.string.side_pack)}") })
 }
 

@@ -40,12 +40,14 @@ class ReferencePicturesTest : AppTest() {
         picture("units-pictures")
         tap("Gryfové")
         findPicture("Strana hrstka")
-        findPicture("Tlupa").performClick()
-        compose.waitForIdle()
-        // The enlarged picture names the web site that it comes from.
-        compose.onNode(hasText("wiki", substring = true) and hasAnyAncestor(hasTestTag("viewer"))).assertExists()
-        picture("unit-pack-large")
-        back()
+        if (guide.pictures.book.sites.isNotEmpty()) {
+            findPicture("Tlupa").performClick()
+            compose.waitForIdle()
+            // The enlarged picture names the web site that it comes from.
+            compose.onNode(hasText("wiki", substring = true) and hasAnyAncestor(hasTestTag("viewer"))).assertExists()
+            picture("unit-pack-large")
+            back()
+        }
         back()
         back()
 
