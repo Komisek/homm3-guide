@@ -15,10 +15,18 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.WindowInsetsSides
+import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.isImeVisible
+import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.systemBars
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -44,6 +52,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -136,23 +145,30 @@ private fun Frame(controller: NavHostController, navigator: Navigator) {
         if (chosen == tab) navigator.backToStart(chosen) else navigator.open(chosen)
         tab = chosen
     }
-    BoxWithConstraints(Modifier.fillMaxSize()) {
+    // In landscape a camera or the buttons of the system may be at the sides. The bars of the app take care of the top and the bottom.
+    BoxWithConstraints(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))) {
         if (maxWidth >= WIDE) {
+            val bars = WindowInsets.systemBars.asPaddingValues()
+            val scale = sideLabelScale(maxHeight - bars.calculateTopPadding() - bars.calculateBottomPadding())
             Row {
                 NavigationRail {
-                    Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp, Alignment.CenterVertically)) {
+                    Column(
+                        Modifier.weight(1f).verticalScroll(rememberScrollState()),
+                        verticalArrangement = Arrangement.spacedBy(4.dp, Alignment.CenterVertically),
+                    ) {
                         for (item in Tab.entries) {
                             NavigationRailItem(
                                 selected = item == tab,
                                 onClick = { select(item) },
                                 icon = { GuideIcon(item.icon) },
-                                label = { Text(stringResource(item.label)) },
+                                label = { TabLabel(stringResource(item.label), scale) },
                                 modifier = Modifier.testTag("tab-${item.name}"),
                             )
                         }
                     }
                 }
-                Screens(controller, Modifier.weight(1f).imePadding())
+                // No bar of the app stands below the page here.
+                Screens(controller, Modifier.weight(1f).windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Bottom)))
             }
         } else {
             Column {
@@ -165,7 +181,7 @@ private fun Frame(controller: NavHostController, navigator: Navigator) {
                                 selected = item == tab,
                                 onClick = { select(item) },
                                 icon = { GuideIcon(item.icon) },
-                                label = { TabLabel(stringResource(item.label)) },
+                                label = { TabLabel(stringResource(item.label), LocalConfiguration.current.screenWidthDp / 360f) },
                                 modifier = Modifier.testTag("tab-${item.name}"),
                             )
                         }
@@ -176,12 +192,17 @@ private fun Frame(controller: NavHostController, navigator: Navigator) {
     }
 }
 
-/** The names of the five tabs share one line, so on a small screen they cannot grow as far as the other texts. */
+/**
+ * How far the names of the tabs can grow at the side, where all five stand below each other in [height]. A tab takes 40 dp and a line
+ * of 16 sp; gaps and edges take 24 dp. More than 1.3 would not fit into the width.
+ */
+private fun sideLabelScale(height: Dp): Float = (((height - 24.dp) / Tab.entries.size - 40.dp) / 16.dp).coerceIn(1f, 1.3f)
+
+/** The names of the five tabs share little room, so on a small screen they cannot grow as far as the other texts. */
 @Composable
-private fun TabLabel(text: String) {
+private fun TabLabel(text: String, maxScale: Float) {
     val density = LocalDensity.current
-    val scale = min(density.fontScale, LocalConfiguration.current.screenWidthDp / 360f)
-    CompositionLocalProvider(LocalDensity provides Density(density.density, scale)) {
+    CompositionLocalProvider(LocalDensity provides Density(density.density, min(density.fontScale, maxScale))) {
         Text(text, maxLines = 1, overflow = TextOverflow.Ellipsis, letterSpacing = 0.sp)
     }
 }

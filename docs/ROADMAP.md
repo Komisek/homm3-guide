@@ -25,7 +25,8 @@ reader. That is most of the work before version 1.0.
 ### Needs the game, a phone or a decision by the owner of the project
 
 - [ ] **Try the app on a real phone.** It was only tested on the JVM (simulated Android 8 and 15), because this machine cannot run an emulator.
-      The optimised release version has been built but never started.
+      The optimised release build was started there too, once and by hand: a setup, a backup, a second start and random taps found no fault of
+      the optimisation. The APK itself has never run anywhere.
 - [ ] **Accessibility by hand:** TalkBack, a small phone, the largest text. The tests make sure that every button has a name and that no text is cut;
       whether the reading order makes sense can only be heard.
 - [ ] **Table tests** with the real game: 1. Introduction Scenario from the box to the last round; 2. a Clash scenario with an expansion
@@ -70,7 +71,7 @@ reader. That is most of the work before version 1.0.
 | Effects of the buildings | They are printed only on the Town Boards; the data has names and costs. |
 | Own photos of places in the boxes | Optional in the specification ("later"). It needs storage for pictures and a place in the backup file. |
 | Notes for a whole campaign | Results and what is carried over are kept per scenario; a free log can follow if somebody misses it. |
-| Tests of the optimised release build | They need a device or an emulator. |
+| Automatic tests of the optimised release build | They need a device or an emulator. So far its classes ran only once on the JVM. |
 | App store | First GitHub Releases. The rules of a store about other people's brands must be read before. |
 
 ## Not planned

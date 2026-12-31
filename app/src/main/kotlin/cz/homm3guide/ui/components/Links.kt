@@ -30,8 +30,12 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.res.stringResource
@@ -196,14 +200,17 @@ private fun TileCard(tile: GridTile, modifier: Modifier) {
     }
 }
 
-/** A search field that filters the list below it. */
+/** A search field that filters the list below it. With [opensKeyboard] one can type at once when the page opens with an empty field. */
 @Composable
-fun FilterField(value: String, onChange: (String) -> Unit, label: String, modifier: Modifier = Modifier) {
-    val focus = LocalFocusManager.current
+fun FilterField(value: String, onChange: (String) -> Unit, label: String, modifier: Modifier = Modifier, opensKeyboard: Boolean = false) {
+    val manager = LocalFocusManager.current
+    val focus = remember { FocusRequester() }
+    // This belongs next to the field. The header of a page is composed later than the page, so a page could ask for the focus too early and crash.
+    if (opensKeyboard) LaunchedEffect(Unit) { if (value.isEmpty()) focus.requestFocus() }
     OutlinedTextField(
         value = value,
         onValueChange = onChange,
-        modifier = modifier.fillMaxWidth(),
+        modifier = modifier.fillMaxWidth().focusRequester(focus),
         placeholder = { Text(label) },
         leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
         trailingIcon = {
@@ -214,7 +221,7 @@ fun FilterField(value: String, onChange: (String) -> Unit, label: String, modifi
         singleLine = true,
         shape = MaterialTheme.shapes.large,
         keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
-        keyboardActions = KeyboardActions(onSearch = { focus.clearFocus() }),
+        keyboardActions = KeyboardActions(onSearch = { manager.clearFocus() }),
     )
 }
 

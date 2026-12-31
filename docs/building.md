@@ -48,6 +48,9 @@ the real drawing code. They need no emulator.
   fails for crashes, empty pages, leftovers such as `null` or `{name}`, cut texts and buttons without a name for screen readers.
 * The other screen tests play: setup, rounds, Combat, sieges, putting away, boxes, settings.
 * `OldAndroidTest` repeats the main paths on Android 8, the oldest supported version.
+* `EdgesTest` turns the phone: cameras, system buttons and low windows with the largest letters.
+* `WithoutDrawingTest` opens every kind of page without the test rule of Compose. That rule lays out a page before its effects run and so
+  hides mistakes in the order.
 * `SavedDataTest` reads a backup that version 0.8.0 wrote, with a value in every field. An update must still be able to read it, so never
   change that file. When saved data gets new fields, add a second file from the new version.
 

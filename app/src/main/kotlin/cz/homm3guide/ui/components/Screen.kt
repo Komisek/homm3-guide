@@ -36,6 +36,7 @@ import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -125,7 +126,10 @@ fun Screen(
     }
 }
 
-private const val TITLE_LINES = 2
+/** Two lines for a title; one in a low window, such as a phone in landscape, where the page needs the room. */
+@Composable
+@ReadOnlyComposable
+private fun titleLines(): Int = if (LocalConfiguration.current.screenHeightDp < 480) 1 else 2
 
 /** The sizes of a title, from the largest on. */
 @Composable
@@ -137,7 +141,7 @@ private fun titleSizes(): List<TextStyle> = with(MaterialTheme.typography) { lis
 @ReadOnlyComposable
 private fun titleHeight(): Dp {
     val style = titleSizes().first()
-    return with(LocalDensity.current) { style.fontSize.toDp() } * (style.lineHeight.value / style.fontSize.value) * TITLE_LINES
+    return with(LocalDensity.current) { style.fontSize.toDp() } * (style.lineHeight.value / style.fontSize.value) * titleLines()
 }
 
 /** The title in the largest letters that let it be read to the end. */
@@ -145,9 +149,10 @@ private fun titleHeight(): Dp {
 private fun ScreenTitle(title: String) = BoxWithConstraints {
     val measurer = rememberTextMeasurer()
     val sizes = titleSizes()
-    val style = remember(title, constraints.maxWidth, LocalDensity.current) {
+    val lines = titleLines()
+    val style = remember(title, lines, constraints.maxWidth, LocalDensity.current) {
         val width = Constraints(maxWidth = constraints.maxWidth)
-        sizes.firstOrNull { !measurer.measure(title, it, maxLines = TITLE_LINES, constraints = width).didOverflowHeight } ?: sizes.last()
+        sizes.firstOrNull { !measurer.measure(title, it, maxLines = lines, constraints = width).didOverflowHeight } ?: sizes.last()
     }
-    Text(title, maxLines = TITLE_LINES, overflow = TextOverflow.Ellipsis, style = style, modifier = Modifier.semantics { heading() })
+    Text(title, maxLines = lines, overflow = TextOverflow.Ellipsis, style = style, modifier = Modifier.semantics { heading() })
 }

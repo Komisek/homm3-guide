@@ -12,15 +12,11 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SuggestionChip
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.focus.FocusRequester
-import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringArrayResource
@@ -69,8 +65,6 @@ fun FindScreen() {
             Found(query, kinds, app.parts.find(query))
         }
     }
-    val focus = remember { FocusRequester() }
-    LaunchedEffect(Unit) { if (query.isEmpty()) focus.requestFocus() }
     Screen(
         title = stringResource(R.string.find_component),
         showSearch = false,
@@ -78,7 +72,7 @@ fun FindScreen() {
         spacing = 8,
         header = {
             Box(Modifier.padding(horizontal = 16.dp)) {
-                FilterField(query, { query = it }, stringResource(R.string.find_field), Modifier.focusRequester(focus).testTag("query"))
+                FilterField(query, { query = it }, stringResource(R.string.find_field), Modifier.testTag("query"), opensKeyboard = true)
             }
         },
     ) {

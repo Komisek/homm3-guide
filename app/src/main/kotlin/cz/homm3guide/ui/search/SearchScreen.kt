@@ -17,15 +17,11 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SuggestionChip
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.focus.FocusRequester
-import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.res.stringResource
@@ -65,13 +61,11 @@ fun SearchScreen(initial: String) {
     var query by rememberSaveable { mutableStateOf(initial) }
     var type by rememberSaveable { mutableStateOf<DocType?>(null) }
     var onlyOwned by rememberSaveable { mutableStateOf(false) }
-    val focus = remember { FocusRequester() }
     val result: SearchResult? = rememberResult(listOf(query, onlyOwned, guide)) {
         if (query.isBlank()) return@rememberResult null
         delay(TYPING_PAUSE)
         app.search.find(query, guide.lang, guide.profile, guide.filter, onlyOwned)
     }
-    LaunchedEffect(Unit) { if (query.isEmpty()) focus.requestFocus() }
     Screen(
         title = stringResource(R.string.search),
         showSearch = false,
@@ -79,7 +73,7 @@ fun SearchScreen(initial: String) {
         spacing = 8,
         header = {
             Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                FilterField(query, { query = it }, stringResource(R.string.search_hint), Modifier.focusRequester(focus).testTag("query"))
+                FilterField(query, { query = it }, stringResource(R.string.search_hint), Modifier.testTag("query"), opensKeyboard = true)
                 result?.takeIf { it.hits.isNotEmpty() || onlyOwned }?.let { found ->
                     Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         if (guide.owned.isNotEmpty()) FilterChip(onlyOwned, { onlyOwned = !onlyOwned }, { Text(stringResource(R.string.search_only_owned)) })
