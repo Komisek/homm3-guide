@@ -64,6 +64,7 @@ import cz.homm3guide.ui.drawings.factionColor
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
 import cz.homm3guide.ui.pictures.SmallToken
+import cz.homm3guide.ui.scenarios.MapPreview
 import cz.homm3guide.ui.scenarios.lengthText
 import cz.homm3guide.ui.scenarios.modeIcon
 import cz.homm3guide.ui.scenarios.modeName
@@ -209,7 +210,7 @@ private fun ScenarioPicker(onClose: () -> Unit, onPick: (String?) -> Unit) {
         }
         val found = guide.content.scenarioHeads.filter { containsWords(query, it.title, it.campaign?.name) }
         items(found, key = { it.id }) { head ->
-            NavRow(head.title, { onPick(head.id) }, subtitle = scenarioFacts(head), icon = modeIcon(head.mode), muted = guide.filter.missing(head.products).isNotEmpty())
+            NavRow(head.title, { onPick(head.id) }, subtitle = scenarioFacts(head), icon = modeIcon(head.mode), muted = guide.filter.missing(head.products).isNotEmpty(), trailing = { MapPreview(head.id) })
         }
     }
 }

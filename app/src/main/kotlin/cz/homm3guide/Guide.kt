@@ -134,7 +134,7 @@ class Guide(context: Context, networks: Networks? = null, tools: PictureTools? =
         with(content) {
             listOf<() -> Any?>(
                 { articles }, { rulings }, { faq }, { glossary }, { units }, { heroes }, { towns }, { locations }, { symbols }, { storage },
-                { listOf(products, sources, scenarioHeads, tiles, trays, setup, modules, phrases, tables, engine) }, { listOf(pictures, figures) },
+                { listOf(products, sources, scenarioHeads, tiles, trays, setup, modules, phrases, tables, engine) }, { listOf(pictures, figures, maps, kits) },
             ).map { load -> async(Dispatchers.Default) { load() } }.forEach { it.await() }
         }
     }

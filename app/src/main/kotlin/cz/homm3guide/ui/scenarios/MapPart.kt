@@ -4,11 +4,13 @@
 package cz.homm3guide.ui.scenarios
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.size
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -21,6 +23,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
 import cz.homm3guide.content.Cite
@@ -32,15 +35,20 @@ import cz.homm3guide.ui.components.Bullet
 import cz.homm3guide.ui.components.ChoiceChips
 import cz.homm3guide.ui.components.CitedText
 import cz.homm3guide.ui.components.Expandable
+import cz.homm3guide.ui.components.SHORT_LINE
+import cz.homm3guide.ui.components.lineWidth
 import cz.homm3guide.ui.drawings.Drawing
+import cz.homm3guide.ui.drawings.MapSketch
 import cz.homm3guide.ui.drawings.MarkSign
 import cz.homm3guide.ui.drawings.TileSign
 import cz.homm3guide.ui.drawings.ZoneSign
 import cz.homm3guide.ui.drawings.mapId
+import cz.homm3guide.ui.drawings.ratio
 import cz.homm3guide.ui.drawings.tileKind
 import cz.homm3guide.ui.drawings.zoneSigns
 import cz.homm3guide.ui.pictures.PictureRow
 import cz.homm3guide.ui.pictures.Shown
+import cz.homm3guide.ui.pictures.fit
 import cz.homm3guide.ui.text
 
 /** "2 players" or "2/3 players" for the numbers of players that a map is for. */
@@ -73,6 +81,16 @@ fun ScenarioMaps(scenario: String, title: String, modifier: Modifier = Modifier,
         Layout(scenario)
     }
 }
+
+/** The shape of the map at the end of a line in a list, where there is room for it. Nothing for a scenario without a printed map. */
+@Composable
+fun MapPreview(scenario: String) {
+    val map = LocalGuide.current.content.maps[scenario]?.firstOrNull() ?: return
+    if (lineWidth() < SHORT_LINE) return
+    Box(Modifier.size(PREVIEW), contentAlignment = Alignment.Center) { MapSketch(map, Modifier.size(fit(map.ratio, PREVIEW.width, PREVIEW.height))) }
+}
+
+private val PREVIEW = DpSize(64.dp, 52.dp)
 
 /** Where every tile lies, in words. The drawings refer to it, for everybody who cannot see them. */
 @Composable

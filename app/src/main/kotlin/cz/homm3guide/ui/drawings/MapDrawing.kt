@@ -124,6 +124,14 @@ internal fun MapDrawing(map: ScenarioMap, modifier: Modifier = Modifier, sharp: 
     }
 }
 
+/** The map in the size of a sign, for a list: the kinds of its tiles, its areas and the places of the Heroes, without words and pictures. */
+@Composable
+internal fun MapSketch(map: ScenarioMap, modifier: Modifier = Modifier) {
+    val scheme = MaterialTheme.colorScheme
+    val measurer = rememberTextMeasurer()
+    Canvas(modifier) { MapPen(this, measurer, scheme, map).sketch() }
+}
+
 /** A small tile as it lies on the map: its back, or a sign in the colour of its kind. */
 @Composable
 internal fun TileSign(back: String, modifier: Modifier = Modifier, width: Dp = 32.dp, isUp: Boolean = false) {
@@ -168,11 +176,7 @@ private class MapPen(
     fun draw() {
         val map = map ?: return
         val signs = zoneSigns(map.zones)
-        // The areas lie below the tiles, so that only a coloured edge is seen.
-        for (tile in map.tiles) {
-            val zone = tile.zone?.let(map.zones::get) ?: continue
-            scope.drawPath(border(place(tile.at), r), zoneColor(zone.color), style = Stroke(r * 0.85f, join = StrokeJoin.Round))
-        }
+        areas(map)
         for (tile in map.tiles) face(tile, place(tile.at), r, pictureOf(tile))
         for (mark in map.marks) mark(mark)
         for (tile in map.tiles) caption(tile, pictureOf(tile) != null)
@@ -180,6 +184,25 @@ private class MapPen(
             val zone = tile.zone ?: continue
             if (map.zones.size > 1) zone(zoneColor(map.zones[zone].color), signs[zone], badgePlace(tile), r * 0.62f)
         }
+    }
+
+    /** The areas lie below the tiles, so that only a coloured edge is seen. */
+    private fun areas(map: ScenarioMap) {
+        for (tile in map.tiles) {
+            val zone = tile.zone?.let(map.zones::get) ?: continue
+            scope.drawPath(border(place(tile.at), r), zoneColor(zone.color), style = Stroke(r * 0.85f, join = StrokeJoin.Round))
+        }
+    }
+
+    fun sketch() {
+        val map = map ?: return
+        areas(map)
+        for (tile in map.tiles) {
+            val outline = border(place(tile.at), r)
+            scope.drawPath(outline, tileColors(scheme, tile.back).first)
+            scope.drawPath(outline, scheme.outline, style = Stroke(r * 0.24f, join = StrokeJoin.Round))
+        }
+        for (mark in map.marks) if (mark.kind == MarkKind.HERO) for (at in mark.at) scope.drawCircle(scheme.primary, r * 1.2f, place(at))
     }
 
     /** The places of all marks. Words and badges make room for them. */

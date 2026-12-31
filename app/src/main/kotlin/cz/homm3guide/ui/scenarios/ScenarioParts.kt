@@ -86,6 +86,9 @@ fun ScenarioRow(head: ScenarioHead, number: Int? = null, result: (@Composable ()
         ).distinct().joinToString(" · "),
         icon = modeIcon(head.mode),
         muted = missing.isNotEmpty(),
-        trailing = result,
+        trailing = {
+            MapPreview(head.id)
+            result?.invoke()
+        },
     )
 }
