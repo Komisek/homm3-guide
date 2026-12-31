@@ -70,6 +70,7 @@ if [ -n "$APKSIGNER" ]; then
     "$APKSIGNER" verify "$APK_SOURCE" || error "apksigner could not verify the signature"
     success "Signature verified"
 fi
+check_no_pictures "$APK_SOURCE"
 
 mkdir -p dist
 APK_DEST="dist/homm3-guide-${VERSION_NAME}.apk"

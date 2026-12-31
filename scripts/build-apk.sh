@@ -29,6 +29,7 @@ success "Tests passed, build finished"
 APK_SOURCE="app/build/outputs/apk/debug/app-debug.apk"
 APK_DEST="dist/homm3-guide-debug.apk"
 [ -f "$APK_SOURCE" ] || error "APK not found: $APK_SOURCE"
+check_no_pictures "$APK_SOURCE"
 mkdir -p dist
 cp "$APK_SOURCE" "$APK_DEST"
 

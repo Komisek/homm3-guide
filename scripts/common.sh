@@ -71,6 +71,16 @@ setup_toolchain() {
     success "JDK $java_version, Android SDK: $ANDROID_HOME"
 }
 
+# No picture, page or font may get into an APK, see docs/pictures.md. A few tiny images of AndroidX are the only ones.
+check_no_pictures() {
+    local entries found
+    entries="$("$JAVA_HOME/bin/jar" tvf "$1")" || error "Cannot read the APK: $1"
+    found="$(awk '$1 > 2048' <<<"$entries" | grep -iE '\.(png|jpe?g|webp|gif|bmp|avif|heic|pdf|svg|ttf|otf|zip)$' || true)"
+    [ -z "$found" ] || error "The APK holds pictures or documents that must not be in it:
+$found"
+    success "No pictures of the game in the APK"
+}
+
 read_version_name() {
     grep -E 'versionName\s*=' app/build.gradle.kts | head -n 1 | sed -E 's/.*"([^"]+)".*/\1/'
 }
