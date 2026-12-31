@@ -74,11 +74,23 @@ Body marks. Each English line is followed by its Czech version after `~ `.
 | Mark | Meaning | Mark | Meaning |
 |---|---|---|---|
 | `s ` | summary, the short answer | `T ` | table (id from `content/tables.txt`) |
-| `p ` | paragraph | `D ` | diagram, drawn by the app |
+| `p ` | paragraph | `D ` | drawing of the app: the name of a diagram, or any id of a drawing (see [pictures.md](pictures.md)) |
 | `- ` | bullet | `c CITE ` | what one official text says (rulings) |
 | `1 `, `2 ` … | numbered step | `@ option [cites]` | one reading that a table can choose (rulings) |
 | `# ` | subheading | `n ` | note |
 | `! ` | caution | `# --` | comment, not shipped |
+| `> ` | something that a player may do, see below | | |
+
+A step or a bullet may start with a sign of the app: `1 [clock] Move the black cube ...`. The steps of a procedure then read like a picture of it. The names are those
+of `GuideIcons`; a test knows them all.
+
+An action names its sign, optionally the picture of its token, then the action, its price and its rule. The Czech line has the first two parts. Actions that follow each
+other share one grid of tiles:
+
+```
+> [hammer cg-core/21/build-castle] Build one building | Build token, once per round | rules/town/build
+~ Postavit jednu budovu | žeton výstavby, jednou za kolo
+```
 
 Header keys: `title`, `title.cs`, `cites`, `status`, `findings`, `terms`, `related`, `aliases`, `products`, `default`. Setup steps
 also have the repeatable `take: component family | count or ? | English | Czech` and `modes`, the kinds of games with this step

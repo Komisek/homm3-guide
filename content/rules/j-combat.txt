@@ -35,6 +35,7 @@ D combat-board
 ~ Nejvýš 5 jednotek na každé straně. Vlastnit jich můžete víc a vybrat si.
 - Hero against Hero: the attacker deploys the whole army first, then the defender. @@ RB30 AA7
 ~ Hrdina proti hrdinovi: nejdřív rozmístí celou armádu útočník, potom obránce.
+D neighbours
 - **Adjacent** means directly above, below, left or right. Diagonal spaces are not adjacent. @@ RB30 AA6
 ~ **Sousedící** je pole přímo nad, pod, vlevo nebo vpravo. Šikmo se nesousedí.
 
@@ -47,15 +48,16 @@ findings: R-12
 related: rules/setup/difficulty rules/units/neutral rules/combat/board
 s You place your units first, then the guards are drawn and placed.
 ~ Nejdřív rozmístíte své jednotky, pak se líznou a rozmístí strážci.
-1 Place up to 5 of your units on your two rows. @@ RB29 IS12
+1 [people] Place up to 5 of your units on your two rows. @@ RB29 IS12
 ~ Rozmístěte nejvýš 5 svých jednotek na své dvě řady.
-2 Look up the field number and your difficulty, and draw that many cards from each tier deck. @@ RB35
+2 [cards] Look up the field number and your difficulty, and draw that many cards from each tier deck. @@ RB35
 ~ Podle čísla políčka a obtížnosti lízněte uvedený počet karet z balíčků jednotlivých stupňů.
 T field-difficulty
-3 **Clash and Alliance**: the player who has just ended their turn places them, Ranged units in the backline if possible. @@ RB29
+3 [swords] **Clash and Alliance**: the player who has just ended their turn places them, Ranged units in the backline if possible. @@ RB29
 ~ **Střet a Aliance**: rozmístí je hráč, který právě skončil tah; střílející jednotky pokud možno do zadní linie.
-4 **Solo and Cooperative**: Ranged units go to the backline, all others to the front row. Place them from the controller's left in falling Initiative. If a row is full, go on in the backline. On a tie the higher tier goes first. @@ RB29
+4 [helmet] **Solo and Cooperative**: Ranged units go to the backline, all others to the front row. Place them from the controller's left in falling Initiative. If a row is full, go on in the backline. On a tie the higher tier goes first. @@ RB29
 ~ **Sólo a kooperativní mód**: střílející jdou do zadní linie, ostatní do přední řady. Rozmisťujte je zleva z pohledu toho, kdo je ovládá, podle klesající iniciativy. Když je řada plná, pokračujte v zadní linii. Při shodě jde dřív vyšší stupeň.
+D guards/core/neutral/griffins+core/neutral/medusas+core/neutral/nomads+core/neutral/trolls
 
 === rules/combat/round
 group: J
@@ -66,17 +68,17 @@ terms: combat-round activation initiative
 related: rules/combat/attack rules/combat/retaliation rules/combat/defend rules/combat/cards rules/combat/length
 s Every unit acts once, the highest Initiative first. Then the Combat round is over.
 ~ Každá jednotka jedná jednou, nejvyšší iniciativa první. Pak klání končí.
-1 **Who is next?** The unit with the highest Initiative that has not acted yet. On a tie the attacker's unit goes first, then the sides take turns. @@ RB31 AA7
+1 [feather] **Who is next?** The unit with the highest Initiative that has not acted yet. On a tie the attacker's unit goes first, then the sides take turns. @@ RB31 AA7
 ~ **Kdo je na řadě?** Jednotka s nejvyšší iniciativou, která ještě nejednala. Při shodě začíná jednotka útočníka a pak se strany střídají.
-2 **Cards** that need your unit's activation: play them now. @@ RB30 IS23
+2 [cards] **Cards** that need your unit's activation: play them now. @@ RB30 IS23
 ~ **Karty**, které potřebují aktivaci vaší jednotky: zahrajte je teď.
-3 **Move** as the unit type allows. Ranged units attack before they move. @@ RB31
+3 [boot] **Move** as the unit type allows. Ranged units attack before they move. @@ RB31
 ~ **Pohyb** podle typu jednotky. Střílející útočí dřív, než se pohnou.
-4 **Attack** one enemy, or **defend** instead. @@ RB31
+4 [sword] **Attack** one enemy, or **defend** instead. @@ RB31
 ~ **Útok** na jednoho nepřítele, nebo místo něj **obrana**.
-5 **Retaliation**: if the target survived, stands next to the attacker and has not struck back in this Combat round, it does so now. @@ RB31
+5 [return] **Retaliation**: if the target survived, stands next to the attacker and has not struck back in this Combat round, it does so now. @@ RB31
 ~ **Odvetný útok**: pokud cíl přežil, stojí vedle útočníka a v tomto klání se ještě nemstil, vrátí teď úder.
-6 Mark the unit as activated with a faction cube and go on to the next one. @@ RB30
+6 [check] Mark the unit as activated with a faction cube and go on to the next one. @@ RB30
 ~ Označte jednotku frakční kostičkou jako aktivovanou a pokračujte další.
 - If you own several units with the same Initiative, you choose their order. @@ IS12
 ~ Máte-li víc jednotek se stejnou iniciativou, jejich pořadí si zvolíte.
@@ -90,15 +92,16 @@ terms: attack-die damage-token
 related: rules/units/few-pack rules/combat/ranged rules/combat/cards
 s Attack plus die minus Defense. The rest is damage.
 ~ Útok plus kostka minus obrana. Zbytek je poškození.
-1 Both sides play the Instant cards that should change this attack. @@ RB31 IS13
+D attack
+1 [bolt] Both sides play the Instant cards that should change this attack. @@ RB31 IS13
 ~ Obě strany zahrají okamžité karty, které mají tento útok ovlivnit.
-2 Roll the red Attack die: -1, 0 or +1. @@ RB30
+2 [attack-die] Roll the red Attack die: -1, 0 or +1. @@ RB30
 ~ Hoďte červenou kostkou útoku: -1, 0 nebo +1.
-3 Add the Attack of the unit, the die and all bonuses. Subtract the Defense of the target. @@ RB31
+3 [sword] Add the Attack of the unit, the die and all bonuses. Subtract the Defense of the target. @@ RB31
 ~ Sečtěte útok jednotky, kostku a všechny bonusy. Odečtěte obranu cíle.
-4 Put that much damage on the target. If the result is 0 or less, nothing happens. @@ RB31
+4 [drop] Put that much damage on the target. If the result is 0 or less, nothing happens. @@ RB31
 ~ Tolik poškození dejte cíli. Je-li výsledek 0 nebo méně, nic se nestane.
-5 If the damage reaches the HP: a Pack flips to Few and keeps the rest of the damage, a Few unit is defeated. @@ RB26
+5 [heart] If the damage reaches the HP: a Pack flips to Few and keeps the rest of the damage, a Few unit is defeated. @@ RB26
 ~ Dosáhne-li poškození HP: tlupa se otočí na hrstku a zbytek poškození si nechá, hrstka je poražena.
 - A unit with two attacks rolls for each of them. An Instant bonus counts for one attack only. @@ AA7
 ~ Jednotka se dvěma útoky hází za každý zvlášť. Okamžitý bonus platí jen pro jeden útok.
@@ -140,6 +143,7 @@ terms: ranged-unit combat-penalty
 related: rules/units/types rules/combat/siege faq/AA-p07-06
 s Shooting is strong at a distance and weak next to an enemy.
 ~ Střelba je silná na dálku a slabá vedle nepřítele.
+D ranged
 - No enemy next to the unit: it may target any enemy on the board. @@ RB27
 ~ Vedle jednotky není nepřítel: smí mířit na kohokoli na desce.
 - An enemy next to it: it may attack only an adjacent enemy, or just move. @@ IS24 AA7
@@ -227,6 +231,7 @@ terms: obstacles wall-card gate-card
 related: rules/combat/siege faq/AA-p06-08 faq/AA-p06-09
 s Every card on the board is in the way: units, Walls and the Gate.
 ~ Překáží každá karta na desce: jednotky, hradby i brána.
+D unit-moves
 - Ground and Ranged units cannot pass. Flying units can, but not stop there. @@ RB30 IS24
 ~ Pozemní a střílející jednotky neprojdou. Létající ano, ale nesmějí tam skončit.
 - The defender's own units may pass through or stop on the Gate. @@ RB30 IS25
@@ -246,9 +251,9 @@ related: rules/town/capture rules/combat/obstacles rules/combat/ranged
 s A Town with a Citadel is defended by 3 Walls, a Gate and an Arrow Tower.
 ~ Město s Citadelou brání 3 hradby, brána a střílna.
 D siege
-1 Walls and Gate fill the four spaces of the middle row. The defender chooses the order. @@ AA5 IS25
+1 [fort] Walls and Gate fill the four spaces of the middle row. The defender chooses the order. @@ AA5 IS25
 ~ Hradby a brána zaplní čtyři pole prostřední řady. Pořadí určí obránce.
-2 The Arrow Tower lies next to the board and acts as one more Ranged unit of the defender. It cannot strike back. @@ IS25
+2 [tower] The Arrow Tower lies next to the board and acts as one more Ranged unit of the defender. It cannot strike back. @@ IS25
 ~ Střílna leží vedle desky a jedná jako další střílející jednotka obránce. Úder nevrací.
 - **Breaking a Wall or the Gate**: a Ground or Flying unit next to it attacks and it falls at once. No die, no cards, no Attack Action abilities. @@ RB30 IS25
 ~ **Zničení hradby nebo brány**: zaútočí na ni sousední pozemní nebo létající jednotka a ona hned padne. Bez kostky, karet a schopností typu útočná akce.
@@ -256,6 +261,7 @@ D siege
 ~ Můžete zničit i vlastní hradby a otevřít si cestu ven.
 - **Arrow Tower**: only spells and Ranged attacks can damage it. It falls by itself when the last Wall and the Gate are gone. You do not have to destroy it to win. @@ IS26
 ~ **Střílna**: poškodit ji mohou jen kouzla a střelba. Padne sama, když zmizí poslední hradba i brána. K vítězství ji ničit nemusíte.
+D cover
 - **Cover**: a defending unit behind an intact Wall or Gate in the same column takes 1 damage less from Ranged attacks. That ends when the shooter or the target reaches the middle row. @@ IS26 RB27
 ~ **Kryt**: bránící jednotka za neporušenou hradbou nebo bránou ve stejném sloupci dostává ze střelby o 1 poškození méně. To končí, když střelec nebo cíl dojde na prostřední řadu.
 
@@ -269,6 +275,7 @@ terms: quick-combat
 related: rules/heroes/experience rules/combat/start
 s Is your Hero's level higher than the number of the field? Then the guards run away.
 ~ Je úroveň vašeho hrdiny vyšší než číslo políčka? Pak strážci utečou.
+D experience
 - You win at once, without cards and without the Combat board. @@ RB32 IS15
 ~ Vyhráváte hned, bez karet a bez desky bojiště.
 - You gain no Experience for it. @@ IS15

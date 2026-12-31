@@ -29,6 +29,7 @@ terms: alliance
 related: rules/team/exchange rules/rounds/start-of-round faq/AA-p03-03
 s The teams take turns. Each team decides which of its players goes.
 ~ Týmy se střídají. Každý tým si určí, který z jeho hráčů hraje.
+D team-order
 - Team A, team B, team A, team B: until all four have had their turn. The order inside a team can change every round. @@ AA3
 ~ Tým A, tým B, tým A, tým B: dokud nehráli všichni čtyři. Pořadí uvnitř týmu se může každé kolo změnit.
 - A field your ally has flagged is an empty field for you. @@ RB19

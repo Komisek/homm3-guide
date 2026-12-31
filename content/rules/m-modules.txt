@@ -158,13 +158,13 @@ s The surface and the underground are connected only by a Subterranean Gate or b
 ~ Povrch a podzemí spojuje jen podzemní brána, nebo kouzlo Town Portal.
 - No other card moves a Hero between the two layers. @@ MH4 M24
 ~ Žádná jiná karta hrdinu mezi oběma vrstvami nepřesune.
-1 When you discover the tile with a Gate, place the tile first. @@ MH4 M24
+1 [tiles] When you discover the tile with a Gate, place the tile first. @@ MH4 M24
 ~ Když objevíte dílek s bránou, nejdřív ho umístěte.
-2 Choose one of its fields next to the underground tile as the entrance. Lay the Gate so that half of it covers this field. @@ MH4 M24
+2 [gate] Choose one of its fields next to the underground tile as the entrance. Lay the Gate so that half of it covers this field. @@ MH4 M24
 ~ Vyberte jeho políčko vedle podzemního dílku jako vchod. Bránu položte tak, aby její polovina ležela na něm.
-3 When a Hero enters the Gate, discover the underground tile and choose the field under the other half as the exit. @@ MH4 M24
+3 [eye] When a Hero enters the Gate, discover the underground tile and choose the field under the other half as the exit. @@ MH4 M24
 ~ Když hrdina vstoupí do brány, objevte podzemní dílek a zvolte políčko pod druhou polovinou jako východ.
-4 The Hero moves to the exit. This costs no extra Movement Points. @@ MH4 M24
+4 [boot] The Hero moves to the exit. This costs no extra Movement Points. @@ MH4 M24
 ~ Hrdina se přesune na východ. Nestojí to žádné další body pohybu.
 - Both fields count as one location. Later the Gate works in both directions. @@ MH4 M24
 ~ Obě políčka se počítají jako jedna lokace. Později brána funguje oběma směry.
@@ -388,6 +388,7 @@ s A Combat board with a gap in the middle, for Combats on sea tiles.
 ~ Deska bojiště s mezerou uprostřed pro souboje na mořských dílcích.
 - Decide before the game whether you use it for Combats on Sea tiles. @@ MN3
 ~ Už před hrou se rozhodněte, zda ji pro souboje na mořských dílcích použijete.
+D naval-board
 - The two spaces in the centre are missing. Ground units must walk around them. @@ MN3
 ~ Chybí dvě pole uprostřed. Pozemní jednotky je musí obejít.
 - Flying units may cross the gap, but not stop there. @@ MN3
@@ -409,13 +410,14 @@ s A blocked field can become a guarded place with a reward.
 ~ Před hrou rozdělte žetony bank na blízké a daleké, zamíchejte je a dejte k mapě.
 - When you discover a Near or Far tile, you may put a bank token of the same type on one of its blocked fields. @@ MN5
 ~ Když objevíte blízký nebo daleký dílek, smíte na jedno jeho blokované políčko dát žeton banky stejného typu.
-1 A Hero who enters fights the guards of this bank. Place up to 5 units on the 6 central spaces. @@ MN6
+D bank-board
+1 [people] A Hero who enters fights the guards of this bank. Place up to 5 units on the 6 central spaces. @@ MN6
 ~ Hrdina, který vstoupí, bojuje s obránci banky. Rozmístěte až 5 jednotek na 6 středových polí.
-2 Take the listed guards from the Creature Bank deck and put them at random on the 4 corners. @@ MN6
+2 [cards] Take the listed guards from the Creature Bank deck and put them at random on the 4 corners. @@ MN6
 ~ Uvedené obránce vezměte z balíčku Creature Bank a náhodně je dejte do 4 rohů.
-3 Give out Stack tokens at random, at most one per unit: Easy 1, Normal 2, Hard 3, Impossible 4. @@ MN6
+3 [plus] Give out Stack tokens at random, at most one per unit: Easy 1, Normal 2, Hard 3, Impossible 4. @@ MN6
 ~ Náhodně rozdejte žetony Stack, nejvýš jeden na jednotku: Snadná 1, Normální 2, Obtížná 3, Nemožná 4.
-4 If you win, take the reward, and the extra reward for every Stacked unit you defeated. Mark the field with a black cube. @@ MN5 MN6
+4 [chest] If you win, take the reward, and the extra reward for every Stacked unit you defeated. Mark the field with a black cube. @@ MN5 MN6
 ~ Když vyhrajete, vezměte odměnu a navíc další odměnu za každou poraženou jednotku se žetonem Stack. Políčko označte černou kostičkou.
 - **Stack token**: +1 Attack, +1 Defense, +1 HP or +2 Initiative. When the damage reaches the unit's HP, it loses the token instead of dying. Damage left over still counts. @@ MN5
 ~ **Žeton Stack**: +1 útok, +1 obrana, +1 HP nebo +2 iniciativa. Když poškození dosáhne HP jednotky, přijde místo smrti o žeton. Přebytečné poškození platí dál.

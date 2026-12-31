@@ -73,9 +73,14 @@ enum class BlockKind {
     @SerialName("st") STEP,
     @SerialName("t") TABLE,
     @SerialName("d") DIAGRAM,
+    @SerialName("a") ACTION,
 }
 
-/** One building block of a text. [id] names a table or diagram, [n] is the number of a step. */
+/**
+ * One building block of a text. [id] names a table or a drawing, [n] is the number of a step. Steps and points may have an [icon].
+ * An action, something that a player may do, always has one; it also says what it costs and where it is explained. [pic] shows the token
+ * that pays for it.
+ */
 @Serializable
 data class Block(
     val k: BlockKind,
@@ -83,6 +88,10 @@ data class Block(
     val id: String? = null,
     val n: Int? = null,
     val c: List<Cite> = emptyList(),
+    val icon: String? = null,
+    val pic: String? = null,
+    val cost: LText? = null,
+    val link: Link? = null,
 )
 
 @Serializable

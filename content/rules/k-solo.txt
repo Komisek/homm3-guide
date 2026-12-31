@@ -29,11 +29,11 @@ cites: RB33 MH14
 related: rules/solo/ai-hero
 s It has 3 Movement Points and checks this list again for each step.
 ~ Má 3 body pohybu a pro každý krok znovu prochází tento seznam.
-1 A player's Hero is on the same tile: move towards it and fight. @@ RB33
+1 [swords] A player's Hero is on the same tile: move towards it and fight. @@ RB33
 ~ Na stejném dílku je hrdina hráče: jde k němu a bojuje.
-2 There is a Mine or Settlement on its tile that it can flag: move to the closest one. @@ RB33
+2 [mine] There is a Mine or Settlement on its tile that it can flag: move to the closest one. @@ RB33
 ~ Na jeho dílku je důl nebo osada, kterou může obsadit: jde k nejbližší.
-3 Otherwise: move towards the player's Town. @@ RB33
+3 [town] Otherwise: move towards the player's Town. @@ RB33
 ~ Jinak: jde k městu hráče.
 - Many scenarios change this list. The scenario wins. @@ RB33
 ~ Mnoho scénářů tento seznam mění. Přednost má scénář.
@@ -46,15 +46,15 @@ cites: RB33 AA10
 related: rules/combat/round rules/solo/ai-hero
 s Initiative works as usual. Each time an AI unit is activated, draw and resolve one AI card.
 ~ Iniciativa funguje jako obvykle. Při každé aktivaci jednotky AI lízněte a vyhodnoťte jednu kartu AI.
-- **Ground and Flying units** attack a unit of their own tier if they can reach one. Otherwise they take the closest unit they reach, lower tiers first. @@ RB33
+- [boot] **Ground and Flying units** attack a unit of their own tier if they can reach one. Otherwise they take the closest unit they reach, lower tiers first. @@ RB33
 ~ **Pozemní a létající jednotky** útočí na jednotku svého stupně, když na ni dosáhnou. Jinak na nejbližší dosažitelnou, přednost mají nižší stupně.
-- **Ranged units** look for your Ranged units first: same tier, then lower, then higher. If you have none, they shoot a Ground or Flying unit of their own tier. @@ RB33
+- [bow] **Ranged units** look for your Ranged units first: same tier, then lower, then higher. If you have none, they shoot a Ground or Flying unit of their own tier. @@ RB33
 ~ **Střílející jednotky** hledají nejdřív vaše střílející: stejný stupeň, pak nižší, pak vyšší. Když žádné nemáte, střílejí na pozemní nebo létající jednotku svého stupně.
-- Still a tie? The closest target. Still a tie? You choose. @@ RB33
+- [question] Still a tie? The closest target. Still a tie? You choose. @@ RB33
 ~ Pořád shoda? Nejbližší cíl. Pořád shoda? Vyberete vy.
-- Attack and Defense AI cards go on one of the AI's own units and stay there until they are used. @@ AA10
+- [cards] Attack and Defense AI cards go on one of the AI's own units and stay there until they are used. @@ AA10
 ~ Karty AI s útokem a obranou se kladou na jednu z jednotek AI a zůstávají tam, dokud se nepoužijí.
-- "Special status" on an AI card means a harmful effect on your unit, such as paralysis. @@ AA10
+- [chain] "Special status" on an AI card means a harmful effect on your unit, such as paralysis. @@ AA10
 ~ „Special status“ na kartě AI znamená škodlivý efekt na vaší jednotce, například ochromení.
 
 === rules/solo/campaign

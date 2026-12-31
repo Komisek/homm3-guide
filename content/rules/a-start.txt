@@ -27,13 +27,13 @@ terms: clash campaign alliance cooperative
 related: rules/solo/campaign rules/team/alliance rules/team/coop
 s The Rulebook knows four modes. The Mission Books and later books add solo scenarios, the Tournament and the Battlefield modes.
 ~ Pravidla znají čtyři módy. Knihy misí a pozdější knihy přidávají sólové scénáře, turnaj a módy Battlefield.
-- **Clash**: every player for themselves, 2-3 players in the Core Game; some later scenarios allow 4. @@ RB6 M211
+- [swords] **Clash**: every player for themselves, 2-3 players in the Core Game; some later scenarios allow 4. @@ RB6 M211
 ~ **Střet**: každý hraje sám za sebe, v základní hře 2-3 hráči; některé pozdější scénáře dovolují 4.
-- **Campaign**: solo play against AI Heroes in linked scenarios played in order. @@ RB6 RB33
+- [campaign] **Campaign**: solo play against AI Heroes in linked scenarios played in order. @@ RB6 RB33
 ~ **Kampaň**: sólová hra proti AI hrdinům v propojených scénářích, které se hrají po sobě.
-- **Alliance**: two teams of two. It needs an expansion with another faction; its scenarios are in the expansion Mission Books. @@ RB6
+- [people] **Alliance**: two teams of two. It needs an expansion with another faction; its scenarios are in the expansion Mission Books. @@ RB6
 ~ **Aliance**: dva týmy po dvou. Potřebujete rozšíření s další frakcí; scénáře jsou v Knihách misí rozšíření.
-- **Cooperative**: 2-3 players share one goal and win or lose together. @@ RB6
+- [trophy] **Cooperative**: 2-3 players share one goal and win or lose together. @@ RB6
 ~ **Kooperativní mód**: 2-3 hráči mají společný cíl a společně vyhrají, nebo prohrají.
 
 === rules/start/winning
@@ -71,15 +71,15 @@ findings: R-20
 related: faq/AA-p03-01 rules/start/open-rulings
 s When two texts disagree, the more specific one wins. The designers' booklet lists the order.
 ~ Když si dva texty odporují, vyhrává ten konkrétnější. Pořadí uvádí knížka odpovědí autorů (Astrologers Answer).
-1 Cards in play @@ AA3
+1 [cards] Cards in play @@ AA3
 ~ Karty ve hře
-2 Unit cards @@ AA3
+2 [people] Unit cards @@ AA3
 ~ Karty jednotek
-3 Town Boards @@ AA3
+3 [town] Town Boards @@ AA3
 ~ Desky měst
-4 Mission Books (scenario and expansion rules) @@ AA3
+4 [map] Mission Books (scenario and expansion rules) @@ AA3
 ~ Knihy misí (pravidla scénáře a rozšíření)
-5 Rulebook @@ AA3
+5 [book] Rulebook @@ AA3
 ~ Pravidla
 - Before you play a card, look at what is already in effect, unit abilities included. @@ AA3
 ~ Než zahrajete kartu, podívejte se, co už působí, včetně schopností jednotek.
@@ -112,19 +112,19 @@ terms: attack-die resource-die treasure-die faction-cube
 related: rules/map/tiles rules/units/card
 s Counts as printed in the Rulebook. The full lists of all products are in the component catalogue (Boxes tab).
 ~ Počty podle pravidel. Úplné seznamy všech produktů jsou v katalogu komponent (záložka Krabice).
-- **Map**: 20 tiles - 3 Starting, 9 Far, 6 Near, 2 Center. @@ RB3
+- [tiles] **Map**: 20 tiles - 3 Starting, 9 Far, 6 Near, 2 Center. @@ RB3
 ~ **Mapa**: 20 dílků - 3 startovní, 9 dalekých, 6 blízkých, 2 středové.
-- **Dice**: 8 - 2 Attack, 3 Resource, 3 Treasure. @@ RB3
+- [attack-die] **Dice**: 8 - 2 Attack, 3 Resource, 3 Treasure. @@ RB3
 ~ **Kostky**: 8 - 2 kostky útoku, 3 kostky surovin, 3 kostky pokladu.
-- **Unit cards**: 21 faction units and 41 Neutral Units. @@ RB3-4
+- [people] **Unit cards**: 21 faction units and 41 Neutral Units. @@ RB3-4
 ~ **Karty jednotek**: 21 frakčních a 41 neutrálních.
-- **Might and Magic cards**: 30 Ability, 32 Artifact, 46 Spell, 18 Specialty and 24 Statistic cards. @@ RB3-4
+- [cards] **Might and Magic cards**: 30 Ability, 32 Artifact, 46 Spell, 18 Specialty and 24 Statistic cards. @@ RB3-4
 ~ **Karty Might & Magic**: 30 dovedností, 32 artefaktů, 46 kouzel, 18 zaměření a 24 základních karet.
-- **Other cards**: 20 AI, 5 Fortification (3 Walls, 1 Gate, 1 Arrow Tower), 19 Astrologers Proclaim. @@ RB3-4
+- [scroll] **Other cards**: 20 AI, 5 Fortification (3 Walls, 1 Gate, 1 Arrow Tower), 19 Astrologers Proclaim. @@ RB3-4
 ~ **Další karty**: 20 karet AI, 5 karet opevnění (3 hradby, 1 brána, 1 střílna), 19 hvězdářských vyhlášek.
-- **Tokens**: 33 Gold, 21 Building Materials, 16 Valuables, 9 Town action tokens (3 of each), 15 Damage, 6 Paralysis/Defense, 17 Movement, 2 Morale, 1 Grail. @@ RB4-5
+- [gold] **Tokens**: 33 Gold, 21 Building Materials, 16 Valuables, 9 Town action tokens (3 of each), 15 Damage, 6 Paralysis/Defense, 17 Movement, 2 Morale, 1 Grail. @@ RB4-5
 ~ **Žetony**: 33 zlata, 21 stavebních materiálů, 16 cenností, 9 městských akcí (po 3), 15 poškození, 6 ochromení/obrany, 17 pohybu, 2 morálky, 1 Grál.
-- **Cubes**: 100 - 20 blue, 20 purple, 20 grey, 40 black. @@ RB5
+- [box] **Cubes**: 100 - 20 blue, 20 purple, 20 grey, 40 black. @@ RB5
 ~ **Kostičky**: 100 - 20 modrých, 20 fialových, 20 šedých, 40 černých.
 ! Recognise the Resource and Treasure dice by their faces, not by their colour: the Introduction Scenario draws the two colours the other way round. @@ RB3 IS9
 ~ Kostky surovin a pokladu poznávejte podle stran, ne podle barvy: úvodní scénář je kreslí v prohozených barvách.

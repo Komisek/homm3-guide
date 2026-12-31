@@ -72,7 +72,7 @@
     <string name="diagram_placement">Nový dílek se musí dotýkat dvou dílků, nebo jednoho dílku dvěma políčky. Jedno políčko nestačí.</string>
     <string name="diagram_unit_card">Karta jednotky: vlevo nahoře typ, nahoře jméno, hvězda stupně, pak útok, obrana, životy, iniciativa, schopnost a ceny.</string>
     <string name="diagram_combat_board">Deska bojiště s pěti řadami: zadní a přední linie nepřítele, prostřední řada, vaše přední a zadní linie.</string>
-    <string name="diagram_siege">Obléhání: mezi útočníkem a obráncem stojí hradby a brána, za nimi střílna.</string>
+    <string name="diagram_siege">Obléhání: hradby a brána zaplní prostřední řadu mezi útočníkem a obráncem. Střílna leží vedle desky.</string>
     <string name="diagram_no_income">bez příjmu</string>
     <string name="diagram_difficulty">obtížnost</string>
     <string name="diagram_reward">odměna</string>

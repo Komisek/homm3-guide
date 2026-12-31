@@ -10,19 +10,19 @@ related: rules/units/types rules/units/few-pack rules/units/abilities units
 s Four numbers decide a fight: Attack, Defense, HP and Initiative.
 ~ O souboji rozhodují čtyři čísla: útok, obrana, HP a iniciativa.
 D unit-card
-- **Attack**: added to the roll of the Attack die. @@ RB26 RB30
+- [sword] **Attack**: added to the roll of the Attack die. @@ RB26 RB30
 ~ **Útok**: přičítá se k hodu kostkou útoku.
-- **Defense**: taken off the damage of an attack. @@ RB26 RB27
+- [shield] **Defense**: taken off the damage of an attack. @@ RB26 RB27
 ~ **Obrana**: odečítá se od poškození z útoku.
-- **HP**: how much damage the unit takes before it is lost or flips. @@ RB26
+- [heart] **HP**: how much damage the unit takes before it is lost or flips. @@ RB26
 ~ **HP**: kolik poškození jednotka vydrží, než padne nebo se otočí.
-- **Initiative**: higher numbers act first. @@ RB26 RB31
+- [feather] **Initiative**: higher numbers act first. @@ RB26 RB31
 ~ **Iniciativa**: vyšší číslo je dřív na řadě.
-- **Type** (upper left): Ground, Flying or Ranged. **Tier** (upper right): Bronze, Silver, Gold or Azure. @@ IS8 IS24
+- [boot] **Type** (upper left): Ground, Flying or Ranged. **Tier** (upper right): Bronze, Silver, Gold or Azure. @@ IS8 IS24
 ~ **Typ** (vlevo nahoře): pozemní, létající, nebo střílející. **Stupeň** (vpravo nahoře): bronzový, stříbrný, zlatý, nebo azurový.
-- **Costs**: Recruitment, and next to it Reinforcement. @@ RB26 IS20
+- [pay] **Costs**: Recruitment, and next to it Reinforcement. @@ RB26 IS20
 ~ **Náklady**: na naverbování a vedle nich na posílení.
-- **Ability**: often different on the Few side and the Pack side. @@ RB26 IS25
+- [play] **Ability**: often different on the Few side and the Pack side. @@ RB26 IS25
 ~ **Schopnost**: na straně hrstky a tlupy bývá různá.
 
 === rules/units/types
@@ -35,13 +35,14 @@ terms: ground-unit flying-unit ranged-unit
 related: rules/combat/ranged rules/combat/obstacles
 s The type sets how a unit moves and whom it can attack.
 ~ Typ určuje, jak se jednotka pohybuje a na koho může útočit.
-- **Ground**: moves up to 3 spaces, then attacks a neighbour. It cannot pass through other cards, not even friendly ones. @@ RB27 IS24
+D unit-moves
+- [boot] **Ground**: moves up to 3 spaces, then attacks a neighbour. It cannot pass through other cards, not even friendly ones. @@ RB27 IS24
 ~ **Pozemní**: pohne se až o 3 pole a pak zaútočí na souseda. Jinými kartami neprojde, ani vlastními.
-- **Flying**: moves up to 3 spaces over anything, then attacks a neighbour. It must stop on a free space. @@ RB27 IS24
+- [wing] **Flying**: moves up to 3 spaces over anything, then attacks a neighbour. It must stop on a free space. @@ RB27 IS24
 ~ **Létající**: pohne se až o 3 pole přes cokoli a pak zaútočí na souseda. Skončit musí na volném poli.
-- **Ranged**: attacks any enemy, then may move 1 space. It never moves before it attacks. @@ RB27 IS24
+- [bow] **Ranged**: attacks any enemy, then may move 1 space. It never moves before it attacks. @@ RB27 IS24
 ~ **Střílející**: zaútočí na libovolného nepřítele a pak se smí pohnout o 1 pole. Před útokem se nikdy nehýbe.
-- Movement is only up, down, left and right, never diagonal. @@ IS13
+- [hex] Movement is only up, down, left and right, never diagonal. @@ IS13
 ~ Pohyb je jen nahoru, dolů, doleva a doprava, nikdy šikmo.
 
 === rules/units/tiers
@@ -110,13 +111,13 @@ findings: R-02
 related: rules/combat/retaliation symbols
 s The icon in front of the ability says when it works.
 ~ Ikona před schopností říká, kdy působí.
-- **Activation**: at the start of the unit's activation. @@ IS25
+- [play] **Activation**: at the start of the unit's activation. @@ IS25
 ~ **Aktivační akce**: na začátku aktivace jednotky.
-- **Attack Action**: when the unit attacks in its own activation, only with its first attack, never when it retaliates. @@ RB27 IS25
+- [sword] **Attack Action**: when the unit attacks in its own activation, only with its first attack, never when it retaliates. @@ RB27 IS25
 ~ **Útočná akce**: když jednotka útočí ve své aktivaci, jen při prvním útoku, nikdy při odvetě.
-- **Other Action**: instead of moving and attacking. You do not have to use it. @@ RB27 IS25
+- [star-circle] **Other Action**: instead of moving and attacking. You do not have to use it. @@ RB27 IS25
 ~ **Zvláštní akce**: místo pohybu a útoku. Použít ji nemusíte.
-- **Passive**: always, when its condition is met. Only in Combat, and only for the unit itself unless the text says more. @@ IS25 AA7
+- [eye] **Passive**: always, when its condition is met. Only in Combat, and only for the unit itself unless the text says more. @@ IS25 AA7
 ~ **Pasivní dovednost**: vždy, když je splněna její podmínka. Jen v souboji, a pokud text neříká víc, jen pro samotnou jednotku.
-- **Retaliate**: when the unit strikes back. @@ IS25
+- [return] **Retaliate**: when the unit strikes back. @@ IS25
 ~ **Odveta**: když jednotka vrací úder.

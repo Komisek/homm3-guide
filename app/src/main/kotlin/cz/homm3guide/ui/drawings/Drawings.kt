@@ -34,10 +34,11 @@ import cz.homm3guide.ui.pictures.Shown
 import cz.homm3guide.ui.pictures.fit
 
 // Our own drawings have ids, just as the pictures have, so that the enlarged view shows both:
-//   diagram/<name>                 one of DIAGRAMS
+//   diagram/<name>                 one of DIAGRAMS; texts in content/ use the bare name
 //   map/<scenario>/<number>        a map of maps.json
 //   town/<faction>/<income>/<tiles>, level/<level>/<Hero or faction>, track/<round>     boards, see BoardDrawing.kt
 //   tray/<tray>/<codes>                                                                 see TrayDrawing.kt
+//   guards/<Unit ids with a + between them>                                             see GuardsDrawing.kt
 //   table, area or arena, with /<places that stand out>                                 see TableDrawing.kt
 
 fun mapId(scenario: String, index: Int): String = "map/$scenario/$index"
@@ -51,22 +52,25 @@ private fun ContentRepository.map(id: String): Pair<String, ScenarioMap>? {
 
 /** Width divided by height, or null when [id] is none of our drawings. */
 fun ContentRepository.drawingRatio(id: String): Float? = when (id.substringBefore('/')) {
-    "diagram" -> DIAGRAMS[id.substringAfter('/')]?.second
+    "diagram" -> DIAGRAMS[id.substringAfter('/')]?.ratio
     "map" -> map(id)?.second?.ratio
     "town" -> townBoard(id)?.let { TOWN_RATIO }
     "level" -> levelTrack(id)?.let { HERO_RATIO }
     "track" -> trackRound(id)?.let { TRACK_RATIO }
     "tray" -> trayPlaces(id)?.let { trayRatio(it.tray) }
+    "guards" -> guardPlaces(id)?.let { GUARDS_RATIO }
     else -> TableKind.of(id)?.first?.ratio
 }
 
 /** The page that a drawing follows. */
 fun ContentRepository.drawingSource(id: String): Cite? = when (id.substringBefore('/')) {
+    "diagram" -> DIAGRAMS[id.substringAfter('/')]?.source
     "map" -> map(id)?.let { (scenario, map) -> scenarioHead(scenario)?.let { Cite(it.book, map.page) } }
     "town" -> townBoard(id)?.let { board -> board.town?.cites?.firstOrNull() ?: TABLE_PAGES }
     "level" -> levelTrack(id)?.let { track -> track.hero?.cites?.firstOrNull() ?: TABLE_PAGES }
     "track" -> trackRound(id)?.let { pictures.pictures.getValue(kits.shared.getValue("round-tracker").pic) }?.let { Cite(pictures.documents[it.doc].id, it.page + 1) }
     "tray" -> trayPlaces(id)?.let { Cite(it.tray.guide, it.tray.page) }
+    "guards" -> Cite("rulebook", 29)
     "table", "area" -> TABLE_PAGES
     "arena" -> Cite("battlefield-rulebook", 4, 5)
     else -> null
@@ -86,6 +90,7 @@ fun DrawingCanvas(id: String, modifier: Modifier = Modifier, sharp: Boolean = fa
         "level" -> content.levelTrack(id)?.let { LevelDrawing(it, modifier, sharp) }
         "track" -> trackRound(id)?.let { TrackDrawing(it, modifier, sharp) }
         "tray" -> content.trayPlaces(id)?.let { TrayDrawing(it, modifier, sharp) }
+        "guards" -> content.guardPlaces(id)?.let { GuardsDrawing(it, modifier, sharp) }
         else -> TableKind.of(id)?.let { (kind, spots) -> TableDrawing(kind, spots, modifier) }
     }
 }

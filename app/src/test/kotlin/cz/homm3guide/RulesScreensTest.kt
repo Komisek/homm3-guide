@@ -4,7 +4,9 @@
 package cz.homm3guide
 
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasAnyAncestor
 import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isSelectable
 import androidx.compose.ui.test.onNodeWithTag
@@ -37,6 +39,38 @@ class RulesScreensTest : AppTest() {
         tap("R-01")
         find("Jen když jednotka utrpí").assertExists()
         picture("ruling")
+    }
+
+    @Test
+    fun `the turn is shown as steps and as a list of actions that lead to their rules`() {
+        open(Tab.RULES)
+        tap("Kola a tahy")
+        tap("Váš tah")
+        find("Co můžete udělat").assertExists()
+        find("žeton výstavby, jednou za kolo").assertExists()
+        picture("rules-turn")
+        tap("Posunout hrdinu o políčko")
+        findPicture("Každé políčko stojí 1 bod pohybu.")
+        picture("rules-movement")
+        // The diagram can be enlarged, and names the page that it follows.
+        findPicture("Každé políčko stojí 1 bod pohybu.").performClick()
+        compose.waitForIdle()
+        compose.onNode(hasText("Naše vlastní schéma podle") and hasAnyAncestor(hasTestTag("viewer"))).assertExists()
+        back()
+        back()
+        find("Co můžete udělat").assertExists()
+    }
+
+    @Test
+    fun `the guards of a field are stars with words for a screen reader`() {
+        open(Tab.RULES)
+        tap("Souboj")
+        tap("Příprava souboje s neutrálními jednotkami")
+        findPicture("Nemožná: 1 stříbr. + 3 zlat.")
+        findPicture("Přední řada zleva: Griffins (iniciativa 8), Trolls (iniciativa 7), Nomads (iniciativa 7).")
+        picture("rules-guards")
+        // The figures of the books are not on the device: one hint for all of them.
+        find("Obrázky nejsou stažené.").assertExists()
     }
 
     @Test

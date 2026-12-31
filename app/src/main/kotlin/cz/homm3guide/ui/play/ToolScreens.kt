@@ -77,7 +77,7 @@ fun GuardsScreen() {
                 if (level < Experience.MAX_LEVEL) Bullet(stringResource(R.string.guards_worth_none, level + 1))
             }
         }
-        item("table") { guide.content.table("field-difficulty")?.let { TableView(it) } }
+        item("table") { guide.content.table("field-difficulty")?.let { TableView(it, highlight = level - 1) } }
         item("links") {
             Column { for (id in listOf("rules/combat/neutral-setup", "rules/combat/quick-combat", "rules/heroes/experience")) LinkRow(Link(Link.ARTICLE, id)) }
         }

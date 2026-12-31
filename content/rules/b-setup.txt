@@ -9,24 +9,28 @@ terms: game-setup
 related: rules/setup/starting-deck rules/setup/difficulty rules/setup/first-player rules/setup/shared-decks
 s The Rulebook sets a game up in 22 steps. The setup wizard (Play tab) turns them into a checklist for your scenario and your boxes.
 ~ Pravidla připravují hru ve 22 krocích. Průvodce přípravou (záložka Hra) z nich udělá seznam pro váš scénář a vaše krabice.
-1 Choose the scenario, the factions and the Main Heroes. @@ RB8
+1 [map] Choose the scenario, the factions and the Main Heroes. @@ RB8
 ~ Vyberte scénář, frakce a hlavní hrdiny.
-2 Take the faction kits: Hero card, models, Town Board with building tiles, Unit cards, cubes and the three Town action tokens. @@ RB8
+2 [helmet] Take the faction kits: Hero card, models, Town Board with building tiles, Unit cards, cubes and the three Town action tokens. @@ RB8
 ~ Vezměte si sady frakcí: kartu hrdiny, figurky, desku města s dílky budov, karty jednotek, kostičky a tři žetony městských akcí.
-3 Lay out the map as the scenario shows for your player count. @@ RB8
+3 [tiles] Lay out the map as the scenario shows for your player count. @@ RB8
 ~ Vyložte mapu podle scénáře pro váš počet hráčů.
-4 Set up the Town Board: starting buildings, starting income, the three action tokens. @@ RB8
+4 [town] Set up the Town Board: starting buildings, starting income, the three action tokens. @@ RB8
 ~ Připravte desku města: výchozí budovy, výchozí příjem a tři žetony akcí.
-5 Take the starting resources; sort all other tokens into shared piles. @@ RB8-9
+5 [gold] Take the starting resources; sort all other tokens into shared piles. @@ RB8-9
 ~ Vezměte si výchozí suroviny; ostatní žetony roztřiďte do obecné zásoby.
-6 Build the starting deck of 9 cards and shuffle it. @@ RB9
+6 [cards] Build the starting deck of 9 cards and shuffle it. @@ RB9
 ~ Sestavte startovní balíček 9 karet a zamíchejte ho.
-7 Prepare the shared decks: Ability, Artifact, Spell, four Neutral Unit decks, Astrologers Proclaim. @@ RB9
+7 [scroll] Prepare the shared decks: Ability, Artifact, Spell, four Neutral Unit decks, Astrologers Proclaim. @@ RB9
 ~ Připravte společné balíčky: dovednosti, artefakty, kouzla, čtyři balíčky neutrálních jednotek a hvězdářské vyhlášky.
-8 Choose the difficulty and take the Starting Bonus. @@ RB9
+8 [resource-die] Choose the difficulty and take the Starting Bonus. @@ RB9
 ~ Zvolte obtížnost a vezměte si počáteční bonus.
-9 Put out the Combat board, the Round tracker and the Hero models, then decide who starts. @@ RB9
+9 [hex] Put out the Combat board, the Round tracker and the Hero models, then decide who starts. @@ RB9
 ~ Vyložte desku bojiště, počítadlo kol a figurky hrdinů a určete, kdo začíná.
+# On the table
+~ Na stole
+D table
+D area
 
 === rules/setup/faction-kit
 group: B
@@ -49,6 +53,7 @@ s Everything one player needs for their faction.
 ~ 20 frakčních kostiček a žetony výstavby, populace a knihy kouzel
 - The faction colour is on the borders of its cards and boards. @@ IS4
 ~ Barvu frakce poznáte podle okrajů jejích karet a desek.
+D area
 
 === rules/setup/starting-deck
 group: B
@@ -81,6 +86,7 @@ terms: ability-card artifact-card spell-card neutral-unit-card discard-pile
 related: rules/cards/search-remove rules/units/neutral
 s Three decks for Searches, four decks of Neutral Units and the Astrologers Proclaim deck lie next to the map.
 ~ Vedle mapy leží tři balíčky pro Nahlédnutí, čtyři balíčky neutrálních jednotek a balíček hvězdářských vyhlášek.
+D table/shared-decks+neutral-decks+astrologers
 - **Ability, Artifact, Spell**: shuffle each deck and turn its top card face up next to it. That starts the discard pile. @@ RB9
 ~ **Dovednosti, artefakty, kouzla**: každý balíček zamíchejte a vrchní kartu otočte vedle něj lícem vzhůru. Tím vznikne odhazovací hromádka.
 - These three discard piles are never empty. If a Search takes the last card, turn up the top card of the deck. @@ IS9 IS15

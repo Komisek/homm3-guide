@@ -3,18 +3,20 @@
 
 package cz.homm3guide.ui.rules
 
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
 import cz.homm3guide.content.Article
-import cz.homm3guide.content.BlockKind
 import cz.homm3guide.content.RuleStatus
 import cz.homm3guide.ui.LocalGuide
-import cz.homm3guide.ui.components.BlockView
+import cz.homm3guide.ui.components.BlockAt
 import cz.homm3guide.ui.components.CiteChips
 import cz.homm3guide.ui.components.GridTile
 import cz.homm3guide.ui.components.Missing
@@ -28,8 +30,11 @@ import cz.homm3guide.ui.components.Tag
 import cz.homm3guide.ui.components.TagRow
 import cz.homm3guide.ui.components.TileGrid
 import cz.homm3guide.ui.components.relatedLinks
+import cz.homm3guide.ui.components.starts
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.Figures
+import cz.homm3guide.ui.pictures.PictureHint
 import cz.homm3guide.ui.text
 
 /** First screen of the tab: the lists of cards and terms, then the rules by subject. */
@@ -90,7 +95,7 @@ fun ArticleRow(article: Article, onClick: () -> Unit) {
     )
 }
 
-/** One subject of the rules: the text, the open points that touch it, the pages of the books and related subjects. */
+/** One subject of the rules: the text with drawings and the figures of the books, the open points that touch it, the pages and related subjects. */
 @Composable
 fun ArticleScreen(id: String) {
     val guide = LocalGuide.current
@@ -104,8 +109,17 @@ fun ArticleScreen(id: String) {
             }
         }
         if (article.status != RuleStatus.OFFICIAL) item("status") { StatusBanner(article.status) }
-        // Steps and points of one list stand a little closer together than paragraphs; the list keeps the same distance.
-        items(article.blocks.size, key = { "block/$it" }, contentType = { article.blocks[it].k == BlockKind.DIAGRAM }) { BlockView(article.blocks[it]) }
+        // The figures of the books follow the short answer, which is always the first block.
+        val starts = article.blocks.starts()
+        val figures = guide.content.figures[article.id].orEmpty()
+        items(starts, key = { "block/$it" }, contentType = { article.blocks[it].k }) { index ->
+            if (index != 0 || figures.isEmpty()) return@items BlockAt(article.blocks, index)
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                BlockAt(article.blocks, index)
+                Figures(article.id, inOneLine = true)
+            }
+        }
+        if (figures.isNotEmpty()) item("hint") { PictureHint(figures.map { it.pic }) }
         if (article.rulings.isNotEmpty()) {
             item("rulings") { SectionTitle(stringResource(R.string.open_points_here)) }
             items(article.rulings, key = { "ruling/$it" }) { RulingCard(it) }

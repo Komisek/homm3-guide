@@ -11,6 +11,10 @@ cites: RB35
 title: Trade Table
 title.cs: Tabulka tržiště
 cites: RB36 MC32
+=== when
+title: When you may do what
+title.cs: Kdy smíte co
+cites: RB10 AA3 IS23
 === skirmish
 title: Skirmish templates
 title.cs: Předlohy pro Skirmish

@@ -91,6 +91,10 @@ tray pictures), no map for three players in "The Realm of Chaos".
 - **Boards**: Town Board with income, tokens and built tiles, Hero card with the level cube, Round tracker. The places were measured on all ten boards. With the pictures
   on the device the real board lies below. Looked at in light and dark, with and without pictures.
 - **Table**: sketches of the shared table, the area of a player and the Battlefield table, with the places of the step standing out and a caption in words.
+- **Explanations in the rules**: 20 diagrams (round track, order of teams, parts of a tile, backs of the tiles, placing a tile, movement, kinds of fields, experience, parts of a Unit card,
+  Combat board, adjacent spaces, movement of the three unit types, shooting, course of an attack, siege, cover, Naval board, Creature Bank, Battlefield board and its siege).
+  A new drawing shows where the guards stand that were drawn, with their cards when the pictures are on the device; the order is worked out and tested in the engine (`CombatBoard`).
+  All were looked at in light and dark and compared with the official pictures.
 - Correction: the first version of the crop map (commit 8cfbecc) paired front and reverse of some Building tiles of Tower, Rampart, Fortress and Inferno wrongly, because the guides
   print the reverse sides in another order. They are now paired by the signs on the tiles.
 - 147 Unit cards also have the picture of their model. The guide of the base game shows none for its 21 units.
@@ -105,5 +109,7 @@ tray pictures), no map for three players in "The Realm of Chaos".
   locations, symbols. All lists have thumbnails.
 - **Boxes**: what lies in every box, place and tray at one glance; every tray as a map with the wanted compartment marked; models or cards in every compartment; thumbnails in the
   catalogue, the search, the storage profile and when the game is put away.
+- **Rules**: every procedure has a sign for each step and a line that leads from one to the next; the actions of a turn are tiles with sign, token, price and the way to their rule; the
+  table of guards shows stars instead of words; every article shows the figures of the books right after its short answer (78 of 115 articles have some).
 - Without a download every page shows our own signs and drawings and says once how to get the pictures.
 - Looked at with and without the real pictures: all kinds of reference pages and box pages, the extra parts of five scenarios.

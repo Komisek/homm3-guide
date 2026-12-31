@@ -46,13 +46,13 @@ terms: instant-effect activation-effect map-effect ongoing-effect
 related: rules/combat/cards rules/cards/when symbols
 s The symbol on the card tells you when you may play it and how long it works.
 ~ Symbol na kartě říká, kdy ji smíte zahrát a jak dlouho působí.
-- **Instant**: works at once and is over. You can play it on the map and in Combat. @@ RB13 RB40 AA9
+- [bolt] **Instant**: works at once and is over. You can play it on the map and in Combat. @@ RB13 RB40 AA9
 ~ **Okamžitý efekt**: působí hned a tím končí. Můžete ho zahrát na mapě i v souboji.
-- **Activation**: played while one of your own units is being activated in Combat. @@ RB13 RB40
+- [play] **Activation**: played while one of your own units is being activated in Combat. @@ RB13 RB40
 ~ **Aktivační efekt**: hrajete ho v souboji během aktivace jedné ze svých jednotek.
-- **Map**: only outside Combat. @@ RB13 RB40
+- [map] **Map**: only outside Combat. @@ RB13 RB40
 ~ **Mapový efekt**: jen mimo souboj.
-- **Ongoing**: stays until it is used up or until your next turn starts, whichever comes first. @@ RB13 RB40
+- [loop] **Ongoing**: stays until it is used up or until your next turn starts, whichever comes first. @@ RB13 RB40
 ~ **Dlouhodobý efekt**: trvá, dokud se nevyčerpá nebo dokud nezačne váš další tah, podle toho, co nastane dřív.
 ! For Combat the Rulebook adds a second end: Ongoing effects last until the end of that Combat. See the ruling on card timing. @@ RB30
 ~ Pro souboj uvádějí pravidla ještě jiný konec: dlouhodobé efekty trvají do konce souboje. Viz rozhodnutí o načasování karet.
@@ -67,6 +67,7 @@ findings: R-10
 related: rules/combat/cards rules/rounds/town-actions faq/AA-p03-08
 s In your own turn, or in a Combat in which your Main Hero takes part.
 ~ Ve svém tahu, nebo v souboji, kterého se účastní váš hlavní hrdina.
+T when
 - In another player's turn you may play cards only during such a Combat. @@ AA3 IS23
 ~ V tahu jiného hráče smíte hrát karty jen během takového souboje.
 - Your cards cannot help in a Combat your Hero is not part of. That includes Neutral Units you control for another player. @@ IS12 IS23

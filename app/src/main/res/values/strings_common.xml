@@ -72,7 +72,7 @@
     <string name="diagram_placement">A new tile must touch two tiles, or one tile with two fields. One field is not enough.</string>
     <string name="diagram_unit_card">A unit card: type at the top left, name at the top, tier star, then Attack, Defense, Health Points, Initiative, the ability and the costs.</string>
     <string name="diagram_combat_board">The Combat board with five rows: enemy backline and frontline, the middle row, your frontline and backline.</string>
-    <string name="diagram_siege">A siege: Walls and the Gate stand between the attacker and the defender, the Arrow Tower stands behind them.</string>
+    <string name="diagram_siege">A siege: Walls and the Gate fill the middle row between the attacker and the defender. The Arrow Tower lies next to the board.</string>
     <string name="diagram_no_income">no income</string>
     <string name="diagram_difficulty">difficulty</string>
     <string name="diagram_reward">reward</string>

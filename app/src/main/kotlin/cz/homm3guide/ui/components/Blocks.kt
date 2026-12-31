@@ -4,12 +4,15 @@
 package cz.homm3guide.ui.components
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
@@ -20,6 +23,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.AnnotatedString
@@ -32,6 +39,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.withLink
 import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.unit.coerceAtLeast
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import cz.homm3guide.content.Block
@@ -39,8 +48,10 @@ import cz.homm3guide.content.BlockKind
 import cz.homm3guide.content.Cite
 import cz.homm3guide.content.GuideTable
 import cz.homm3guide.ui.LocalGuide
-import cz.homm3guide.ui.drawings.Diagram
+import cz.homm3guide.ui.drawings.CaptionedDrawing
+import cz.homm3guide.ui.drawings.drawingOf
 import cz.homm3guide.ui.nav.LocalNavigator
+import cz.homm3guide.ui.pictures.Shown
 import cz.homm3guide.ui.text
 
 /** Turns the marks for bold print into real bold print. */
@@ -85,39 +96,108 @@ fun CitedText(value: String, cites: List<Cite>, modifier: Modifier = Modifier, s
 @Composable
 fun BlockList(blocks: List<Block>, modifier: Modifier = Modifier, showCites: Boolean = true) {
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        for (block in blocks) BlockView(block, showCites = showCites)
+        for (index in blocks.starts()) BlockAt(blocks, index, showCites = showCites)
     }
 }
 
+/** The blocks where something new is drawn. Actions that follow each other share one grid, which stands in the place of the first one. */
+fun List<Block>.starts(): List<Int> = indices.filter { it == 0 || this[it].k != BlockKind.ACTION || this[it - 1].k != BlockKind.ACTION }
+
+/** One of [blocks], drawn so that it fits to those before and after it. */
 @Composable
-fun BlockView(block: Block, modifier: Modifier = Modifier, showCites: Boolean = true) {
+fun BlockAt(blocks: List<Block>, index: Int, modifier: Modifier = Modifier, showCites: Boolean = true) {
+    val block = blocks[index]
+    if (block.k == BlockKind.ACTION) {
+        ActionGrid(blocks.drop(index).takeWhile { it.k == BlockKind.ACTION }, modifier)
+    } else {
+        BlockView(block, modifier, showCites, goesOn = block.k == BlockKind.STEP && blocks.getOrNull(index + 1)?.k == BlockKind.STEP)
+    }
+}
+
+/** What a player may do, with the price of each action. A tap opens the rule. [picture] can put the token of this player in place of [Block.pic]. */
+@Composable
+fun ActionGrid(actions: List<Block>, modifier: Modifier = Modifier, picture: (Block) -> String? = Block::pic) {
+    val navigator = LocalNavigator.current
+    val tiles = actions.map { action ->
+        val title = action.t?.let { text(it) }.orEmpty()
+        GridTile(action.icon.orEmpty(), title, action.cost?.let { text(it) }, picture(action)?.let { Shown(it, title) }) { action.link?.let { navigator.open(it) } }
+    }
+    TileGrid(tiles, modifier)
+}
+
+@Composable
+fun BlockView(block: Block, modifier: Modifier = Modifier, showCites: Boolean = true, goesOn: Boolean = false) {
     val value = block.t?.let { text(it) }.orEmpty()
     val cites = if (showCites) block.c else emptyList()
     when (block.k) {
         BlockKind.SUMMARY -> CitedText(value, cites, modifier, MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Medium))
         BlockKind.PARAGRAPH -> CitedText(value, cites, modifier)
-        BlockKind.BULLET -> Bullet(value, modifier, cites)
+        BlockKind.BULLET -> Bullet(value, modifier, cites, icon = block.icon)
         BlockKind.HEADING -> Text(value, modifier.padding(top = 8.dp).semantics { heading() }, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
         BlockKind.CAUTION -> Banner("", modifier, BannerKind.CAUTION) { CitedText(value, cites, style = MaterialTheme.typography.bodyMedium) }
-        BlockKind.STEP -> NumberedLine(block.n ?: 0, modifier) { CitedText(value, cites) }
+        BlockKind.STEP -> NumberedLine(block.n ?: 0, modifier, icon = block.icon, goesOn = goesOn) { CitedText(value, cites) }
         BlockKind.TABLE -> block.id?.let(LocalGuide.current.content::table)?.let { TableView(it, modifier) }
-        BlockKind.DIAGRAM -> block.id?.let { Diagram(it, modifier) }
+        BlockKind.DIAGRAM -> block.id?.let { CaptionedDrawing(drawingOf(it), modifier) }
+        BlockKind.ACTION -> ActionGrid(listOf(block), modifier)
     }
 }
 
+/** One point of a list, with a dot or with an [icon] that says what it is about. */
 @Composable
-fun Bullet(value: String, modifier: Modifier = Modifier, cites: List<Cite> = emptyList(), style: TextStyle = MaterialTheme.typography.bodyLarge) {
+fun Bullet(value: String, modifier: Modifier = Modifier, cites: List<Cite> = emptyList(), style: TextStyle = MaterialTheme.typography.bodyLarge, icon: String? = null) {
     Row(modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        Box(Modifier.padding(top = 10.dp, start = 2.dp).size(6.dp).clip(CircleShape).background(MaterialTheme.colorScheme.primary))
+        // The middle of the first line, also when the letters are large.
+        val middle = with(LocalDensity.current) { style.lineHeight.toDp() } / 2
+        if (icon == null) {
+            Box(Modifier.padding(top = middle - 3.dp, start = 2.dp).size(6.dp).clip(CircleShape).background(MaterialTheme.colorScheme.primary))
+        } else {
+            GuideIcon(icon, Modifier.padding(top = (middle - 11.dp).coerceAtLeast(0.dp)), size = 22.dp, tint = MaterialTheme.colorScheme.primary)
+        }
         CitedText(value, cites, Modifier.weight(1f), style)
     }
 }
 
+/**
+ * One step of a procedure. With an [icon] the steps read as a picture of the whole procedure: the signs stand below each other, and when it
+ * [goesOn] a line leads to the next one.
+ */
 @Composable
-fun NumberedLine(number: Int, modifier: Modifier = Modifier, strong: Boolean = false, content: @Composable () -> Unit) {
-    Row(modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        NumberBadge(number, strong = strong)
-        Box(Modifier.weight(1f).padding(top = 1.dp)) { content() }
+fun NumberedLine(number: Int, modifier: Modifier = Modifier, strong: Boolean = false, icon: String? = null, goesOn: Boolean = false, content: @Composable () -> Unit) {
+    if (icon == null) {
+        Row(modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            NumberBadge(number, strong = strong)
+            Box(Modifier.weight(1f).padding(top = 1.dp)) { content() }
+        }
+        return
+    }
+    val color = MaterialTheme.colorScheme.primary.copy(alpha = 0.45f)
+    // The line runs on into the space between two steps, which is 10 or 12 dp high.
+    val way = if (!goesOn) Modifier else Modifier.drawBehind {
+        val x = (if (layoutDirection == LayoutDirection.Ltr) SIGN / 2 else size.width.toDp() - SIGN / 2).toPx()
+        drawLine(color, Offset(x, (SIGN + 3.dp).toPx()), Offset(x, size.height + 7.dp.toPx()), 2.dp.toPx(), StrokeCap.Round)
+    }
+    Row(modifier.fillMaxWidth().then(way), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        StepSign(number, icon, strong)
+        Box(Modifier.weight(1f).heightIn(min = SIGN), contentAlignment = Alignment.CenterStart) { content() }
+    }
+}
+
+private val SIGN = 42.dp
+
+/** The pictogram of a step in a circle, with its number at the edge. */
+@Composable
+private fun StepSign(number: Int, icon: String, strong: Boolean) {
+    val scheme = MaterialTheme.colorScheme
+    Box {
+        Box(Modifier.size(SIGN).clip(CircleShape).background(if (strong) scheme.primary else scheme.primaryContainer), contentAlignment = Alignment.Center) {
+            GuideIcon(icon, size = 24.dp, tint = if (strong) scheme.onPrimary else scheme.onPrimaryContainer)
+        }
+        Box(
+            Modifier.align(Alignment.TopStart).offset((-5).dp, (-3).dp).defaultMinSize(18.dp, 18.dp).clip(CircleShape).background(scheme.surface).border(1.dp, scheme.primary, CircleShape).padding(horizontal = 3.dp),
+            contentAlignment = Alignment.Center,
+        ) {
+            Text("$number", style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.SemiBold, color = scheme.primary)
+        }
     }
 }
 
@@ -139,6 +219,7 @@ fun TableView(table: GuideTable, modifier: Modifier = Modifier, highlight: Int? 
     // Sentences do not fit into four columns side by side, and on a short line not even words do. Such a table is read row by row.
     val sentences = (1..table.columns.lastIndex).count { column -> table.rows.any { text(it[column]).length > 20 } }
     val isShort = lineWidth() < SHORT_LINE && table.columns.size > 2
+    if (table.id == GUARD_TABLE && !isShort) return GuardTable(table, modifier, highlight)
     if (sentences > 1 || isShort) RowByRow(table, modifier, highlight) else Grid(table, modifier, highlight)
 }
 

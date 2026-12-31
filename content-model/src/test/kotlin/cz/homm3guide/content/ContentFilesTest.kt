@@ -193,8 +193,8 @@ class ContentFilesTest {
 
     @Test
     fun `no text is empty or keeps marks of the source format`() {
-        val marks = Regex("(^[~=]|\\[\\[|]]|@@|^\\s|\\s$)")
-        allBlocks().mapNotNull { it.t }.flatMap { listOf(it.en, it.cs!!) }.forEach { text ->
+        val marks = Regex("(^[~=\\[]|\\[\\[|]]|@@|\\||^\\s|\\s$)")
+        allBlocks().flatMap { listOfNotNull(it.t, it.cost) }.flatMap { listOf(it.en, it.cs!!) }.forEach { text ->
             assertTrue("empty text", text.isNotBlank())
             assertTrue("marks of the source format in: $text", !marks.containsMatchIn(text))
             assertEquals("unbalanced bold marks in: $text", 0, Regex("\\*\\*").findAll(text).count() % 2)

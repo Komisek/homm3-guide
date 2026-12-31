@@ -278,17 +278,20 @@ private class TablePen(
             name("dice", 93f, 10.2f, 13f)
         }
         with(Look("battlefield-board")) {
-            rect(21f, 15f, 58f, 25f)
-            val r = 1.45f * u
-            for (row in 0..8) for (column in 0..21) {
-                val center = Offset((23f + column * 2.51f + if (row % 2 == 1) 1.25f else 0f) * u, (18.8f + row * 2.18f) * u)
-                scope.drawPath(hexagon(center, r), scheme.outlineVariant.copy(alpha = 0.7f), style = Stroke(0.12f * u))
+            rect(31.25f, 15f, 37.5f, 25f)
+            // Thirteen hexes in each of nine rows. The two outer ones on both sides are the zones where the units start.
+            val r = 1.56f * u
+            val corner = Offset(width / 2 - (HEX_COLUMNS + 0.5f) / 2 * SQRT3 * r, 27.5f * u - (1.5f * HEX_ROWS + 0.5f) / 2 * r)
+            for (row in 0 until HEX_ROWS) for (column in 0 until HEX_COLUMNS) {
+                val path = hexagon(hex(corner, r, row, column), r)
+                scope.drawPath(path, if (column < ZONE || column >= HEX_COLUMNS - ZONE) scheme.outlineVariant else scheme.surfaceContainerLowest)
+                scope.drawPath(path, scheme.outline.copy(alpha = 0.5f), style = Stroke(0.12f * u))
             }
             name("battlefield-board", 50f, 43f, 40f)
         }
         // The Unit cards of both sides lie at the edges of the board, the Hero card and the Town Board in front of the player.
         with(Look("")) {
-            for (x in listOf(12.5f, 82f)) for (n in 0..4) rect(x, 15f + n * 5.1f, 5.5f, 4.2f)
+            for (x in listOf(23.5f, 71f)) for (n in 0..4) rect(x, 15f + n * 5.1f, 5.5f, 4.2f)
             rect(1.5f, 48.6f, 9f, 6.4f)
             sign("helmet", Offset(4.4f * u, 51.6f * u), 3.4f)
             rect(12f, 48.6f, 10.5f, 7.5f)
@@ -310,9 +313,5 @@ private class TablePen(
             }
             name("decks", 85f, 59.6f, 28f)
         }
-    }
-
-    private companion object {
-        const val SQRT3 = 1.7320508f
     }
 }

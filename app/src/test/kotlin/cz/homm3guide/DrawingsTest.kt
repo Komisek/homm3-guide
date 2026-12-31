@@ -5,6 +5,9 @@ package cz.homm3guide
 
 import androidx.activity.compose.setContent
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.test.assertIsEnabled
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.doubleClick
@@ -27,10 +30,13 @@ import cz.homm3guide.engine.SetupConfig
 import cz.homm3guide.engine.SetupPlanner
 import cz.homm3guide.ui.GuideState
 import cz.homm3guide.ui.LocalGuide
+import cz.homm3guide.ui.drawings.DIAGRAMS
 import cz.homm3guide.ui.drawings.TableKind
+import cz.homm3guide.ui.drawings.drawingOf
 import cz.homm3guide.ui.drawings.drawingRatio
 import cz.homm3guide.ui.drawings.drawingSource
 import cz.homm3guide.ui.drawings.drawingText
+import cz.homm3guide.ui.drawings.guardsId
 import cz.homm3guide.ui.drawings.mapId
 import cz.homm3guide.ui.drawings.tileKind
 import cz.homm3guide.ui.drawings.trayId
@@ -103,16 +109,23 @@ class DrawingsTest : AppTest() {
         return (games + open).flatMap { planner.plan(it).parts }.flatMap { it.draw }.toSet() - "map"
     }
 
+    /** The guards of one field after the other, from the lists of all Neutral Units. */
+    private fun guards(): List<String> {
+        val neutral = content.units.filter { it.id.startsWith("core/neutral/") }.map { it.id }
+        return neutral.chunked(4).map(::guardsId) + guardsId(neutral.take(1))
+    }
+
     @Test
-    fun `every drawing of the setup can be drawn and says what it shows`() {
+    fun `every drawing can be drawn and says what it shows`() {
         val trays = content.trays.flatMap { tray -> listOf(trayId(tray.id)) + tray.cavities.map { trayId(tray.id, listOf(it.code)) } + trayId(tray.id, tray.cavities.map { it.code }) }
-        val ids = setupDrawings() + trays + TableKind.entries.flatMap { kind -> listOf(kind.id) + kind.places.keys.map { "${kind.id}/$it" } } + (1..16).map { "track/$it" }
-        for (kind in listOf("town/", "level/", "track/", "table/", "area/", "arena/", "tray/")) assertTrue(kind, ids.any { it.startsWith(kind) })
+        val tables = TableKind.entries.flatMap { kind -> listOf(kind.id) + kind.places.keys.map { "${kind.id}/$it" } }
+        val ids = setupDrawings() + trays + tables + (1..16).map { "track/$it" } + DIAGRAMS.keys.map(::drawingOf) + guards()
+        for (kind in listOf("town/", "level/", "track/", "table/", "area/", "arena/", "tray/", "diagram/", "guards/")) assertTrue(kind, ids.any { it.startsWith(kind) })
         for (id in ids) {
-            assertTrue(id, content.drawingRatio(id)!! in 0.5f..3f)
+            assertTrue(id, content.drawingRatio(id)!! in 0.5f..4.5f)
             assertTrue(id, content.document(content.drawingSource(id)!!.document) != null)
         }
-        for (wrong in listOf("table/no-such-place", "town/Castle/10-0-0/9", "town/Nowhere/10-0-0/-", "level/8/-", "track/17", "arena/map", "tray/B1-TM1/X1", "tray/B9/-", "tray/B1-TM1")) assertNull(wrong, content.drawingRatio(wrong))
+        for (wrong in listOf("table/no-such-place", "town/Castle/10-0-0/9", "town/Nowhere/10-0-0/-", "level/8/-", "track/17", "arena/map", "tray/B1-TM1/X1", "tray/B9/-", "tray/B1-TM1", "diagram/nothing", "guards/", "guards/core/neutral/nobody")) assertNull(wrong, content.drawingRatio(wrong))
 
         val texts = mutableMapOf<String, String>()
         for (lang in Lang.entries) {
@@ -125,6 +138,20 @@ class DrawingsTest : AppTest() {
             assertEquals(ids.size, texts.size)
             for ((id, text) in texts) assertTrue("$id: $text", text.length > 10 && text.endsWith(".") && "null" !in text && "  " !in text)
         }
+    }
+
+    @Test
+    fun `the words of the guards follow their places`() {
+        var id by mutableStateOf(guardsId(listOf("core/neutral/nomads", "core/neutral/medusas", "core/neutral/trolls", "core/neutral/griffins")))
+        var text = ""
+        compose.runOnUiThread { compose.activity.setContent { CompositionLocalProvider(LocalGuide provides GuideState(content, UserData(), Lang.CS)) { text = drawingText(id) } } }
+        compose.waitForIdle()
+        assertTrue(text, "Přední řada zleva: Griffins (iniciativa 8), Trolls (iniciativa 7), Nomads (iniciativa 7). Zadní linie zleva: Medusas (iniciativa 6)." in text)
+        // Trolls are a gold unit and Nomads a silver one, so their order is fixed. Boars and Rogues are equal in everything.
+        assertTrue(text, "vyměnit" !in text)
+        id = guardsId(listOf("core/neutral/boars", "core/neutral/rogues"))
+        compose.waitForIdle()
+        assertTrue(text, text.endsWith("si mohou místa vyměnit."))
     }
 
     private fun drawing() = compose.onNode(hasContentDescription("při pohledu shora", substring = true) and hasAnyAncestor(hasTestTag("list")))

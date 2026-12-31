@@ -168,6 +168,12 @@ class Builder:
                 item["t"] = localized(block.en, block.cs)
             if block.number is not None:
                 item["n"] = block.number
+            if block.icon:
+                item["icon"] = block.icon
+            if block.picture:
+                item["pic"] = self.pictures.use(block.picture)
+            if block.kind == "a":
+                item["cost"], item["link"] = localized(block.cost, block.cost_cs), block.key
             if block.refs:
                 item["c"] = self.citations.many(block.refs, where)
             result.append(item)
@@ -830,6 +836,7 @@ class Builder:
             "Unexpected Inheritance: one of the player's Heroes has the Grail token at the end of the scenario": ("Unexpected Inheritance: one of your Heroes has the Grail at the end", "Unexpected Inheritance: na konci má některý váš hrdina Grál"),
         }
         victory = [(L(*points_cs[p["what"]]), p["vp"]) for p in points if p["vp"] is not None]
+        yes, no = L("yes", "ano"), L("no", "ne")
         difficulty_names = [L("Easy", "Snadná"), L("Normal", "Normální"), L("Hard", "Obtížná"), L("Impossible", "Nemožná")]
         content = {
             "levels": ([L("Level", "Úroveň"), L("Hand limit", "Limit ruky"), L("Expert effects per round", "Pokročilé efekty za kolo"), L("You gain", "Získáte")],
@@ -839,6 +846,8 @@ class Builder:
             "trade": ([L("You give", "Dáte"), *[g[1] for g in goods]],
                       [[label] + [f"{rate[(sell, buy)]['give']} → {rate[(sell, buy)]['get']}" if (sell, buy) in rate else "–" for buy, _ in goods]
                        for sell, label in goods]),
+            "when": ([L("What", "Co"), L("Your turn", "Váš tah"), L("Combat of your Main Hero", "Souboj vašeho hlavního hrdiny"), L("Another player's turn", "Tah jiného hráče")],
+                     [[L("Cards", "Karty"), yes, yes, no], [L("Town actions", "Městské akce"), yes, no, yes], [L("Positive Morale", "Pozitivní morálka"), yes, yes, yes]]),
             "skirmish": ([L("Template", "Předloha"), "Large", "Medium", "Short"],
                          [[label] + [L(str(row[i + 1]), cards_cs.get(str(row[i + 1]), str(row[i + 1]))) if str(row[i + 1]) in cards_cs else str(row[i + 1]) for row in skirmish]
                           for i, label in enumerate(labels)]),
@@ -1215,6 +1224,8 @@ class Builder:
                 for block in item.get("blocks", []):
                     if block["k"] == "t" and block["id"] not in self.table_ids:
                         raise ContentError(f"{name} '{item['id']}': unknown table '{block['id']}'")
+                    if "link" in block:
+                        block["link"] = resolve(block["link"], f"{name} '{item['id']}'")
         for term in self.files["glossary"]["terms"]:
             if "link" in term and term["link"].split(":", 1)[1] not in self.article_ids:
                 raise ContentError(f"glossary '{term['id']}': broken link '{term['link']}'")

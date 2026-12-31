@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 HEADER = re.compile(r"^([a-zA-Z][A-Za-z0-9.-]*):(?:\s+(.*))?$")
+SIGN = re.compile(r"^\[([a-z][a-z-]*)(?: ([^\s\]]+))?\] ")  # "[icon] " or "[icon picture] " at the start of a line
 BLOCK_KINDS = {
     "s": "s",  # summary, the short answer
     "p": "p",  # paragraph
@@ -13,7 +14,8 @@ BLOCK_KINDS = {
     "#": "h",  # subheading
     "!": "w",  # caution
     "T": "t",  # table reference
-    "D": "d",  # diagram reference
+    "D": "d",  # reference to a drawing
+    ">": "a",  # something a player may do: "[icon picture] what | cost | link"
     "c": "c",  # what one official text says
     "@": "o",  # option of a ruling
     "n": "n",  # note
@@ -30,9 +32,13 @@ class Block:
     en: str = ""
     cs: str | None = None
     refs: list[str] = field(default_factory=list)  # raw citation or unit codes after "@@"
-    key: str = ""  # option id, claim citation, table or diagram id
+    key: str = ""  # option id, claim citation, table or drawing id, link of an action
     number: int | None = None
     line: int = 0
+    icon: str = ""
+    picture: str = ""
+    cost: str = ""
+    cost_cs: str | None = None
 
 
 @dataclass
@@ -109,12 +115,14 @@ def _body_line(line: str, number: int, where: str, record: Record, last: Block |
         if last is None or last.cs is not None:
             raise ContentError(f"{where}: Czech line without an English line before it")
         last.cs = line[2:].strip()
+        if last.kind == "a":
+            last.cs, last.cost_cs = _cells(last.cs, 2, where)
         return last
     mark, _, rest = line.partition(" ")
     if mark.isdigit():
         text, refs = _split_refs(rest)
-        block = Block("n1", text, refs=refs, number=int(mark), line=number)
-        block.kind = "st"
+        block = Block("st", text, refs=refs, number=int(mark), line=number)
+        _take_sign(block)
     elif last is not None and last.kind == "o" and not last.en and mark not in BLOCK_KINDS:
         last.en = line.strip()
         return last
@@ -129,6 +137,13 @@ def _body_line(line: str, number: int, where: str, record: Record, last: Block |
         elif kind == "o":
             block.key, _, tail = text.partition(" ")
             block.refs, block.en = tail.split(), ""
+        elif kind == "li":
+            _take_sign(block)
+        elif kind == "a":
+            _take_sign(block)
+            if not block.icon:
+                raise ContentError(f"{where}: an action starts with its icon")
+            block.en, block.cost, block.key = _cells(block.en, 3, where)
     elif last is not None and last.kind == "o" and not last.en:
         last.en = line.strip()
         return last
@@ -136,6 +151,19 @@ def _body_line(line: str, number: int, where: str, record: Record, last: Block |
         raise ContentError(f"{where}: unknown block mark in '{line[:60]}'")
     record.blocks.append(block)
     return block
+
+
+def _take_sign(block: Block) -> None:
+    sign = SIGN.match(block.en)
+    if sign:
+        block.icon, block.picture, block.en = sign.group(1), sign.group(2) or "", block.en[sign.end():]
+
+
+def _cells(text: str, count: int, where: str) -> list[str]:
+    cells = [cell.strip() for cell in text.split("|")]
+    if len(cells) != count or not all(cells):
+        raise ContentError(f"{where}: expected {count} parts with a \"|\" between them")
+    return cells
 
 
 def _split_refs(text: str) -> tuple[str, list[str]]:

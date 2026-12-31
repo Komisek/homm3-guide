@@ -190,11 +190,15 @@ Every drawing has an id, so that the enlarged view can show it like a picture. `
 | `track/<round>` | Round tracker with the black cube | Content Guide |
 | `tray/<tray>/<code>+<code>` | a tray from above with these compartments marked, or `-` for none | Trays Guide |
 | `table`, `area`, `arena`, with `/<place>+<place>` | sketch of the shared table, of the area of one player, and of the table for the Battlefield modes. The places after the slash stand out | Rulebook p. 7–9, Battlefield Rulebook p. 4–5 |
-| `diagram/<name>` | explanations in the rules | the articles that show them |
+| `diagram/<name>` | one of the 20 explanations in the rules, for example how a unit moves; the list is `DIAGRAMS` in `Diagrams.kt` | the page that each entry names |
+| `guards/<Unit>+<Unit>` | the places of Neutral Units in solo and cooperative games. `CombatBoard` in the engine works them out | Rulebook p. 29 |
 
 The places on the boards were measured in the pictures of the Content Guides. They are the same for all ten Town Boards; the numbers on the income
 tracks too (all ten were looked at: Gold 10 to 45 in steps of 5, Building Materials 0 to 14 in steps of 2, Valuables 0 to 7). When the pictures are on the device, the
 real board lies below the drawing. The codes of a tray were measured in the same way in the pictures of the Trays Guide.
+
+The diagrams of the Combat board, of the siege, of Naval Battles, of the Creature Banks and of the Battlefield board were compared with the pictures in the official books.
+`CombatBoard` also works out how far a unit gets, so the drawing cannot say anything else than the rule.
 
 The sketches of the table show what lies next to what, because that is all that the books say. They name no place for the Mission Book, the dice and the spare cubes; the caption
 says so.

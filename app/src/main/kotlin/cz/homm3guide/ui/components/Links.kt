@@ -50,6 +50,8 @@ import cz.homm3guide.ui.GuideState
 import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.Shown
+import cz.homm3guide.ui.pictures.Thumb
 import cz.homm3guide.ui.text
 
 /** The activity behind the screens, for the few things that need one. */
@@ -165,7 +167,8 @@ fun ProductTags(products: List<String>) {
     NotOwnedTag(guide, products)
 }
 
-data class GridTile(val icon: String, val title: String, val onClick: () -> Unit)
+/** An entrance: a sign or, when it is on the device, a [picture], and perhaps a second line. */
+data class GridTile(val icon: String, val title: String, val subtitle: String? = null, val picture: Shown? = null, val onClick: () -> Unit)
 
 /** Entrances side by side, two in a row where their names fit. Tiles of one row are equally high. */
 @Composable
@@ -194,8 +197,11 @@ private fun TileCard(tile: GridTile, modifier: Modifier) {
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(10.dp),
         ) {
-            GuideIcon(tile.icon, tint = MaterialTheme.colorScheme.primary)
-            Text(tile.title, style = MaterialTheme.typography.titleSmall)
+            Thumb(tile.picture, tile.icon, width = 38.dp, height = 38.dp) { GuideIcon(tile.icon, tint = MaterialTheme.colorScheme.primary) }
+            Column {
+                Text(tile.title, style = MaterialTheme.typography.titleSmall)
+                if (tile.subtitle != null) Text(tile.subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
         }
     }
 }

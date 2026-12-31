@@ -15,6 +15,9 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
 import cz.homm3guide.content.Building
+import cz.homm3guide.content.GameUnit
+import cz.homm3guide.content.UnitType
+import cz.homm3guide.engine.Space
 import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.pictures.Shown
 import cz.homm3guide.ui.text
@@ -41,6 +44,8 @@ fun CaptionedDrawing(id: String, modifier: Modifier = Modifier, maxWidth: Dp = 5
 @Composable
 fun drawingText(id: String): String {
     val content = LocalGuide.current.content
+    if (id.startsWith("diagram/")) return DIAGRAMS[id.removePrefix("diagram/")]?.let { stringResource(it.caption) }.orEmpty()
+    content.guardPlaces(id)?.let { return guardsText(it) }
     TableKind.of(id)?.let { (kind, spots) ->
         val whole = when (kind) {
             TableKind.TABLE -> R.string.drawing_table
@@ -70,6 +75,17 @@ fun drawingText(id: String): String {
         ).joinToString(" ")
     }
     return ""
+}
+
+/** The guards row by row, as they are placed. */
+@Composable
+private fun guardsText(places: Map<Space, GameUnit>): String {
+    val rows = listOf(1 to R.string.drawing_guards_front, 0 to R.string.drawing_guards_back).mapNotNull { (row, text) ->
+        val units = places.filterKeys { it.row == row }.toSortedMap(compareBy { it.column }).values.map { stringResource(R.string.drawing_guard, it.name, it.initiative ?: 0) }
+        if (units.isEmpty()) null else stringResource(text, units.joinToString(", "))
+    }
+    val isTied = places.values.groupBy { Triple(it.type == UnitType.RANGED, it.initiative, it.tier) }.any { it.value.size > 1 }
+    return (listOf(stringResource(R.string.drawing_guards)) + rows + listOfNotNull(if (isTied) stringResource(R.string.drawing_guards_tie) else null)).joinToString(" ")
 }
 
 private val LEVELS = listOf("I", "II", "III", "IV", "V", "VI", "VII")

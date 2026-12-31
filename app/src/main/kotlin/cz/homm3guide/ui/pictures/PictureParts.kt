@@ -7,6 +7,7 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -19,6 +20,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -33,6 +35,9 @@ import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.ImageBitmap
@@ -145,11 +150,14 @@ fun Thumb(
 
 /**
  * Pictures that belong together, side by side as far as they fit, with their titles below. A tap enlarges one. As long as a picture is not on
- * the device, a small stand-in takes its place, and [PictureHint] below tells how to get it.
+ * the device, a small stand-in takes its place, and [PictureHint] below tells how to get it. [inOneLine] is for places where the text is more
+ * important than the pictures: they take a single line that can be moved sideways.
  */
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
-fun PictureRow(pictures: List<Shown>, modifier: Modifier = Modifier, height: Dp = 200.dp, icon: String = "cards", showTitles: Boolean = pictures.size > 1, hint: Boolean = true) {
+fun PictureRow(
+    pictures: List<Shown>, modifier: Modifier = Modifier, height: Dp = 200.dp, icon: String = "cards", showTitles: Boolean = pictures.size > 1, hint: Boolean = true,
+    inOneLine: Boolean = false,
+) {
     if (pictures.isEmpty()) return
     val book = LocalApp.current.pictures.book
     val navigator = LocalNavigator.current
@@ -157,7 +165,7 @@ fun PictureRow(pictures: List<Shown>, modifier: Modifier = Modifier, height: Dp 
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(4.dp)) {
         BoxWithConstraints {
             val room = maxWidth
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Line(inOneLine) {
                 pictures.forEachIndexed { index, picture ->
                     key(picture.id) {
                         val isThere = isOnDevice(picture.id)
@@ -183,17 +191,34 @@ fun PictureRow(pictures: List<Shown>, modifier: Modifier = Modifier, height: Dp 
     }
 }
 
+/** One line that can be moved sideways, or as many lines as there have to be. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun Line(isOne: Boolean, content: @Composable () -> Unit) {
+    val space = Arrangement.spacedBy(12.dp)
+    if (!isOne) return FlowRow(horizontalArrangement = space, verticalArrangement = space) { content() }
+    val state = rememberScrollState()
+    val page = MaterialTheme.colorScheme.background
+    // The end of the line fades out as long as more pictures follow.
+    val fade = Modifier.drawWithContent {
+        drawContent()
+        val start = size.width - 44.dp.toPx()
+        if (state.canScrollForward) drawRect(Brush.horizontalGradient(listOf(page.copy(alpha = 0f), page), start, size.width), Offset(start, 0f))
+    }
+    Row(fade.horizontalScroll(state), horizontalArrangement = space) { content() }
+}
+
 /** Those of [pictures] that are on the device, small and with their titles. It stands where the words around it say the same without them. */
 @Composable
-fun SmallPictures(pictures: List<Shown>, modifier: Modifier = Modifier, height: Dp = 64.dp) {
+fun SmallPictures(pictures: List<Shown>, modifier: Modifier = Modifier, height: Dp = 64.dp, inOneLine: Boolean = false) {
     val shown = pictures.filter { isOnDevice(it.id) }
-    if (shown.isNotEmpty()) PictureRow(shown, modifier, height, showTitles = true, hint = false)
+    if (shown.isNotEmpty()) PictureRow(shown, modifier, height, showTitles = true, hint = false, inOneLine = inOneLine)
 }
 
 /** What the official books show for a place in the app, for example "setup/map" or "rules/combat/siege", as far as it is on the device. */
 @Composable
-fun Figures(place: String, modifier: Modifier = Modifier, height: Dp = 100.dp) =
-    SmallPictures(LocalGuide.current.content.figures[place].orEmpty().map { Shown(it.pic, text(it.title)) }, modifier, height)
+fun Figures(place: String, modifier: Modifier = Modifier, height: Dp = 100.dp, inOneLine: Boolean = false) =
+    SmallPictures(LocalGuide.current.content.figures[place].orEmpty().map { Shown(it.pic, text(it.title)) }, modifier, height, inOneLine)
 
 /** Why there are stand-ins, and the way to the pictures. It shows nothing when all of [ids] are there or cannot be had. */
 @Composable

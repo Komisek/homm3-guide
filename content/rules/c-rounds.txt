@@ -32,15 +32,16 @@ cites: RB9 RB10 IS11 IS19 AA3
 related: rules/rounds/round-types rules/rounds/timed-events rules/team/alliance
 s Move the round marker, refresh your tokens, then resolve what the round type asks for.
 ~ Posuňte kostičku na počítadle kol, obnovte žetony a pak vyhodnoťte, co přináší typ kola.
-1 Move the black cube one space on the Round tracker after every player has had a turn. @@ RB9
+D track/2
+1 [clock] Move the black cube one space on the Round tracker after every player has had a turn. @@ RB9
 ~ Když odehrají všichni hráči, posuňte černou kostičku na počítadle kol o jedno pole.
-2 Refresh: Movement Points back, the three Town action tokens face up, all Expert uses back. @@ IS19 RB10
+2 [loop] Refresh: Movement Points back, the three Town action tokens face up, all Expert uses back. @@ IS19 RB10
 ~ Obnovte: body pohybu, tři žetony městských akcí i využití pokročilých efektů.
-3 Resource round: everyone takes income. Astrologers' round: draw and resolve one Astrologers Proclaim card. @@ RB9
+3 [valuables] Resource round: everyone takes income. Astrologers' round: draw and resolve one Astrologers Proclaim card. @@ RB9
 ~ Výrobní kolo: všichni vyberou příjem. Hvězdářské kolo: lízněte a vyhodnoťte jednu hvězdářskou vyhlášku.
-4 Resolve scenario events that belong to this round. @@ RB10
+4 [campaign] Resolve scenario events that belong to this round. @@ RB10
 ~ Vyhodnoťte události scénáře, které patří k tomuto kolu.
-5 Take turns in the fixed player order. In an Alliance game the teams alternate. @@ IS11 AA3
+5 [people] Take turns in the fixed player order. In an Alliance game the teams alternate. @@ IS11 AA3
 ~ Hráči hrají v pevném pořadí. V Alianci se střídají týmy.
 - If an Astrologers card cannot be resolved by all players at once, go in turn order from the first player. An Event card goes clockwise from the player who drew it. @@ AA9
 ~ Když nelze hvězdářskou vyhlášku vyhodnotit současně, postupujte v pořadí tahů od prvního hráče. Karta události jde po směru hodinových ručiček od hráče, který ji lízl.
@@ -54,16 +55,38 @@ terms: player-turn hand-limit
 related: rules/rounds/town-actions rules/rounds/movement-points rules/rounds/morale rules/cards/when
 s Fix your hand, then act in any order you like: move, visit, fight, use the Town, play cards.
 ~ Upravte si ruku a pak jednejte v libovolném pořadí: pohyb, návštěvy, souboje, město, karty.
-1 **Hand**: if you hold more cards than your limit, discard down to it. Then you may discard more cards, and draw up to the limit. @@ RB10 IS22
+1 [cards] **Hand**: if you hold more cards than your limit, discard down to it. Then you may discard more cards, and draw up to the limit. @@ RB10 IS22
 ~ **Ruka**: máte-li víc karet, než je limit, odhoďte přebytek. Pak můžete odhodit další karty a dobrat do limitu.
-2 **Act** in any order and as often as your points and tokens allow. After a Combat you may go on with the Movement Points you have left. @@ RB10
+2 [bolt] **Act** in any order and as often as your points and tokens allow. After a Combat you may go on with the Movement Points you have left. @@ RB10
 ~ **Akce** v libovolném pořadí, dokud stačí body a žetony. Po souboji můžete pokračovat se zbylými body pohybu.
-3 **End**: if you gained Negative Morale while you already had it, discard your whole hand now. @@ RB10 IS21
+3 [check] **End**: if you gained Negative Morale while you already had it, discard your whole hand now. @@ RB10 IS21
 ~ **Konec**: pokud jste získali negativní morálku a už jste ji měli, odhoďte teď celou ruku.
 - Hand limit by Hero level: 4 cards (levels 1-2), 5 (levels 3-4), 6 (levels 5-6), 7 (level 7). @@ RB12
 ~ Limit karet podle úrovně hrdiny: 4 (úrovně 1-2), 5 (úrovně 3-4), 6 (úrovně 5-6), 7 (úroveň 7).
 - You may switch freely between your Main Hero and your Secondary Hero. Count their Movement Points separately. @@ AA4
 ~ Hlavního a sekundárního hrdinu můžete libovolně střídat. Body pohybu počítejte každému zvlášť.
+# What you can do
+~ Co můžete udělat
+> [boot cg-core/24/movement] Move your Hero one field | 1 Movement Point | rules/map/movement
+~ Posunout hrdinu o políčko | 1 bod pohybu
+> [eye] Turn up a tile next to your Hero | 1 Movement Point | rules/map/discover-place
+~ Otočit dílek vedle hrdiny | 1 bod pohybu
+> [tiles] Place a Far tile from your pool | 1 Movement Point | rules/map/discover-place
+~ Přiložit daleký dílek ze zásoby | 1 bod pohybu
+> [loop] Use the field you stand on again | 1 Movement Point | rules/map/fields
+~ Znovu použít políčko, kde stojíte | 1 bod pohybu
+> [swords] Fight Neutral Units for one more Combat round | 1 Movement Point | rules/combat/length
+~ Přidat klání s neutrálními jednotkami | 1 bod pohybu
+> [hammer cg-core/21/build-castle] Build one building | Build token, once per round | rules/town/build
+~ Postavit jednu budovu | žeton výstavby, jednou za kolo
+> [people cg-core/22/population-castle] Recruit and reinforce units | Population token, once per round | rules/town/recruit-reinforce
+~ Naverbovat a posílit jednotky | žeton populace, jednou za kolo
+> [book cg-core/20/spell-book-castle] Buy a spell | Spell Book token, once per round | rules/cards/mage-guild
+~ Koupit kouzlo | žeton knihy kouzel, jednou za kolo
+> [cards] Play cards | cards from your hand | rules/cards/when
+~ Zahrát karty | karty z ruky
+> [morale-up cg-core/25/morale] Use Positive Morale | Morale token | rules/rounds/morale
+~ Využít pozitivní morálku | žeton morálky
 
 === rules/rounds/town-actions
 group: C
@@ -75,17 +98,17 @@ terms: town-actions build-token population-token spell-book-token
 related: rules/town/build rules/town/recruit-reinforce rules/cards/mage-guild rules/heroes/secondary-hero
 s Three tokens, each usable once per round. You do not have to be in your Town.
 ~ Tři žetony, každý jednou za kolo. Nemusíte být ve svém městě.
-- **Build**: put up one building and pay its cost. @@ RB10 RB17
+- [hammer] **Build**: put up one building and pay its cost. @@ RB10 RB17
 ~ **Výstavba**: postavte jednu budovu a zaplaťte ji.
-- **Population**: recruit and reinforce units until your resources run out, or hire a Secondary Hero. @@ RB10 RB26 IS20-21
+- [people] **Population**: recruit and reinforce units until your resources run out, or hire a Secondary Hero. @@ RB10 RB26 IS20-21
 ~ **Populace**: naverbujte a posilte tolik jednotek, kolik zaplatíte, nebo najměte sekundárního hrdinu.
-- **Spell Book**: buy a spell if you have a Mage Guild. Not in the round in which you built it. @@ RB10 RB15 AA5
+- [book] **Spell Book**: buy a spell if you have a Mage Guild. Not in the round in which you built it. @@ RB10 RB15 AA5
 ~ **Kniha kouzel**: kupte kouzlo, máte-li Cech mágů. Ne v kole, kdy jste ho postavili.
-- Flip the token when you use it. All three are ready again at the start of the next round. @@ RB10
+- [loop] Flip the token when you use it. All three are ready again at the start of the next round. @@ RB10
 ~ Použitý žeton otočte. Na začátku dalšího kola jsou všechny tři znovu připravené.
-- You may also use them in another player's turn, even just before a Combat starts, but never during a Combat. @@ RB10 IS20
+- [clock] You may also use them in another player's turn, even just before a Combat starts, but never during a Combat. @@ RB10 IS20
 ~ Můžete je použít i v tahu jiného hráče, dokonce těsně před soubojem, ale nikdy během souboje.
-- Your Hero can be anywhere on the map. @@ AA11
+- [map] Your Hero can be anywhere on the map. @@ AA11
 ~ Váš hrdina může být kdekoli na mapě.
 
 === rules/rounds/movement-points
@@ -99,17 +122,17 @@ related: rules/map/movement rules/map/discover-place rules/combat/length rules/m
 aliases: MP BP
 s The Main Hero has 3 Movement Points per round, a Secondary Hero 2. Each point buys one of these actions.
 ~ Hlavní hrdina má 3 body pohybu na kolo, sekundární 2. Za každý bod můžete udělat jednu z těchto věcí.
-- Move the Hero one field. @@ RB10
+- [boot] Move the Hero one field. @@ RB10
 ~ Posunout hrdinu o jedno políčko.
-- Turn up a face-down tile next to the Hero's field. @@ RB10
+- [eye] Turn up a face-down tile next to the Hero's field. @@ RB10
 ~ Otočit neprozkoumaný dílek vedle hrdinova políčka.
-- Place a new Far tile from your own pool, if the scenario gives you one. @@ RB10 RB19
+- [tiles] Place a new Far tile from your own pool, if the scenario gives you one. @@ RB10 RB19
 ~ Přiložit nový daleký dílek ze své zásoby, pokud vám ji scénář dává.
-- Continue a Combat against Neutral Units for one more Combat round. @@ RB10 RB29
+- [swords] Continue a Combat against Neutral Units for one more Combat round. @@ RB10 RB29
 ~ Pokračovat v souboji s neutrálními jednotkami o jedno klání.
-- Use the field your Hero is standing on once more, for example a Trading Post. @@ AA3 IS27
+- [loop] Use the field your Hero is standing on once more, for example a Trading Post. @@ AA3 IS27
 ~ Znovu použít políčko, na kterém hrdina stojí, třeba Tržiště.
-- Flip a Movement token for each point you spend. Points do not carry over to the next round. @@ RB10 IS11
+- [horseshoe] Flip a Movement token for each point you spend. Points do not carry over to the next round. @@ RB10 IS11
 ~ Za každý utracený bod otočte žeton pohybu. Nevyužité body se do dalšího kola nepřenášejí.
 
 === rules/rounds/morale

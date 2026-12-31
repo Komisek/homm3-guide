@@ -20,7 +20,6 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.clipPath
-import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.graphics.vector.rememberVectorPainter
 import androidx.compose.ui.text.TextMeasurer
@@ -55,8 +54,6 @@ internal fun factionColor(faction: String?): Color = when (faction) {
     "Cove" -> Color(0xFF4B9A97)
     else -> Color(0xFF9AA3A6)
 }
-
-private val BLACK_CUBE = Color(0xFF2A2A2C)
 
 /** The colours of the stars that tell the tiers apart. */
 internal val BRONZE = Color(0xFFB87333)
@@ -287,28 +284,5 @@ private class BoardPen(scope: DrawScope, measurer: TextMeasurer, scheme: ColorSc
             }
         }
         cube(place(round), width * 0.036f, BLACK_CUBE)
-    }
-
-    /** A cube as seen from above and in front, on a light ring, so that it is found at once on a dark board. */
-    private fun cube(center: Offset, size: Float, color: Color) {
-        scope.drawCircle(Color.White, size * 0.92f, center)
-        scope.drawCircle(scheme.primary, size * 0.92f, center, style = Stroke(size * 0.16f))
-        val half = size * 0.56f
-        fun face(shade: Color, corners: List<Offset>) {
-            val path = Path().apply {
-                corners.forEachIndexed { index, corner -> (center + corner * half).let { if (index == 0) moveTo(it.x, it.y) else lineTo(it.x, it.y) } }
-                close()
-            }
-            scope.drawPath(path, shade)
-            scope.drawPath(path, lerp(color, Color.Black, 0.6f), style = Stroke(size * 0.045f))
-        }
-        val top = Offset(0f, -1f)
-        val right = Offset(0.9f, -0.55f)
-        val left = Offset(-0.9f, -0.55f)
-        val middle = Offset(0f, -0.1f)
-        val down = Offset(0f, 0.98f)
-        face(lerp(color, Color.White, 0.35f), listOf(top, right, middle, left))
-        face(color, listOf(left, middle, middle + down, left + down))
-        face(lerp(color, Color.Black, 0.28f), listOf(middle, right, right + down, middle + down))
     }
 }

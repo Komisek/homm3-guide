@@ -9,6 +9,7 @@ terms: resources gold building-materials valuables
 related: rules/rounds/round-types rules/town/settlements-mines rules/resources/dice
 s There are three resources: Gold, Building Materials and Valuables. Income arrives in Resource rounds.
 ~ Suroviny jsou tři: zlato, stavební materiály a cennosti. Příjem přichází ve Výrobních kolech.
+D town/-/10-2-1/-
 - Your **Resource Pool** is what you own now. Your **income** is what the three tracks on the Town Board show. @@ RB8 RB9
 ~ **Osobní zásoba** je to, co právě vlastníte. **Příjem** ukazují tři stupnice na desce města.
 - Income comes from Town buildings, Settlements and Mines. @@ RB9
@@ -27,11 +28,11 @@ terms: resource-die treasure-die
 related: rules/resources/basics locations
 s Fields with these symbols let you roll. If the field shows two dice, roll both and choose one.
 ~ Na políčkách s těmito symboly házíte. Ukazuje-li políčko dvě kostky, hoďte obě a jednu si vyberte.
-- **Resource die**: 3 Gold, 6 Gold, 2 Building Materials, 4 Building Materials, 1 Valuables or 2 Valuables. @@ RB16
+- [resource-die] **Resource die**: 3 Gold, 6 Gold, 2 Building Materials, 4 Building Materials, 1 Valuables or 2 Valuables. @@ RB16
 ~ **Kostka surovin**: 3 zlaťáky, 6 zlaťáků, 2 stavební materiály, 4 stavební materiály, 1 cennost nebo 2 cennosti.
-- **Treasure die**: roll 1 Resource die; or roll 2 Resource dice and keep one; or half a level of Experience; or Search (2) the Artifact deck. @@ RB18
+- [treasure-die] **Treasure die**: roll 1 Resource die; or roll 2 Resource dice and keep one; or half a level of Experience; or Search (2) the Artifact deck. @@ RB18
 ~ **Kostka pokladu**: hoďte 1 kostkou surovin; nebo hoďte 2 kostkami surovin a jednu si vyberte; nebo půl úrovně zkušeností; nebo Nahlédněte (2) do balíčku artefaktů.
-- A Secondary Hero ignores the Experience result and takes everything else. @@ AA4
+- [helmet] A Secondary Hero ignores the Experience result and takes everything else. @@ AA4
 ~ Sekundární hrdina výsledek se zkušenostmi ignoruje, všechno ostatní si bere.
 ! How many faces of the Treasure die show each result is not printed. @@ RB18
 ~ Kolik stran kostky pokladu má který výsledek, není nikde uvedeno.

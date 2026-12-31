@@ -52,6 +52,7 @@ cites: RB10 RB18 RB23 AA3 AA4 IS11 IS30
 related: rules/rounds/movement-points rules/map/fields
 s One field costs 1 Movement Point, always.
 ~ Jedno políčko stojí vždy 1 bod pohybu.
+D movement
 - You cannot cross thick lines or enter Blocked fields, unless a card or the scenario allows it. @@ AA4 IS11
 ~ Silné čáry nepřekročíte a na blokovaná políčka nevstoupíte, ledaže to dovolí karta nebo scénář.
 - Every field you enter must be resolved. If there is a Combat, fight first. @@ AA3
@@ -71,6 +72,7 @@ terms: visitable flaggable revisitable
 related: locations rules/town/settlements-mines rules/rounds/movement-points
 s The category of a location decides whether it works once, belongs to someone, or works every time.
 ~ Kategorie lokace určuje, jestli funguje jednou, někomu patří, nebo funguje pokaždé.
+D field-kinds
 - **Visitable**: works once in the game. Put a black cube on it, even if you turned the offer down. From then on it is an empty field. @@ RB19 IS27
 ~ **K objevení**: funguje jednou za hru. Položte na něj černou kostičku, i když jste nabídku odmítli. Od té chvíle je to prázdné políčko.
 - **Flaggable**: belongs to whoever put a cube on it last. Others can take it over. An ally treats it as empty. @@ RB19

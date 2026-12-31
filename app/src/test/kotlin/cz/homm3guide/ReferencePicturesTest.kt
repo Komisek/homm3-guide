@@ -108,6 +108,22 @@ class ReferencePicturesTest : AppTest() {
     }
 
     @Test
+    fun `an article shows the figures of the books after its short answer`() {
+        open(Tab.RULES)
+        tap("Souboj")
+        tap("Obléhání")
+        assertEquals(0, count(HINT))
+        findPicture("Karta střílny").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("viewer").assertExists()
+        compose.onNode(hasText("Karta střílny") and hasAnyAncestor(hasTestTag("viewer"))).assertExists()
+        back()
+        // Our own drawing stays, because it names the rows.
+        findPicture("Střílna leží vedle desky.")
+        picture("article-pictures")
+    }
+
+    @Test
     fun `everything has its picture when the game is put away`() {
         useExample()
         open(Tab.BOXES)
