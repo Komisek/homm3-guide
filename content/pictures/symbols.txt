@@ -1,0 +1,59 @@
+# The symbols as the official books print them. They stand next to our own drawings on the page with the symbols.
+# id (from content/symbols.txt) | document | page | left top right bottom (points, origin in the top left corner)
+# "=" instead of a document: the picture of a component from measured.json shows the symbol.
+
+instant | rulebook | 40 | 57.0 143.1 74.7 158.9
+activation | rulebook | 40 | 57.3 161.9 75.6 179.6
+map | rulebook | 40 | 59.7 196.1 72.8 212.9
+ongoing | rulebook | 40 | 58.0 216.3 74.1 231.7
+permanent | mb-conflux | 6 | 34.9 631.5 54.6 642.5
+expert | rulebook | 12 | 174.1 662.9 192.6 676.8
+hand-limit | rulebook | 12 | 189.3 690.5 206.2 707.4
+hero-attack | rulebook | 12 | 35.2 33.3 63.8 61.3
+hero-defense | rulebook | 12 | 37.3 73.2 62.5 100.2
+hero-power | rulebook | 12 | 33.8 119.6 65.2 151.9
+hero-knowledge | rulebook | 12 | 35.0 165.4 64.0 192.4
+unit-activation | rulebook | 27 | 122.7 140.3 140.9 157.9
+unit-attack-action | rulebook | 40 | 58.9 333.1 73.7 350.4
+unit-other-action | rulebook | 40 | 57.2 381.2 75.6 397.7
+unit-passive | rulebook | 40 | 59.4 414.2 73.2 431.1
+unit-retaliate | rulebook | 40 | 57.4 447.9 74.6 465.4
+ground | rulebook | 27 | 308.2 310.9 335.4 338.3
+flying | rulebook | 27 | 308.1 345.2 335.9 370.6
+ranged | rulebook | 27 | 308.4 393.2 335.3 420.3
+unit-attack | rulebook | 26 | 308.7 515.5 337.3 543.6
+unit-defense | rulebook | 26 | 310.8 737.5 335.9 765.6
+unit-hp | rulebook | 26 | 308.9 561.9 337.1 591.0
+unit-initiative | rulebook | 27 | 33.9 32.7 66.0 58.7
+tier-bronze | rulebook | 35 | 35.0 703.7 52.6 721.1
+tier-silver | rulebook | 35 | 35.0 722.8 52.6 740.0
+tier-gold | rulebook | 35 | 308.8 703.7 326.4 721.1
+tier-azure | rulebook | 35 | 308.8 722.7 326.4 740.1
+gold | rulebook | 40 | 312.3 436.1 331.9 450.1
+building-materials | rulebook | 40 | 312.9 453.7 331.6 471.4
+valuables | rulebook | 40 | 312.8 472.9 331.4 491.4
+field-difficulty | rulebook | 40 | 307.9 146.4 336.4 155.8
+experience | rulebook | 40 | 314.6 243.9 329.8 260.6
+treasure-die | rulebook | 40 | 313.7 176.9 330.7 193.4
+resource-die | rulebook | 40 | 313.2 211.2 330.9 227.4
+attack-die | rulebook | 3 | 39.8 694.5 87.1 747.8
+spell | rulebook | 40 | 314.3 262.1 329.9 280.6
+artifact | rulebook | 40 | 316.7 282.9 327.8 299.9
+morale-positive | rulebook | 40 | 308.3 302.3 335.9 319.1
+morale-negative | rulebook | 40 | 312.7 323.6 331.6 339.2
+movement | rulebook | 40 | 312.3 340.4 333.7 358.2
+question-mark | rulebook | 40 | 317.1 363.6 327.2 378.8
+plus-resource | rulebook | 40 | 307.9 515.5 320.4 527.3
+income-resource | rulebook | 40 | 308.1 547.7 324.1 563.1
+pay-resource | rulebook | 40 | 308.4 610.2 330.8 623.6
+twice | rulebook | 40 | 308.2 644.5 317.4 657.0
+damage | mb-rampart | 19 | 526.8 261.2 545.5 277.9
+defense-token | rulebook | 30 | 346.9 140.2 362.2 157.1
+paralysis | rulebook | 30 | 353.4 65.3 370.6 82.2
+school-fire | mb-conflux | 6 | 341.2 533.2 403.1 583.6
+school-water | mb-conflux | 6 | 463.8 518.7 527.6 588.1
+school-air | mb-conflux | 6 | 343.8 628.8 411.1 674.7
+school-earth | mb-conflux | 6 | 463.8 627.0 533.2 670.6
+build-token | = | 21 | cg-core/21/build-castle
+population-token | = | 22 | cg-core/22/population-castle
+spell-book-token | = | 20 | cg-core/20/spell-book-castle

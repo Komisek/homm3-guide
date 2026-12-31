@@ -3,6 +3,7 @@
 work/
 analysis-run.*
 phase2-run.*
+phase3-run.*
 run-*.sh
 *.log
 

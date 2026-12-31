@@ -1,0 +1,9 @@
+# Web sites whose pictures the app can load, besides the official PDFs. One record for each site.
+# "files" is what stands before the file names of wiki.txt. "checked" is the day on which the terms were read.
+=== homm3bg-wiki
+name: HoMM3 Board Game Wiki (homm3bg.wiki)
+home: https://en.homm3bg.wiki/
+files: https://en.homm3bg.wiki/assets/
+checked: 2026-12-31
+p A fan project, not affiliated with Archon Studio. The cards © Archon Studio; the wiki names FlatPanda as the source of its pictures. The site states no licence and no terms of use.
+~ Fanouškovský projekt, není spojený s Archon Studio. Karty © Archon Studio; jako zdroj svých obrázků wiki uvádí autora FlatPanda. Stránky neuvádějí licenci ani podmínky použití.

@@ -1,0 +1,624 @@
+# The scenario maps: which tiles of a printed layout belong to which scenario and number of players, and what is marked on them.
+#
+# The positions are not written here. tools/measure_pictures.py reads them from the official PDFs into measured.json, and
+# numbers the tiles of a page row by row, from left to right. The numbers below are those numbers.
+#
+#   === <scenario> <players>     one layout, "2-3" when one drawing serves several numbers of players
+#   page:   the printed page of the Mission Book
+#   tiles:  the numbers of the tiles when the page shows more than one layout
+#   ids:    tiles that the scenario names, "8=C2", or a choice, "3=N1/N4" (the picture shows only their backs)
+#   example: tiles that are printed face up only as an example; the scenario leaves the choice open
+#   ghost:  pale tiles: they are placed later, or only suggested
+#   zone.*: tiles with a common outline or a common name (the kinds of zones follow first)
+#   mark.*: markers on the map. The place is "<tile>.<field>": mid, E, W, NE, NW, SE, SW are the fields of the tile;
+#           N, S, ENE, ESE, WNW, WSW are the notches between its fields, outside of the tile. "=A1" is a printed label.
+#           A Gate lies on two fields: "2.SW+4.NW". "6+0,1.5" is a point: 1.5 field radii below the middle of tile 6.
+#   note:   one sentence below the map, in English and in Czech
+
+=== zone area-a
+color: blue
+title: Area A
+title.cs: Oblast A
+
+=== zone area-b
+color: red
+title: Area B
+title.cs: Oblast B
+
+=== zone white-area
+color: white
+title: Area A
+title.cs: Oblast A
+
+=== zone team-a
+color: blue
+title: Starting area of team A
+title.cs: Startovní oblast týmu A
+
+=== zone team-b
+color: red
+title: Starting area of team B
+title.cs: Startovní oblast týmu B
+
+=== zone sector-1
+color: red
+title: Sector 1
+title.cs: Sektor 1
+
+=== zone sector-2
+color: blue
+title: Sector 2
+title.cs: Sektor 2
+
+=== zone sector-3
+color: yellow
+title: Sector 3
+title.cs: Sektor 3
+
+=== zone player-1
+color: red
+title: Player 1
+title.cs: Hráč 1
+
+=== zone player-2
+color: blue
+title: Player 2
+title.cs: Hráč 2
+
+=== zone player-3
+color: yellow
+title: Player 3
+title.cs: Hráč 3
+
+=== zone player-4
+color: green
+title: Player 4
+title.cs: Hráč 4
+
+=== zone enemy
+color: red
+title: Enemy Town
+title.cs: Nepřátelské město (Enemy Town)
+
+=== zone castle
+color: blue
+title: Castle tiles
+title.cs: dílky Hradu
+
+=== zone necropolis
+color: grey
+title: Necropolis tiles
+title.cs: dílky Nekropole
+
+=== zone dungeon
+color: purple
+title: Dungeon tiles
+title.cs: dílky Kobek
+
+=== zone rampart
+color: green
+title: Rampart tiles
+title.cs: dílky Rampart
+
+=== zone fortress
+color: green
+title: Fortress tiles
+title.cs: dílky Fortress
+
+=== zone conflux
+color: pink
+title: Conflux tiles
+title.cs: dílky Conflux
+
+=== zone inferno
+color: red
+title: Inferno tiles
+title.cs: dílky Inferno
+
+=== zone air
+color: white
+title: Elemental Air tiles
+title.cs: dílky Elemental Air (vzduch)
+
+=== zone fire
+color: red
+title: Elemental Fire tiles
+title.cs: dílky Elemental Fire (oheň)
+
+=== zone water
+color: blue
+title: Elemental Water tiles
+title.cs: dílky Elemental Water (voda)
+
+=== zone earth
+color: brown
+title: Elemental Earth tiles
+title.cs: dílky Elemental Earth (země)
+
+# ---------------------------------------------------------------- introduction scenario
+
+=== intro/introduction-scenario 2
+page: 6
+note: The four Far tiles and the two Near tiles are shuffled and laid face down, so nobody knows which one lies where.
+note.cs: Čtyři daleké a dva blízké dílky zamíchejte a položte lícem dolů, takže nikdo neví, který leží kde.
+
+# ---------------------------------------------------------------- Core
+
+=== mb-core/monks-retreat 2
+page: 6
+
+=== mb-core/brave-new-world 2
+page: 8
+tiles: 1-4
+
+=== mb-core/brave-new-world 3
+page: 8
+tiles: 5-10
+
+=== mb-core/all-for-one 3
+page: 10
+ghost: 2 3 6 11 14 16
+note: The pale Far tiles only suggest where the players can add their own ones. The book draws all tiles with small gaps.
+note.cs: Bledé daleké dílky jen naznačují, kam mohou hráči přidat ty své. Kniha kreslí všechny dílky s malými mezerami.
+
+=== mb-core/geleas-champions 3
+page: 13
+
+=== mb-core/geleas-champions 2
+page: 14
+
+=== mb-core/unholy-quest 2
+page: 17
+tiles: 1-7
+
+=== mb-core/unholy-quest 3
+page: 17
+tiles: 8-17
+
+=== mb-core/homecoming 1
+page: 21
+ids: 6=N3
+mark.hero: 2.W
+note: The Dungeon Starting tile lies next to the map and touches no other tile.
+note.cs: Startovní dílek Kobek leží vedle mapy a nedotýká se žádného dílku.
+
+=== mb-core/guardian-angels 1
+page: 25
+ids: 1=F3/F6/F9 2=F3/F6/F9 4=F3/F6/F9 3=N2/N5 5=N2/N5
+mark.hero: 6.mid
+
+=== mb-core/steadwicks-liberation 1
+page: 28
+ids: 1=C1 2=N2/N5 3=N2/N5
+mark.hero: 8.mid
+note: The book does not say which of the four Far tiles is the Castle tile.
+note.cs: Kniha neříká, který ze čtyř dalekých dílků je dílek Hradu.
+
+# ---------------------------------------------------------------- Conflux
+
+=== mb-conflux/one-bad-day 4
+page: 9
+zone.area-a: 10 13 15-18
+zone.area-b: 1-6
+mark.monolith-entry: 4.E=B1 6.E=B2 13.NW=A2 17.NW=A1
+mark.monolith-exit: 7.NW=B1 8.NW=B2 12.SE=A1 14.SE=A2
+note: The markers show only the tiles of the Monoliths, not their exact fields.
+note.cs: Značky ukazují jen dílky, na které monolity patří, ne jejich přesná políčka.
+
+=== mb-conflux/deluge 3
+page: 11
+mark.monolith-two: 13.ESE=A1 14.WNW=A1 2.S=A2 9.N=A2 6.ENE=A3 8.WSW=A3
+
+=== mb-conflux/too-many-monsters 2
+page: 14
+zone.sector-1: 1-4
+zone.sector-2: 5 6 7 9
+zone.sector-3: 8 10 11 12
+mark.monolith-one: 1.S=S1 2.S=S1 9.N=S2 12.N=S3
+
+=== mb-conflux/too-many-monsters 3
+page: 15
+zone.sector-1: 1-6
+zone.sector-2: 7 8 9 11 12 15
+zone.sector-3: 10 13 14 16 17 18
+mark.monolith-one: 1.S=S1 2.S=S1 3.S=S1 7.S=S2 8.S=S2 10.S=S3 13.S=S3
+
+=== mb-conflux/troubled-walking-on-clouds 1
+page: 21
+ids: 1=N5 2=S8 3=S3 4=N18/N19 6=N18/N19
+zone.conflux: 2
+zone.air: 4 6
+zone.dungeon: 1
+zone.castle: 3
+mark.hero: 8.mid
+mark.monolith-one: 6.ESE
+
+=== mb-conflux/dancing-in-water-and-fire 1
+page: 28
+ids: 1=F3/F6/F9 3=N1 4=N16/N17 6=N16/N17 5=N14/N15 7=N14/N15
+zone.castle: 1
+zone.necropolis: 3
+zone.water: 4 6
+zone.fire: 5 7
+mark.hero: 2.mid
+mark.monolith-one: 6.ESE
+
+=== mb-conflux/hard-place 1
+page: 34
+ids: 1=F2/F5/F8 2=F2/F5/F8 4=N20/N21 5=N20/N21 6=S2
+zone.earth: 4 5
+zone.dungeon: 6
+mark.hero: 3.mid
+mark.monolith-one: 6.N
+
+=== mb-conflux/master-of-the-elements 1
+page: 40
+ids: 1=N18/N19 2=N14/N15 6=N20/N21 7=N16/N17
+zone.air: 1
+zone.fire: 2
+zone.earth: 6
+zone.water: 7
+mark.hero: 5.mid
+mark.monolith-one: 1.WNW 2.ENE 6.WNW 7.ENE
+
+# ---------------------------------------------------------------- Cove
+
+=== mb-cove/strait-of-storms 4
+page: 8
+zone.team-a: 1 5
+zone.team-b: 14 18
+mark.blocked: 1.SW 5.SW 14.NE 18.NE
+mark.whirlpool: 4.W 15.E
+
+=== mb-cove/with-sword-and-fire 2
+page: 10
+
+=== mb-cove/blazing-archipelago 3
+page: 12
+ids: 8=W7
+mark.whirlpool: 5.NW 6.E 13.SW
+note: The arrow at the upper left Sea tile ends between two of its fields. We draw the Whirlpool where the symmetry of the map puts it.
+note.cs: Šipka u levého horního mořského dílku končí mezi dvěma políčky. Vír kreslíme tam, kam patří podle souměrnosti mapy.
+
+=== mb-cove/evenmorn 1
+page: 18
+ids: 1=S1 2=N1/N4 3=N1/N4 10=S3 11=N22
+zone.necropolis: 1 2 3
+zone.castle: 10
+mark.hero: 6.mid
+
+=== mb-cove/in-search-of-the-horn 1
+page: 25
+ids: 1=N2/N5 2=N2/N5 3=W7 6=F2/F5/F8 7=F2/F5/F8 8=S3 9=N3/N6 16=N3/N6
+example: 10 11 13 14
+zone.dungeon: 1 2 6 7
+zone.castle: 8 9 16
+mark.hero: 13+0,1.5
+mark.whirlpool: 4.W 3.SE
+note: The Hero starts on the empty field of its Sea tile. Turn this tile so that the field does not touch the Cove Starting tile. The Whirlpools enter play later.
+note.cs: Hrdina začíná na prázdném políčku svého mořského dílku. Dílek otočte tak, aby se to políčko nedotýkalo startovního dílku Cove. Víry přijdou do hry až později.
+
+=== mb-cove/treachery 1
+page: 32
+ids: 1=C1 3=N3/N6/N22 8=N3/N6/N22 4=S3
+zone.castle: 4
+mark.hero: 5.mid
+
+# ---------------------------------------------------------------- Fortress
+
+=== mb-fortress/arrogance 4
+page: 7
+
+=== mb-fortress/search-for-the-grail 2
+page: 9
+tiles: 1-8 10
+
+=== mb-fortress/search-for-the-grail 3
+page: 9
+tiles: 9 11-19
+
+=== mb-fortress/farming-towns 1
+page: 11
+ids: 1=N9/N10 3=N9/N10 2=F13/F14/F15 4=F3/F6/F9 7=F3/F6/F9 5=S5 6=N1/N4
+zone.castle: 4 7
+zone.fortress: 1 2 3 5
+zone.necropolis: 6
+mark.hero: 7.SW
+
+=== mb-fortress/march-of-the-undead 1
+page: 17
+ids: 1=N9/N10 4=N9/N10 2=F13/F14/F15 5=F13/F14/F15 6=F13/F14/F15
+mark.hero: 3.mid
+
+=== mb-fortress/burning-of-tatalia 1
+page: 22
+ids: 8=S5
+mark.hero: 8.mid
+note: The book does not say where the Necropolis tiles and where the Fortress tiles lie.
+note.cs: Kniha neříká, kde leží dílky Nekropole a kde dílky Fortress.
+
+# ---------------------------------------------------------------- Inferno
+
+=== mb-inferno/tale-of-two-lands 4
+page: 7
+zone.white-area: 5 7
+zone.area-b: 10 12
+mark.blocked: 7.NE 5.SE 10.SW 12.NW
+
+=== mb-inferno/manifest-destiny 3
+page: 9
+mark.blocked: 4.NW 5.SW 7.E
+
+=== mb-inferno/carpe-diem 2
+page: 11
+mark.blocked: 6.NW 7.NE
+
+# ---------------------------------------------------------------- Naval Battles
+
+=== mb-naval/barbarian-breakout 2
+page: 12
+tiles: 15-24
+example: 20
+zone.enemy: 20
+note: The face-up tile is the Starting tile of the enemy: Stronghold if you own it, otherwise any faction that nobody plays.
+note.cs: Dílek lícem nahoru je startovní dílek nepřítele: Stronghold, pokud ho máte, jinak kterákoli frakce, za kterou nikdo nehraje.
+
+=== mb-naval/barbarian-breakout 3
+page: 12
+tiles: 1-14
+example: 6
+zone.enemy: 6
+note: The face-up tile is the Starting tile of the enemy: Stronghold if you own it, otherwise any faction that nobody plays.
+note.cs: Dílek lícem nahoru je startovní dílek nepřítele: Stronghold, pokud ho máte, jinak kterákoli frakce, za kterou nikdo nehraje.
+
+=== mb-naval/barbarian-breakout 4
+page: 13
+example: 9
+zone.enemy: 9
+note: The face-up tile is the Starting tile of the enemy: Stronghold if you own it, otherwise any faction that nobody plays.
+note.cs: Dílek lícem nahoru je startovní dílek nepřítele: Stronghold, pokud ho máte, jinak kterákoli frakce, za kterou nikdo nehraje.
+
+=== mb-naval/gorlams-tentacle-swampland 2
+page: 15
+
+=== mb-naval/island-of-fire 1
+page: 17
+
+# ---------------------------------------------------------------- Rampart
+
+=== mb-rampart/the-challenge 4
+page: 6
+
+=== mb-rampart/dwarven-gold 2
+page: 9
+tiles: 1-6 8
+
+=== mb-rampart/dwarven-gold 3
+page: 9
+tiles: 7 9-17
+
+=== mb-rampart/search-for-a-killer 1
+page: 11
+ids: 1=F10/F11/F12 5=F10/F11/F12 2=N7/N8 7=N7/N8 3=N1/N4 4=S1 6=S4 8=N2/N5 9=F2/F5/F8
+ghost: 8 9
+zone.rampart: 1 2 5 6 7
+zone.necropolis: 3 4
+zone.dungeon: 8 9
+mark.hero: 6.mid
+note: The two pale Dungeon tiles are set aside. A timed event adds them.
+note.cs: Dva bledé dílky Kobek si odložte stranou. Přidá je časovaná událost.
+
+=== mb-rampart/final-peace 1
+page: 16
+ids: 1=F10/F11/F12 2=F10/F11/F12 3=N7/N8 5=N7/N8 4=S4 6=N1/N4 7=N1/N4 8=S1 9=S2 10=N2/N5 11=N2/N5
+zone.rampart: 1-5
+zone.necropolis: 6-8
+zone.dungeon: 9-11
+mark.hero: 4.mid
+
+=== mb-rampart/agents-of-vengeance 1
+page: 21
+ids: 1=S4 2=F10/F11/F12 3=F10/F11/F12 4=N7/N8 5=N7/N8 6=F1/F4/F7 8=F1/F4/F7 7=S1 9=N1/N4 10=N1/N4
+zone.rampart: 1-5
+zone.necropolis: 6-10
+mark.hero: 1.mid
+
+# ---------------------------------------------------------------- Tower and Stretch Goals
+
+=== mb-sg/savaging-the-scavengers 1
+page: 5
+ids: 1=N2/N5 2=N2/N5 3=F2/F5/F8 4=F2/F5/F8 6=F2/F5/F8 5=S2
+mark.hero: 6+0,1.5
+
+=== mb-sg/blood-of-the-dragon-father 1
+page: 9
+ids: 1=F2/F5/F8 2=F2/F5/F8 5=F2/F5/F8 6=N2/N5 7=N2/N5
+mark.hero: 3.mid
+
+=== mb-sg/blood-thirsty 1
+page: 13
+ids: 1=C1 2=F2/F5/F8 5=F2/F5/F8 7=F2/F5/F8 3=N2/N5 4=N2/N5
+mark.hero: 6.mid
+
+=== mb-sg/target 1
+page: 17
+ids: 9=S2/S3 10=S2/S3
+mark.hero: 1.mid
+
+=== mb-sg/master 1
+page: 21
+ids: 3=F1/F4/F7 6=F1/F4/F7 7=F1/F4/F7
+mark.hero: 9.mid
+
+=== mb-sg/duke-alarice 1
+page: 25
+ids: 1=N3/N6 5=N3/N6 3=N1/N4 4=F1/F4/F7 6=F1/F4/F7
+mark.hero: 7.mid
+
+=== mb-sg/crystal-dragons 1
+page: 29
+ids: 1=N3/N6 2=N3/N6
+mark.hero: 6.mid
+
+=== mb-sg/rust-dragons 1
+page: 31
+ids: 1=N1/N4 2=N1/N4 3=#F2/F14/F15 4=#F2/F14/F15 5=#F2/F14/F15
+mark.hero: 6.mid
+
+=== mb-sg/faerie-dragons 1
+page: 34
+ids: 1=N3
+mark.hero: 5.mid
+note: Shuffle the six Far tiles and lay them face down, so nobody knows where the Settlements are.
+note.cs: Šest dalekých dílků zamíchejte a položte lícem dolů, takže nikdo neví, kde jsou osady.
+
+=== mb-sg/azure-dragons 1
+page: 39
+ids: 2=C1 1=N3/N4/N5 5=N3/N4/N5 6=N3/N4/N5 3=#F1/#F2/#F3 4=#F1/#F2/#F3 7=#F1/#F2/#F3
+mark.hero: 8.mid
+
+# ---------------------------------------------------------------- Regular Stretch Goals
+
+=== mb-sg2/ascension 4
+page: 12
+zone.area-a: 11-20
+zone.area-b: 1-10
+
+=== mb-sg2/emerald-isles 4
+page: 14
+
+=== mb-sg2/realm-of-chaos 2
+page: 17
+tiles: 1-13
+ids: 7=C1
+
+=== mb-sg2/realm-of-chaos 4
+page: 17
+tiles: 14-28
+ids: 21=C1
+
+=== mb-sg2/loss-of-innocence 3
+page: 19
+ids: 6=C2
+
+=== mb-sg2/crimson-and-clover 2
+page: 21
+tiles: 1-6 8 13 14
+zone.player-1: 1 3 5
+zone.player-2: 2 4 6
+mark.monolith-two: 3.N 4.N 8.S
+
+=== mb-sg2/crimson-and-clover 3
+page: 21
+tiles: 1-8 10 12 13 14
+zone.player-1: 1 3 5
+zone.player-2: 2 4 6
+zone.player-3: 7 10 12
+mark.monolith-two: 3.N 4.N 10.N 8.S
+
+=== mb-sg2/crimson-and-clover 4
+page: 21
+zone.player-1: 1 3 5
+zone.player-2: 2 4 6
+zone.player-3: 7 10 12
+zone.player-4: 9 11 15
+mark.monolith-two: 3.N 4.N 10.N 11.N 8.S
+
+=== mb-sg2/a-devilish-plan 1
+page: 27
+ids: 1=S3 2=S4 6=C1 8=N3/N7 9=N3/N7
+zone.castle: 1
+zone.rampart: 2
+mark.hero: 7.mid
+
+=== mb-sg2/strike-the-iron-while-its-cold 1
+page: 33
+ids: 1=S3 8=C5
+zone.castle: 1
+mark.hero: 9.mid
+note: The two Far tiles above the Center tile come from the pool for the top of the map, the six below it from the pool for the bottom.
+note.cs: Dva daleké dílky nad středovým dílkem patří ze zásoby pro horní část mapy, šest pod ním ze zásoby pro dolní část.
+
+=== mb-sg2/keepers-of-sorrows 1
+page: 38
+ids: 1=N20/N21 6=N14/N15 11=N16/N17 9=F16/F17/F18 12=F16/F17/F18
+zone.inferno: 9 10 12
+zone.earth: 1
+zone.fire: 6
+zone.water: 11
+mark.hero: 10.mid
+mark.monolith-one: 1.N 6.N 11.N
+
+# ---------------------------------------------------------------- Stronghold
+
+=== mb-stronghold/war-of-the-mighty 4
+page: 8
+zone.area-a: 13 19
+zone.area-b: 1 7
+mark.gate: 2.SW+4.NW 8.SE+11.W 9.E+12.NW 18.NW+16.SE
+note: The Starting tile in the middle belongs to the Dungeon and counts as a Subterranean tile. The Gates show which tiles they join, not the exact fields.
+note.cs: Startovní dílek uprostřed patří Kobkám a platí za podzemní dílek. Brány ukazují, které dílky spojují, ne přesná políčka.
+
+=== mb-stronghold/dungeon-keeper 2
+page: 10
+mark.gate: 3.SE+4.W 8.NW+7.E
+note: The Gates show which tiles they join, not the exact fields.
+note.cs: Brány ukazují, které dílky spojují, ne přesná políčka.
+
+=== mb-stronghold/dwarven-tunnels 2
+page: 13
+tiles: 1-10 12
+mark.gate: 2.SW+4.NE 8.SE+10.NE
+note: The Gates show which tiles they join, not the exact fields.
+note.cs: Brány ukazují, které dílky spojují, ne přesná políčka.
+
+=== mb-stronghold/dwarven-tunnels 3
+page: 13
+tiles: 11 13-27
+mark.gate: 13.SW+15.NE 19.W+21.E 22.SE+26.NW
+note: The Gates show which tiles they join, not the exact fields.
+note.cs: Brány ukazují, které dílky spojují, ne přesná políčka.
+
+=== mb-stronghold/harvest 1
+page: 18
+ids: 1=S2 5=S1 2=N1/N4/N13 3=N1/N4/N13 6=N1/N4/N13
+zone.dungeon: 1
+zone.necropolis: 5
+mark.hero: 8.mid
+
+=== mb-stronghold/gathering-the-legion 1
+page: 24
+ids: 1=S1 6=N3 8=N5 12=S3 13=S2
+zone.necropolis: 1
+zone.castle: 12
+zone.dungeon: 13
+mark.hero: 3.mid
+mark.gate: 6.SW+8.NE
+note: The Gate shows which tiles it joins, not the exact fields.
+note.cs: Brána ukazuje, které dílky spojuje, ne přesná políčka.
+
+=== mb-stronghold/secrets-revealed 1
+page: 29
+ids: 1=N6/N13 7=N6/N13 3=F19/F20/F21 4=F19/F20/F21 5=F19/F20/F21 6=C1 10=S2
+zone.dungeon: 10
+mark.hero: 2.mid
+mark.gate: 6.SE+8.NW 7.SW+9.NE
+note: The Gates show which tiles they join, not the exact fields.
+note.cs: Brány ukazují, které dílky spojují, ne přesná políčka.
+
+# ---------------------------------------------------------------- Tournament Book
+
+=== tournament/last-chance 2
+page: 5
+note: This is only the middle of the map. The players add the other tiles in turns.
+note.cs: Tohle je jen střed mapy. Ostatní dílky přidávají hráči po jednom.
+
+=== tournament/the-great-race 2
+page: 6
+note: This is only the middle of the map. The players add the other tiles in turns.
+note.cs: Tohle je jen střed mapy. Ostatní dílky přidávají hráči po jednom.
+
+=== tournament/unexpected-inheritance 2
+page: 7
+note: This is only the middle of the map. The players add the other tiles in turns.
+note.cs: Tohle je jen střed mapy. Ostatní dílky přidávají hráči po jednom.

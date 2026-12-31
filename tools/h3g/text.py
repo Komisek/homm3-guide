@@ -5,7 +5,7 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-HEADER = re.compile(r"^([a-zA-Z][A-Za-z.-]*):(?:\s+(.*))?$")
+HEADER = re.compile(r"^([a-zA-Z][A-Za-z0-9.-]*):(?:\s+(.*))?$")
 BLOCK_KINDS = {
     "s": "s",  # summary, the short answer
     "p": "p",  # paragraph

@@ -1,0 +1,33 @@
+# The tile pictures of the Mission Books: which bitmap shows which tile. tools/measure_pictures.py needs this to read the maps.
+#
+# A bitmap is known by the first 12 digits of the SHA-1 of its pixels. The names of the backs are the numerals printed on them;
+# "/sea" and "/subterranean" are the backs with waves and with stalactites. The other names are the ids of face-up tiles.
+# The names were found by comparing the bitmaps with the pictures of the content guides, and checked by eye.
+# When a book changes, the tool stops and shows the unknown bitmaps.
+#
+# bitmaps | tile
+0390bbb871cf 069fb3014601 0bb89d5f0b18 1a16284d64fd 3217c0906657 322973808d8d 4ff194d7ab86 6d5693583742 6e236728982a 7a594e91bbe8 7b2c3ee81c1b 83ab2d077116 86b35c4d03d7 96294cb38b36 a75091c3e8a0 a8a03f861b93 b1cfebec31d3 b3a461d59db7 c6c37093ee6f c6de5077513b c6e09dddeba2 dde70965935f deba48c40d4c ef38ffd44bc6 f058188a1b26 | I
+023a7208d48e 0800aff483ac 191ee05839f9 221435990b3c 2998b9d60b8a 3a5bdb2f0e4d 3cce15ff1d39 440987a76f92 44bf10e8c453 4fb7e9362455 66cd05da260b 7fa423f3fcf0 8f9b005e716f a87154cac833 ae07a0405ff3 b2342f2af53e b9ea5099ab1c d5e435b26c80 e8947bb96ea5 eac59ee6b343 fbae97d9599f feb5d72e21f3 | II-III
+02a9438a70bb 047f13b76b1e 22f2bc2d6dec 28ae8e7ed1be 29afc736c308 2f7cca884ad5 47cf626f825c 4ab40c444493 4b4a1a4be3b4 5657b03325bc 7278db57f7a1 8fe662395cf4 915837c7a30c 98e6e50a5cf8 abe1ff20eb89 c01ec781a0db d392153dc3a2 e86178a966dd f8009b3be84f | IV-V
+07363e6c27ac 31d45de335a5 4c2f7c053b98 833110240323 8a0ac4f8b87c 92e557582b69 bd20e7796af4 cc9640cbbf2e ea0ddba06243 | VI-VII
+0457f5f293c9 44880c6315fd a93ce6064128 | IV-V/sea
+0fa00e009952 24438e962eb7 a4300358a5ea | VI-VII/sea
+6a20190c38c0 bb5ff8be2cf9 d71f0c03b5b3 e6ce655fe3ff | IV-V/subterranean
+4af1d9d38533 | VI-VII/subterranean
+05c694886436 ab5a737aca6a | C1
+2b09d6c7253a | C2
+e262d8e42214 | F25
+63339268bac2 | N2
+921192a8c59f | N5
+22543944734d 56ed0605f4cc | #S1
+0de0bac46733 81bda9bb6061 c863320948b2 e66b01e31416 | S1
+0c7796cbd18b b7d82601061f dde5751ffce0 | S2
+17bd244b2063 8bc8c146b923 d5752c7a57a8 | S3
+16563b601fbb | S5
+60a41ed7cce3 994deb3e9b44 e1c247e3f476 | S6
+618c094067a0 78904fb1cc82 | S7
+a643433444b1 | S8
+9f3751a13f7b | S9
+b40fecad718d | W2
+c6672dbc5ede | W5
+803a90c4cac1 | W6
