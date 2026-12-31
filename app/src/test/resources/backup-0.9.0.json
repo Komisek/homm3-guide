@@ -1,0 +1,343 @@
+{
+    "format": "homm3-guide-backup",
+    "version": 1,
+    "settings": {
+        "contentLanguage": "EN",
+        "showOtherLanguage": false,
+        "owned": [
+            "core",
+            "rampart"
+        ],
+        "unconfirmed": [
+            "naval-battles"
+        ],
+        "profile": "OWN",
+        "difficulty": "hard",
+        "showSpoilers": true,
+        "theme": "DARK",
+        "textSize": "LARGEST",
+        "keepScreenOn": false,
+        "welcomeDone": true,
+        "picturesOnlyOnWifi": false,
+        "picturesFromWeb": false
+    },
+    "session": {
+        "id": "game",
+        "startedAt": 1000,
+        "title": "Friday",
+        "config": {
+            "scenarioId": "mb-core/brave-new-world",
+            "seats": [
+                {
+                    "name": "A",
+                    "faction": "Castle",
+                    "heroId": "castle/catherine-knight",
+                    "team": 1
+                },
+                {
+                    "name": "B"
+                }
+            ],
+            "difficulty": "impossible",
+            "battlefieldBoard": true
+        },
+        "stage": "playing",
+        "setupDone": [
+            "hero/0"
+        ],
+        "setupSkipped": [
+            "map"
+        ],
+        "round": 3,
+        "lastRound": 9,
+        "everyRoundPays": true,
+        "startsAlternate": true,
+        "maxLevel": 5,
+        "roundTasks": [
+            "tracker"
+        ],
+        "players": [
+            {
+                "name": "A",
+                "faction": "Castle",
+                "heroId": "castle/catherine-knight",
+                "team": 1,
+                "experience": 5,
+                "pool": {
+                    "gold": 12,
+                    "materials": 4,
+                    "valuables": 1
+                },
+                "income": {
+                    "gold": 10,
+                    "materials": 2,
+                    "valuables": 1
+                },
+                "usedActions": [
+                    "build",
+                    "population",
+                    "spell-book"
+                ],
+                "buildings": [
+                    "City Hall",
+                    "bronze"
+                ],
+                "expertUsed": 1,
+                "expertBonus": 1,
+                "moves": 2,
+                "secondaryHero": true,
+                "secondaryMoves": 1,
+                "morale": "negative",
+                "discardHand": true,
+                "army": [
+                    {
+                        "key": 1,
+                        "name": "Griffins",
+                        "unitId": "core/castle/griffins",
+                        "pack": true
+                    }
+                ],
+                "incomeTaken": true,
+                "turnDone": true
+            },
+            {
+                "name": "B",
+                "morale": "positive"
+            }
+        ],
+        "active": 1,
+        "combat": {
+            "opponent": "hero",
+            "attacker": 0,
+            "defender": 1,
+            "fieldLevel": 4,
+            "attackerLeader": "secondary",
+            "defenderLeader": "nobody",
+            "siege": true,
+            "battlefieldBoard": true,
+            "token": "defender",
+            "round": 2,
+            "fighters": [
+                {
+                    "key": 1,
+                    "side": "attacker",
+                    "name": "Griffins",
+                    "unitId": "core/castle/griffins",
+                    "armyKey": 1,
+                    "tier": "bronze",
+                    "type": "flying",
+                    "few": {
+                        "attack": 2,
+                        "defense": 0,
+                        "hp": 4,
+                        "initiative": 6
+                    },
+                    "packValues": {
+                        "attack": 4,
+                        "defense": 1,
+                        "hp": 5,
+                        "initiative": 9
+                    },
+                    "pack": true,
+                    "damage": 2,
+                    "actedAt": 9,
+                    "retaliated": true,
+                    "defending": true,
+                    "paralysed": true,
+                    "defeated": true
+                },
+                {
+                    "key": 2,
+                    "side": "defender",
+                    "name": "Arrow Tower",
+                    "tower": true
+                }
+            ],
+            "spellCast": [
+                "attacker"
+            ],
+            "started": true,
+            "ending": {
+                "way": "surrender",
+                "winner": "defender"
+            }
+        },
+        "countdowns": [
+            {
+                "id": 1,
+                "label": "Time token",
+                "roundsLeft": 2
+            }
+        ],
+        "tutorialDone": [
+            1,
+            2
+        ],
+        "eventsDone": [
+            0
+        ],
+        "score": [
+            {
+                "0": 1
+            },
+            {
+                "2": 3
+            }
+        ],
+        "packed": [
+            "sweep/dice"
+        ],
+        "notes": "Bring snacks"
+    },
+    "rulings": {
+        "R-03": {
+            "option": "combined"
+        },
+        "R-22": {
+            "text": "Only artifacts"
+        }
+    },
+    "places": [
+        {
+            "family": "dice",
+            "box": "Box 1",
+            "place": "on top"
+        }
+    ],
+    "campaigns": [
+        {
+            "campaignId": "castle",
+            "entries": {
+                "mb-core/homecoming": {
+                    "outcome": "won",
+                    "difficulty": "easy",
+                    "heroId": "castle/catherine-knight",
+                    "notes": "2 cards",
+                    "date": 5000
+                }
+            }
+        }
+    ],
+    "profile": {
+        "id": "published",
+        "title": {
+            "en": "My boxes",
+            "cs": "Moje krabice"
+        },
+        "note": {
+            "en": "Note",
+            "cs": "Poznámka"
+        },
+        "boxes": [
+            {
+                "id": "B1",
+                "title": {
+                    "en": "Box 1",
+                    "cs": "Krabice 1"
+                },
+                "products": [
+                    "core"
+                ],
+                "blocks": [
+                    {
+                        "k": "li",
+                        "t": {
+                            "en": "Lid",
+                            "cs": "Víko"
+                        },
+                        "c": [
+                            "rulebook:5-6"
+                        ]
+                    }
+                ],
+                "units": [
+                    {
+                        "id": "B1/A",
+                        "title": {
+                            "en": "Bag",
+                            "cs": "Sáček"
+                        },
+                        "confidence": "photo",
+                        "layer": 1,
+                        "tray": "B1-TM1",
+                        "state": "sealed",
+                        "blocks": [
+                            {
+                                "k": "w",
+                                "t": "Red"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "kinds": [
+            {
+                "id": "dice",
+                "name": {
+                    "en": "Dice",
+                    "cs": "Kostky"
+                },
+                "recognise": {
+                    "en": "Three colours",
+                    "cs": "Tři barvy"
+                }
+            }
+        ],
+        "families": [
+            {
+                "family": "dice",
+                "box": "B1",
+                "units": [
+                    "B1/A"
+                ],
+                "title": {
+                    "en": "Dice",
+                    "cs": "Kostky"
+                },
+                "recognise": {
+                    "en": "Three colours",
+                    "cs": "Tři barvy"
+                },
+                "note": "Two are spare",
+                "confidence": "inventory"
+            }
+        ],
+        "packing": [
+            {
+                "box": "B1",
+                "confidence": "inferred",
+                "steps": [
+                    {
+                        "t": "Bag first",
+                        "units": [
+                            "B1/A"
+                        ]
+                    }
+                ],
+                "blocks": [
+                    {
+                        "k": "w",
+                        "t": "Gently"
+                    }
+                ]
+            }
+        ],
+        "gaps": [
+            {
+                "box": "B1",
+                "gap": "Which bag?",
+                "why": "No label",
+                "fix": "Look"
+            }
+        ]
+    },
+    "packValues": {
+        "core/castle/griffins": {
+            "attack": 4,
+            "defense": 1,
+            "hp": 5,
+            "initiative": 9
+        }
+    }
+}

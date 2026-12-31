@@ -52,17 +52,19 @@ import org.junit.Assert.assertEquals
 import org.junit.Test
 
 /**
- * An update must not lose the data of its users. backup-0.8.0.json was written by version 0.8.0 with a value in every field;
+ * An update must not lose the data of its users. Every backup file here was written by the version in its name with a value in every field;
  * the database keeps games in the same form. When this test fails, do not change the file: give new fields a default and
  * let renamed ones still be read under their old name.
  */
 class SavedDataTest {
 
+    private fun read(version: String): Backup? = Backup.parse(checkNotNull(javaClass.getResource("/backup-$version.json")).readText())
+
     @Test
-    fun `everything that version 0_8_0 saved can still be read`() {
-        val file = checkNotNull(javaClass.getResource("/backup-0.8.0.json")).readText()
-        assertEquals(SAVED, Backup.parse(file))
-    }
+    fun `everything that version 0_8_0 saved can still be read`() = assertEquals(SAVED, read("0.8.0"))
+
+    @Test
+    fun `everything that version 0_9_0 saved can still be read`() = assertEquals(SAVED_WITH_PICTURES, read("0.9.0"))
 
     private companion object {
         val SETTINGS = Settings(
@@ -121,6 +123,12 @@ class SavedDataTest {
             campaigns = listOf(CampaignProgress("castle", mapOf("mb-core/homecoming" to CampaignEntry(ScenarioOutcome.WON, Difficulty.EASY, "castle/catherine-knight", "2 cards", 5_000)))),
             profile = PROFILE,
             packValues = mapOf("core/castle/griffins" to CardValues(4, 1, 5, 9)),
+        )
+
+        /** Version 0.9.0 brought the choices for the download of the pictures, and the first building of a tile with two. */
+        val SAVED_WITH_PICTURES = SAVED.copy(
+            settings = SETTINGS.copy(picturesOnlyOnWifi = false, picturesFromWeb = false),
+            session = SESSION.copy(players = listOf(PLAYER.copy(buildings = PLAYER.buildings + "bronze")) + SESSION.players.drop(1)),
         )
     }
 }
