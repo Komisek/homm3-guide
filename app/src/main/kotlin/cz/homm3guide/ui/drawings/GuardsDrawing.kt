@@ -22,10 +22,13 @@ import androidx.compose.ui.text.rememberTextMeasurer
 import cz.homm3guide.R
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.GameUnit
+import cz.homm3guide.content.Lang
 import cz.homm3guide.content.Tier
 import cz.homm3guide.content.UnitType
 import cz.homm3guide.engine.CombatBoard
 import cz.homm3guide.engine.Space
+import cz.homm3guide.ui.LocalGuide
+import cz.homm3guide.ui.components.asTitle
 import cz.homm3guide.ui.icons.GuideIcons
 
 // The places of Neutral Units in solo and cooperative games, for the guards that were drawn. With the pictures on the device they are the
@@ -50,15 +53,16 @@ private const val CARD = 0.192f
 internal fun GuardsDrawing(places: Map<Space, GameUnit>, modifier: Modifier = Modifier, sharp: Boolean = false) {
     val scheme = MaterialTheme.colorScheme
     val measurer = rememberTextMeasurer(cacheSize = 32)
+    val lang = LocalGuide.current.lang
     val names = listOf(R.string.diagram_backline, R.string.diagram_front_row, R.string.middle_row).map { stringResource(it) }
     val icons = listOf("boot", "wing", "bow", "feather", "star-bronze", "star-silver", "star-gold", "star-azure").associateWith { rememberVectorPainter(GuideIcons[it]) }
     BoxWithConstraints(modifier) {
         val pictures = places.mapValues { (_, unit) -> drawnPicture(unit.pics.firstOrNull(), maxWidth * CARD * if (sharp) 2f else 1f, CARD_RATIO) }
-        Canvas(Modifier.fillMaxSize()) { GuardsPen(DiagramTools(this, measurer, scheme, names, icons)).guards(places, pictures) }
+        Canvas(Modifier.fillMaxSize()) { GuardsPen(DiagramTools(this, measurer, scheme, names, icons), lang).guards(places, pictures) }
     }
 }
 
-private class GuardsPen(tools: DiagramTools) : DiagramPen(tools) {
+private class GuardsPen(tools: DiagramTools, private val lang: Lang) : DiagramPen(tools) {
     private val card = Size(CARD * width, CARD * width / CARD_RATIO)
 
     fun guards(places: Map<Space, GameUnit>, pictures: Map<Space, ImageBitmap?>) {
@@ -109,8 +113,6 @@ private class GuardsPen(tools: DiagramTools) : DiagramPen(tools) {
             else -> "star-bronze" to BRONZE
         }
         sign(star, Offset(place.right - place.width * 0.26f, place.top + 5.2f * u), 5.6f * u, color)
-        // The longest word has to fit on one line.
-        val longest = unit.name.split(' ').maxOf { it.length }
-        label(unit.name, Offset(place.center.x, place.top + 14f * u), minOf(3.1f * u, place.width * 0.92f / (longest * 0.56f)), scheme.onTertiaryContainer, maxWidth = place.width * 0.96f, bold = true)
+        label(unit[lang].asTitle(), Offset(place.center.x, place.top + 14f * u), 3.1f * u, scheme.onTertiaryContainer, place.width * 0.94f, 10f * u, bold = true)
     }
 }

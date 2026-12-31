@@ -30,7 +30,6 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
-import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import cz.homm3guide.ui.pictures.TILE_BORDER
@@ -50,28 +49,43 @@ internal open class Pen(protected val scope: DrawScope, private val measurer: Te
 
     // ---------------------------------------------------------------------------------------- words
 
-    private fun measured(value: String, size: TextUnit, color: Color, maxWidth: Float, bold: Boolean, align: TextAlign): TextLayoutResult {
-        val style = TextStyle(color = color, fontSize = size, lineHeight = size * 1.15f, textAlign = align, fontWeight = if (bold) FontWeight.SemiBold else FontWeight.Normal)
+    private fun measured(value: String, size: Float, color: Color, maxWidth: Float, bold: Boolean, align: TextAlign): TextLayoutResult {
+        val letters = with(scope) { size.toSp() }
+        val style = TextStyle(color = color, fontSize = letters, lineHeight = letters * 1.15f, textAlign = align, fontWeight = if (bold) FontWeight.SemiBold else FontWeight.Normal)
         return measurer.measure(value, style, constraints = Constraints(maxWidth = maxWidth.toInt().coerceAtLeast(1)))
     }
 
-    private fun put(result: TextLayoutResult, center: Offset, align: TextAlign) {
-        val x = if (align == TextAlign.Start) center.x else center.x - result.size.width / 2f
-        scope.drawText(result, topLeft = Offset(x, center.y - result.size.height / 2f))
+    /** The largest size in pixels, up to [size], in which each of the [values] fits a room of [maxWidth] and [maxHeight] and no word is broken. */
+    fun fitting(values: List<String>, size: Float, maxWidth: Float, maxHeight: Float, bold: Boolean = false): Float {
+        fun fits(value: String, size: Float) = measured(value, size, Color.Black, maxWidth, bold, TextAlign.Center).let {
+            it.multiParagraph.minIntrinsicWidth <= maxWidth && it.size.height <= maxHeight
+        }
+        return generateSequence(size) { it * 0.95f }.first { now -> now < size / 10 || values.all { fits(it, now) } }
     }
 
-    /** Words in a size that follows the text size of the app. */
-    fun words(value: String, center: Offset, size: Float = 12f, color: Color = scheme.onSurface, maxWidth: Float = width, bold: Boolean = false, align: TextAlign = TextAlign.Center) =
-        put(measured(value, size.sp, color, maxWidth, bold, align), center, align)
+    /** The same in the unit of [words], for names that shall look alike. */
+    fun common(values: List<String>, size: Float, maxWidth: Float, maxHeight: Float = height, bold: Boolean = false): Float =
+        with(scope) { fitting(values, size.sp.toPx(), maxWidth, maxHeight, bold).toSp().value }
+
+    /** Words in a [size] that follows the text size of the app, as long as they have the room for it. */
+    fun words(
+        value: String, center: Offset, size: Float = 12f, color: Color = scheme.onSurface, maxWidth: Float = width, maxHeight: Float = height, bold: Boolean = false,
+        align: TextAlign = TextAlign.Center,
+    ) = label(value, center, with(scope) { size.sp.toPx() }, color, maxWidth, maxHeight, bold, align)
 
     /** Words of a fixed [size] in pixels. They belong to the drawing and grow only with it. */
-    fun label(value: String, center: Offset, size: Float, color: Color = scheme.onSurface, maxWidth: Float = width, bold: Boolean = false, align: TextAlign = TextAlign.Center, back: Color? = null) {
-        val result = measured(value, with(scope) { size.toSp() }, color, maxWidth, bold, align)
+    fun label(
+        value: String, center: Offset, size: Float, color: Color = scheme.onSurface, maxWidth: Float = width, maxHeight: Float = height, bold: Boolean = false,
+        align: TextAlign = TextAlign.Center, back: Color? = null,
+    ) {
+        val fitted = fitting(listOf(value), size, maxWidth, maxHeight, bold)
+        val result = measured(value, fitted, color, maxWidth, bold, align)
         if (back != null) {
-            val room = Size(result.size.width + size * 0.6f, result.size.height + size * 0.16f)
-            scope.drawRoundRect(back, center - Offset(room.width / 2, room.height / 2), room, CornerRadius(size * 0.35f))
+            val room = Size(result.size.width + fitted * 0.6f, result.size.height + fitted * 0.16f)
+            scope.drawRoundRect(back, center - Offset(room.width / 2, room.height / 2), room, CornerRadius(fitted * 0.35f))
         }
-        put(result, center, align)
+        val x = if (align == TextAlign.Start) center.x else center.x - result.size.width / 2f
+        scope.drawText(result, topLeft = Offset(x, center.y - result.size.height / 2f))
     }
 
     // ---------------------------------------------------------------------------------------- shapes

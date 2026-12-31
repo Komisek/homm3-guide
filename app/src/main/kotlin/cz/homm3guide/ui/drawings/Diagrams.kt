@@ -136,16 +136,17 @@ private class RulePen(tools: DiagramTools) : DiagramPen(tools) {
         val cell = minOf(width / 8.4f, height / 3.6f)
         val left = (width - cell * 8) / 2
         val top = height / 2 - cell
-        words(names[0], Offset(width / 2, top - cell * 0.38f), 13f, scheme.primary, bold = true)
-        words(names[1], Offset(width / 2, top + cell * 2.38f), 13f, scheme.tertiary, bold = true)
+        words(names[0], Offset(width / 2, top - cell * 0.38f), 13f, scheme.primary, maxHeight = cell * 0.76f, bold = true)
+        words(names[1], Offset(width / 2, top + cell * 2.38f), 13f, scheme.tertiary, maxHeight = cell * 0.76f, bold = true)
+        val number = common(listOf("16"), 14f, cell * 0.8f, cell * 0.5f, bold = true)
         for (round in 1..16) {
             val x = left + (round - 1) / 2 * cell
             val upper = round % 2 == 1
             val fill = if (round == 1) scheme.surfaceContainerHighest else if (upper) scheme.primaryContainer else scheme.tertiaryContainer
             val y = if (upper) top else top + cell
             box(x + cell * 0.05f, y + cell * 0.05f, cell * 0.9f, cell * 0.9f, fill, corner = 4f)
-            words("$round", Offset(x + cell / 2, y + cell * if (round == 1) 0.34f else 0.5f), 14f, if (upper) scheme.onPrimaryContainer else scheme.onTertiaryContainer, bold = true)
-            if (round == 1) words(names[2], Offset(x + cell / 2, y + cell * 0.7f), 7.5f, scheme.onSurfaceVariant, cell * 0.88f)
+            words("$round", Offset(x + cell / 2, y + cell * if (round == 1) 0.3f else 0.5f), number, if (upper) scheme.onPrimaryContainer else scheme.onTertiaryContainer, bold = true)
+            if (round == 1) words(names[2], Offset(x + cell / 2, y + cell * 0.69f), 7.5f, scheme.onSurfaceVariant, cell * 0.84f, cell * 0.48f)
         }
     }
 
@@ -154,25 +155,27 @@ private class RulePen(tools: DiagramTools) : DiagramPen(tools) {
         val center = Offset(width / 2, height / 2)
         val all = fields(center, r)
         tile(center, r, scheme.surfaceContainerHighest)
-        words("IV", all[6], 14f, bold = true)
-        words("+", all[1] + Offset(-r * 0.36f, 0f), 15f, bold = true)
+        words("IV", all[6], 14f, maxWidth = r, bold = true)
+        words("+", all[1] + Offset(-r * 0.36f, 0f), 15f, maxWidth = r * 0.7f, bold = true)
         scope.drawCircle(scheme.secondary, r * 0.3f, all[1] + Offset(r * 0.26f, 0f))
-        words("N7", all[4], 11f, scheme.onSurfaceVariant)
+        words("N7", all[4], 11f, scheme.onSurfaceVariant, r)
         // A Blocked field has a thick border, a barrier is one thick side between two fields.
         scope.drawPath(hexagon(all[2], r * 0.93f), scheme.secondary, style = Stroke(thick, join = StrokeJoin.Round))
         scope.drawLine(scheme.error, center + Offset(0f, r), center + Offset(SQRT3 / 2 * r, r / 2), thick * 1.2f)
 
         val side = width / 2 - r * 3.1f
-        words(names[0], Offset(side / 2, height * 0.12f), 12f, maxWidth = side)
+        val room = side * 0.92f
+        val size = common(names, 12f, room, height * 0.24f)
+        words(names[0], Offset(room / 2, height * 0.12f), size, maxWidth = room)
         pointer(Offset(side * 0.95f, height * 0.12f), all[6] + Offset(-r * 0.4f, -r * 0.1f))
-        words(names[4], Offset(side / 2, height * 0.86f), 12f, maxWidth = side)
+        words(names[4], Offset(room / 2, height * 0.86f), size, maxWidth = room)
         pointer(Offset(side * 0.95f, height * 0.86f), all[4] + Offset(-r * 0.45f, 0f))
-        val right = width - side / 2
-        words(names[1], Offset(right, height * 0.12f), 12f, maxWidth = side)
+        val right = width - room / 2
+        words(names[1], Offset(right, height * 0.12f), size, maxWidth = room)
         pointer(Offset(width - side * 0.95f, height * 0.12f), all[1] + Offset(r * 0.5f, -r * 0.1f))
-        words(names[2], Offset(right, height * 0.5f), 12f, maxWidth = side)
+        words(names[2], Offset(right, height * 0.5f), size, maxWidth = room)
         pointer(Offset(width - side * 0.95f, height * 0.5f), all[2] + Offset(r * 0.55f, 0f))
-        words(names[3], Offset(right, height * 0.88f), 12f, maxWidth = side)
+        words(names[3], Offset(right, height * 0.88f), size, maxWidth = room)
         pointer(Offset(width - side * 0.95f, height * 0.88f), center + Offset(r * 0.5f, r * 0.82f))
     }
 
@@ -180,12 +183,14 @@ private class RulePen(tools: DiagramTools) : DiagramPen(tools) {
         val numerals = listOf("I", "II-III", "IV-V", "VI-VII")
         val fills = listOf(scheme.primaryContainer, scheme.surfaceContainerHighest, scheme.tertiaryContainer, scheme.secondaryContainer)
         val r = minOf(height / 6.6f, width / 4 / 5.6f)
+        val number = common(numerals, 13f, r * 2.5f, r * 1.4f, bold = true)
+        val size = common(names, 12f, width * 0.24f, height * 0.16f)
         for (i in 0..3) {
             val center = Offset(width * (i + 0.5f) / 4, height * 0.42f)
             tile(center, r, fills[i])
             box(center.x - r * 1.35f, center.y - r * 0.75f, r * 2.7f, r * 1.5f, scheme.surface, corner = 4f)
-            words(numerals[i], center, 13f, bold = true)
-            words(names[i], Offset(center.x, height * 0.93f), 12f, maxWidth = width / 4)
+            words(numerals[i], center, number, maxWidth = r * 2.5f, bold = true)
+            words(names[i], Offset(center.x, height * 0.92f), size, maxWidth = width * 0.24f)
         }
     }
 
@@ -201,7 +206,7 @@ private class RulePen(tools: DiagramTools) : DiagramPen(tools) {
             tile(new, r, if (allowed) scheme.secondaryContainer else scheme.errorContainer, dashed = true)
             words(names[3], hero, 11f, scheme.onPrimaryContainer, r * 4.6f, bold = true)
             words(names[2], new, 11f, if (allowed) scheme.onSecondaryContainer else scheme.onErrorContainer, r * 4.6f, bold = true)
-            words(names[if (allowed) 0 else 1], Offset(width * if (allowed) 0.25f else 0.75f, height * 0.95f), 13f, if (allowed) scheme.primary else scheme.error, bold = true)
+            words(names[if (allowed) 0 else 1], Offset(width * if (allowed) 0.25f else 0.75f, height * 0.95f), 13f, if (allowed) scheme.primary else scheme.error, width * 0.48f, height * 0.14f, bold = true)
         }
     }
 
@@ -213,17 +218,21 @@ private class RulePen(tools: DiagramTools) : DiagramPen(tools) {
         box(left, top, w, h, scheme.surfaceContainerHighest, corner = 10f)
         val bar = h * 0.12f
         box(left + w * 0.2f, top + h * 0.03f, w * 0.6f, bar * 0.8f, scheme.surface, corner = 4f)
-        words(names[1], Offset(left + w / 2, top + h * 0.03f + bar * 0.4f), 11f)
+        words(names[1], Offset(left + w / 2, top + h * 0.03f + bar * 0.4f), 11f, maxWidth = w * 0.56f, maxHeight = bar * 0.78f)
         scope.drawCircle(scheme.primary, w * 0.07f, Offset(left + w * 0.1f, top + h * 0.078f))
         scope.drawCircle(scheme.secondary, w * 0.07f, Offset(left + w * 0.9f, top + h * 0.078f))
         val stat = h * 0.115f
         val statTop = top + h * 0.17f
         val gap = width * 0.03f
+        val room = (left - gap) * 0.96f
+        // The names of the two prices are long and stand in one line: they share a size of their own.
+        val size = common(names - names[1] - names.subList(7, 9).toSet(), 12f, room, stat)
+        val small = common(names.subList(7, 9), 12f, room, stat)
         for (i in 0..3) {
             val y = statTop + i * (stat + h * 0.016f)
             box(left + w * 0.05f, y, w * 0.2f, stat, scheme.primaryContainer, corner = 4f)
-            words("${listOf(3, 1, 4, 5)[i]}", Offset(left + w * 0.15f, y + stat / 2), 13f, scheme.onPrimaryContainer, bold = true)
-            words(names[3 + i], Offset((left - gap) / 2, y + stat / 2), 12f, maxWidth = left - gap)
+            words("${listOf(3, 1, 4, 5)[i]}", Offset(left + w * 0.15f, y + stat / 2), 13f, scheme.onPrimaryContainer, w * 0.18f, stat * 0.96f, bold = true)
+            words(names[3 + i], Offset(room / 2, y + stat / 2), size, maxWidth = room)
             scope.drawLine(scheme.outline, Offset(left - gap, y + stat / 2), Offset(left + w * 0.05f, y + stat / 2), line)
         }
         box(left + w * 0.3f, statTop, w * 0.65f, stat * 4 + h * 0.048f, scheme.surfaceContainerLow, corner = 4f)
@@ -232,17 +241,16 @@ private class RulePen(tools: DiagramTools) : DiagramPen(tools) {
         box(left + w * 0.51f, costTop, w * 0.44f, h * 0.1f, scheme.surface, corner = 4f)
         box(left + w * 0.05f, costTop + h * 0.115f, w * 0.9f, h * 0.15f, scheme.surface, corner = 4f)
         val right = left + w + gap
-        val room = width - right
-        fun note(value: String, y: Float, from: Float) {
-            words(value, Offset(right + room / 2, y), 12f, maxWidth = room)
+        fun note(value: String, y: Float, from: Float, size: Float) {
+            words(value, Offset(width - room / 2, y), size, maxWidth = room)
             scope.drawLine(scheme.outline, Offset(from, y), Offset(right, y), line)
         }
-        words(names[0], Offset((left - gap) / 2, top + h * 0.078f), 12f, maxWidth = left - gap)
+        words(names[0], Offset(room / 2, top + h * 0.078f), size, maxWidth = room)
         scope.drawLine(scheme.outline, Offset(left - gap, top + h * 0.078f), Offset(left + w * 0.04f, top + h * 0.078f), line)
-        note(names[2], top + h * 0.078f, left + w * 0.96f)
-        note(names[8], costTop + h * 0.05f, left + w * 0.95f)
-        note(names[9], costTop + h * 0.19f, left + w * 0.95f)
-        words(names[7], Offset((left - gap) / 2, costTop + h * 0.05f), 12f, maxWidth = left - gap)
+        note(names[2], top + h * 0.078f, left + w * 0.96f, size)
+        note(names[8], costTop + h * 0.05f, left + w * 0.95f, small)
+        note(names[9], costTop + h * 0.19f, left + w * 0.95f, size)
+        words(names[7], Offset(room / 2, costTop + h * 0.05f), small, maxWidth = room)
         scope.drawLine(scheme.outline, Offset(left - gap, costTop + h * 0.05f), Offset(left + w * 0.05f, costTop + h * 0.05f), line)
     }
 

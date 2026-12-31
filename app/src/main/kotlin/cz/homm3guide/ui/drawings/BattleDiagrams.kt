@@ -58,7 +58,8 @@ internal class BattlePen(tools: DiagramTools) : DiagramPen(tools) {
     private fun namedBoard(left: Float, isThere: (Space) -> Boolean = { true }): Board {
         val board = Board(left, 0f, height / CombatBoard.ROWS)
         for (space in spaces) if (isThere(space)) board.space(space, rowColor(space.row))
-        for (row in 0 until CombatBoard.ROWS) words(names[row], Offset(left * 0.47f, board.at(Space(row, 0)).y), 12f, maxWidth = left * 0.92f)
+        val size = common(names.take(CombatBoard.ROWS), 12f, left * 0.92f, board.cell * 0.98f)
+        for (row in 0 until CombatBoard.ROWS) words(names[row], Offset(left * 0.47f, board.at(Space(row, 0)).y), size, maxWidth = left * 0.92f)
         return board
     }
 
@@ -69,17 +70,18 @@ internal class BattlePen(tools: DiagramTools) : DiagramPen(tools) {
     /** In a siege the middle row holds the Walls and the Gate, and the Arrow Tower lies beside the board. */
     fun siege() {
         val board = namedBoard(width * 0.3f)
+        val size = common(names.subList(5, 7), 11f, board.cell * 0.82f, bold = true)
         for (column in 0 until CombatBoard.COLUMNS) {
             val space = Space(2, column)
             val isGate = column == 2
             board.space(space, scheme.secondaryContainer)
-            words(names[if (isGate) 6 else 5], board.at(space), 11f, scheme.onSecondaryContainer, board.cell * 0.9f, bold = isGate)
+            words(names[if (isGate) 6 else 5], board.at(space), size, scheme.onSecondaryContainer, board.cell * 0.9f, bold = isGate)
         }
         val x = board.left + (CombatBoard.COLUMNS + 0.12f) * board.cell
         val room = minOf(board.cell, width - x)
         box(x, board.cell * 2.04f, room, board.cell * 0.92f, scheme.primaryContainer, scheme.primary, corner = 4f)
         sign("tower", Offset(x + room / 2, board.cell * 2.32f), board.cell * 0.36f, scheme.onPrimaryContainer)
-        words(names[7], Offset(x + room / 2, board.cell * 2.7f), 9.5f, scheme.onPrimaryContainer, room * 0.98f, bold = true)
+        words(names[7], Offset(x + room / 2, board.cell * 2.7f), 9.5f, scheme.onPrimaryContainer, room * 0.92f, board.cell * 0.46f, bold = true)
     }
 
     /** One unit, its four neighbours and the four spaces across the corners. */
