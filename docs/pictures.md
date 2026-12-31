@@ -8,7 +8,8 @@ The app shows two kinds of pictures.
   APK holds any of them.** The app holds a *crop map*: a list of rectangles on the pages of the publisher's own PDF files. When the
   user asks for the pictures, the device downloads these PDFs from the publisher, cuts the rectangles out and deletes the PDFs.
 
-`tools/check_content.py` stops when a PDF, picture or font gets into the project outside of `docs/screenshots`.
+`tools/check_content.py` stops when a PDF, picture or font gets into the project outside of `docs/screenshots`. The build scripts stop when one gets into the APK
+(`check_no_pictures` in `scripts/common.sh`). The screenshots are made without pictures of the game.
 
 ## Files
 
@@ -126,6 +127,8 @@ neighbours lie at (±√3, 0) and (±√3/2, ±1.5). A tile is a field with its 
 The positions of the tiles were read from the vector data of the Mission Books and lie exactly as printed. `turn` is only set where the book
 prints a tile turned (three tiles). Tiles that the book prints face down have no orientation in the data: you decide how to turn them when you
 discover them. Where a book marks only the tile and not the field, the map says so below the drawing.
+
+The same drawing without words stands in small in the lists of scenarios (`MapPreview`).
 
 ## The parts of every setup step
 
@@ -245,7 +248,7 @@ is kept in memory for the next try. After that the document counts as failed, th
 A document that has ended the app three times while it was drawn is given up, so that it cannot block the start of the app.
 
 **Safety.** Only `https` addresses are asked, also after a redirect; `usesCleartextTraffic` is off. The app identifies itself as `HoMM3Guide/<version> (Android)` and
-sends nothing else. A file that is much larger than expected is refused.
+sends nothing about the user. A cookie that a site sets goes back only to this site and is forgotten with the end of the download. A file that is much larger than expected is refused.
 
 **Checks.** A file with the registered SHA-256 is trusted. Any other file must be a PDF with the same number and size of pages, and every picture is compared with its
 fingerprint. When more than a tenth differ, the whole document is refused ("another edition"). Single different pictures are left out, and the app shows its
@@ -260,12 +263,18 @@ In memory the app keeps at most 48 MB of pictures, read in the size that the scr
 
 The tests (`PictureDownloadTest`, `PictureScreensTest`, `PictureSystemTest`) use a small server on the same machine and invented documents. No test asks a real site.
 
+**Once with the real documents.** On 31 December 2026 the optimised release build ran on the JVM in a network without a way out. A server of our own answered under the names of the two sites and
+handed out local copies of all 28 documents and 75 wiki pictures; the pages were drawn by PDFium with the call that `PdfRenderer` makes. All 2270 pictures arrived and none was left out,
+the documents were deleted, and the largest bitmap had 12.5 MB. In a second run five guides had other bytes than the registered files: the app recognised them by their look. In a third
+run two guides of the same length were exchanged behind their addresses: both were refused. What such a trial cannot show is a real phone: its network, storage, PDF engine and battery.
+
 ## Sources
 
 ### Official documents (first choice)
 
 28 of the 29 English PDFs that the publisher offers at `archon-studio.com/files/manuals/homm/` hold pictures that the app uses, 255 MB in total. The cut-out pictures take
-about 82 MB on the device. The base game alone needs 42 MB of downloads. The addresses, sizes and SHA-256 values come from `analysis/data/sources.json`.
+63 MB on the device. The base game alone needs 41 MB of downloads and 12 MB on the device. The addresses, sizes and SHA-256 values come from `analysis/data/sources.json`. (`cached` in
+`pictures.json` is about a quarter higher; the app uses it only to look for free storage.)
 
 ### Community wiki (for the Pack sides)
 
@@ -280,7 +289,9 @@ about 82 MB on the device. The base game alone needs 42 MB of downloads. The add
 
 The app uses it for one gap only: the 75 Pack sides, 8.9 MB. They are a choice of their own in the download, labelled as pictures of a fan site, with
 the credits next to them. Each picture is loaded by its address, from the site itself; nothing of it is copied into this project. If the site ever
-asks us to stop, delete `content/pictures/wiki.txt` and `sites.txt` and build the content again.
+asks us to stop, delete `wiki.txt`, `wiki-measured.json` and `sites.txt` in `content/pictures` and build the content again. The app needs no other change: the switch, the credits and
+the pictures disappear, and the cards are shown from the front. That was tried on 31 December 2026 in a copy of the project, with all tests. Only the texts in
+`README`, `NOTICE` and here have to be corrected by hand.
 
 ### BoardGameGeek (not used)
 

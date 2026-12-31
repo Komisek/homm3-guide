@@ -9,7 +9,7 @@ Everything happens on your own machine. This project uses no build server and no
 | JDK | 17 or newer. The project is built and tested with 17. |
 | Android SDK | platform 36 and build tools 35: `sdkmanager "platforms;android-36" "build-tools;35.0.0"` |
 | Memory | 8 GB. With less, add `--max-workers=2` to the Gradle commands. |
-| Python | 3.12, only for changes of the content ([content-pipeline.md](content-pipeline.md)) and for the link check. No packages. |
+| Python | 3.12, only for changes of the content ([content-pipeline.md](content-pipeline.md)) and for the link check. No packages, except for measuring the pictures of the official PDFs again ([pictures.md](pictures.md)). |
 
 Set `JAVA_HOME` and `ANDROID_HOME`. The two scripts below also look in the usual places and write `local.properties` for you.
 
@@ -23,7 +23,8 @@ Android 15 for Robolectric, about 290 MB, into `~/.m2`. After that everything wo
 adb install -r dist/homm3-guide-debug.apk
 ```
 
-The script runs all tests, builds the debug APK and copies it to `dist/`. The debug version is larger and slower than a release.
+The script runs all tests, builds the debug APK, makes sure that no picture of the game is in it, and copies it to `dist/`. The debug version is larger and slower
+than a release.
 
 ## Gradle commands
 
@@ -44,18 +45,25 @@ Lint must show no error. Its remaining warnings are known: newer versions of lib
 The tests of the `app` module run the real app on the JVM with Robolectric: the real activity, SQLite with full-text search and
 the real drawing code. They need no emulator.
 
-* `EveryPageTest` opens every page of the app, about 1200, in both languages, on a small phone and with doubled text size. It
-  fails for crashes, empty pages, leftovers such as `null` or `{name}`, cut texts and buttons without a name for screen readers.
+* `EveryPageTest` opens every page of the app, more than 1200, in five looks: in both languages, on a small phone, with doubled text size and with the pictures of the game on
+  the device. It does the same with the pages of a running game, with everything unfolded. It fails for crashes, empty pages, leftovers such as `null` or
+  `{name}`, cut texts, and buttons or pictures to tap that have no name for screen readers.
 * The other screen tests play: setup, rounds, Combat, sieges, putting away, boxes, settings.
 * `OldAndroidTest` repeats the main paths on Android 8, the oldest supported version.
 * `EdgesTest` turns the phone: cameras, system buttons and low windows with the largest letters.
 * `WithoutDrawingTest` opens every kind of page without the test rule of Compose. That rule lays out a page before its effects run and so
   hides mistakes in the order.
-* `SavedDataTest` reads a backup that version 0.8.0 wrote, with a value in every field. An update must still be able to read it, so never
-  change that file. When saved data gets new fields, add a second file from the new version.
+* `PictureDownloadTest`, `PictureScreensTest` and `PictureSystemTest` load pictures from a server on the same machine that breaks off, answers slowly, sends wrong files or
+  holds a newer edition. The documents are invented. No test asks a real site.
+* `DrawingsTest` goes through our own drawings: there is a map for every scenario with a printed one, no two tiles cover each other, every drawing says in words what it
+  shows, and long words with large letters stay inside their room.
+* `SavedDataTest` reads the backups that versions 0.8.0 and 0.9.0 wrote, with a value in every field. An update must still be able to read them, so never
+  change these files. When saved data gets new fields, add another file from the new version.
 
-The tests save pictures of the screens to `app/build/screens`. Look at them after a change of the user interface. The pictures in
-`docs/screenshots` come from `ReadmePicturesTest`; copy its `readme-*` files there without the prefix when these screens change.
+The tests save pictures of the screens to `app/build/screens`. Look at them after a change of the user interface.
+
+The pictures in `docs/screenshots`, eight for each language, come from `ReadmePicturesTest`. When these screens change, copy its `readme-*` files there without the prefix, reduced to
+128 colours to keep them small. They show the app without a download. A screenshot with a picture of the game must never get into the repository.
 
 ## ARM64 Linux
 
@@ -68,7 +76,7 @@ android.aapt2FromMavenOverride=/path/to/aapt2
 
 ## A signed release
 
-The release build is optimised (R8, about 2.5 MB) and must be signed with your own key. The key never goes into the repository.
+The release build is optimised (R8, about 3 MB) and must be signed with your own key. The key never goes into the repository.
 
 1. **Once: make a key** outside the project folder and keep a copy in a safe place. Android installs an update only when it has the same
    signature. Whoever loses the key cannot publish updates any more.
@@ -104,9 +112,10 @@ The script publishes nothing. These steps are done by hand:
 1. Raise `versionCode` and `versionName` in `app/build.gradle.kts` and describe the changes in `CHANGELOG.md`.
 2. `python3 tools/check_content.py` must report 0 problems.
 3. `python3 tools/check_links.py` asks whether the official documents still exist and are unchanged. For a changed document, check the
-   texts that cite it. A few pages refuse such requests; open them in a browser.
-4. Install the release APK on a real phone and walk through one game: setup, a round, a Combat, a search, a backup and back. R8 changes
-   the code, and the tests run without it.
+   texts that cite it, and measure its pictures again ([pictures.md](pictures.md)); until then the app takes only the ones that look the same, or refuses the document. A few
+   pages refuse such requests; open them in a browser. `tools/measure_wiki.py EMPTY_FOLDER --fetch --check` does the same for the pictures of the wiki.
+4. Install the release APK on a real phone and walk through one game: setup, a round, a Combat, a search, a backup and back. Download the pictures of one product.
+   R8 changes the code, and the tests run without it.
 5. Upload the APK to GitHub Releases with its SHA-256 and the sentence from `NOTICE`.
 
 [ROADMAP.md](ROADMAP.md) lists what is still open before version 1.0.
