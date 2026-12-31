@@ -54,14 +54,13 @@ reader. That is most of the work before version 1.0.
 |---|---|---|
 | Pack sides of the units | Order, damage and flipping in Combat; the values can be typed in once per unit | The official documents show only the Few side. Values must come from the cards, not from memory. |
 | Arrow Tower | It is in the order of a siege and shoots | Its values are not in the data; the app asks for them. |
-| Income | Everything the scenario prints; the tracker calculates from the round and the kind of round | The income tracks of the ten Town Boards could be read reliably on only three pictures, so no board value is preset. |
+| Income | Everything the scenario prints, drawn on the tracks of the Town Board; the tracker calculates from the round and the kind of round | What a building adds to the income stands only on its tile, so it has to be changed by hand. |
 | Abilities of the units | 152 texts with symbols, compared with the Rulebook | Doubtful numbers are marked at the unit, for example the Champions. |
 | Names of components | All 1397 lines of the Content Guides, 534 with a Czech name | The other 863 keep their printed English name. There is no official Czech one, and we do not invent any. |
 | Expansion terms in Czech | An explanation in brackets where it helps | No Czech edition of the expansions was among the sources. |
 | Hero cards | All 64 Heroes with values | Which two Heroes share a card is taken from the guides; for Conflux and Cove it is not confirmed. |
 | Storage profile | The example with its confidence labels, own places, exchange as a file | 16 gaps of the example are open, for example the compartments of the card tray. A profile cannot be edited as a whole in the app: only places can be recorded. |
 | Naval Battles | Its three scenarios, setup, Naval Combat and Creature Banks as articles | The Combat guide has no own mode for ships. The product may not be in the collection, so it could not be checked. |
-| Maps of the scenarios | The layout in words, with the tiles to take | Drawn plans per scenario need a drawing of our own for 61 scenarios. |
 
 ## Put off
 

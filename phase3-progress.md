@@ -94,3 +94,16 @@ tray pictures), no map for three players in "The Realm of Chaos".
 - Correction: the first version of the crop map (commit 8cfbecc) paired front and reverse of some Building tiles of Tower, Rampart, Fortress and Inferno wrongly, because the guides
   print the reverse sides in another order. They are now paired by the signs on the tiles.
 - 147 Unit cards also have the picture of their model. The guide of the base game shows none for its 21 units.
+
+### M5: pictures and drawings in the app
+
+- **Setup and Introduction Scenario**: every step shows its exact parts with picture, number, owner and place in the box, a drawing of where they go, and what the books show. A check at the end
+  compares the finished table.
+- **Extra parts of the scenarios** (`content/scenario-parts.txt`): the models, cards and tokens that only one scenario needs, with numbers and places, in the setup and on the page of the scenario.
+  Every name was compared with the text of its scenario by the builder. What only a hidden event asks for is not listed.
+- **Reference pages**: units (Few side, Pack side, model), Heroes (both sides of the card, starting deck), towns (board, both sides of the Building tiles, kind of building), map tiles (front and back),
+  locations, symbols. All lists have thumbnails.
+- **Boxes**: what lies in every box, place and tray at one glance; every tray as a map with the wanted compartment marked; models or cards in every compartment; thumbnails in the
+  catalogue, the search, the storage profile and when the game is put away.
+- Without a download every page shows our own signs and drawings and says once how to get the pictures.
+- Looked at with and without the real pictures: all kinds of reference pages and box pages, the extra parts of five scenarios.

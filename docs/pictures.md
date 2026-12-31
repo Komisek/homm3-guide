@@ -19,6 +19,7 @@ The app shows two kinds of pictures.
 | `content/pictures/figures.txt` | by hand | illustrations of the books, and where the app shows them |
 | `content/pictures/symbols.txt` | by hand | printed symbols |
 | `content/pictures/trays.txt` | by hand | tray pictures and the place of every compartment |
+| `content/scenario-parts.txt` | by hand | the parts that only one scenario needs, see below |
 | `content/pictures/maps.txt`, `tile-looks.txt` | by hand | which tiles on a printed map belong to which scenario; which bitmap shows which tile |
 | `content/pictures/sites.txt`, `wiki.txt` | by hand | web sites besides the publisher's, and which of their files the app may load |
 | `app/src/main/assets/content/pictures.json`, `figures.json`, `maps.json`, `kits.json` | `tools/build_content.py` | what the app reads. The entries of `units.json`, `tiles.json` and the others name their pictures in `pics` |
@@ -141,6 +142,7 @@ Every step of the setup names the parts to take, with a picture and a number. Th
 | `=core/spell-card-p12` | the section as one deck, with its printed total |
 | `cg-core/34/resource-dice-d6*2` | one picture, here with another number than in the box |
 | `neutral-decks`, `black-cube` | the four decks of Neutral Units, a single black cube |
+| `ai-kinds` | the three kinds of AI cards with the sign at their bottom |
 | `town-board` `buildings` `bronze` `units` `bronze-units` `unit-models` `models` `cubes` `cube` `build` `population` `spell-book` | parts of the faction |
 | `specialties` `specialty-1` `ability` | cards of the Hero |
 | `hero-card` `statistics` `magic-arrow` | cards of the Hero with the numbers of the Hero card |
@@ -148,6 +150,20 @@ Every step of the setup names the parts to take, with a picture and a number. Th
 
 When something is left open, the app does not decide it. If a player has not chosen a Hero, all Heroes of the faction are shown, without a number. If a scenario
 gives "2 × Few of bronze units" and the faction has three such cards, all three are shown, again without a number.
+
+A pile whose number holds for the base game only names the expansions that add to it (`more`). The app then says so when one of them is used.
+
+**Parts of one scenario.** `content/scenario-parts.txt` lists what only one scenario asks for: models, Unit cards and spells of the enemies, cards of a starting
+bonus, Monoliths, Creature Banks. `tools/h3g/scenario_parts.py` looks every name up in the catalogue and stops when the text of the scenario does not contain it,
+when the boxes hold fewer copies, or when a number is missing on one side. What a hidden event asks for is not listed, because that would give it away. The setup shows these parts in the step
+"Other components of this scenario", and the page of the scenario shows the same list.
+
+**Families of components.** Every family of the storage profile has pictures (`family/<id>` in `figures.json`). Most are illustrations of the Rulebook. For plastic tokens,
+plastic map elements and Naval Battles the books have none, so the first parts of the catalogue stand for them.
+
+**Compartments of the trays.** `pics` of a compartment is the picture of its model. The Content Guides show two Hero models for each faction and call them A and B. The Trays Guide calls its
+places I and II, and nothing says which model belongs to which place, so the app shows both and says so. The 21 units of the base game have no picture of their model: their
+compartments show the Unit card, and the picture of the tray shows the model itself.
 
 **Building tiles.** The round sign on a tile says what it is. `analysis/data/town-buildings.json` describes the signs, and `signs()` in `kits.py` reads them:
 
@@ -172,12 +188,13 @@ Every drawing has an id, so that the enlarged view can show it like a picture. `
 | `town/<faction>/<gold>-<materials>-<valuables>/<places>` | Town Board with the income cubes, the three action tokens and the built tiles. `r` after a place means that the reverse lies up, `?` that the book prints no value, `-` that nothing is there | Content Guide |
 | `level/<level>/<Hero or faction>` | Hero card with the level cube | Content Guide |
 | `track/<round>` | Round tracker with the black cube | Content Guide |
+| `tray/<tray>/<code>+<code>` | a tray from above with these compartments marked, or `-` for none | Trays Guide |
 | `table`, `area`, `arena`, with `/<place>+<place>` | sketch of the shared table, of the area of one player, and of the table for the Battlefield modes. The places after the slash stand out | Rulebook p. 7–9, Battlefield Rulebook p. 4–5 |
 | `diagram/<name>` | explanations in the rules | the articles that show them |
 
 The places on the boards were measured in the pictures of the Content Guides. They are the same for all ten Town Boards; the numbers on the income
 tracks too (all ten were looked at: Gold 10 to 45 in steps of 5, Building Materials 0 to 14 in steps of 2, Valuables 0 to 7). When the pictures are on the device, the
-real board lies below the drawing.
+real board lies below the drawing. The codes of a tray were measured in the same way in the pictures of the Trays Guide.
 
 The sketches of the table show what lies next to what, because that is all that the books say. They name no place for the Mission Book, the dice and the spare cubes; the caption
 says so.
