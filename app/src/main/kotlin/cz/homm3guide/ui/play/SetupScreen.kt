@@ -43,37 +43,33 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
+import cz.homm3guide.engine.GameKind
 import cz.homm3guide.engine.GameSession
-import cz.homm3guide.engine.LineKind
-import cz.homm3guide.engine.PlannedLine
 import cz.homm3guide.engine.PlannedPart
 import cz.homm3guide.engine.PlannedStep
-import cz.homm3guide.engine.PlannedTake
 import cz.homm3guide.engine.SetupConfig
 import cz.homm3guide.engine.SetupPlan
 import cz.homm3guide.engine.SetupPlanner
 import cz.homm3guide.engine.Stage
 import cz.homm3guide.ui.LocalApp
 import cz.homm3guide.ui.LocalGuide
-import cz.homm3guide.ui.boxes.TakeRow
 import cz.homm3guide.ui.components.AskDialog
-import cz.homm3guide.ui.components.Banner
-import cz.homm3guide.ui.components.BannerKind
-import cz.homm3guide.ui.components.Bullet
 import cz.homm3guide.ui.components.CiteChips
-import cz.homm3guide.ui.components.CitedText
 import cz.homm3guide.ui.components.EmptyNote
+import cz.homm3guide.ui.components.Expandable
 import cz.homm3guide.ui.components.GuideIcon
 import cz.homm3guide.ui.components.LinkRow
 import cz.homm3guide.ui.components.NumberBadge
 import cz.homm3guide.ui.components.ProgressLine
 import cz.homm3guide.ui.components.RulingCard
 import cz.homm3guide.ui.components.Screen
+import cz.homm3guide.ui.drawings.CaptionedDrawing
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.Figures
+import cz.homm3guide.ui.pictures.PictureHint
 import cz.homm3guide.ui.text
 import cz.homm3guide.ui.theme.LocalGameColors
 
@@ -89,6 +85,7 @@ fun rememberSetupPlan(config: SetupConfig): SetupPlan {
 fun SetupScreen() {
     val session = runningGame() ?: return NoGame()
     val app = LocalApp.current
+    val guide = LocalGuide.current
     val navigator = LocalNavigator.current
     val plan = rememberSetupPlan(session.config)
     val closed = session.setupDone + session.setupSkipped
@@ -134,6 +131,7 @@ fun SetupScreen() {
         itemsIndexed(plan.steps, key = { _, step -> step.id }) { _, step ->
             StepCard(step, session, isOpen = open == step.id, onOpen = { open = if (open == step.id) null else step.id }, onChange = { change(step, it) })
         }
+        item("check") { TableCheck(GameKind.of(guide.content.scenarioHead(session.config.scenarioId.orEmpty()))) }
         item("start") {
             val left = plan.steps.size - doneSteps
             Column(Modifier.padding(top = 10.dp)) {
@@ -152,6 +150,18 @@ fun SetupScreen() {
             onConfirm = finish,
             onClose = { asking = false },
         )
+    }
+}
+
+/** The whole table at a glance, to compare it with the real one. */
+@Composable
+private fun TableCheck(kind: GameKind) {
+    val isBattlefield = kind == GameKind.ADVENTURE || kind == GameKind.SKIRMISH
+    val place = if (isBattlefield) "play/setup-battlefield" else "play/setup"
+    Expandable(stringResource(R.string.setup_check), subtitle = stringResource(R.string.setup_check_about), icon = "table", key = "check") {
+        for (id in if (isBattlefield) listOf("arena") else listOf("table", "area")) CaptionedDrawing(id)
+        Figures(place, height = 180.dp)
+        PictureHint(LocalGuide.current.content.figures[place].orEmpty().map { it.pic })
     }
 }
 
@@ -207,16 +217,21 @@ private fun StepCard(step: PlannedStep, session: GameSession, isOpen: Boolean, o
 @Composable
 private fun StepBody(step: PlannedStep, session: GameSession, onChange: ((GameSession) -> GameSession) -> Unit) {
     var why by rememberSaveable(step.id) { mutableStateOf(false) }
-    // What is the same for all players is said once.
-    val sharedLines = step.parts.first().lines.filter { line -> step.parts.all { line in it.lines } }
-    val sharedTake = step.parts.first().take.filter { take -> step.parts.all { take in it.take } }
-    Column(Modifier.fillMaxWidth().padding(start = 14.dp, end = 14.dp, bottom = 8.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        Lines(sharedLines)
-        Takes(sharedTake)
-        val single = step.parts.singleOrNull()
+    // What is the same for all players is said and shown once.
+    val first = step.parts.first()
+    val lines = first.lines.filter { line -> step.parts.all { line in it.lines } }
+    val take = first.take.filter { take -> step.parts.all { take in it.take } }
+    val draw = first.draw.filter { id -> step.parts.all { id in it.draw } }
+    val single = step.parts.singleOrNull()
+    val scenario = session.config.scenarioId
+    Column(Modifier.fillMaxWidth().padding(start = 14.dp, end = 14.dp, bottom = 8.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        StepLines(lines)
+        StepTakes(take)
         if (single == null) {
-            for (part in step.parts) PlayerPart(part, session, part.lines - sharedLines.toSet(), part.take - sharedTake.toSet(), onChange)
+            for (part in step.parts) PlayerPart(part.copy(lines = part.lines - lines.toSet(), take = part.take - take.toSet(), draw = part.draw - draw.toSet()), session, onChange)
         }
+        StepDrawings(draw, scenario, session.config.seats.size)
+        StepFigures(step, scenario)
         val isClosed = step.parts.all { it.id in session.setupDone + session.setupSkipped }
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             if (isClosed) {
@@ -235,45 +250,18 @@ private fun StepBody(step: PlannedStep, session: GameSession, onChange: ((GameSe
     }
 }
 
+/** What one player does, with a box to tick. */
 @Composable
-private fun PlayerPart(part: PlannedPart, session: GameSession, lines: List<PlannedLine>, take: List<PlannedTake>, onChange: ((GameSession) -> GameSession) -> Unit) {
+private fun PlayerPart(part: PlannedPart, session: GameSession, onChange: ((GameSession) -> GameSession) -> Unit) {
     val name = part.seat?.let { session.players.getOrNull(it)?.name }.orEmpty()
     val done = part.id in session.setupDone
     Row(Modifier.fillMaxWidth()) {
         Checkbox(done, { checked -> onChange { if (checked) it.closed(listOf(part), skipped = false) else it.reopened(listOf(part)) } }, Modifier.semantics { contentDescription = name })
-        Column(Modifier.weight(1f).padding(top = 13.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Column(Modifier.weight(1f).padding(top = 13.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Text(name, style = MaterialTheme.typography.titleSmall)
-            Lines(lines)
-            Takes(take)
+            StepLines(part.lines)
+            StepTakes(part.take, heading = false)
+            StepDrawings(part.draw, null, null, maxWidth = 300.dp, heading = false)
         }
-    }
-}
-
-@Composable
-private fun Takes(take: List<PlannedTake>) {
-    for (item in take) TakeRow(item)
-}
-
-/** Rules are plain bullets. What belongs to this very game stands out. */
-@Composable
-private fun Lines(lines: List<PlannedLine>) {
-    for (line in lines) {
-        val value = text(line.text)
-        val cites = listOfNotNull(line.cite)
-        when (line.kind) {
-            LineKind.GENERAL -> Bullet(value, cites = cites)
-            LineKind.VALUE -> Bullet(value, cites = cites, style = MaterialTheme.typography.bodyLarge.copy(fontWeight = FontWeight.SemiBold))
-            LineKind.SCENARIO -> Marked("map", stringResource(R.string.form_scenario)) { CitedText(value, cites) }
-            LineKind.MISSING -> Marked("question", stringResource(R.string.unknown)) { CitedText(value, cites, style = MaterialTheme.typography.bodyLarge.copy(color = MaterialTheme.colorScheme.onSurfaceVariant)) }
-            LineKind.WARNING -> Banner("", kind = BannerKind.CAUTION) { CitedText(value, cites, style = MaterialTheme.typography.bodyMedium) }
-        }
-    }
-}
-
-@Composable
-private fun Marked(icon: String, label: String, content: @Composable () -> Unit) {
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        GuideIcon(icon, label = label, tint = MaterialTheme.colorScheme.primary, size = 18.dp, modifier = Modifier.padding(top = 2.dp))
-        content()
     }
 }

@@ -71,6 +71,8 @@ setup.card-pack = {unit}, Pack side up
 ~ {unit}, stranou tlupy nahoru
 setup.bronze-dwelling = Bronze Dwelling
 ~ bronzový příbytek
+setup.core-counts = The numbers are those of the base game. Expansions add more.
+~ Počty jsou ze základní hry. Rozšíření přidávají další.
 setup.no-units = No starting units are printed for this scenario.
 ~ Pro tento scénář nejsou uvedeny žádné výchozí jednotky.
 setup.rounds = The game lasts {rounds} rounds.

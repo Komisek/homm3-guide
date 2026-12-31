@@ -286,6 +286,15 @@ fun <T> ChoiceChips(options: List<T>, selected: T?, label: @Composable (T) -> St
 @Composable
 fun Expandable(title: String, modifier: Modifier = Modifier, open: Boolean = false, subtitle: String? = null, icon: String? = null, key: String = title, content: @Composable ColumnScope.() -> Unit) {
     var isOpen by rememberSaveable(key) { mutableStateOf(open) }
+    Expandable(title, isOpen, { isOpen = !isOpen }, modifier, subtitle, icon, content)
+}
+
+/**
+ * The same with a state of the caller. Without [content] it is only the head: the caller puts what belongs to it into the list below, so that
+ * long parts are drawn only as far as they are in view.
+ */
+@Composable
+fun Expandable(title: String, isOpen: Boolean, onClick: () -> Unit, modifier: Modifier = Modifier, subtitle: String? = null, icon: String? = null, content: @Composable (ColumnScope.() -> Unit)? = null) {
     val state = stringResource(if (isOpen) R.string.expanded else R.string.collapsed)
     Card(
         modifier.fillMaxWidth(),
@@ -293,7 +302,7 @@ fun Expandable(title: String, modifier: Modifier = Modifier, open: Boolean = fal
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.6f)),
     ) {
         Row(
-            Modifier.fillMaxWidth().clickable(role = Role.Button) { isOpen = !isOpen }.semantics { stateDescription = state }.heightIn(min = 52.dp).padding(horizontal = 14.dp, vertical = 10.dp),
+            Modifier.fillMaxWidth().clickable(role = Role.Button, onClick = onClick).semantics { stateDescription = state }.heightIn(min = 52.dp).padding(horizontal = 14.dp, vertical = 10.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(12.dp),
         ) {
@@ -304,8 +313,10 @@ fun Expandable(title: String, modifier: Modifier = Modifier, open: Boolean = fal
             }
             Icon(if (isOpen) Icons.Filled.KeyboardArrowUp else Icons.Filled.KeyboardArrowDown, contentDescription = null)
         }
-        AnimatedVisibility(isOpen) {
-            Column(Modifier.fillMaxWidth().padding(start = 14.dp, end = 14.dp, bottom = 14.dp), verticalArrangement = Arrangement.spacedBy(8.dp), content = content)
+        if (content != null) {
+            AnimatedVisibility(isOpen) {
+                Column(Modifier.fillMaxWidth().padding(start = 14.dp, end = 14.dp, bottom = 14.dp), verticalArrangement = Arrangement.spacedBy(8.dp), content = content)
+            }
         }
     }
 }

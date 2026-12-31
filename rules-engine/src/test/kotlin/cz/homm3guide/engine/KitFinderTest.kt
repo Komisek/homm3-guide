@@ -158,11 +158,12 @@ class KitFinderTest {
     @Test
     fun `tiles are named, or lie with their backs up`() {
         val named = plan("mb-sg2/a-devilish-plan", seat("Inferno")).step("map").parts()
-        assertTrue(named.shown().toString(), named.any { it.name.en == "S6" && it.count == 1 })
+        assertTrue(named.shown().toString(), named.any { it.name.en == "S6: Inferno" && it.count == 1 })
         assertTrue("a pool shows the back", named.any { it.count != null && it.count!! > 1 && it.pic == content.backPicture("II-III") })
         // Without named tiles everybody takes the Starting tile of the own faction.
         val free = plan("mb-core/monks-retreat", castle, dungeon).step("map").parts()
-        assertEquals(listOf("1 S3", "1 S2"), free.take(2).shown())
+        assertEquals(listOf("1 S3: Castle", "1 S2: Dungeon"), free.take(2).shown())
+        assertEquals(listOf("S3: Hrad", "S2: Kobky"), free.take(2).map { it.name[Lang.CS] })
         // Tokens for the map have their own pictures.
         val gates = plan("mb-stronghold/dwarven-tunnels", castle, dungeon).step("map").parts()
         assertTrue(gates.shown().toString(), gates.any { it.name.en == "Subterranean Gate" })
@@ -203,7 +204,7 @@ class KitFinderTest {
     fun `the Introduction Scenario shows the parts of both sides`() {
         val plan = plan("intro/introduction-scenario", Seat("A", "Necropolis"), Seat("B", "Dungeon"))
         fun step(n: Int) = plan.step("tutorial/$n")
-        assertEquals(listOf("S1", "S2", "F4", "F5", "F7", "F8", "N1", "N2").sorted(), step(1).parts().map { it.name.en }.sorted())
+        assertEquals(listOf("S1: Necropolis", "S2: Dungeon", "F4", "F5", "F7", "F8", "N1", "N2").sorted(), step(1).parts().map { it.name.en }.sorted())
         assertEquals(setOf("Tamika", "Mutare"), step(6).parts().map { it.name.en }.toSet())
         assertEquals(listOf(8, 8), listOf("Necropolis", "Dungeon").map { faction -> step(8).parts().count { part -> part.pic in (content.town(faction)!!.pics + content.town(faction)!!.buildings.flatMap { it.pics }) } })
         assertEquals(2, step(9).draw().size)
@@ -229,5 +230,22 @@ class KitFinderTest {
         assertEquals("cg-battlefield/12/rulebook", book("battlefield/bf-adventure-medium").parts.single().pic)
         assertEquals("Core Mission Book", book("mb-core/monks-retreat").label.en)
         for (head in content.scenarioHeads) assertNotNull(head.book, content.kits.books[head.book])
+    }
+
+    @Test
+    fun `the numbers of a pile say so when an expansion adds to it`() {
+        val config = SetupConfig("mb-core/brave-new-world", listOf(castle, dungeon))
+        fun noted(owned: Set<String>, scenario: SetupConfig = config) =
+            SetupPlanner(content, content.storage, owned).plan(scenario).steps.flatMap { step -> step.parts.flatMap { it.take }.filter { it.note != null }.map { step.id to it.family } }
+        assertEquals(emptyList<Any>(), noted(setOf("core")))
+        val withRampart = noted(setOf("core", "rampart"))
+        assertTrue("$withRampart", "neutral-decks" to "neutral-cards" in withRampart)
+        // Without a list of owned products, the products of the game itself decide.
+        val inRampart = noted(emptySet(), SetupConfig("mb-rampart/final-peace", listOf(seat("Rampart"))))
+        assertTrue("$inRampart", "neutral-decks" to "neutral-cards" in inRampart)
+        // A pile has a note only where its number would be wrong. The parts of one player never grow.
+        assertTrue("$withRampart", withRampart.none { (step, _) -> step in setOf("hero", "kit", "level", "income", "statistic-cards") })
+        val note = SetupPlanner(content, content.storage, setOf("core", "rampart")).plan(config).step("neutral-decks").parts[0].take.first { it.note != null }.note!!
+        assertEquals("Počty jsou ze základní hry. Rozšíření přidávají další.", note[Lang.CS])
     }
 }

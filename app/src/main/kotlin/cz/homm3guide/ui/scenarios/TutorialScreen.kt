@@ -17,6 +17,10 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -27,6 +31,8 @@ import cz.homm3guide.R
 import cz.homm3guide.content.Link
 import cz.homm3guide.content.TutorialSide
 import cz.homm3guide.content.TutorialStep
+import cz.homm3guide.engine.Seat
+import cz.homm3guide.engine.SetupConfig
 import cz.homm3guide.ui.LocalApp
 import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.components.Banner
@@ -45,6 +51,14 @@ import cz.homm3guide.ui.components.relatedLinks
 import cz.homm3guide.ui.follow
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.Figures
+import cz.homm3guide.ui.pictures.PictureHint
+import cz.homm3guide.ui.pictures.Shown
+import cz.homm3guide.ui.pictures.SmallPictures
+import cz.homm3guide.ui.play.StepDrawings
+import cz.homm3guide.ui.play.StepFigures
+import cz.homm3guide.ui.play.StepTakes
+import cz.homm3guide.ui.play.rememberSetupPlan
 import cz.homm3guide.ui.text
 
 /**
@@ -65,6 +79,8 @@ fun TutorialScreen() {
     // In the middle of the scripted round the page opens at the next step: below the introduction, the two sides, the map and two headings.
     val next = running?.takeIf { it.tutorialDone.isNotEmpty() }?.let { game -> tutorial.round.indexOfFirst { it.n !in game.tutorialDone } } ?: -1
     val above = listOfNotNull("about", tutorial.choice, "map", "setup", "round").size + tutorial.sides.size
+    val plan = rememberSetupPlan(SetupConfig(tutorial.id, tutorial.sides.map { Seat(text(it.player), it.faction) }))
+    var showsSetup by rememberSaveable { mutableStateOf(false) }
     Screen(title = text(tutorial.title), state = rememberLazyListState(if (next < 0) 0 else above + next)) {
         item("about") {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -72,17 +88,29 @@ fun TutorialScreen() {
                 Button(onClick = { navigator.open(if (running == null) Route.NewGame(tutorial.id) else Route.Game) }, modifier = Modifier.fillMaxWidth()) {
                     Text(stringResource(if (running == null) R.string.tutorial_start else R.string.tutorial_resume))
                 }
+                PictureHint(remember(guide.content) { guide.content.figures.filterKeys { it.startsWith("tutorial/") }.values.flatten().map { it.pic } })
             }
         }
         items(tutorial.sides, key = { it.faction }) { SideCard(it) }
         tutorial.choice?.let { choice -> item("choice") { Bullet(text(choice)) } }
         item("map") {
             SectionTitle(stringResource(R.string.scenario_map))
-            ScenarioMaps(tutorial.id, text(tutorial.title), Modifier.padding(top = 8.dp))
+            ScenarioMaps(tutorial.id, text(tutorial.title), Modifier.padding(top = 8.dp), hint = false)
         }
         item("setup") {
-            Expandable(stringResource(R.string.tutorial_setup), subtitle = pluralStringResource(R.plurals.steps, tutorial.setup.size, tutorial.setup.size), icon = "setup", key = "setup") {
-                for (step in tutorial.setup) StepRow(step, done = false, onToggle = null)
+            Expandable(stringResource(R.string.tutorial_setup), showsSetup, { showsSetup = !showsSetup }, subtitle = pluralStringResource(R.plurals.steps, tutorial.setup.size, tutorial.setup.size), icon = "setup")
+        }
+        if (showsSetup) {
+            items(tutorial.setup, key = { "setup/${it.n}" }) { step ->
+                StepRow(step, done = false, onToggle = null) {
+                    plan.steps.firstOrNull { it.id == "tutorial/${step.n}" }?.let { planned ->
+                        val part = planned.parts.single()
+                        StepTakes(part.take)
+                        // The map has a place of its own above.
+                        StepDrawings(part.draw - "map", tutorial.id, null)
+                        StepFigures(planned, tutorial.id, hint = false)
+                    }
+                }
             }
         }
         item("round") {
@@ -90,10 +118,15 @@ fun TutorialScreen() {
             if (running != null) Text(stringResource(R.string.steps_done, running.tutorialDone.size, tutorial.round.size), style = MaterialTheme.typography.labelMedium)
         }
         items(tutorial.round, key = { "round/${it.n}" }) { step ->
-            StepRow(step, done = running != null && step.n in running.tutorialDone, onToggle = toggle?.let { change -> { change(step.n) } })
+            StepRow(step, done = running != null && step.n in running.tutorialDone, onToggle = toggle?.let { change -> { change(step.n) } }) { Figures("tutorial/r${step.n}") }
         }
         item("later") { SectionTitle(stringResource(R.string.tutorial_later)) }
-        itemsIndexed(tutorial.later, key = { index, _ -> "later/$index" }) { _, note -> Bullet(text(note.t), cites = note.c) }
+        itemsIndexed(tutorial.later, key = { index, _ -> "later/$index" }) { index, note ->
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Bullet(text(note.t), cites = note.c)
+                Figures("tutorial/l${index + 1}", Modifier.padding(start = 18.dp))
+            }
+        }
         item("deviations") {
             SectionTitle(stringResource(R.string.tutorial_deviations))
             Text(stringResource(R.string.tutorial_deviations_about), style = MaterialTheme.typography.bodyMedium)
@@ -115,6 +148,7 @@ private fun SideCard(side: TutorialSide) {
     val guide = LocalGuide.current
     Panel {
         Text(text(side.player), style = MaterialTheme.typography.titleSmall)
+        guide.content.heroByName(side.hero)?.pics?.firstOrNull()?.let { SmallPictures(listOf(Shown(it, side.hero)), height = 96.dp) }
         Fact(stringResource(R.string.hero), side.hero)
         Fact(stringResource(R.string.hero_ability_label), side.ability)
         Fact(stringResource(R.string.hero_specialty_label), side.specialty)
@@ -125,19 +159,20 @@ private fun SideCard(side: TutorialSide) {
     }
 }
 
-/** A numbered step. Steps that break the normal rules for the sake of learning say so. */
+/** A numbered step with its pictures. Steps that break the normal rules for the sake of learning say so. */
 @Composable
-private fun StepRow(step: TutorialStep, done: Boolean, onToggle: (() -> Unit)?) {
+private fun StepRow(step: TutorialStep, done: Boolean, onToggle: (() -> Unit)?, pictures: @Composable () -> Unit) {
     val guide = LocalGuide.current
     val label = stringResource(R.string.step, step.n)
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         if (onToggle == null) NumberBadge(step.n) else Checkbox(done, { onToggle() }, Modifier.semantics { contentDescription = label })
-        Column(Modifier.weight(1f).padding(top = if (onToggle == null) 0.dp else 12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            val who = step.who?.let { guide.faction(it) }
+        Column(Modifier.weight(1f).padding(top = if (onToggle == null) 0.dp else 12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            val who = step.who?.let { if (guide.content.town(it) == null) stringResource(R.string.unit_neutral) else guide.faction(it) }
             val title = step.title?.let { text(it) }
             listOfNotNull(who, title).joinToString(": ").takeIf { it.isNotEmpty() }?.let { Text(it, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary) }
             CitedText(text(step.t), step.c, style = if (done) MaterialTheme.typography.bodyLarge.copy(color = MaterialTheme.colorScheme.outline) else MaterialTheme.typography.bodyLarge)
             if (step.exception) Tag(stringResource(R.string.tutorial_exception), icon = "info")
+            pictures()
         }
     }
 }

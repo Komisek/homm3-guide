@@ -51,10 +51,11 @@ private fun mapPlayers(map: ScenarioMap): String = map.players.joinToString("/")
 
 /**
  * The map of a scenario: our drawing, the key to it, the notes, the drawing of the book and the layout in words. With [players] only the
- * map for this number is shown, otherwise one can choose. Nothing is shown for a scenario without a printed map.
+ * map for this number is shown, otherwise one can choose. Nothing is shown for a scenario without a printed map. With [hint] it tells how to
+ * get the drawing of the book.
  */
 @Composable
-fun ScenarioMaps(scenario: String, title: String, modifier: Modifier = Modifier, players: Int? = null) {
+fun ScenarioMaps(scenario: String, title: String, modifier: Modifier = Modifier, players: Int? = null, hint: Boolean = true) {
     val maps = LocalGuide.current.content.maps[scenario].orEmpty()
     if (maps.isEmpty()) return
     val fixed = players?.let { number -> maps.indexOfFirst { number in it.players } } ?: -1
@@ -68,7 +69,7 @@ fun ScenarioMaps(scenario: String, title: String, modifier: Modifier = Modifier,
         Drawing(Shown(mapId(scenario, chosen), "$title: $name"), description(map, name), more = listOf(official))
         Key(map)
         map.note?.let { Text(text(it), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
-        PictureRow(listOf(official), height = 120.dp, icon = "map", showTitles = true)
+        PictureRow(listOf(official), height = 120.dp, icon = "map", showTitles = true, hint = hint)
         Layout(scenario)
     }
 }

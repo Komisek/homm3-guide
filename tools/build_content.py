@@ -745,7 +745,7 @@ class Builder:
     def setup(self) -> None:
         steps = []
         for record in read_records(CONTENT / "setup.txt"):
-            takes = self._takes(record)
+            takes = [compact(take | {"more": self.kits.more(take)}) if take.get("parts") else take for take in self._takes(record)]
             steps.append(compact({
                 "id": record.id, "n": int(record.head["n"]) if "n" in record.head else None,
                 "title": record.text("title"), "slot": record.head.get("slot"),

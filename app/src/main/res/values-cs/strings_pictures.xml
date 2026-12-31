@@ -77,4 +77,12 @@
     <string name="picture_from">© Archon Studio, z webu %s</string>
     <string name="picture_own">Naše vlastní schéma</string>
     <string name="picture_own_after">Naše vlastní schéma podle</string>
+    <!-- Parts to take -->
+    <string name="part_other_side">(na obrázku je strana hrstky)</string>
+    <plurals name="part_more">
+        <item quantity="one">Ještě %d obrázek</item>
+        <item quantity="few">Ještě %d obrázky</item>
+        <item quantity="many">Ještě %d obrázku</item>
+        <item quantity="other">Ještě %d obrázků</item>
+    </plurals>
 </resources>

@@ -9,6 +9,7 @@ import cz.homm3guide.content.GameUnit
 import cz.homm3guide.content.Hero
 import cz.homm3guide.content.KitPart
 import cz.homm3guide.content.LText
+import cz.homm3guide.content.Lang
 import cz.homm3guide.content.PlacedTile
 import cz.homm3guide.content.ProductFilter
 import cz.homm3guide.content.ResourceSet
@@ -119,7 +120,13 @@ internal class KitFinder(private val content: ContentRepository, private val gam
 
     // ------------------------------------------------------------------------------------------ tiles
 
-    private fun face(id: String): KitPart? = content.tile(id)?.pics?.firstOrNull()?.let { KitPart(it, LText.same(id), 1) }
+    /** A single tile with its face. A Starting tile also says whose it is. */
+    private fun face(id: String): KitPart? {
+        val tile = content.tile(id) ?: return null
+        val faction = tile.group?.takeIf { tile.kind == "starting" }?.let(content::factionName)
+        val name = if (faction == null) LText.same(id) else LText("$id: ${faction.en}", "$id: ${faction[Lang.CS]}")
+        return tile.pics.firstOrNull()?.let { KitPart(it, name, 1) }
+    }
 
     /** Tiles that the scenario names lie here with their faces, all others with their backs. Every player has the Starting tile of the faction. */
     private fun tiles(need: TileNeed): List<KitPart> {

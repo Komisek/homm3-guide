@@ -9,44 +9,44 @@
 books | rulebook | 3 | 40 187 284 338 | family/books rules/start/components | Rulebook and Mission Book | Pravidla a kniha misí
 tournament-book | rulebook | 3 | 44 354 146 511 | rules/tournament/format | Tournament Book | Turnajová kniha
 players-aids | rulebook | 3 | 176 364 282 499 | family/players-aids | Player's aids | Přehledy pro hráče
-map-tiles | rulebook | 3 | 320 198 542 348 | family/map-tiles setup/map | Map tiles | Dílky mapy
-combat-board | rulebook | 3 | 312 425 556 566 | family/combat-board setup/combat-board | Combat board | Deska bojiště
-town-boards | rulebook | 3 | 50 533 270 654 | family/town-boards setup/town-board | Town Boards | Desky měst
+map-tiles | rulebook | 3 | 320 198 542 348 | family/map-tiles | Map tiles | Dílky mapy
+combat-board | rulebook | 3 | 312 425 556 566 | family/combat-board | Combat board | Deska bojiště
+town-boards | rulebook | 3 | 50 533 270 654 | family/town-boards | Town Boards | Desky měst
 dice | rulebook | 3 | 28 687 296 783 | family/dice rules/resources/dice tutorial/s23 setup/bf-tokens | 2 Attack dice, 3 Resource dice, 3 Treasure dice | 2 kostky útoku, 3 kostky surovin, 3 kostky pokladů
-hero-models | rulebook | 3 | 284 600 574 752 | family/models setup/models | Hero models | Modely hrdinů
-round-tracker | rulebook | 4 | 38 46 264 142 | family/round-tracker setup/round-tracker setup/bf-round | Round tracker | Počítadlo kol
-hero-cards | rulebook | 4 | 288 28 552 150 | family/hero-cards setup/hero | Hero cards | Karty hrdinů
+hero-models | rulebook | 3 | 284 600 574 752 | family/models | Hero models | Modely hrdinů
+round-tracker | rulebook | 4 | 38 46 264 142 | family/round-tracker | Round tracker | Počítadlo kol
+hero-cards | rulebook | 4 | 288 28 552 150 | family/hero-cards | Hero cards | Karty hrdinů
 unit-cards | rulebook | 4 | 36 180 182 300 | family/unit-cards | Unit cards | Karty jednotek
-neutral-cards | rulebook | 4 | 224 180 370 300 | family/neutral-cards setup/neutral-decks | Neutral Unit cards | Karty neutrálních jednotek
-ability-cards | rulebook | 4 | 412 180 558 300 | setup/ability-specialty | Ability cards | Karty dovedností
+neutral-cards | rulebook | 4 | 224 180 370 300 | family/neutral-cards | Neutral Unit cards | Karty neutrálních jednotek
+ability-cards | rulebook | 4 | 412 180 558 300 | rules/cards/deck | Ability cards | Karty dovedností
 artifact-cards | rulebook | 4 | 36 336 182 456 | rules/cards/artifacts | Artifact cards | Karty artefaktů
-spell-cards | rulebook | 4 | 224 336 370 456 | setup/magic-arrow | Spell cards | Karty kouzel
-specialty-cards | rulebook | 4 | 412 336 558 456 | setup/ability-specialty rules/cards/specialty | Specialty cards | Karty zaměření
-statistic-cards | rulebook | 4 | 36 492 182 612 | family/might-magic-cards setup/statistic-cards | Statistic cards | Základní karty
-ai-cards | rulebook | 4 | 224 492 370 612 | family/ai-cards setup/ai | AI cards | Karty AI
-wall-gate-cards | rulebook | 4 | 412 492 558 612 | family/fortification setup/combat-board | Wall and Gate cards | Karty hradeb a brány
-arrow-tower | rulebook | 4 | 138 648 256 760 | setup/combat-board | Arrow Tower card | Karta střílny
-astrologers | rulebook | 4 | 306 656 484 752 | family/astrologers setup/astrologers | Astrologers Proclaim cards | Hvězdářské vyhlášky
-gold-tokens | rulebook | 5 | 32 38 214 106 | setup/resources | Gold tokens | Žetony zlaťáků
-material-tokens | rulebook | 5 | 264 38 390 120 | setup/resources | Building Materials tokens | Žetony stavebních materiálů
-valuables-tokens | rulebook | 5 | 438 38 566 120 | setup/resources | Valuables tokens | Žetony cenností
-build-tokens | rulebook | 5 | 92 134 272 200 | setup/kit setup/income rules/town/build | Build tokens | Žetony výstavby
-population-tokens | rulebook | 5 | 322 134 502 200 | setup/kit setup/income rules/town/recruit-reinforce | Population tokens | Žetony populace
+spell-cards | rulebook | 4 | 224 336 370 456 | rules/cards/spells | Spell cards | Karty kouzel
+specialty-cards | rulebook | 4 | 412 336 558 456 | rules/cards/specialty | Specialty cards | Karty zaměření
+statistic-cards | rulebook | 4 | 36 492 182 612 | family/might-magic-cards | Statistic cards | Základní karty
+ai-cards | rulebook | 4 | 224 492 370 612 | family/ai-cards | AI cards | Karty AI
+wall-gate-cards | rulebook | 4 | 412 492 558 612 | family/fortification | Wall and Gate cards | Karty hradeb a brány
+arrow-tower | rulebook | 4 | 138 648 256 760 | rules/combat/siege | Arrow Tower card | Karta střílny
+astrologers | rulebook | 4 | 306 656 484 752 | family/astrologers | Astrologers Proclaim cards | Hvězdářské vyhlášky
+gold-tokens | rulebook | 5 | 32 38 214 106 | rules/resources/basics | Gold tokens | Žetony zlaťáků
+material-tokens | rulebook | 5 | 264 38 390 120 | rules/resources/basics | Building Materials tokens | Žetony stavebních materiálů
+valuables-tokens | rulebook | 5 | 438 38 566 120 | rules/resources/basics | Valuables tokens | Žetony cenností
+build-tokens | rulebook | 5 | 92 134 272 200 | rules/town/build | Build tokens | Žetony výstavby
+population-tokens | rulebook | 5 | 322 134 502 200 | rules/town/recruit-reinforce | Population tokens | Žetony populace
 damage-tokens | rulebook | 5 | 52 226 182 294 | setup/tokens setup/bf-tokens rules/combat/attack | Damage tokens | Žetony poškození
 paralysis-tokens | rulebook | 5 | 216 226 318 306 | setup/tokens setup/bf-tokens rules/combat/paralysis rules/combat/defend | Paralysis/Defense tokens | Žetony ochromení/obrany
-spell-book-tokens | rulebook | 5 | 354 220 542 294 | setup/kit setup/income rules/cards/mage-guild | Spell Book tokens | Žetony knihy kouzel
+spell-book-tokens | rulebook | 5 | 354 220 542 294 | rules/cards/mage-guild | Spell Book tokens | Žetony knihy kouzel
 movement-tokens | rulebook | 5 | 96 318 194 410 | setup/tokens rules/rounds/movement-points play/turn | Movement tokens: green ready, brown spent | Žetony pohybu: zelený k použití, hnědý utracený
 morale-tokens | rulebook | 5 | 236 320 348 400 | setup/tokens rules/rounds/morale | Morale token: positive and negative side | Žeton morálky: pozitivní a negativní strana
 grail-token | rulebook | 5 | 402 312 502 398 | location/grail | Grail token | Žeton Grálu
-cubes | rulebook | 5 | 58 426 544 528 | family/cubes setup/kit | Cubes: 20 of each faction colour, 40 black | Kostičky: 20 v barvě každé frakce, 40 černých
+cubes | rulebook | 5 | 58 426 544 528 | family/cubes | Cubes: 20 of each faction colour, 40 black | Kostičky: 20 v barvě každé frakce, 40 černých
 
 # ---- Rulebook: setup and rounds
 table | rulebook | 7 | 38 170 556 772 | rules/setup/steps setup/scenario play/setup | The whole table; the numbers are the setup steps of the Rulebook | Celý stůl; čísla odpovídají krokům přípravy v Pravidlech
-faction-castle | rulebook | 8 | 32 298 294 418 | rules/setup/faction-kit | Castle: blue | Castle: modrá
-faction-dungeon | rulebook | 8 | 32 492 294 612 | rules/setup/faction-kit | Dungeon: purple | Dungeon: fialová
-faction-necropolis | rulebook | 8 | 32 670 294 788 | rules/setup/faction-kit | Necropolis: gray | Necropolis: šedá
+faction-castle | rulebook | 8 | 32 298 294 418 | rules/setup/faction-kit | Castle: blue | Hrad: modrá
+faction-dungeon | rulebook | 8 | 32 492 294 612 | rules/setup/faction-kit | Dungeon: purple | Kobky: fialová
+faction-necropolis | rulebook | 8 | 32 670 294 788 | rules/setup/faction-kit | Necropolis: gray | Nekropole: šedá
 level-cube | rulebook | 8 | 324 338 544 496 | setup/level rules/heroes/levels rules/heroes/main-hero | The faction cube on the first space of the level tracker | Kostička frakce na prvním poli stupnice úrovní
-resource-round | rulebook | 9 | 338 174 566 332 | rules/rounds/round-types play/round-resource setup/income | Resource round: read the income from the Town Board | Výrobní kolo: příjem ukazuje deska města
+resource-round | rulebook | 9 | 338 174 566 332 | rules/rounds/round-types play/round-resource | Resource round: read the income from the Town Board | Výrobní kolo: příjem ukazuje deska města
 astrologers-round | rulebook | 9 | 332 420 566 562 | rules/rounds/round-types play/round-astrologers | Astrologers' round: draw an Astrologers Proclaim card | Hvězdářské kolo: dobere se hvězdářská vyhláška
 round-cube | rulebook | 9 | 338 628 544 778 | rules/rounds/start-of-round play/round-end | Round tracker with the Astrologers Proclaim deck | Počítadlo kol s balíčkem hvězdářských vyhlášek
 
@@ -62,12 +62,12 @@ town-board | rulebook | 17 | 46 550 554 750 | rules/town/build rules/rounds/town
 tile-backs | rulebook | 18 | 34 360 280 654 | rules/map/tiles setup/map | The back of a tile shows its kind | Rub dílku ukazuje jeho druh
 tile-anatomy | rulebook | 18 | 324 324 562 546 | rules/map/tiles | What is on a map tile | Co je na dílku mapy
 tile-placement | rulebook | 19 | 72 448 540 756 | rules/map/discover-place | A new tile must touch two tiles and be reachable | Nový dílek se musí dotýkat dvou dílků a musí se na něj dát dojít
-town-castle | rulebook | 20 | 34 296 288 372 | location/town | Castle Town | Město Castle
-town-dungeon | rulebook | 20 | 34 384 288 460 | location/town | Dungeon Town | Město Dungeon
-town-necropolis | rulebook | 20 | 34 472 288 548 | location/town | Necropolis Town | Město Necropolis
-settlement-castle | rulebook | 24 | 306 284 562 362 | location/settlement | Castle Settlement | Osada Castle
-settlement-dungeon | rulebook | 24 | 306 371 562 449 | location/settlement | Dungeon Settlement | Osada Dungeon
-settlement-necropolis | rulebook | 24 | 306 460 562 538 | location/settlement | Necropolis Settlement | Osada Necropolis
+town-castle | rulebook | 20 | 34 296 288 372 | location/town | Castle Town | Město Hrad
+town-dungeon | rulebook | 20 | 34 384 288 460 | location/town | Dungeon Town | Město Kobky
+town-necropolis | rulebook | 20 | 34 472 288 548 | location/town | Necropolis Town | Město Nekropole
+settlement-castle | rulebook | 24 | 306 284 562 362 | location/settlement | Castle Settlement | Osada Hradu
+settlement-dungeon | rulebook | 24 | 306 371 562 449 | location/settlement | Dungeon Settlement | Osada Kobek
+settlement-necropolis | rulebook | 24 | 306 460 562 538 | location/settlement | Necropolis Settlement | Osada Nekropole
 mine-gold | rulebook | 25 | 34 360 288 437 | location/mine rules/town/settlements-mines | Gold Mine: Gold | Zlatý důl: zlato
 mine-ore | rulebook | 25 | 34 447 288 524 | location/mine rules/town/settlements-mines | Ore Mine: Building Materials | Rudný důl: stavební materiály
 mine-alchemist | rulebook | 25 | 34 532 288 609 | location/mine rules/town/settlements-mines | Alchemist's Lab: Valuables | Alchymistická laboratoř: cennosti
@@ -80,10 +80,10 @@ damage-spell | rulebook | 27 | 46 428 266 566 | rules/combat/attack rules/cards/
 damage-attack | rulebook | 27 | 58 634 266 766 | rules/combat/attack | Damage from an attack is reduced by defense | Poškození z útoku snižuje obrana
 flip-to-few | rulebook | 27 | 336 82 530 242 | rules/units/few-pack rules/combat/attack play/attack | A Pack that takes too much damage is flipped to Few | Tlupa, která dostane příliš velké poškození, se otočí na hrstku
 replace-unit | rulebook | 28 | 32 250 290 546 | rules/town/recruit-reinforce | A sixth unit replaces one of your units | Šestá jednotka nahrazuje jednu z vašich
-unit-tiers | rulebook | 28 | 32 556 562 780 | rules/units/tiers | Which Dwelling allows which units | Které obydlí dovolí které jednotky
+unit-tiers | rulebook | 28 | 32 556 562 780 | rules/units/tiers | Which Dwelling allows which units | Který příbytek dovolí které jednotky
 combat-lines | rulebook | 29 | 62 348 260 546 | rules/combat/board play/combat-board | Backline and Frontline of one side | Zadní a přední linie jedné strany
 combat-hand | rulebook | 30 | 320 556 544 682 | rules/combat/cards | The hand of the attacked player in the example below | Ruka napadeného hráče v příkladu níže
-example-attack | rulebook | 31 | 34 94 302 262 | rules/combat/attack rules/combat/cards play/attack | Example: the attack of the Griffins and the Defense card | Příklad: útok Grifinů a karta Obrany
+example-attack | rulebook | 31 | 34 94 302 262 | rules/combat/attack rules/combat/cards play/attack | Example: the attack of the Griffins and the Defense card | Příklad: útok gryfů a karta Obrany
 example-retaliation | rulebook | 31 | 24 378 298 582 | rules/combat/retaliation | Example: the Retaliation Attack | Příklad: protiútok
 example-flip | rulebook | 31 | 60 654 266 778 | rules/combat/attack | Example: the Pack is flipped and takes the rest of the damage | Příklad: tlupa se otočí a dostane zbytek poškození
 ai-card | rulebook | 33 | 30 320 294 536 | rules/solo/ai-hero | How to read an AI card | Jak číst kartu AI
@@ -113,13 +113,13 @@ intro-models | intro-scenario | 8 | 78 75 280 271 | tutorial/s12 setup/models | 
 intro-unit-cards | intro-scenario | 8 | 84 346 280 485 | tutorial/s13 | Seven Unit cards of a faction | Sedm karet jednotek frakce
 intro-round-tracker | intro-scenario | 8 | 78 514 278 597 | tutorial/s14 setup/round-tracker | A black cube on space 1 of the Round tracker | Černá kostička na políčku 1 počítadla kol
 intro-astrologers | intro-scenario | 8 | 78 645.5 258 728 | tutorial/s15 setup/astrologers | Astrologers Proclaim cards, face down | Hvězdářské vyhlášky lícem dolů
-intro-three-decks | intro-scenario | 8 | 344 74 562 184 | tutorial/s16 setup/shared-decks | Spell, Artifact and Ability card | Karta kouzla, artefaktu a dovednosti
-intro-statistics | intro-scenario | 8 | 344 228 562 322 | tutorial/s16 setup/statistic-cards | Attack, Defense, Power, Knowledge | Útok, Obrana, Moc, Vědomosti
+intro-three-decks | intro-scenario | 8 | 344 74 562 184 | tutorial/s16 | Spell, Artifact and Ability card | Karta kouzla, artefaktu a dovednosti
+intro-statistics | intro-scenario | 8 | 344 228 562 322 | tutorial/s16 | Attack, Defense, Power, Knowledge | Útok, Obrana, Moc, Vědomosti
 intro-deck-mutare | intro-scenario | 8 | 332 618 556 774 | tutorial/s17 rules/setup/starting-deck | The starting deck of Mutare: 9 cards | Startovní balíček Mutare: 9 karet
 intro-deck-tamika | intro-scenario | 9 | 70 184 290 340 | tutorial/s17 rules/setup/starting-deck | The starting deck of Tamika: 9 cards | Startovní balíček Tamiky: 9 karet
-intro-level | intro-scenario | 9 | 64 434 278 549 | tutorial/s18 setup/level | The cube on level I | Kostička na úrovni I
-intro-income | intro-scenario | 9 | 160 595 289 665 | tutorial/s19 setup/income | Three cubes on the income tracks | Tři kostičky na stupnicích příjmu
-intro-resources | intro-scenario | 9 | 134 706 286 764 | tutorial/s20 setup/resources | 15 Gold, 4 Building Materials, 1 Valuables | 15 zlatých, 4 stavební materiály, 1 cennost
+intro-level | intro-scenario | 9 | 64 434 278 549 | tutorial/s18 | The cube on level I | Kostička na úrovni I
+intro-income | intro-scenario | 9 | 160 595 289 665 | tutorial/s19 | Three cubes on the income tracks | Tři kostičky na stupnicích příjmu
+intro-resources | intro-scenario | 9 | 134 706 286 764 | tutorial/s20 | 15 Gold, 4 Building Materials, 1 Valuables | 15 zlatých, 4 stavební materiály, 1 cennost
 intro-starting-units | intro-scenario | 9 | 340 144 554 302 | tutorial/s21 setup/combat-board | Bronze units with the Few side up | Bronzové jednotky stranou hrstky nahoru
 intro-decks | intro-scenario | 9 | 332 416 540 608 | tutorial/s22 setup/shared-decks rules/setup/shared-decks | Three decks, each with a discard pile | Tři balíčky, každý s odhazovacím
 intro-table | intro-scenario | 10 | 26 80 576 748 | tutorial/s24 play/setup | The finished table for two players | Hotový stůl pro dva hráče
@@ -140,12 +140,12 @@ intro-boost | intro-scenario | 14 | 48 498 278 648 | tutorial/r15 | Cards that r
 intro-experience | intro-scenario | 14 | 306 254 556 378 | tutorial/r17 rules/heroes/experience | One Experience moves the cube by one step | Jedna Zkušenost posune kostičku o jeden krok
 intro-level-two | intro-scenario | 14 | 306 494 556 620 | tutorial/r18 rules/heroes/levels | The cube reaches level II | Kostička dosáhne úrovně II
 intro-silver-levels | intro-scenario | 15 | 36 32 288 122 | tutorial/r19 rules/heroes/levels | The silver levels II, III, V and VII | Stříbrné úrovně II, III, V a VII
-intro-search | intro-scenario | 15 | 36 224 290 482 | tutorial/r19 rules/cards/search-remove | Search (2): from the deck, or the top of the discard pile | Nahlédněte (2): z balíčku, nebo horní karta odhazovacího
+intro-search | intro-scenario | 15 | 36 224 290 482 | tutorial/r19 rules/cards/search-remove | Search (2): from the deck, or the top of the discard pile | Nahlédněte (2): do balíčku, nebo vrchní odhozená karta
 intro-mine | intro-scenario | 15 | 322 32 552 170 | tutorial/r21 rules/town/settlements-mines | The field with the Mine | Políčko s dolem
 intro-income-cube | intro-scenario | 15 | 334 450 538 562 | tutorial/r22 rules/rounds/round-types rules/resources/basics | The Mine moves the cube on the income track | Důl posune kostičku na stupnici příjmu
 intro-discover | intro-scenario | 16 | 34 198 294 378 | tutorial/r23 rules/map/discover-place play/discover | The last Movement token discovers a tile | Posledním žetonem pohybu se odkryje dílek
 intro-paths | intro-scenario | 16 | 50 380 272 660 | tutorial/r23 rules/map/discover-place | Allowed and forbidden: there must be a path | Povoleno a zakázáno: musí zůstat cesta
-intro-dungeon-step | intro-scenario | 16 | 304 194 568 312 | tutorial/r25 | The Dungeon Hero steps onto a field | Hrdina Dungeonu vstoupí na políčko
+intro-dungeon-step | intro-scenario | 16 | 304 194 568 312 | tutorial/r25 | The Dungeon Hero steps onto a field | Hrdina Kobek vstoupí na políčko
 intro-dungeon-combat | intro-scenario | 16 | 334 414 532 788 | tutorial/r26 | Both sides on the Combat board | Obě strany na desce bojiště
 intro-dungeon-attack | intro-scenario | 17 | 32 334 290 480 | tutorial/r27 | The Harpies attack the Halberdiers | Harpyje útočí na Halapartníky
 intro-retaliation | intro-scenario | 17 | 32 584 290 730 | tutorial/r28 rules/combat/retaliation | The Halberdiers retaliate; a black cube marks it | Halapartníci provedou protiútok; označí ho černá kostička
@@ -157,7 +157,7 @@ intro-back-home | intro-scenario | 18 | 34 368 290 492 | tutorial/r33 | Back to 
 intro-second-round | intro-scenario | 19 | 40 560 282 762 | tutorial/l1 rules/rounds/round-types play/round-astrologers | Round 2: an Astrologers' round | 2. kolo: Hvězdářské kolo
 intro-third-round | intro-scenario | 19 | 310 316 562 504 | tutorial/l2 play/round-resource | Round 3: a Resource round with income | 3. kolo: Výrobní kolo s příjmem
 intro-refresh | intro-scenario | 19 | 314 576 558 716 | tutorial/l3 rules/rounds/start-of-round play/round-start | Every round: turn back Movement and Town action tokens and Expert uses | Každé kolo: otočte zpět žetony pohybu, akcí města a pokročilé efekty
-intro-dwellings | intro-scenario | 20 | 314 144 562 270 | tutorial/l6 rules/units/tiers rules/town/build | Dwellings in this order: Bronze, Silver, Gold | Obydlí v tomto pořadí: bronzové, stříbrné, zlaté
+intro-dwellings | intro-scenario | 20 | 314 144 562 270 | tutorial/l6 rules/units/tiers rules/town/build | Dwellings in this order: Bronze, Silver, Gold | Příbytky v tomto pořadí: bronzový, stříbrný, zlatý
 intro-recruit | intro-scenario | 20 | 318 400 554 504 | tutorial/l5 rules/town/recruit-reinforce play/recruit | The price for recruiting | Cena za verbování
 intro-reinforce | intro-scenario | 20 | 318 674 554 786 | tutorial/l5 rules/town/recruit-reinforce rules/units/few-pack play/recruit | The price for reinforcing; then flip the card | Cena za posílení; potom kartu otočte
 intro-morale | intro-scenario | 21 | 214 646 288 710 | tutorial/l8 | Positive Morale | Pozitivní morálka

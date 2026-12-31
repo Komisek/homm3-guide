@@ -94,6 +94,9 @@ class ContentRepository(private val source: ContentSource, private val json: Jso
 
     /** What the back of a tile looks like. [back] is written as in the maps, for example "IV-V/sea". */
     fun backPicture(back: String): String? = tileBacks[back]
+
+    /** The kind of tile whose back this picture shows. */
+    fun backOf(picture: String): String? = tileBacks.entries.firstOrNull { it.value == picture }?.key
     fun location(id: String): MapLocation? = locationsById[id]
     fun scenarioHead(id: String): ScenarioHead? = headsById[id]
     fun table(id: String): GuideTable? = tablesById[id]

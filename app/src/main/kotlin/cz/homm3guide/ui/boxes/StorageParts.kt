@@ -45,6 +45,7 @@ import cz.homm3guide.ui.components.GuideIcon
 import cz.homm3guide.ui.components.GuideSheet
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.PartPictures
 import cz.homm3guide.ui.text
 
 /** How sure a storage place is. The app never shows a place without it. */
@@ -75,16 +76,27 @@ fun placeName(family: StorageFamily): String? {
     return listOfNotNull(text(box.title), units.map { text(it.title) }.joinToString(", ").ifEmpty { null }).joinToString(" › ")
 }
 
-/** Something to take from a box: what, how many, and from where. */
+/** Something to take: what, how many, from where, and how it looks. */
 @Composable
 fun TakeRow(take: PlannedTake) {
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        GuideIcon("box", tint = MaterialTheme.colorScheme.primary, size = 20.dp, modifier = Modifier.padding(top = 2.dp))
-        Column(Modifier.weight(1f)) {
-            val label = text(take.label)
-            Text(if (take.count == null) label else "${take.count} × $label", style = MaterialTheme.typography.bodyLarge)
-            PlaceLines(take.places)
+    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            GuideIcon(familyIcon(take.family), tint = MaterialTheme.colorScheme.primary, size = 22.dp, modifier = Modifier.padding(top = 1.dp))
+            Column(Modifier.weight(1f)) {
+                val label = text(take.label)
+                Text(if (take.count == null) label else "${take.count} × $label", style = MaterialTheme.typography.bodyLarge)
+                if (take.isAtHand) {
+                    Text(stringResource(R.string.take_at_hand), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                } else {
+                    PlaceLines(take.places)
+                }
+            }
         }
+        for (group in take.groups) {
+            group.owner?.let { Text(text(it), style = MaterialTheme.typography.labelLarge) }
+            PartPictures(group.parts, take.family)
+        }
+        take.note?.let { Text(text(it), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
     }
 }
 

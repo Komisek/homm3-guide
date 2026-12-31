@@ -39,7 +39,7 @@ data class PartGroup(val owner: LText?, val parts: List<KitPart>)
 
 /**
  * Something to take. [family] is the kind of component, [groups] hold the single parts, as far as the game decides them. [isAtHand] means
- * that an earlier step has already taken them from the boxes, so there are no [places].
+ * that an earlier step has already taken them from the boxes, so there are no [places]. [note] says what the numbers leave out.
  */
 data class PlannedTake(
     val family: String,
@@ -48,6 +48,7 @@ data class PlannedTake(
     val places: List<PlannedPlace>,
     val groups: List<PartGroup> = emptyList(),
     val isAtHand: Boolean = false,
+    val note: LText? = null,
 ) {
     val parts: List<KitPart> get() = groups.flatMap { it.parts }
 }
@@ -261,7 +262,10 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
         }
 
         private fun planned(take: Take, seat: Int?, products: Collection<String>, firstOnly: Boolean) =
-            PlannedTake(take.family, take.label, take.count, places(take.family, products, firstOnly), finder.groups(take, seat))
+            PlannedTake(take.family, take.label, take.count, places(take.family, products, firstOnly), finder.groups(take, seat), note = countNote(take))
+
+        /** The piles of the base game grow with expansions in play or in the collection. */
+        private fun countNote(take: Take): LText? = if (take.more.any { it in products || it in owned }) content.phrase("setup.core-counts") else null
 
         /** What the scenario gives out of the faction kits, which already lie on the table. Null when it gives nothing. */
         private fun atHand(take: Take, seat: Int?): PlannedTake? =

@@ -41,6 +41,8 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.DpSize
@@ -50,11 +52,13 @@ import cz.homm3guide.R
 import cz.homm3guide.content.PictureShape
 import cz.homm3guide.pictures.Pictures
 import cz.homm3guide.ui.LocalApp
+import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.components.GuideIcon
 import cz.homm3guide.ui.components.IconBadge
 import cz.homm3guide.ui.follow
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.text
 
 /** The ids of the pictures on this device. It is a State, so that during a download only the places of new pictures are drawn again. */
 val LocalPictureIds = staticCompositionLocalOf<State<Set<String>>> { mutableStateOf(emptySet()) }
@@ -81,21 +85,23 @@ fun rememberPicture(id: String, size: DpSize): ImageBitmap? {
 
 /** A picture of the crop map in its own outline. It is only used when [isOnDevice] says that it is there. */
 @Composable
-private fun CutOut(id: String, size: DpSize, modifier: Modifier = Modifier, label: String? = null) {
+internal fun CutOut(id: String, size: DpSize, modifier: Modifier = Modifier, label: String? = null) {
     val shape = LocalApp.current.pictures.shape(id)
     val outline = remember(id) { shape.outline(size.width / size.height) }
     // Loose parts are cut out with the white of the page around them. Everything else fills its outline.
     val back = if (shape == PictureShape.FREE) Color.White else MaterialTheme.colorScheme.surfaceVariant
-    Box(modifier.size(size).clip(outline).background(back)) {
+    // The words are there at once, also while the picture is still being read.
+    val words = if (label == null) Modifier else Modifier.semantics { contentDescription = label }
+    Box(modifier.then(words).size(size).clip(outline).background(back)) {
         rememberPicture(id, size)?.let { picture ->
-            Image(picture, contentDescription = label, modifier = Modifier.size(size), contentScale = ContentScale.FillBounds, filterQuality = FilterQuality.Medium)
+            Image(picture, contentDescription = null, modifier = Modifier.size(size), contentScale = ContentScale.FillBounds, filterQuality = FilterQuality.Medium)
         }
     }
 }
 
 /** Our own drawing in place of a picture that is not on the device: the outline of the part with a pictogram. */
 @Composable
-private fun StandIn(id: String, size: DpSize, icon: String, modifier: Modifier = Modifier) {
+internal fun StandIn(id: String, size: DpSize, icon: String, modifier: Modifier = Modifier) {
     val outline = LocalApp.current.pictures.shape(id).outline(size.width / size.height)
     val scheme = MaterialTheme.colorScheme
     Box(modifier.size(size).clip(outline).background(scheme.surfaceVariant).border(1.dp, scheme.outlineVariant, outline), contentAlignment = Alignment.Center) {
@@ -164,6 +170,11 @@ fun SmallPictures(pictures: List<Shown>, modifier: Modifier = Modifier, height: 
     if (shown.isNotEmpty()) PictureRow(shown, modifier, height, showTitles = true, hint = false)
 }
 
+/** What the official books show for a place in the app, for example "setup/map" or "rules/combat/siege", as far as it is on the device. */
+@Composable
+fun Figures(place: String, modifier: Modifier = Modifier, height: Dp = 100.dp) =
+    SmallPictures(LocalGuide.current.content.figures[place].orEmpty().map { Shown(it.pic, text(it.title)) }, modifier, height)
+
 /** Why there are stand-ins, and the way to the pictures. It shows nothing when all of [ids] are there or cannot be had. */
 @Composable
 fun PictureHint(ids: List<String>, modifier: Modifier = Modifier) {
@@ -189,4 +200,4 @@ fun PictureHint(ids: List<String>, modifier: Modifier = Modifier) {
 private val SMALL = 72.dp
 
 /** Titles below narrow pictures need at least this much room, so that no word breaks. It grows with the size of the letters. */
-private val NARROWEST = 92.dp
+internal val NARROWEST = 92.dp

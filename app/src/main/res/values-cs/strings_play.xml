@@ -75,6 +75,11 @@
         <item quantity="other">Ještě %d kroků není hotových.</item>
     </plurals>
     <string name="back_to_game">Zpět do hry</string>
+    <string name="step_take">Co vzít</string>
+    <string name="step_place">Kam to patří</string>
+    <string name="take_at_hand">Vyberte z toho, co už leží na stole.</string>
+    <string name="setup_check">Kontrola: takhle vypadá hotový stůl</string>
+    <string name="setup_check_about">Porovnejte ho se svým, než začnete.</string>
     <!-- The page of the round -->
     <string name="round_current">Právě se hraje kolo</string>
     <string name="round_correct">Opravit kolo</string>

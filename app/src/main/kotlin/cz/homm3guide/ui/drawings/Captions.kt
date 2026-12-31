@@ -3,11 +3,20 @@
 
 package cz.homm3guide.ui.drawings
 
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
 import cz.homm3guide.content.Building
 import cz.homm3guide.ui.LocalGuide
+import cz.homm3guide.ui.pictures.Shown
 import cz.homm3guide.ui.text
 
 private val PLACE_TEXTS = mapOf(
@@ -17,6 +26,16 @@ private val PLACE_TEXTS = mapOf(
     "specialties" to R.string.drawing_specialties, "resources" to R.string.drawing_resources, "units" to R.string.drawing_units,
     "battlefield-board" to R.string.drawing_battlefield, "obstacles" to R.string.drawing_obstacles, "extra-decks" to R.string.drawing_extra_decks, "dice" to R.string.drawing_dice,
 )
+
+/** A drawing with its words below. Screen readers get them once, from the drawing. */
+@Composable
+fun CaptionedDrawing(id: String, modifier: Modifier = Modifier, maxWidth: Dp = 520.dp) {
+    val words = drawingText(id)
+    Column(modifier, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        Drawing(Shown(id, words), words, maxWidth = maxWidth)
+        Text(words, Modifier.clearAndSetSemantics {}, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    }
+}
 
 /** What a drawing shows, in words: the caption below it, and all there is for people who cannot see it. */
 @Composable

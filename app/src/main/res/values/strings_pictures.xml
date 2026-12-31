@@ -75,4 +75,10 @@
     <string name="picture_from">© Archon Studio, from %s</string>
     <string name="picture_own">Our own drawing</string>
     <string name="picture_own_after">Our own drawing after</string>
+    <!-- Parts to take -->
+    <string name="part_other_side">(the picture shows the Few side)</string>
+    <plurals name="part_more">
+        <item quantity="one">%d more picture</item>
+        <item quantity="other">%d more pictures</item>
+    </plurals>
 </resources>

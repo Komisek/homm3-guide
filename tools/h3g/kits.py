@@ -132,6 +132,13 @@ class Kits:
                 parts.append(self._item(found) | ({"count": int(count)} if count else {}))
         return {"parts": parts, "kit": kit}
 
+    def more(self, take: dict) -> list[str]:
+        """The expansions that add to these piles of the base game: parts of the same name, or cards for the same deck."""
+        family = take["family"]
+        names = {"Neutral Unit cards"} if family == "neutral-cards" else {self._printed(p) for p in take["parts"] if p.get("count", 0) > 1 and p["pic"].startswith("cg-core/")}
+        return list(dict.fromkeys(p for p, s, i in self.items if p != "core" and family == i.get("family", s["family"]) and
+                                  names & {self._printed(i), self._printed({"name": s["title"]})}))
+
     @staticmethod
     def drawings(text: str, where: str) -> list[str]:
         """The words of a "draw" line: map, level, buildings, income, rounds, or a table with the places that stand out, for example area/deck."""

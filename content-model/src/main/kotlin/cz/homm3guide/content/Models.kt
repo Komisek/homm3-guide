@@ -497,7 +497,10 @@ data class SetupStep(
 @Serializable
 data class ModuleParts(val id: String, val take: List<Take>, val related: List<Link> = emptyList())
 
-/** A component to fetch. [family] leads to the storage profile. [parts] are the same in every game, the words in [kit] depend on the game. */
+/**
+ * A component to fetch. [family] leads to the storage profile. [parts] are the same in every game, the words in [kit] depend on the game.
+ * [more] are the expansions that add to the piles of the base game.
+ */
 @Serializable
 data class Take(
     val family: String,
@@ -505,6 +508,7 @@ data class Take(
     val label: LText,
     val parts: List<KitPart> = emptyList(),
     val kit: List<String> = emptyList(),
+    val more: List<String> = emptyList(),
 )
 
 @Serializable

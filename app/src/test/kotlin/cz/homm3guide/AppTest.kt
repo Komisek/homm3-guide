@@ -13,17 +13,21 @@ import android.view.KeyEvent
 import android.view.View
 import androidx.compose.ui.MotionDurationScale
 import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.SemanticsNodeInteraction
 import androidx.compose.ui.test.hasAnyAncestor
+import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.isDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onLast
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
 import androidx.room.RoomDatabase
 import androidx.test.core.app.ApplicationProvider
@@ -75,10 +79,17 @@ abstract class AppTest {
     }
 
     /** Scrolls the list of the screen until the text is visible. */
-    protected fun find(text: String): SemanticsNodeInteraction {
-        val list = compose.onAllNodes(hasScrollToNodeAction() and hasTestTag("list")).onFirst()
-        list.performScrollToNode(hasText(text, substring = true))
-        return compose.onAllNodes(hasText(text, substring = true)).onFirst()
+    protected fun find(text: String): SemanticsNodeInteraction = find(hasText(text, substring = true))
+
+    /** Like [find] for a picture, a drawing or an icon, which say in words what they show. */
+    protected fun findPicture(description: String): SemanticsNodeInteraction = find(hasContentDescription(description, substring = true))
+
+    private fun find(matcher: SemanticsMatcher): SemanticsNodeInteraction {
+        compose.onAllNodes(hasScrollToNodeAction() and hasTestTag("list")).onFirst().performScrollToNode(matcher)
+        val node = compose.onAllNodes(matcher).onFirst()
+        // The list has moved to the entry with the node. In an entry that is higher than the screen, the node can still be out of view.
+        if (!node.isDisplayed()) node.performScrollTo()
+        return node
     }
 
     protected fun tap(text: String) {
