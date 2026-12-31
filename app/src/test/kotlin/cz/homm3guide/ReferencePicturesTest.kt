@@ -126,6 +126,17 @@ class ReferencePicturesTest : AppTest() {
     }
 
     @Test
+    fun `a list says when only some of its pictures are there`() {
+        guide.pictures.delete(setOf("conflux"))
+        waitFor { guide.pictures.available.value.none { it.startsWith("cg-conflux/") } }
+        open(Tab.RULES)
+        tap("Jednotky")
+        assertEquals(1, count("Některé z těchto obrázků nejsou stažené."))
+        assertEquals(0, count(HINT))
+        picture("some-pictures-missing")
+    }
+
+    @Test
     fun `everything has its picture when the game is put away`() {
         useExample()
         open(Tab.BOXES)

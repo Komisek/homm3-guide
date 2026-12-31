@@ -64,6 +64,7 @@
     <string name="pictures_card_not_now">Teď ne</string>
     <!-- Where a picture is missing -->
     <string name="pictures_missing">Obrázky nejsou stažené.</string>
+    <string name="pictures_missing_some">Některé z těchto obrázků nejsou stažené.</string>
     <string name="pictures_missing_open">Stáhnout obrázky</string>
     <!-- The enlarged picture -->
     <string name="picture_enlarge">zvětšit</string>

@@ -62,6 +62,7 @@
     <string name="pictures_card_not_now">Not now</string>
     <!-- Where a picture is missing -->
     <string name="pictures_missing">The pictures are not downloaded.</string>
+    <string name="pictures_missing_some">Some of these pictures are not downloaded.</string>
     <string name="pictures_missing_open">Download pictures</string>
     <!-- The enlarged picture -->
     <string name="picture_enlarge">enlarge</string>

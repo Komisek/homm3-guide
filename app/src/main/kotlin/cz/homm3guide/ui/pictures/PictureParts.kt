@@ -252,7 +252,11 @@ fun PictureHint(ids: List<String>, modifier: Modifier = Modifier) {
     val status by LocalApp.current.pictures.status.follow()
     if (ids.all { it in available || it in status.order.refused }) return
     val navigator = LocalNavigator.current
-    val text = if (status.order.isActive) stringResource(R.string.pictures_running) + " · " + percent(status) else stringResource(R.string.pictures_missing)
+    val text = when {
+        status.order.isActive -> stringResource(R.string.pictures_running) + " · " + percent(status)
+        ids.any { it in available } -> stringResource(R.string.pictures_missing_some)
+        else -> stringResource(R.string.pictures_missing)
+    }
     Row(
         modifier.clip(MaterialTheme.shapes.small).clickable(role = Role.Button) { navigator.open(Route.Pictures) }.heightIn(min = 48.dp).padding(horizontal = 6.dp, vertical = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
