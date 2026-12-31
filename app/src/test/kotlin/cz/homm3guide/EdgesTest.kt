@@ -133,6 +133,8 @@ class EdgesTest : AppTest() {
         picture("edges-question-${compose.activity.resources.configuration.fontScale}")
         compose.onNodeWithText("Smaže se nastavení, rozehran", substring = true).performScrollTo().assertIsDisplayed()
         press("Smazat")
+        // The test must not end while the app is still at it.
+        waitFor { count("Všechna data jsou smazaná") > 0 }
     }
 
     private fun dp(value: Int) = (value * compose.density.density).toInt()
