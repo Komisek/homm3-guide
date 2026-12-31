@@ -4,6 +4,7 @@ work/
 analysis-run.*
 phase2-run.*
 phase3-run.*
+phase3-run[0-9]*.*
 run-*.sh
 *.log
 

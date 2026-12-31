@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- MIT License - see LICENSE in the repository root. Copyright (c) 2026 Pavel Rypien -->
-<!-- The app works offline and asks for no permission at all. In particular there is no INTERNET permission:
-     official PDFs open in the user's own browser. -->
+<!-- The app works offline. It uses the internet for one thing only, and only after the user has asked for it: to download the
+     pictures of the components, see docs/pictures.md. There are no analytics, no ads and no accounts. -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- For the download of the pictures. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Tells Wi-Fi from mobile data, so that the download can wait for Wi-Fi. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
     <queries>
         <!-- Lets the app tell whether something can open a web link (official PDFs). -->
@@ -25,6 +30,7 @@
         android:localeConfig="@xml/locales_config"
         android:supportsRtl="true"
         android:theme="@style/Theme.HoMM3Guide"
+        android:usesCleartextTraffic="false"
         tools:targetApi="36">
 
         <activity
@@ -36,5 +42,11 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Keeps the app alive while pictures are downloaded. Only the system can start it. -->
+        <service
+            android:name=".pictures.PictureJob"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
     </application>
 </manifest>

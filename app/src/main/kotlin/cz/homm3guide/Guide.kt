@@ -5,6 +5,7 @@ package cz.homm3guide
 
 import android.content.Context
 import android.database.sqlite.SQLiteException
+import android.net.ConnectivityManager
 import androidx.datastore.core.handlers.ReplaceFileCorruptionHandler
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.datastore.preferences.core.emptyPreferences
@@ -14,6 +15,7 @@ import androidx.room.RoomDatabase
 import androidx.room.withTransaction
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.PartFinder
+import cz.homm3guide.content.PictureBook
 import cz.homm3guide.data.AssetContentSource
 import cz.homm3guide.data.BackupService
 import cz.homm3guide.data.LegalTexts
@@ -24,6 +26,13 @@ import cz.homm3guide.data.SettingsStore
 import cz.homm3guide.data.UserData
 import cz.homm3guide.data.UserDatabase
 import cz.homm3guide.data.UserStore
+import cz.homm3guide.pictures.AndroidNetworks
+import cz.homm3guide.pictures.Fetcher
+import cz.homm3guide.pictures.JobKeeper
+import cz.homm3guide.pictures.Networks
+import cz.homm3guide.pictures.PictureTools
+import cz.homm3guide.pictures.Pictures
+import java.io.File
 import java.io.IOException
 import kotlinx.coroutines.CoroutineExceptionHandler
 import kotlinx.coroutines.CoroutineScope
@@ -40,12 +49,13 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-/** The parts of the app that live as long as the process. */
-class Guide(context: Context) {
+/** The parts of the app that live as long as the process. The tests give it a network and documents of their own. */
+class Guide(context: Context, networks: Networks? = null, tools: PictureTools? = null, book: ((PictureBook) -> PictureBook) = { it }) {
     private val app = context.applicationContext
 
     private val storageTrouble = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
@@ -85,6 +95,18 @@ class Guide(context: Context) {
 
     /** The choices of the user; null until they are read for the first time. */
     val data: StateFlow<UserData?> = UserData.of(settings, user).stateIn(scope, SharingStarted.Eagerly, null)
+
+    /** The pictures of the game. They lie in a folder that Android never puts into a backup. */
+    val pictures = Pictures(
+        folder = File(app.noBackupFilesDir, "pictures"),
+        book = { book(content.pictures) },
+        version = { content.manifest.version },
+        onlyFree = settings.settings.map { it.picturesOnlyOnWifi },
+        networks = networks ?: AndroidNetworks(app.getSystemService(ConnectivityManager::class.java)),
+        keeper = JobKeeper(app),
+        tools = tools ?: PictureTools(fetcher = { Fetcher("HoMM3Guide/${BuildConfig.VERSION_NAME} (Android)") }),
+        scope = scope,
+    )
     val backup = BackupService(settings, user, sessions, System::currentTimeMillis) { change -> userDatabase.withTransaction(change) }
 
     private val loaded = MutableStateFlow(false)
@@ -99,6 +121,7 @@ class Guide(context: Context) {
         starting = scope.launch {
             coroutineScope {
                 launch(Dispatchers.Default) { preload() }
+                launch { pictures.prepare() }
                 sessions.load()
             }
             loaded.value = true
@@ -111,7 +134,7 @@ class Guide(context: Context) {
         with(content) {
             listOf<() -> Any?>(
                 { articles }, { rulings }, { faq }, { glossary }, { units }, { heroes }, { towns }, { locations }, { symbols }, { storage },
-                { listOf(products, sources, scenarioHeads, tiles, trays, setup, modules, phrases, tables, engine) },
+                { listOf(products, sources, scenarioHeads, tiles, trays, setup, modules, phrases, tables, engine) }, { listOf(pictures, figures) },
             ).map { load -> async(Dispatchers.Default) { load() } }.forEach { it.await() }
         }
     }

@@ -45,6 +45,10 @@ data class Settings(
     val keepScreenOn: Boolean = true,
     /** The card "Which boxes do you own?" was used or closed. */
     val welcomeDone: Boolean = false,
+    /** Pictures are only loaded over Wi-Fi without a data limit. */
+    val picturesOnlyOnWifi: Boolean = true,
+    /** The download also brings the pictures of the community that the official documents lack. */
+    val picturesFromWeb: Boolean = true,
 )
 
 class SettingsStore(private val store: DataStore<Preferences>) {
@@ -69,6 +73,8 @@ class SettingsStore(private val store: DataStore<Preferences>) {
             textSize = values[TEXT_SIZE].entry<TextSize>() ?: defaults.textSize,
             keepScreenOn = values[SCREEN_ON] ?: defaults.keepScreenOn,
             welcomeDone = values[WELCOME] ?: defaults.welcomeDone,
+            picturesOnlyOnWifi = values[PICTURES_WIFI] ?: defaults.picturesOnlyOnWifi,
+            picturesFromWeb = values[PICTURES_WEB] ?: defaults.picturesFromWeb,
         )
     }
 
@@ -84,6 +90,8 @@ class SettingsStore(private val store: DataStore<Preferences>) {
         values[TEXT_SIZE] = settings.textSize.name
         values[SCREEN_ON] = settings.keepScreenOn
         values[WELCOME] = settings.welcomeDone
+        values[PICTURES_WIFI] = settings.picturesOnlyOnWifi
+        values[PICTURES_WEB] = settings.picturesFromWeb
     }
 
     private fun MutablePreferences.put(key: Preferences.Key<String>, value: String?) {
@@ -105,5 +113,7 @@ class SettingsStore(private val store: DataStore<Preferences>) {
         val TEXT_SIZE = stringPreferencesKey("text_size")
         val SCREEN_ON = booleanPreferencesKey("keep_screen_on")
         val WELCOME = booleanPreferencesKey("welcome_done")
+        val PICTURES_WIFI = booleanPreferencesKey("pictures_only_on_wifi")
+        val PICTURES_WEB = booleanPreferencesKey("pictures_from_web")
     }
 }

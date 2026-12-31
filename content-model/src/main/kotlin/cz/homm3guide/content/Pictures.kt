@@ -36,7 +36,13 @@ data class PictureBook(
         return pictures.filterValues { it.doc == index }.toList().groupBy { it.second.page }.toSortedMap()
     }
 
-    fun web(product: String): Map<String, WebPicture> = web.filterValues { it.product == product }
+    /** What can be chosen for a download: the base game, the booklet with the examples, the trays, then the expansions. */
+    val packs: List<PicturePack> by lazy {
+        val byPack = documents.groupBy { if (it.product.startsWith("box-")) PicturePack.TRAYS else it.product }
+        (listOf(CORE, PicturePack.INTRO, PicturePack.TRAYS) + byPack.keys).distinct().mapNotNull { id ->
+            byPack[id]?.let { PicturePack(id, it, web.filterValues { picture -> picture.product == id }) }
+        }
+    }
 
     /** Width divided by height, of an official or of a web picture. */
     fun ratio(id: String): Float? {
@@ -47,6 +53,20 @@ data class PictureBook(
         return web[id]?.let { it.size[0].toFloat() / it.size[1] }
     }
 }
+
+/** Pictures that are chosen together. [id] is a product, or one of the two below. [web] are the pictures of the community for it. */
+data class PicturePack(val id: String, val documents: List<PictureDocument>, val web: Map<String, WebPicture>) {
+    companion object {
+        /** The booklet with the Introduction Scenario. Its examples explain many rules. */
+        const val INTRO = "intro"
+
+        /** The trays for the models, which are sold with the big storage boxes. */
+        const val TRAYS = "trays"
+    }
+}
+
+/** The base game. */
+const val CORE = "core"
 
 /**
  * An official PDF with pictures. [size] is the size of its pages in points, [bytes] the size of the download, [count] and [cached]

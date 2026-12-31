@@ -4,6 +4,7 @@
 package cz.homm3guide.engine
 
 import cz.homm3guide.content.Block
+import cz.homm3guide.content.CORE
 import cz.homm3guide.content.Cite
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.GameLength
@@ -415,7 +416,6 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
     }
 
     private companion object {
-        const val CORE = "core"
         val PHASES = listOf("before-start", "during", "end", "other")
     }
 }

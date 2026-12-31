@@ -5,6 +5,8 @@ package cz.homm3guide
 
 import android.app.Application
 
-class GuideApplication : Application() {
-    val guide: Guide by lazy { Guide(this) }
+open class GuideApplication : Application() {
+    val guide: Guide by lazy(::create)
+
+    protected open fun create() = Guide(this)
 }

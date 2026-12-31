@@ -1,7 +1,7 @@
 # HoMM3 Board Game Guide (unofficial) - R8 rules for release builds.
 # Compose, AndroidX, Room, DataStore and kotlinx.serialization ship their own consumer rules.
 
-# Readable crash reports (the app sends nothing anywhere; a user may paste a stack trace into an issue).
+# Readable crash reports (the app never sends them; a user may paste a stack trace into an issue).
 -keepattributes SourceFile,LineNumberTable
 -renamesourcefileattribute SourceFile
 

@@ -33,7 +33,7 @@ from h3g.text import read_rows  # noqa: E402
 
 PICTURES = ROOT / "content" / "pictures"
 TARGET = PICTURES / "measured.json"
-# The app renders with the same values, see "PageScale" in app/src/main/kotlin/cz/homm3guide/pictures.
+# The app draws with the same values, see PAGE_SCALE in content-model/src/main/kotlin/cz/homm3guide/content/Pictures.kt.
 SCALE = 2.5  # pixels per point
 FINE = 8.0  # for tiny symbols
 SHARP = 4.0  # for the trays, whose pictures have more pixels than the others

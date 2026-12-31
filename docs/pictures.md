@@ -125,6 +125,54 @@ The positions of the tiles were read from the vector data of the Mission Books a
 prints a tile turned (three tiles). Tiles that the book prints face down have no orientation in the data: you decide how to turn them when you
 discover them. Where a book marks only the tile and not the field, the map says so below the drawing.
 
+## The download in the app
+
+The code is in `app/src/main/kotlin/cz/homm3guide/pictures`, the screens are in `ui/pictures`. Nothing goes over the network before the user taps
+"Download". The card on the first screen asks once; afterwards the page "Pictures of the game" (More, Settings) does the same.
+
+| Class | Role |
+|---|---|
+| `Pictures` | What the screens use: which pictures are there, orders (download, stop, delete), reading a picture for a place on the screen |
+| `PictureLoader` | One order: a document after the other, check, cut out, save, delete the document |
+| `Fetcher` | One file over HTTPS, with continuation |
+| `PageDrawer`, `PdfPages` | Drawing a page. `PdfRenderer` is behind an interface, because it does not run in tests on the JVM |
+| `PictureStore` | The cache |
+| `PictureOrder` | What the user wants, problems of the last try; a small file, so that a download goes on after a restart |
+| `PictureJob`, `JobKeeper` | A job of the system that keeps the process alive and starts it again |
+| `AndroidNetworks` | Which network may be used |
+
+**Choice.** A download consists of packs: one for each product, one for the booklet of the Introduction Scenario and one for the trays. The usual
+choice is the base game, the products in the collection and the two small extras. The sizes shown are the sizes of the files that are still
+missing. The pictures of the community wiki are a switch of their own.
+
+**Course.** For each document: look for free storage (the file, its pictures and 50 MB of reserve), load the PDF into a temporary file, check it, draw the
+pages that are needed one by one, save every rectangle as a JPEG file (quality 88), delete the PDF. Only one page is open at a time, and only the part of it that
+holds the rectangles is drawn, so the largest bitmap is one A4 page with 2.5 pixels per point (12.5 MB). Bitmaps are recycled at once.
+
+**Networks.** By default only Wi-Fi or cable without a data limit is used ("not metered" in Android). Every connection is bound to that network, so a download never
+moves over to mobile data. When the network goes away, the download waits and goes on where it was. The user can allow all networks, also in the middle.
+
+**Interruptions.** A file is continued with `Range` and `If-Range`, so parts of two editions never get mixed. A broken connection or a busy server is tried again after 2, 10 and 30 seconds,
+or after the time that the server asks for. The publisher's site can show a waiting room at busy times: its web page is recognised, and its cookie
+is kept in memory for the next try. After that the document counts as failed, the others go on, and "Try again" loads only what is missing.
+A document that has ended the app three times while it was drawn is given up, so that it cannot block the start of the app.
+
+**Safety.** Only `https` addresses are asked, also after a redirect; `usesCleartextTraffic` is off. The app identifies itself as `HoMM3Guide/<version> (Android)` and
+sends nothing else. A file that is much larger than expected is refused.
+
+**Checks.** A file with the registered SHA-256 is trusted. Any other file must be a PDF with the same number and size of pages, and every picture is compared with its
+fingerprint. When more than a tenth differ, the whole document is refused ("another edition"). Single different pictures are left out, and the app shows its
+stand-in instead. So a changed layout never leads to wrong pictures. Pictures from the wiki are checked in the same way.
+
+**Cache.** The pictures lie in `noBackupFilesDir/pictures`, which Android never puts into a backup. The name of a file is a hash of the format of the crop map, the
+SHA-256 of the document, the page, the rectangle and the scale. A new crop map therefore finds only the pictures that have not changed; all others are deleted at the
+start and count as missing. A file gets its final name only when it is complete. When a file turns out to be damaged, it is deleted and counts as missing.
+In memory the app keeps at most 48 MB of pictures, read in the size that the screen needs.
+
+**Without pictures** every place shows our own icon, outline or diagram, and a line that leads to the download.
+
+The tests (`PictureDownloadTest`, `PictureScreensTest`, `PictureSystemTest`) use a small server on the same machine and invented documents. No test asks a real site.
+
 ## Sources
 
 ### Official documents (first choice)
