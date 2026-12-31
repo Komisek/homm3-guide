@@ -1,0 +1,184 @@
+// MIT License - see LICENSE in the repository root.
+// Copyright (c) 2026 Pavel Rypien
+
+package cz.homm3guide.ui.pictures
+
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.State
+import androidx.compose.runtime.derivedStateOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.FilterQuality
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.DpSize
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.min
+import cz.homm3guide.R
+import cz.homm3guide.content.PictureShape
+import cz.homm3guide.pictures.Pictures
+import cz.homm3guide.ui.LocalApp
+import cz.homm3guide.ui.components.GuideIcon
+import cz.homm3guide.ui.components.IconBadge
+import cz.homm3guide.ui.follow
+import cz.homm3guide.ui.nav.LocalNavigator
+import cz.homm3guide.ui.nav.Route
+
+/** The ids of the pictures on this device. It is a State, so that during a download only the places of new pictures are drawn again. */
+val LocalPictureIds = staticCompositionLocalOf<State<Set<String>>> { mutableStateOf(emptySet()) }
+
+/** True while the picture can be shown. */
+@Composable
+fun isOnDevice(id: String): Boolean {
+    val ids = LocalPictureIds.current
+    return remember(id, ids) { derivedStateOf { id in ids.value } }.value
+}
+
+/** The largest size with this ratio of width to height that fits into both limits. */
+fun fit(ratio: Float, width: Dp, height: Dp): DpSize = if (height * ratio <= width) DpSize(height * ratio, height) else DpSize(width, width / ratio)
+
+private fun Pictures.shape(id: String): PictureShape = book.pictures[id]?.shape ?: PictureShape.RECT
+
+/** The picture in a size for this place, null for the moment until it is read. */
+@Composable
+fun rememberPicture(id: String, size: DpSize): ImageBitmap? {
+    val pictures = LocalApp.current.pictures
+    val (width, height) = with(LocalDensity.current) { size.width.roundToPx() to size.height.roundToPx() }
+    return key(id, width, height) { produceState(pictures.recent(id, width, height)) { if (value == null) value = pictures.load(id, width, height) }.value }
+}
+
+/** A picture of the crop map in its own outline. It is only used when [isOnDevice] says that it is there. */
+@Composable
+private fun CutOut(id: String, size: DpSize, modifier: Modifier = Modifier, label: String? = null) {
+    val shape = LocalApp.current.pictures.shape(id)
+    val outline = remember(id) { shape.outline(size.width / size.height) }
+    // Loose parts are cut out with the white of the page around them. Everything else fills its outline.
+    val back = if (shape == PictureShape.FREE) Color.White else MaterialTheme.colorScheme.surfaceVariant
+    Box(modifier.size(size).clip(outline).background(back)) {
+        rememberPicture(id, size)?.let { picture ->
+            Image(picture, contentDescription = label, modifier = Modifier.size(size), contentScale = ContentScale.FillBounds, filterQuality = FilterQuality.Medium)
+        }
+    }
+}
+
+/** Our own drawing in place of a picture that is not on the device: the outline of the part with a pictogram. */
+@Composable
+private fun StandIn(id: String, size: DpSize, icon: String, modifier: Modifier = Modifier) {
+    val outline = LocalApp.current.pictures.shape(id).outline(size.width / size.height)
+    val scheme = MaterialTheme.colorScheme
+    Box(modifier.size(size).clip(outline).background(scheme.surfaceVariant).border(1.dp, scheme.outlineVariant, outline), contentAlignment = Alignment.Center) {
+        GuideIcon(icon, size = min(size.width, size.height) * 0.4f, tint = scheme.onSurfaceVariant)
+    }
+}
+
+/**
+ * The sign of a list row: the picture, or our own icon while there is none. A tap on the picture enlarges it. Screen readers skip it,
+ * because the row says the same in words and leads to a page with the same picture.
+ */
+@Composable
+fun Thumb(picture: Shown?, icon: String, modifier: Modifier = Modifier, width: Dp = 44.dp, height: Dp = 60.dp, muted: Boolean = false, badge: @Composable () -> Unit = { IconBadge(icon, muted = muted) }) {
+    if (picture == null || !isOnDevice(picture.id)) return badge()
+    val navigator = LocalNavigator.current
+    val ratio = LocalApp.current.pictures.book.ratio(picture.id) ?: 1f
+    Box(modifier.width(width).clearAndSetSemantics {}, contentAlignment = Alignment.Center) {
+        CutOut(picture.id, fit(ratio, width, height), Modifier.clickable { navigator.open(Gallery(listOf(picture))) })
+    }
+}
+
+/**
+ * Pictures that belong together, side by side as far as they fit, with their titles below. A tap enlarges one. As long as a picture is not on
+ * the device, a small stand-in takes its place, and [PictureHint] below tells how to get it.
+ */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun PictureRow(pictures: List<Shown>, modifier: Modifier = Modifier, height: Dp = 200.dp, icon: String = "cards", showTitles: Boolean = pictures.size > 1, hint: Boolean = true) {
+    if (pictures.isEmpty()) return
+    val book = LocalApp.current.pictures.book
+    val navigator = LocalNavigator.current
+    Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        BoxWithConstraints {
+            val room = maxWidth
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                pictures.forEachIndexed { index, picture ->
+                    key(picture.id) {
+                        val isThere = isOnDevice(picture.id)
+                        val place = fit(book.ratio(picture.id) ?: 1f, room, if (isThere) height else min(height, SMALL))
+                        Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                            if (isThere) {
+                                val open = { navigator.open(Gallery(pictures, index)) }
+                                CutOut(picture.id, place, Modifier.clickable(onClickLabel = stringResource(R.string.picture_enlarge), role = Role.Button, onClick = open), picture.title)
+                            } else {
+                                StandIn(picture.id, place, icon)
+                            }
+                            if (showTitles) {
+                                // The picture says its title itself. A stand-in does not.
+                                val words = if (isThere) Modifier.clearAndSetSemantics {} else Modifier
+                                Text(picture.title, words.width(maxOf(place.width, NARROWEST)), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        if (hint) PictureHint(pictures.map { it.id })
+    }
+}
+
+/** Why there are stand-ins, and the way to the pictures. It shows nothing when all of [ids] are there or cannot be had. */
+@Composable
+fun PictureHint(ids: List<String>, modifier: Modifier = Modifier) {
+    val available by LocalPictureIds.current
+    val status by LocalApp.current.pictures.status.follow()
+    if (ids.all { it in available || it in status.order.refused }) return
+    val navigator = LocalNavigator.current
+    val text = if (status.order.isActive) stringResource(R.string.pictures_running) + " · " + percent(status) else stringResource(R.string.pictures_missing)
+    Row(
+        modifier.clip(MaterialTheme.shapes.small).clickable(role = Role.Button) { navigator.open(Route.Pictures) }.heightIn(min = 48.dp).padding(horizontal = 6.dp, vertical = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        GuideIcon("picture", size = 20.dp, tint = MaterialTheme.colorScheme.primary)
+        Column {
+            Text(text, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            if (!status.order.isActive) Text(stringResource(R.string.pictures_missing_open), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+        }
+    }
+}
+
+/** The height of a stand-in. It only has to say what belongs there. */
+private val SMALL = 72.dp
+
+/** Titles below narrow pictures need at least this much room, so that no word breaks. */
+private val NARROWEST = 92.dp

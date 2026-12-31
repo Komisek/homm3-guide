@@ -13,6 +13,7 @@ import cz.homm3guide.R
 import cz.homm3guide.content.Cite
 import cz.homm3guide.content.DocType
 import cz.homm3guide.content.Link
+import cz.homm3guide.ui.pictures.Gallery
 
 /** The five areas of the app. Each keeps its own way back while another one is open. */
 enum class Tab(val route: Route, val icon: String, @StringRes val label: Int) {
@@ -23,9 +24,9 @@ enum class Tab(val route: Route, val icon: String, @StringRes val label: Int) {
     MORE(Route.More, "more", R.string.tab_more),
 }
 
-/** Opens screens, links of the content and page references. */
+/** Opens screens, links of the content, page references and enlarged pictures. */
 @Stable
-class Navigator(private val controller: NavHostController, private val onCite: (Cite) -> Unit) {
+class Navigator(private val controller: NavHostController, private val onCite: (Cite) -> Unit, private val onGallery: (Gallery) -> Unit) {
 
     fun open(route: Route) {
         val tab = Tab.entries.firstOrNull { it.route == route }
@@ -65,6 +66,8 @@ class Navigator(private val controller: NavHostController, private val onCite: (
     }
 
     fun open(cite: Cite) = onCite(cite)
+
+    fun open(gallery: Gallery) = onGallery(gallery)
 
     companion object {
         /** The screen for a link of the content, or null for a kind that this version does not know. */

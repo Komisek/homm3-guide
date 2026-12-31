@@ -28,7 +28,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import cz.homm3guide.R
 import cz.homm3guide.engine.Difficulty
 import cz.homm3guide.engine.Experience
@@ -44,13 +43,14 @@ import cz.homm3guide.engine.Stage
 import cz.homm3guide.ui.LocalApp
 import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.components.IconValue
+import cz.homm3guide.ui.follow
 import cz.homm3guide.ui.icons.GuideIcons
 import kotlinx.serialization.json.Json
 
 /** The game that is set up or played, or null. */
 @Composable
 fun runningGame(): GameSession? {
-    val session by LocalApp.current.sessions.session.collectAsStateWithLifecycle()
+    val session by LocalApp.current.sessions.session.follow()
     return session
 }
 
@@ -69,7 +69,7 @@ fun KeepScreenOn() {
 @Composable
 fun UndoButton() {
     val sessions = LocalApp.current.sessions
-    val canUndo by sessions.canUndo.collectAsStateWithLifecycle()
+    val canUndo by sessions.canUndo.follow()
     IconButton(onClick = sessions::undo, enabled = canUndo) {
         Icon(GuideIcons["undo"], contentDescription = stringResource(R.string.undo))
     }

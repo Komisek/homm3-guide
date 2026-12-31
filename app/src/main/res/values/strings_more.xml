@@ -2,7 +2,7 @@
 <resources>
     <!-- First screen of the tab -->
     <string name="settings">Settings</string>
-    <string name="settings_about">Language, appearance, difficulty, your data</string>
+    <string name="settings_about">Language, appearance, difficulty, pictures, your data</string>
     <string name="products">Your products</string>
     <string name="products_owned">%1$s of %2$s</string>
     <string name="products_not_chosen">Nothing chosen yet</string>
@@ -40,7 +40,7 @@
     <string name="text_largest">Largest</string>
     <string name="text_size_note">On top of the text size of the system.</string>
     <string name="settings_data">Your data</string>
-    <string name="data_note">Everything stays on this device. The app has no access to the internet.</string>
+    <string name="data_note">Everything stays on this device. The app only connects to the internet when you ask it to download the pictures of the game.</string>
     <string name="data_export">Save everything as a file</string>
     <string name="data_import">Load everything from a file</string>
     <string name="data_import_ask">Replace your data?</string>
@@ -50,7 +50,7 @@
     <string name="data_import_failed">This file is not a backup of this guide.</string>
     <string name="reset">Delete all data</string>
     <string name="reset_ask">Delete all data?</string>
-    <string name="reset_text">Settings, the running game, decisions of the table, recorded places, the loaded profile, campaign results and card values are deleted. This cannot be undone.</string>
+    <string name="reset_text">Settings, the running game, decisions of the table, recorded places, the loaded profile, campaign results and card values are deleted. This cannot be undone. Downloaded pictures of the game stay.</string>
     <string name="reset_done">All data are deleted</string>
     <!-- Owned products -->
     <string name="products_about">Nothing is hidden. What belongs to other products is only marked.</string>
@@ -64,7 +64,7 @@
     <string name="owned_unclear">Not confirmed</string>
     <string name="owned_unclear_note">“Not confirmed” counts as owned until you know better.</string>
     <!-- Sources -->
-    <string name="sources_about">The app contains no official PDF. Links open in your browser.</string>
+    <string name="sources_about">The app contains no official PDF. Links open in your browser. The pictures of the game that you can download come from these documents too.</string>
     <string name="sources_checked">Addresses of the documents checked on %s</string>
     <string name="sources_rules">Rules</string>
     <string name="sources_mission_books">Mission Books</string>

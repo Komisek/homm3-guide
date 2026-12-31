@@ -16,15 +16,19 @@ rules-engine     plain Kotlin       rounds, income, levels, Combat, setup list, 
 app              Android            screens, search index, user data
 ```
 
-Four rules hold everywhere:
+Five rules hold everywhere:
 
 1. **Content is data.** No screen contains a rule. A new article, scenario or ruling needs no change in Kotlin.
 2. **The engine is pure.** Its classes are immutable, a change returns a new value, and it knows nothing about Android. That makes
    "undo" trivial and the tests fast.
 3. **Unknown stays unknown.** What the official documents do not say is `null` or a line of the kind `MISSING`, and the screens say
    so. There are no guessed defaults.
-4. **Offline.** The manifest has no permission. Links go to the browser of the user. AndroidX adds one technical entry,
+4. **Offline.** Everything works without a network. The app opens a connection for one purpose only, the pictures of the game, and only
+   after the user has asked for them (see [pictures.md](pictures.md)). The code for that stands in one package, `pictures`. The manifest asks for `INTERNET` and
+   `ACCESS_NETWORK_STATE`, nothing else; `ManifestTest` guards this. Links go to the browser of the user. AndroidX adds one technical entry,
    `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`; it belongs to the app itself and grants nothing.
+5. **No picture of the game in the project.** The repository and the APK hold positions of pictures, never the pictures. `tools/check_content.py` stops
+   when one gets in.
 
 ## The app module
 
@@ -35,6 +39,7 @@ are few long-living objects, and they stand in one class.
 |---|---|
 | `Guide` | The parts that live as long as the process: content, settings, databases, running game, search, backup. Made in `GuideApplication`. |
 | `GuideState` | An immutable snapshot of the content, all choices of the user and the language. Screens read it from `LocalGuide`. A changed choice makes a new one. |
+| `Pictures` | The pictures of the game on this device and their download. |
 | `SessionController` | The running game. `change { … }` applies a function of the engine, saves the result and remembers up to 50 earlier states for "undo". |
 | `Navigator`, `Route` | All places of the app. Links in the content and search results are translated into routes here. |
 | `Screen` | The frame of every page: title, back arrow, search, a lazy list. |
@@ -42,6 +47,8 @@ are few long-living objects, and they stand in one class.
 | Package | Content |
 |---|---|
 | `data` | settings, databases, search index, backup, language of the app |
+| `pictures` | download, checks and cache of the pictures; the only code that uses the network |
+| `ui/pictures` | showing pictures and their stand-ins, the enlarged view, the page about the download |
 | `ui/play` | setup, rounds and turns, Combat, tools, putting away |
 | `ui/rules`, `ui/scenarios`, `ui/boxes`, `ui/more`, `ui/search` | the other tabs and the search |
 | `ui/components`, `ui/icons`, `ui/theme` | shared parts, own icons and diagrams as code, colours |
@@ -56,6 +63,7 @@ appears. After that the search index is built if the content is new. Nobody wait
 | settings, owned products | DataStore `settings` |
 | running game, table rulings, recorded places, campaign results, own storage profile, values of Pack sides | Room, `guide-user.db` |
 | search index | Room, `guide-search.db`, never backed up because it can always be made again |
+| pictures of the game and the state of their download | files in `noBackupFilesDir/pictures`, never backed up |
 | language of the app on Android 12 and older | shared preferences; newer systems keep it themselves |
 
 * Larger values are stored as JSON. Unknown fields are ignored and missing ones get their default, so **every new field needs a default

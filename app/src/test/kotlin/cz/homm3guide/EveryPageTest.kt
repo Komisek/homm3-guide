@@ -154,7 +154,7 @@ fun everyRoute(content: ContentRepository): List<Route> = with(content) {
         components.products.flatMap { it.sections }.mapTo(this) { Route.CatalogueSection(it.id) }
         addAll(listOf(Route.Gaps, Route.Profile))
 
-        addAll(listOf(Route.Settings, Route.Products, Route.Sources, Route.About, Route.Libraries))
+        addAll(listOf(Route.Settings, Route.Pictures, Route.Products, Route.Sources, Route.About, Route.Libraries))
         LegalText.entries.mapTo(this) { Route.Licence(it.name) }
     }
 }

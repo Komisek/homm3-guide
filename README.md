@@ -8,8 +8,9 @@ knows in which box and tray each component lies. In English and Czech.
 
 > Unofficial fan-made guide. Heroes of Might & Magic III: The Board Game © Archon Studio; Heroes of Might and Magic is a trademark of Ubisoft. Not affiliated.
 
-**You need the board game to use this guide.** The guide explains the rules in its own words. It contains no official
-artwork, cards, photos or pages.
+**You need the board game to use this guide.** The guide explains the rules in its own words. Neither this repository nor
+the app contains official artwork, cards, photos or pages. If you like, the app downloads the publisher's public PDFs to your
+device and cuts pictures of the components out of them there; see [Privacy](#privacy) and [docs/pictures.md](docs/pictures.md).
 
 <p align="center">
   <img src="docs/screenshots/en-setup.png" width="19%" alt="Setup of a scenario: which Hero model to take and in which box and tray it lies">
@@ -67,9 +68,19 @@ The script runs the tests and writes `dist/homm3-guide-debug.apk`. It runs on An
 
 ## Privacy
 
-The app asks for no permission at all, not even for the internet. There are no ads, no accounts and no analytics. Links open
-in your browser. Your games and settings stay on your device; you can save them to a file and load them again. If the backup
-of your device is switched on in Android, it covers this data too.
+There are no ads, no accounts and no analytics. The app uses the internet for one thing only: to download pictures of the
+game, and only after you have asked for it.
+
+* The official PDFs come straight from the publisher, `archon-studio.com`. If you leave that choice on, the Pack sides of the
+  Unit cards come from a fan site, `en.homm3bg.wiki`. As with any download, these sites see your IP address, the file that is
+  asked for, and the name and version of the app. Nothing else is sent.
+* The download waits for Wi-Fi without a data limit unless you allow other networks. It can be stopped, and the pictures can be
+  deleted, at any time. Everything works without them too.
+* The pictures stay on your device and are never part of a backup.
+
+That is why the app has two permissions: `INTERNET`, and `ACCESS_NETWORK_STATE` to tell Wi-Fi from mobile data. Links open in
+your browser. Your games and settings stay on your device; you can save them to a file and load them again. If the backup of
+your device is switched on in Android, it covers this data too.
 
 ## For developers
 

@@ -23,7 +23,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
-import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import cz.homm3guide.R
 import cz.homm3guide.content.Link
 import cz.homm3guide.content.TutorialSide
@@ -43,6 +42,7 @@ import cz.homm3guide.ui.components.Screen
 import cz.homm3guide.ui.components.SectionTitle
 import cz.homm3guide.ui.components.Tag
 import cz.homm3guide.ui.components.relatedLinks
+import cz.homm3guide.ui.follow
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
 import cz.homm3guide.ui.text
@@ -57,7 +57,7 @@ fun TutorialScreen() {
     val app = LocalApp.current
     val navigator = LocalNavigator.current
     val tutorial = guide.content.tutorial
-    val session by app.sessions.session.collectAsStateWithLifecycle()
+    val session by app.sessions.session.follow()
     val running = session?.takeIf { it.config.scenarioId == tutorial.id }
     val toggle: ((Int) -> Unit)? = running?.let {
         { step -> app.sessions.change { game -> game.copy(tutorialDone = if (step in game.tutorialDone) game.tutorialDone - step else game.tutorialDone + step) } }

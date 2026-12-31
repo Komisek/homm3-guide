@@ -67,6 +67,7 @@ sealed interface Route {
 
     // More
     @Serializable data object Settings : Route
+    @Serializable data object Pictures : Route
     @Serializable data object Products : Route
     @Serializable data object Sources : Route
     @Serializable data object About : Route

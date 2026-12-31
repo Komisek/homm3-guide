@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The page about the pictures -->
+    <string name="pictures">Pictures of the game</string>
+    <string name="pictures_about">Cards, tokens, map tiles and boards as they really look. When you ask for it, the app downloads the official PDFs from the site of the publisher, cuts the pictures out on this very device and deletes the PDFs again. After that they work without a connection.</string>
+    <string name="pictures_optional">Everything works without the pictures too. You see our own diagrams and icons in their place.</string>
+    <string name="pictures_rights">Pictures © Archon Studio. They are not part of the app, and the app sends them nowhere.</string>
+    <string name="pictures_none">Not downloaded yet</string>
+    <plurals name="pictures_on_device">
+        <item quantity="one">%1$d picture, takes %2$s</item>
+        <item quantity="other">%1$d pictures, take %2$s</item>
+    </plurals>
+    <string name="pictures_what">What to download</string>
+    <string name="pictures_pack_done">Downloaded</string>
+    <string name="pictures_pack_rest">%s left to download</string>
+    <string name="pictures_pack_left_out">Downloaded, some pictures are not to be had any more</string>
+    <string name="pictures_wiki">Pictures from the fan wiki</string>
+    <string name="pictures_wiki_note">The Pack sides of the unit cards. The official PDFs do not have them, or only tiny ones. They come from %s.</string>
+    <string name="pictures_only_wifi">Download over Wi-Fi only</string>
+    <string name="pictures_only_wifi_note">No mobile data and no Wi-Fi with a data limit.</string>
+    <string name="pictures_download">Download (%s)</string>
+    <string name="pictures_stop">Stop</string>
+    <string name="pictures_retry">Try again</string>
+    <string name="pictures_delete">Delete pictures</string>
+    <string name="pictures_delete_pack">Delete pictures: %s</string>
+    <string name="pictures_delete_ask">Delete all downloaded pictures?</string>
+    <string name="pictures_delete_pack_ask">Delete these pictures?</string>
+    <string name="pictures_delete_text">This frees storage on the device. You can download them again any time.</string>
+    <string name="pictures_again">Download again</string>
+    <string name="pictures_again_ask">Download the pictures again?</string>
+    <string name="pictures_again_text">Useful when a picture looks damaged. The present pictures are deleted, and %s are downloaded again.</string>
+    <string name="pictures_sources">Where the pictures come from</string>
+    <string name="pictures_source_official">Official PDFs on the site of the publisher</string>
+    <string name="pictures_source_official_text">Content Guides, rules, Mission Books and Trays Guides on archon-studio.com. An enlarged picture always names its book and page.</string>
+    <!-- What the download does -->
+    <string name="pictures_running">Downloading pictures</string>
+    <string name="pictures_paused">The download of the pictures waits</string>
+    <string name="pictures_running_note">The download also runs in the background. After a break it goes on where it stopped.</string>
+    <string name="pictures_percent">%d %% done</string>
+    <string name="pictures_step_loading">Downloading: %1$s (%2$s of %3$s)</string>
+    <string name="pictures_step_cutting">Cutting out: %s</string>
+    <string name="pictures_step_wiki">pictures from the wiki, %s</string>
+    <string name="pictures_step_wifi">Waiting for Wi-Fi without a data limit.</string>
+    <string name="pictures_step_network">Waiting for an internet connection.</string>
+    <string name="pictures_step_rest">The server does not answer now. The app tries again in a moment.</string>
+    <string name="pictures_step_start">Getting ready…</string>
+    <string name="pictures_any_network">Use other networks too</string>
+    <string name="pictures_trouble">Something could not be downloaded</string>
+    <string name="pictures_trouble_line">%1$s – %2$s</string>
+    <string name="pictures_trouble_connection">the connection broke again and again.</string>
+    <string name="pictures_trouble_server">the server is busy or does not work.</string>
+    <string name="pictures_trouble_gone">there is nothing at this address any more.</string>
+    <string name="pictures_trouble_changed">the publisher offers another edition, in which the pictures lie elsewhere. The app leaves them out rather than showing wrong ones.</string>
+    <string name="pictures_trouble_broken">the file is damaged, or this device cannot draw it.</string>
+    <string name="pictures_trouble_space">there is not enough free storage on the device.</string>
+    <string name="pictures_trouble_insecure">the server wanted to switch to an unencrypted connection.</string>
+    <!-- The card on the first screen -->
+    <string name="pictures_card_title">Would you like to see pictures of the game?</string>
+    <string name="pictures_card_text">Every step then shows which cards, tokens and tiles to take and what they look like. The app downloads them from the official PDFs of the publisher and keeps them on this device only.</string>
+    <string name="pictures_card_wifi">The download uses Wi-Fi only. You can change that any time under More.</string>
+    <string name="pictures_card_choose">Choose what to download</string>
+    <string name="pictures_card_not_now">Not now</string>
+    <!-- Where a picture is missing -->
+    <string name="pictures_missing">The pictures are not downloaded.</string>
+    <string name="pictures_missing_open">Download pictures</string>
+    <!-- The enlarged picture -->
+    <string name="picture_enlarge">enlarge</string>
+    <string name="picture_close">Close</string>
+    <string name="picture_zoom_in">Zoom in</string>
+    <string name="picture_zoom_out">Zoom out</string>
+    <string name="picture_next">Next picture</string>
+    <string name="picture_previous">Previous picture</string>
+    <string name="picture_number">%1$d of %2$d</string>
+    <string name="picture_official">© Archon Studio</string>
+    <string name="picture_from">© Archon Studio, from %s</string>
+</resources>

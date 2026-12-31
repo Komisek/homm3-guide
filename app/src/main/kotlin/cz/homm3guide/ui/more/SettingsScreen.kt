@@ -14,7 +14,6 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -47,8 +46,10 @@ import cz.homm3guide.ui.components.currentActivity
 import cz.homm3guide.ui.components.rememberFileOpener
 import cz.homm3guide.ui.components.rememberFileSaver
 import cz.homm3guide.ui.components.tell
+import cz.homm3guide.ui.follow
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.picturesInUse
 import cz.homm3guide.ui.play.difficultyName
 import kotlinx.coroutines.launch
 
@@ -96,6 +97,13 @@ fun SettingsScreen() {
                 NavRow(stringResource(R.string.products), onClick = { navigator.open(Route.Products) }, subtitle = productsInUse(), icon = "box")
                 NavRow(stringResource(R.string.rulings), onClick = { navigator.open(Route.Rulings) }, subtitle = rulingsInUse(), icon = "question")
                 NavRow(stringResource(R.string.profile), onClick = { navigator.open(Route.Profile) }, subtitle = profileTitle(), icon = "tray")
+            }
+        }
+        item("pictures") {
+            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                SectionTitle(stringResource(R.string.pictures))
+                NavRow(stringResource(R.string.pictures), onClick = { navigator.open(Route.Pictures) }, subtitle = picturesInUse(), icon = "picture")
+                SwitchRow(stringResource(R.string.pictures_only_wifi), settings.picturesOnlyOnWifi, { on -> change { it.copy(picturesOnlyOnWifi = on) } }, subtitle = stringResource(R.string.pictures_only_wifi_note))
             }
         }
         item("display") {
@@ -155,7 +163,7 @@ private fun UserDataPart() {
     val app = LocalApp.current
     val snackbar = LocalSnackbar.current
     val scope = rememberCoroutineScope()
-    val session by app.sessions.session.collectAsState()
+    val session by app.sessions.session.follow()
     var loaded by remember { mutableStateOf<Backup?>(null) }
     var ending by rememberSaveable { mutableStateOf(false) }
     var deleting by rememberSaveable { mutableStateOf(false) }

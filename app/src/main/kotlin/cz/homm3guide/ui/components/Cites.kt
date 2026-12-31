@@ -113,7 +113,7 @@ fun rememberLinkOpener(): (String) -> Unit {
     return { url -> if (!openUrl(context, url)) tell(context, noApp) }
 }
 
-/** The app itself has no access to the internet; the browser of the user does the work. */
+/** Links are the business of the browser. The app itself only goes to the internet for pictures, see [cz.homm3guide.pictures.Pictures]. */
 fun openUrl(context: Context, url: String): Boolean = try {
     context.startActivity(Intent(Intent.ACTION_VIEW, url.toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
     true

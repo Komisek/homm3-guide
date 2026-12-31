@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The page about the pictures -->
+    <string name="pictures">Obrázky hry</string>
+    <string name="pictures_about">Karty, žetony, dílky mapy a desky tak, jak opravdu vypadají. Když o to požádáte, aplikace stáhne oficiální PDF z webu vydavatele, obrázky z nich vystřihne přímo v tomto zařízení a PDF zase smaže. Potom fungují i bez připojení.</string>
+    <string name="pictures_optional">Bez obrázků funguje všechno také. Místo nich uvidíte naše vlastní schémata a ikony.</string>
+    <string name="pictures_rights">Obrázky © Archon Studio. Nejsou součástí aplikace a aplikace je nikam neposílá.</string>
+    <string name="pictures_none">Zatím nestaženo</string>
+    <plurals name="pictures_on_device">
+        <item quantity="one">%1$d obrázek, zabírá %2$s</item>
+        <item quantity="few">%1$d obrázky, zabírají %2$s</item>
+        <item quantity="many">%1$d obrázku, zabírá %2$s</item>
+        <item quantity="other">%1$d obrázků, zabírají %2$s</item>
+    </plurals>
+    <string name="pictures_what">Co stáhnout</string>
+    <string name="pictures_pack_done">Staženo</string>
+    <string name="pictures_pack_rest">Zbývá stáhnout %s</string>
+    <string name="pictures_pack_left_out">Staženo, některé obrázky už není odkud vzít</string>
+    <string name="pictures_wiki">Obrázky z fanouškovské wiki</string>
+    <string name="pictures_wiki_note">Strany Tlupa na kartách jednotek. Oficiální PDF je nemají, nebo jen maličké. Stahují se z webu %s.</string>
+    <string name="pictures_only_wifi">Stahovat jen přes Wi-Fi</string>
+    <string name="pictures_only_wifi_note">Bez mobilních dat a bez Wi-Fi s omezením dat.</string>
+    <string name="pictures_download">Stáhnout (%s)</string>
+    <string name="pictures_stop">Zastavit</string>
+    <string name="pictures_retry">Zkusit znovu</string>
+    <string name="pictures_delete">Smazat obrázky</string>
+    <string name="pictures_delete_pack">Smazat obrázky: %s</string>
+    <string name="pictures_delete_ask">Smazat všechny stažené obrázky?</string>
+    <string name="pictures_delete_pack_ask">Smazat tyto obrázky?</string>
+    <string name="pictures_delete_text">Uvolní se místo v zařízení. Kdykoli je můžete stáhnout znovu.</string>
+    <string name="pictures_again">Stáhnout znovu</string>
+    <string name="pictures_again_ask">Stáhnout obrázky znovu?</string>
+    <string name="pictures_again_text">Hodí se, když některý obrázek vypadá poškozeně. Dosavadní obrázky se smažou a stáhne se znovu %s.</string>
+    <string name="pictures_sources">Odkud obrázky jsou</string>
+    <string name="pictures_source_official">Oficiální PDF na webu vydavatele</string>
+    <string name="pictures_source_official_text">Průvodci obsahem, pravidla, knihy misí a průvodci tácy na archon-studio.com. Zvětšený obrázek vždy uvádí knihu a stranu.</string>
+    <!-- What the download does -->
+    <string name="pictures_running">Stahují se obrázky</string>
+    <string name="pictures_paused">Stahování obrázků čeká</string>
+    <string name="pictures_running_note">Stahování běží i na pozadí. Když se přeruší, naváže tam, kde skončilo.</string>
+    <string name="pictures_percent">Hotovo %d %%</string>
+    <string name="pictures_step_loading">Stahuje se: %1$s (%2$s z %3$s)</string>
+    <string name="pictures_step_cutting">Vystřihuje se: %s</string>
+    <string name="pictures_step_wiki">obrázky z wiki, %s</string>
+    <string name="pictures_step_wifi">Čeká se na Wi-Fi bez omezení dat.</string>
+    <string name="pictures_step_network">Čeká se na připojení k internetu.</string>
+    <string name="pictures_step_rest">Server teď neodpovídá. Za chvíli se to zkusí znovu.</string>
+    <string name="pictures_step_start">Připravuje se…</string>
+    <string name="pictures_any_network">Stahovat i přes jiné sítě</string>
+    <string name="pictures_trouble">Něco se nepodařilo stáhnout</string>
+    <string name="pictures_trouble_line">%1$s – %2$s</string>
+    <string name="pictures_trouble_connection">spojení se opakovaně přerušilo.</string>
+    <string name="pictures_trouble_server">server je vytížený nebo nefunguje.</string>
+    <string name="pictures_trouble_gone">na této adrese už nic není.</string>
+    <string name="pictures_trouble_changed">vydavatel zveřejnil jiné vydání, ve kterém obrázky leží jinde. Aplikace je raději neukáže, aby nebyly špatně.</string>
+    <string name="pictures_trouble_broken">soubor je poškozený, nebo ho toto zařízení neumí vykreslit.</string>
+    <string name="pictures_trouble_space">v zařízení není dost volného místa.</string>
+    <string name="pictures_trouble_insecure">server chtěl přejít na nešifrované spojení.</string>
+    <!-- The card on the first screen -->
+    <string name="pictures_card_title">Chcete vidět i obrázky hry?</string>
+    <string name="pictures_card_text">U každého kroku pak uvidíte, které karty, žetony a dílky vzít a jak vypadají. Aplikace je stáhne z oficiálních PDF vydavatele a uloží jen do tohoto zařízení.</string>
+    <string name="pictures_card_wifi">Stahuje se jen přes Wi-Fi. Změnit to můžete kdykoli v části Více.</string>
+    <string name="pictures_card_choose">Vybrat, co stáhnout</string>
+    <string name="pictures_card_not_now">Teď ne</string>
+    <!-- Where a picture is missing -->
+    <string name="pictures_missing">Obrázky nejsou stažené.</string>
+    <string name="pictures_missing_open">Stáhnout obrázky</string>
+    <!-- The enlarged picture -->
+    <string name="picture_enlarge">zvětšit</string>
+    <string name="picture_close">Zavřít</string>
+    <string name="picture_zoom_in">Přiblížit</string>
+    <string name="picture_zoom_out">Oddálit</string>
+    <string name="picture_next">Další obrázek</string>
+    <string name="picture_previous">Předchozí obrázek</string>
+    <string name="picture_number">%1$d z %2$d</string>
+    <string name="picture_official">© Archon Studio</string>
+    <string name="picture_from">© Archon Studio, z webu %s</string>
+</resources>

@@ -10,7 +10,7 @@ This file is updated after every milestone. The final summary is at the end once
       do again, so these are the stored results of phase 2).
 - [x] M1 Crop map: generator, JSON, contact sheets, visual check, coverage
 - [x] M2 Sources: which wikis exist, their terms, which of them may be used
-- [ ] M3 Downloader, cache, settings, first-run card, zoomable viewer
+- [x] M3 Downloader, cache, settings, first-run card, zoomable viewer
 - [ ] M4 Our own graphics: maps of the scenarios, player area, turn and round, combat, setup
 - [ ] M5 Pictures and diagrams in all parts of the app
 - [ ] M6 Tests
@@ -65,3 +65,15 @@ tray pictures), no map for three players in "The Realm of Chaos".
 - **BoardGameGeek**: its terms could not be read by our reader (HTTP 403) and it shuts out automated clients. Permission is not established, so it is not used.
 - The wiki has no pictures of models. So the 21 unit models of the core box are shown only in the official tray pictures.
 - Details and links: `docs/pictures.md`, section "Sources".
+
+### M3: the download and its pages
+
+- The download is described in `docs/pictures.md`, section "The download in the app". Nothing goes over the network before the user taps "Download".
+- Choice per product with the size of what is missing: base game 41 MB, or 43 MB with its pictures from the wiki; booklet of the Introduction
+  Scenario 11 MB; trays 2.1 MB. Only free Wi-Fi by default, another network on request, also in the middle of a download.
+- It runs as a job of the system, goes on after a restart, continues broken files, and tries only what is missing again.
+- An edition of a PDF that looks different is refused as a whole. Single pictures that differ are left out.
+- Pages: card on the first screen (also after an update), page "Pictures of the game" (More and Settings), viewer with zoom.
+- Tests with a server of our own: 29 for the loader, 8 for the pages, 4 for the system (Android 8 and 15), 4 for the manifest.
+- Not tested: a download from the real servers on a real phone. There is no phone and no emulator on this machine. The real PDFs were cut with PDFium
+  on this machine, and the servers answer requests for the rest of a file.

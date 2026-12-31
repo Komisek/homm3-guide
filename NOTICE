@@ -20,6 +20,18 @@ official rules. No official artwork, card scan, component photograph or
 rulebook page is included. The MIT License in LICENSE does not apply to
 the game content.
 
+Pictures of the game. All pictures of components, cards, tiles, boards,
+maps and pages are (c) Archon Studio. They are neither in this repository
+nor in the app package. When a user asks for them, the app downloads the
+publisher's public PDF documents from archon-studio.com to that user's own
+device, cuts the pictures out there and keeps them there. The file
+app/src/main/assets/content/pictures.json holds only addresses, positions on
+pages and checksums. The Pack sides of 75 Unit cards, which these documents
+lack, can be loaded from the HoMM3 Board Game Wiki (https://en.homm3bg.wiki/),
+a fan project that is not affiliated with Archon Studio either. The cards on
+these pictures are (c) Archon Studio; the wiki credits FlatPanda for its
+visual references.
+
 Official sources. The official documents are published by Archon Studio at
 https://archon-studio.com/downloads/heroes-iii . This project links to them
 and does not redistribute them. The list of documents and pages used is in

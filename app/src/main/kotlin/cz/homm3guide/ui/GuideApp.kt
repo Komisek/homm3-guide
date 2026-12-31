@@ -57,7 +57,6 @@ import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavDestination.Companion.hasRoute
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
@@ -79,6 +78,9 @@ import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Navigator
 import cz.homm3guide.ui.nav.Route
 import cz.homm3guide.ui.nav.Tab
+import cz.homm3guide.ui.pictures.Gallery
+import cz.homm3guide.ui.pictures.LocalPictureIds
+import cz.homm3guide.ui.pictures.PictureViewer
 import cz.homm3guide.ui.theme.GuideTheme
 import cz.homm3guide.ui.theme.isDark
 import kotlin.math.min
@@ -90,8 +92,8 @@ private val WIDE = 640.dp
 @Composable
 fun GuideApp(guide: Guide, controller: NavHostController = rememberNavController()) {
     LaunchedEffect(guide) { guide.start() }
-    val isReady by guide.isReady.collectAsStateWithLifecycle()
-    val data by guide.data.collectAsStateWithLifecycle()
+    val isReady by guide.isReady.follow()
+    val data by guide.data.follow()
     val dark = isDark(data?.settings?.theme ?: ThemeMode.SYSTEM)
     SystemBars(dark)
     GuideTheme(dark) {
@@ -107,15 +109,19 @@ private fun Main(guide: Guide, data: UserData, controller: NavHostController) {
     val lang = data.settings.contentLanguage ?: Lang.of(stringResource(R.string.language_code))
     val state = remember(data, lang) { GuideState(guide.content, data, lang) }
     var cite by remember { mutableStateOf<Cite?>(null) }
-    val navigator = remember(controller) { Navigator(controller) { cite = it } }
+    var gallery by rememberSaveable(stateSaver = Gallery.SAVER) { mutableStateOf<Gallery?>(null) }
+    val navigator = remember(controller) { Navigator(controller, onCite = { cite = it }, onGallery = { gallery = it }) }
     CompositionLocalProvider(
         LocalApp provides guide,
         LocalGuide provides state,
         LocalNavigator provides navigator,
         LocalSnackbar provides remember { SnackbarHostState() },
+        LocalPictureIds provides guide.pictures.available.follow(),
     ) {
         TellTrouble(guide)
         WithTextSize(data.settings.textSize) { Frame(controller, navigator) }
+        gallery?.let { PictureViewer(it) { gallery = null } }
+        // Last, because a picture names its source too.
         cite?.let { CiteSheet(it) { cite = null } }
     }
 }

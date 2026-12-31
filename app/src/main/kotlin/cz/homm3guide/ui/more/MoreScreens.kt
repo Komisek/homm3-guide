@@ -36,6 +36,7 @@ import cz.homm3guide.ui.components.SwitchRow
 import cz.homm3guide.ui.components.rememberLinkOpener
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.picturesInUse
 import cz.homm3guide.ui.text
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
@@ -47,6 +48,7 @@ fun MoreHome() {
     val navigator = LocalNavigator.current
     Screen(title = stringResource(R.string.tab_more), isTab = true, spacing = 4) {
         item("settings") { NavRow(stringResource(R.string.settings), { navigator.open(Route.Settings) }, subtitle = stringResource(R.string.settings_about), icon = "gear") }
+        item("pictures") { NavRow(stringResource(R.string.pictures), { navigator.open(Route.Pictures) }, subtitle = picturesInUse(), icon = "picture") }
         item("products") { NavRow(stringResource(R.string.products), { navigator.open(Route.Products) }, subtitle = productsInUse(), icon = "box") }
         item("rulings") { NavRow(stringResource(R.string.rulings), { navigator.open(Route.Rulings) }, subtitle = rulingsInUse(), icon = "question") }
         item("profile") { NavRow(stringResource(R.string.profile), { navigator.open(Route.Profile) }, subtitle = profileTitle(), icon = "tray") }

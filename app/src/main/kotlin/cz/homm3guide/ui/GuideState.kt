@@ -6,7 +6,9 @@ package cz.homm3guide.ui
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.ReadOnlyComposable
+import androidx.compose.runtime.State
 import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import cz.homm3guide.Guide
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.LText
@@ -19,6 +21,8 @@ import cz.homm3guide.data.UserData
 import cz.homm3guide.engine.CampaignProgress
 import cz.homm3guide.engine.RulingBook
 import cz.homm3guide.engine.UnitBook
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.StateFlow
 
 /** The content together with everything the user has chosen. A new value is made when a choice changes. */
 @Immutable
@@ -66,3 +70,10 @@ val LocalApp = staticCompositionLocalOf<Guide> { error("No app provided") }
 @Composable
 @ReadOnlyComposable
 fun text(value: LText): String = value[LocalGuide.current.lang]
+
+/**
+ * The newest value of a flow, for drawing. Flows change on the threads that load and save, and the screen is only drawn on the main
+ * thread. Compose sees to that on a device; in a test it would draw on the thread of the change.
+ */
+@Composable
+fun <T> StateFlow<T>.follow(): State<T> = collectAsStateWithLifecycle(context = Dispatchers.Main.immediate)

@@ -35,12 +35,15 @@ import cz.homm3guide.ui.components.Panel
 import cz.homm3guide.ui.components.Screen
 import cz.homm3guide.ui.components.SectionTitle
 import cz.homm3guide.ui.components.TileGrid
+import cz.homm3guide.ui.follow
 import cz.homm3guide.ui.more.PresetChips
 import cz.homm3guide.ui.more.ProductPreset
 import cz.homm3guide.ui.more.with
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
 import cz.homm3guide.ui.nav.Tab
+import cz.homm3guide.ui.pictures.PictureCard
+import cz.homm3guide.ui.pictures.isNoteworthy
 
 /** The first screen: go on with the running game, start a new one, or use a tool on its own. */
 @Composable
@@ -48,8 +51,12 @@ fun PlayHome() {
     val guide = LocalGuide.current
     val navigator = LocalNavigator.current
     val session = runningGame()
+    val pictures by LocalApp.current.pictures.status.follow()
     Screen(title = stringResource(R.string.app_name), isTab = true) {
-        if (!guide.settings.welcomeDone && guide.settings.owned.isEmpty()) item("welcome") { WelcomeCard() }
+        val isNew = !guide.settings.welcomeDone && guide.settings.owned.isEmpty()
+        if (isNew) item("welcome") { WelcomeCard() }
+        // One question after the other: the boxes decide which pictures are worth the download.
+        if (pictures.isNoteworthy && (!isNew || pictures.order.wasAsked)) item("pictures") { PictureCard() }
         if (session != null) item("running") { RunningGame(session) }
         item("new") {
             Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {

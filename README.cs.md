@@ -2,7 +2,7 @@
 
 [English version](README.md)
 
-Aplikace pro Android pro hráče deskové hry *Heroes of Might & Magic III: The Board Game*. Funguje bez internetu. Na otázky
+Aplikace pro Android pro hráče deskové hry *Heroes of Might & Magic III: The Board Game*. Funguje bez připojení. Na otázky
 k pravidlům odpovídá i se stránkou, kde odpověď stojí, krok za krokem připraví scénář, provede vás koly i souboji a ví, ve
 které krabici a na kterém tácu co leží. Česky a anglicky.
 
@@ -11,8 +11,10 @@ které krabici a na kterém tácu co leží. Česky a anglicky.
 Tohle je neoficiální průvodce od fanouška. Práva ke hře Heroes of Might & Magic III: The Board Game má Archon Studio, Heroes
 of Might and Magic je ochranná známka společnosti Ubisoft. Projekt s nimi není nijak spojen.
 
-**K použití potřebujete samotnou deskovou hru.** Průvodce vysvětluje pravidla vlastními slovy. Neobsahuje žádné oficiální
-obrázky, karty, fotky ani stránky z knih.
+**K použití potřebujete samotnou deskovou hru.** Průvodce vysvětluje pravidla vlastními slovy. Tento repozitář ani aplikace
+neobsahují žádné oficiální obrázky, karty, fotky ani stránky z knih. Když chcete, aplikace si do vašeho zařízení stáhne veřejná
+PDF vydavatele a obrázky komponent z nich vystřihne přímo tam; viz [Soukromí](#soukromí) a [docs/pictures.md](docs/pictures.md)
+(anglicky).
 
 <p align="center">
   <img src="docs/screenshots/cs-setup.png" width="19%" alt="Příprava scénáře: kterou figurku hrdiny vzít a ve které krabici a na kterém tácu leží">
@@ -71,9 +73,19 @@ Skript spustí testy a vytvoří `dist/homm3-guide-debug.apk` pro Android 8.0 a 
 
 ## Soukromí
 
-Aplikace nechce vůbec žádné oprávnění, ani k internetu. Nemá reklamy, účty ani sledování. Odkazy se otevírají ve vašem
-prohlížeči. Hry a nastavení zůstávají v zařízení; můžete je uložit do souboru a zase načíst. Pokud máte v Androidu zapnuté
-zálohování zařízení, týká se i těchto dat.
+Aplikace nemá reklamy, účty ani sledování. K internetu se připojuje kvůli jediné věci: aby stáhla obrázky hry, a to jen když
+o to sami požádáte.
+
+* Oficiální PDF se stahují přímo od vydavatele, z webu `archon-studio.com`. Když tu volbu necháte zapnutou, strany Tlupa na
+  kartách jednotek přijdou z fanouškovského webu `en.homm3bg.wiki`. Jako při každém stahování tyto weby vidí vaši IP adresu,
+  požadovaný soubor a název a verzi aplikace. Nic dalšího se neposílá.
+* Stahování čeká na Wi-Fi bez omezení dat, dokud nepovolíte i jiné sítě. Kdykoli ho můžete zastavit a obrázky smazat. Bez
+  obrázků funguje všechno také.
+* Obrázky zůstávají ve vašem zařízení a nikdy nejsou součástí zálohy.
+
+Proto má aplikace dvě oprávnění: `INTERNET` a `ACCESS_NETWORK_STATE`, podle kterého pozná Wi-Fi od mobilních dat. Odkazy se
+otevírají ve vašem prohlížeči. Hry a nastavení zůstávají v zařízení; můžete je uložit do souboru a zase načíst. Pokud máte
+v Androidu zapnuté zálohování zařízení, týká se i těchto dat.
 
 ## Našli jste chybu?
 
