@@ -15,6 +15,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewmodel.compose.viewModel
 import cz.homm3guide.content.ComponentCatalogue
 import cz.homm3guide.ui.LocalApp
+import cz.homm3guide.ui.onMain
 
 /** Lives as long as its screen is on the way back. */
 class KeptResult : ViewModel() {
@@ -31,8 +32,10 @@ fun <T : Any> rememberResult(key: Any, name: String = "result", compute: suspend
     val kept = viewModel<KeptResult>(key = name)
     LaunchedEffect(key) {
         if (kept.key != key) {
-            kept.value = compute()
-            kept.key = key
+            onMain {
+                kept.value = compute()
+                kept.key = key
+            }
         }
     }
     @Suppress("UNCHECKED_CAST")

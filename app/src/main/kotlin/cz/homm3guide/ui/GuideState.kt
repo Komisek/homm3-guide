@@ -21,8 +21,10 @@ import cz.homm3guide.data.UserData
 import cz.homm3guide.engine.CampaignProgress
 import cz.homm3guide.engine.RulingBook
 import cz.homm3guide.engine.UnitBook
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.withContext
 
 /** The content together with everything the user has chosen. A new value is made when a choice changes. */
 @Immutable
@@ -77,3 +79,6 @@ fun text(value: LText): String = value[LocalGuide.current.lang]
  */
 @Composable
 fun <T> StateFlow<T>.follow(): State<T> = collectAsStateWithLifecycle(context = Dispatchers.Main.immediate)
+
+/** The same for an effect that waits for the work of another thread and then changes what is shown: it goes on on the main thread, also in a test. */
+suspend fun <T> onMain(block: suspend CoroutineScope.() -> T): T = withContext(Dispatchers.Main.immediate, block)

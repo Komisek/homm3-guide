@@ -38,7 +38,7 @@ fun rememberFileOpener(onText: suspend (String) -> Unit): () -> Unit {
     val failed = stringResource(R.string.file_not_read)
     val launcher = rememberLauncherForActivityResult(OpenDocument()) { uri ->
         if (uri != null) {
-            scope.launch {
+            scope.launch(Dispatchers.Main.immediate) {
                 val text = readText(context, uri)
                 if (text == null) snackbar.tell(failed) else onText(text)
             }
@@ -57,7 +57,7 @@ fun rememberFileSaver(name: String, text: suspend () -> String): () -> Unit {
     val failed = stringResource(R.string.file_not_saved)
     val saved = stringResource(R.string.file_saved)
     val launcher = rememberLauncherForActivityResult(CreateDocument(JSON_TYPE)) { uri ->
-        if (uri != null) scope.launch { snackbar.tell(if (writeText(context, uri, text())) saved else failed) }
+        if (uri != null) scope.launch(Dispatchers.Main.immediate) { snackbar.tell(if (writeText(context, uri, text())) saved else failed) }
     }
     return { if (!started { launcher.launch(name) }) scope.launch { snackbar.tell(failed) } }
 }

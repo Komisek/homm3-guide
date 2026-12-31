@@ -51,6 +51,7 @@ import cz.homm3guide.ui.components.SwitchRow
 import cz.homm3guide.ui.components.isLowWindow
 import cz.homm3guide.ui.follow
 import cz.homm3guide.ui.more.WebRow
+import cz.homm3guide.ui.onMain
 import cz.homm3guide.ui.text
 
 /** The page of the publisher with all official PDFs. */
@@ -206,6 +207,6 @@ fun picturesInUse(): String {
     val status by pictures.status.follow()
     if (status.order.isActive) return stringResource(R.string.pictures_running) + " · " + percent(status)
     // The folder is counted again when pictures have come or gone.
-    val size by produceState(0L, available) { value = pictures.size() }
+    val size by produceState(0L, available) { onMain { value = pictures.size() } }
     return if (available.isEmpty()) stringResource(R.string.pictures_none) else pluralStringResource(R.plurals.pictures_on_device, available.size, available.size, fileSize(size))
 }

@@ -63,6 +63,7 @@ import cz.homm3guide.ui.components.IconBadge
 import cz.homm3guide.ui.follow
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.onMain
 import cz.homm3guide.ui.text
 
 /** The ids of the pictures on this device. It is a State, so that during a download only the places of new pictures are drawn again. */
@@ -92,7 +93,7 @@ private fun Pictures.shape(id: String): PictureShape = book.pictures[id]?.shape 
 fun rememberPicture(id: String, size: DpSize): ImageBitmap? {
     val pictures = LocalApp.current.pictures
     val (width, height) = with(LocalDensity.current) { size.width.roundToPx() to size.height.roundToPx() }
-    return key(id, width, height) { produceState(pictures.recent(id, width, height)) { if (value == null) value = pictures.load(id, width, height) }.value }
+    return key(id, width, height) { produceState(pictures.recent(id, width, height)) { if (value == null) onMain { value = pictures.load(id, width, height) } }.value }
 }
 
 /** A picture of the crop map in its own outline. It is only used when [isOnDevice] says that it is there. */
