@@ -48,6 +48,8 @@ the real drawing code. They need no emulator.
   fails for crashes, empty pages, leftovers such as `null` or `{name}`, cut texts and buttons without a name for screen readers.
 * The other screen tests play: setup, rounds, Combat, sieges, putting away, boxes, settings.
 * `OldAndroidTest` repeats the main paths on Android 8, the oldest supported version.
+* `SavedDataTest` reads a backup that version 0.8.0 wrote, with a value in every field. An update must still be able to read it, so never
+  change that file. When saved data gets new fields, add a second file from the new version.
 
 The tests save pictures of the screens to `app/build/screens`. Look at them after a change of the user interface. The pictures in
 `docs/screenshots` come from `ReadmePicturesTest`; copy its `readme-*` files there without the prefix when these screens change.

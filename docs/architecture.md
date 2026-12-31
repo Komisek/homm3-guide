@@ -59,7 +59,7 @@ appears. After that the search index is built if the content is new. Nobody wait
 | language of the app on Android 12 and older | shared preferences; newer systems keep it themselves |
 
 * Larger values are stored as JSON. Unknown fields are ignored and missing ones get their default, so **every new field needs a default
-  value**. Then a game from an older version can still be continued.
+  value**. Then a game from an older version can still be continued. `SavedDataTest` checks this with a file from version 0.8.0.
 * `guide-user.db` works without a write-ahead log. The backup of the device copies exactly one file, and with a log the latest changes
   would be in a second one.
 * A change of the tables of `guide-user.db` needs a migration; the schemas are in `app/schemas`. The search index is simply built anew. When
@@ -103,7 +103,7 @@ Since Android 14 large letters grow less than small ones, so a height must never
 |---|---|
 | `content-model` | The files that are really shipped: strict parsing, every link, citation and id, box places, search in both languages |
 | `rules-engine` | Rules against the official tables, all 72 scenarios in every difficulty, whole Combats, summaries, rulings |
-| `app` | The real app on the JVM with Robolectric: every page in four looks, whole games, search, backup, full storage, oldest Android |
+| `app` | The real app on the JVM with Robolectric: every page in four looks, whole games, search, backup, data of older versions, full storage, oldest Android |
 
 `./gradlew testDebugUnitTest` runs them all; see [building.md](building.md).
 
