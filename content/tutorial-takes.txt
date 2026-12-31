@@ -1,17 +1,46 @@
-# Component families for the setup steps of the Introduction Scenario: step | families of content/storage.txt
-1 | map-tiles
-2 | combat-board
-3 | neutral-cards
-4 | fortification
-5 | tokens cubes
-6 | hero-cards
-7 | might-magic-cards
-8 | town-boards
-10 | tokens
-11 | cubes
-12 | models
-13 | unit-cards
-14 | round-tracker cubes
-15 | astrologers
-16 | might-magic-cards
-23 | dice
+# What to take in the setup steps of the Introduction Scenario: step | family of content/storage.txt | what the app shows for it.
+# The words are those of content/setup.txt. Both sides of the scenario are shown. "draw" names our drawings of where it goes.
+1 | map-tiles | tiles
+1 | draw | map
+2 | combat-board | core/combat-board-p30
+2 | draw | table/combat-board
+3 | neutral-cards | neutral-decks
+3 | draw | table/neutral-decks
+4 | fortification | core/arrow-tower-p20 core/gates-walls-card-p18
+4 | draw | table/combat-board
+5 | tokens | core/gold-token-p23 core/building-materials-p24 core/valuables-p23 core/damage-token-p22 core/morale-token-p25 core/movement-token-p24 core/defense-paralysis-p25
+5 | cubes | cg-core/35/neutral-acrylic-cubes
+5 | draw | table/tokens
+6 | hero-cards | hero-card
+6 | draw | area/hero-card
+7 | might-magic-cards | specialties
+7 | draw | area/specialties
+8 | town-boards | town-board buildings
+8 | draw | area/town-board+buildings
+9 | town-boards | bronze
+9 | draw | buildings
+10 | tokens | build population spell-book
+11 | cubes | cubes
+12 | models | models
+12 | draw | table/map
+13 | unit-cards | units
+14 | round-tracker | core/round-tracker-p26
+14 | cubes | black-cube
+14 | draw | rounds table/round-tracker
+15 | astrologers | =core/astrologers-proclaim-p16
+15 | draw | table/astrologers
+16 | might-magic-cards | =core/spell-card-p12 =core/artifact-card-p4 =core/ability-card-p3 core/statistics-card-p19
+17 | might-magic-cards | statistics ability specialty-1 magic-arrow
+17 | draw | area/deck
+18 | cubes | cube
+18 | draw | level
+19 | cubes | cube
+19 | draw | income
+20 | tokens | core/gold-token-p23 core/building-materials-p24 core/valuables-p23
+20 | draw | area/resources
+21 | unit-cards | bronze-units
+21 | draw | area/units
+22 | might-magic-cards | =core/spell-card-p12 =core/artifact-card-p4 =core/ability-card-p3
+22 | draw | table/shared-decks
+23 | dice | core/dice-p34
+24 | draw | table area

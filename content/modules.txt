@@ -1,56 +1,62 @@
 # What an expansion adds to the table when its rules are used. Counts come from the content guides
-# (analysis/data/components.json); the generator compares them. take: family | count | English | Czech
+# (analysis/data/components.json); the generator compares them. take: family | count | English | Czech | section of the catalogue
 
 === rampart
-take: ai-cards | 12 | War Machine cards | karty War Machine (válečné stroje)
+take: ai-cards | 12 | War Machine cards | karty War Machine (válečné stroje) | rampart/war-machines-p9
 related: rules/modules/war-machines rules/modules/permanent
 
 === fortress
-take: ai-cards | 20 | Event cards | karty Event (události)
+take: ai-cards | 20 | Event cards | karty Event (události) | fortress/event-card-p8
 related: rules/modules/events
 
 === inferno
-take: might-magic-cards | 20 | Empowered Statistic cards | karty Empowered Statistic (posílené základní karty)
+take: might-magic-cards | 20 | Empowered Statistic cards | karty Empowered Statistic (posílené základní karty) | inferno/empowered-statistics-p10
 related: rules/modules/empowered-statistics
 
 === stronghold
-take: might-magic-cards | 20 | Spell Scroll cards | karty Spell Scroll (svitky kouzel)
-take: tokens | 11 | Time tokens | žetony Time
-take: tokens | 8 | Attack tokens | žetony Attack
-take: tokens | 6 | Corrosion tokens | žetony Corrosion
-take: tokens | 6 | Subterranean Gate tokens | žetony Subterranean Gate (podzemní brána)
-take: tokens | 12 | Quicksand tokens | žetony Quicksand
+take: might-magic-cards | 20 | Spell Scroll cards | karty Spell Scroll (svitky kouzel) | stronghold/spell-scroll-card-p10
+take: tokens | 11 | Time tokens | žetony Time | stronghold/time-token-p15
+take: tokens | 8 | Attack tokens | žetony Attack | stronghold/attack-token-p16
+take: tokens | 6 | Corrosion tokens | žetony Corrosion | stronghold/corrosion-token-p16
+take: tokens | 6 | Subterranean Gate tokens | žetony Subterranean Gate (podzemní brána) | stronghold/subterranean-gate-token-p17
+take: tokens | 12 | Quicksand tokens | žetony Quicksand | stronghold/quicksand-token-p17
 related: rules/modules/subterranean rules/modules/spell-scrolls rules/modules/time-tokens rules/modules/board-tokens rules/modules/status-tokens
 
 === conflux
-take: unit-cards | 8 | Summoned Unit cards | karty Summoned Unit (vyvolané jednotky)
-take: tokens | 6 | Time tokens | žetony Time
-take: tokens | 8 | Summon tokens | žetony Summon
-take: tokens | 12 | Monolith tokens | žetony Monolith
-take: tokens | 2 | Fire Wall tokens | žetony Fire Wall
+take: unit-cards | 8 | Summoned Unit cards | karty Summoned Unit (vyvolané jednotky) | conflux/summoned-units-double-sided-p11
+take: tokens | 6 | Time tokens | žetony Time | conflux/time-token-p16
+take: tokens | 8 | Summon tokens | žetony Summon | conflux/summon-token-double-sided-p16
+take: tokens | 12 | Monolith tokens | žetony Monolith | conflux/monolith-token-double-sided-p17
+take: tokens | 2 | Fire Wall tokens | žetony Fire Wall | conflux/fire-wall-token-p18
 related: rules/modules/schools rules/modules/summon rules/modules/monoliths rules/modules/elemental rules/modules/time-tokens
 
 === cove
-take: ai-cards | 4 | War Machine cards | karty War Machine (válečné stroje)
-take: tokens | 14 | Time tokens | žetony Time
-take: tokens | 6 | Weakness tokens | žetony Weakness
-take: tokens | 4 | Clone tokens | žetony Clone
-take: tokens | 3 | Whirlpool tokens | žetony Whirlpool (mořský vír)
+take: ai-cards | 4 | War Machine cards | karty War Machine (válečné stroje) | cove/war-machines-p10
+take: tokens | 14 | Time tokens | žetony Time | cove/time-token-p15
+take: tokens | 6 | Weakness tokens | žetony Weakness | cove/weakness-token-p16
+take: tokens | 4 | Clone tokens | žetony Clone | cove/clone-token-p16
+take: tokens | 3 | Whirlpool tokens | žetony Whirlpool (mořský vír) | cove/whirlpool-token-p17
 related: rules/modules/sea rules/modules/war-machines rules/modules/time-tokens rules/modules/status-tokens
 
 === sg-regular
-take: ai-cards | 20 | Pandora's Box cards | karty Pandora's Box
-take: ai-cards | 10 | Town cards | karty Town (města)
-take: ai-cards | 18 | War Machine cards | karty War Machine (válečné stroje)
-take: tokens | 12 | Land Mine tokens | žetony Land Mine
-take: tokens | 4 | Force Field tokens | žetony Force Field
-take: tokens | 5 | Time tokens | žetony Time
-take: tokens | 5 | Weakness tokens | žetony Weakness
-take: tokens | 5 | Attack tokens | žetony Attack
+take: ai-cards | 20 | Pandora's Box cards | karty Pandora's Box | sg-regular/pandora-card-p15
+take: ai-cards | 10 | Town cards | karty Town (města) | sg-regular/random-town-card-p17
+take: ai-cards | 18 | War Machine cards | karty War Machine (válečné stroje) | sg-regular/war-machines-p18
+take: tokens | 12 | Land Mine tokens | žetony Land Mine | sg-regular/landmine-token-p19
+take: tokens | 4 | Force Field tokens | žetony Force Field | sg-regular/force-field-token-p19
+take: tokens | 5 | Time tokens | žetony Time | sg-regular/time-token-p20
+take: tokens | 5 | Weakness tokens | žetony Weakness | sg-regular/weakness-token-p20
+take: tokens | 5 | Attack tokens | žetony Attack | sg-regular/attack-token-p21
 related: rules/modules/pandora rules/modules/random-town rules/modules/war-machines rules/modules/board-tokens rules/modules/status-tokens rules/modules/advanced-settings
 
 === naval-battles
-take: naval | 50 | Creature Bank cards | karty Creature Bank (banky tvorů)
-take: naval | 32 | Empowered Ability cards | karty Empowered Ability (posílené dovednosti)
-take: naval | 24 | Creature Bank location tiles | dílky lokací Creature Bank
+take: naval | 50 | Creature Bank cards | karty Creature Bank (banky tvorů) | naval-battles/creature-bank-card-p3
+take: naval | 32 | Empowered Ability cards | karty Empowered Ability (posílené dovednosti) | naval-battles/empowered-abilities-card-p4
+take: naval | 24 | Creature Bank location tiles | dílky lokací Creature Bank | naval-battles/location-tile-p8
 related: rules/modules/naval rules/modules/creature-banks rules/modules/empowered-ability
+
+=== battlefield
+take: battlefield-board | 1 | Battlefield board | deska Battlefield | battlefield/battlefield-board-p9
+take: battlefield-obstacles | 10 | obstacle tokens | žetony překážek | battlefield/obstacle-token-p10
+take: battlefield-obstacles | 1 | Initiative token | žeton iniciativy | battlefield/initiative-token-p9
+related: rules/battlefield/regular

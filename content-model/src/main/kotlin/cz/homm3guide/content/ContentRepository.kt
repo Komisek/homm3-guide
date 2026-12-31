@@ -52,6 +52,9 @@ class ContentRepository(private val source: ContentSource, private val json: Jso
 
     /** The drawn maps of a scenario, one for every number of players that has a map of its own. */
     val maps: Map<String, List<ScenarioMap>> by file("maps.json")
+
+    /** The parts of every faction, Hero and Mission Book. */
+    val kits: Kits by file("kits.json")
     private val componentFile = file<ComponentCatalogue>("components.json")
     val components: ComponentCatalogue by componentFile
 
@@ -71,6 +74,7 @@ class ContentRepository(private val source: ContentSource, private val json: Jso
     private val heroesByName by lazy { heroes.associateBy { it.name.lowercase() } }
     private val townsByFaction by lazy { towns.associateBy { it.faction } }
     private val tilesById by lazy { tiles.associateBy { it.id } }
+    private val tileBacks by lazy { tiles.filter { it.pics.size > 1 }.groupBy({ it.drawnBack }, { it.pics[1] }).mapValues { (_, pics) -> pics.first() } }
     private val locationsById by lazy { locations.associateBy { it.id } }
     private val headsById by lazy { scenarioHeads.associateBy { it.id } }
     private val tablesById by lazy { tables.associateBy { it.id } }
@@ -87,6 +91,9 @@ class ContentRepository(private val source: ContentSource, private val json: Jso
     fun heroByName(name: String): Hero? = heroesByName[name.lowercase()]
     fun town(faction: String): Town? = townsByFaction[faction]
     fun tile(id: String): MapTile? = tilesById[id]
+
+    /** What the back of a tile looks like. [back] is written as in the maps, for example "IV-V/sea". */
+    fun backPicture(back: String): String? = tileBacks[back]
     fun location(id: String): MapLocation? = locationsById[id]
     fun scenarioHead(id: String): ScenarioHead? = headsById[id]
     fun table(id: String): GuideTable? = tablesById[id]

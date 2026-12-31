@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Names in the drawings of the table -->
+    <string name="place_opponent">Opponent</string>
+    <string name="place_you">You</string>
+    <string name="place_combat_board">Combat board</string>
+    <string name="place_neutral_decks">Neutral Units</string>
+    <string name="place_shared_decks">Abilities, Artifacts, Spells</string>
+    <string name="place_round_tracker">Round tracker</string>
+    <string name="place_astrologers">Astrologers Proclaim</string>
+    <string name="place_map">Map</string>
+    <string name="place_tokens">Shared tokens</string>
+    <string name="place_hero_card">Hero card</string>
+    <string name="place_town_board">Town Board</string>
+    <string name="place_buildings">Building tiles</string>
+    <string name="place_deck">Deck</string>
+    <string name="place_specialties">Specialty cards</string>
+    <string name="place_resources">Resources</string>
+    <string name="place_units">Units</string>
+    <string name="place_battlefield">Battlefield board</string>
+    <string name="place_obstacles">Obstacles</string>
+    <string name="place_extra_decks">Morale and Adventure decks</string>
+    <string name="place_dice">Dice</string>
+    <!-- What the drawings show, in words -->
+    <string name="drawing_table">The shared table from above. What counts is what lies next to what, not the distances. The rules name no place for the Mission Book, the dice and the spare cubes: put them where everybody can reach them.</string>
+    <string name="drawing_area">The area of one player from above. What counts is what lies next to what, not the distances.</string>
+    <string name="drawing_arena">The table for Battlefield from above. What counts is what lies next to what, not the distances.</string>
+    <string name="drawing_combat_board">The Combat board lies next to the map.</string>
+    <string name="drawing_neutral_decks">Four decks lie face down. Next to each there is room for its discard pile.</string>
+    <string name="drawing_shared_decks">Three decks lie face down. Next to each lies its top card, face up.</string>
+    <string name="drawing_round_tracker">The Round tracker lies next to the map.</string>
+    <string name="drawing_astrologers">The deck lies face down next to the Round tracker.</string>
+    <string name="drawing_map">The Hero stands on the Starting tile, on the field with the Town.</string>
+    <string name="drawing_tokens">The piles of tokens lie where everybody can reach them.</string>
+    <string name="drawing_hero_card">The Hero card lies next to the Town Board.</string>
+    <string name="drawing_town_board">The Town Board lies in front of you.</string>
+    <string name="drawing_buildings">Building tiles that are not built yet lie next to the Town Board.</string>
+    <string name="drawing_deck">The deck lies face down next to the Hero card.</string>
+    <string name="drawing_specialties">The Specialty cards lie at the Hero card.</string>
+    <string name="drawing_resources">Your resources lie next to the Hero card.</string>
+    <string name="drawing_units">Your units lie on a pile of their own.</string>
+    <string name="drawing_battlefield">The Battlefield board lies between the players.</string>
+    <string name="drawing_obstacles">The obstacle tokens and the Initiative token lie next to the board.</string>
+    <string name="drawing_extra_decks">The Morale decks lie at the Round tracker.</string>
+    <string name="drawing_dice">The dice lie next to the tokens.</string>
+    <string name="drawing_track">The black cube lies on space %d of the Round tracker.</string>
+    <string name="drawing_level">The cube lies on level %s of the Hero card.</string>
+    <string name="drawing_level_of">%1$s: the cube lies on level %2$s.</string>
+    <string name="drawing_town">Town Board.</string>
+    <string name="drawing_town_of">Town Board: %s.</string>
+    <string name="drawing_built">Built: %s.</string>
+    <string name="drawing_income">Income: Gold %1$s, Building Materials %2$s, Valuables %3$s.</string>
+    <string name="drawing_income_unknown">The book prints no income, so nothing lies on the tracks.</string>
+    <string name="building_bronze">Bronze Dwelling</string>
+    <string name="building_silver">Silver Dwelling</string>
+    <string name="building_gold">Gold Dwelling</string>
+    <string name="building_citadel">Citadel</string>
+    <string name="building_city_hall">City Hall</string>
+    <string name="building_mage_guild">Mage Guild</string>
+</resources>

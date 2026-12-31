@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
 from h3g.cites import Citations  # noqa: E402
+from h3g.kits import Kits, signs, starting_units  # noqa: E402
 from h3g.maps import back_name, drawing, read_layouts  # noqa: E402
 from h3g.parts import PartNames  # noqa: E402
 from h3g.pictures import FIGURE_PLACES, PLAY_PAGES, Pictures, Sides, caption_key, share  # noqa: E402
@@ -266,7 +267,7 @@ class Builder:
         figures: dict[str, list[dict]] = {}
         known = {f"family/{f}" for f in self.family_ids} | {f"location/{i}" for i in self.location_ids} | self.article_ids \
             | {f"setup/{s['id']}" for s in self.files["setup"]} | {f"play/{p}" for p in PLAY_PAGES} \
-            | {f"tutorial/{letter}{s['n']}" for letter, part in (("s", "setup"), ("r", "round")) for s in self.files["tutorial"][part]} \
+            | {"tutorial/s0"} | {f"tutorial/{letter}{s['n']}" for letter, part in (("s", "setup"), ("r", "round")) for s in self.files["tutorial"][part]} \
             | {f"tutorial/l{n + 1}" for n in range(len(self.files["tutorial"]["later"]))}
         for name, document, page, _, places, en, cs in read_rows(CONTENT / "pictures" / "figures.txt", 7):
             pic = self.pictures.use(f"{document}/{page}/{name}")
@@ -503,14 +504,15 @@ class Builder:
             values = {k: tracks.get(k) for k in ("gold", "building_materials", "valuables")}
             certain = all(isinstance(v, list) for v in values.values())
             pics = self._card(t["source"], t["caption_as_printed"])
-            tiles = self._building_tiles(t)
+            marks = signs(t)
+            tiles = self._building_tiles(t, [front for _, _, front in marks])
             result.append(compact({
                 "faction": t["faction"], "nameCs": factions.get(t["faction"]), "product": t["product"],
                 "cites": self.citations.from_source(t["source"], t["faction"]),
                 "buildings": [compact({
-                    "name": b["name"], "slot": b["slot"], "cost": money(b["cost"]),
-                    "uncertain": b.get("uncertain_fields") or [], "pics": tiles[b["slot"] - 1],
-                }) for b in t["building_tiles"]],
+                    "name": b["name"], "slot": b["slot"], "cost": money(b["cost"]), "kind": kind, "double": double or None,
+                    "uncertain": b.get("uncertain_fields") or [], "pics": pair,
+                }) for b, (kind, double, _), pair in zip(t["building_tiles"], marks, tiles)],
                 "income": {"gold": values["gold"], "materials": values["building_materials"],
                            "valuables": values["valuables"]} if certain else None,
                 "incomeState": income_state(tracks, certain), "pics": pics,
@@ -519,13 +521,16 @@ class Builder:
         self.files["towns"] = result
         self.faction_names = {t["faction"]: t.get("nameCs") or t["faction"] for t in result}
 
-    def _building_tiles(self, town: dict) -> list[list[str]]:
-        """Front and reverse of the seven Building tiles. The guide shows them in the order of their places on the Town Board."""
+    def _building_tiles(self, town: dict, fronts: list[int]) -> list[list[str]]:
+        """
+        Front and reverse of the seven Building tiles. The reverses lie in the order of their places on the Town Board. Some guides
+        show the fronts in another order; the signs on the tiles tell which of them belongs to a reverse.
+        """
         guide, caption = town["source"]["doc"], caption_key(town["caption_as_printed"]) + " tiles"
         found = next(pics[0] for (doc, _, key), pics in self.card_pics.items() if doc == guide and key == caption)
         if len(found) != 14:
             raise ContentError(f"measured.json: {len(found)} pictures of the Building tiles of {town['faction']}, expected 14")
-        return [[found[n], found[n + 7]] for n in range(7)]
+        return [[found[front - 1], found[n + 7]] for n, front in enumerate(fronts)]
 
     def tiles(self) -> None:
         result = []
@@ -702,16 +707,18 @@ class Builder:
     # ------------------------------------------------------------------ setup, tables, engine data
 
     def _takes(self, record: Record) -> list[dict]:
+        """What to take from the boxes: storage family, number, name in both languages, and what the app shows for it (see h3g/kits.py)."""
         takes = []
         for take in record.lists.get("take", []):
             cells = [c.strip() for c in take.split("|")]
-            if len(cells) != 4:
-                raise ContentError(f"{record.file}:{record.line}: 'take' needs four parts")
-            family, count, en, cs = cells
+            where = f"{record.file}:{record.line}"
+            if len(cells) != 5:
+                raise ContentError(f"{where}: 'take' needs five parts")
+            family, count, en, cs, shown = cells
             if family not in self.family_ids:
-                raise ContentError(f"{record.file}:{record.line}: unknown storage family '{family}'")
+                raise ContentError(f"{where}: unknown storage family '{family}'")
             takes.append(compact({"family": family, "count": None if count == "?" else int(count),
-                                  "label": localized(en, cs)}))
+                                  "label": localized(en, cs), **self.kits.words(shown, where)}))
         return takes
 
     def modules(self) -> None:
@@ -744,7 +751,8 @@ class Builder:
                 "title": record.text("title"), "slot": record.head.get("slot"),
                 "perPlayer": record.head.get("perPlayer") == "yes" or None, "modes": self._modes(record),
                 "cites": self.cites(record), "related": record.words("related"), "rulings": record.words("findings"),
-                "take": takes, "blocks": self.blocks(record),
+                "take": takes, "draw": self.kits.drawings(record.head.get("draw", ""), f"{record.file}:{record.line}"),
+                "blocks": self.blocks(record),
             }))
         self.files["setup"] = steps
         phrases = read_pairs(CONTENT / "phrases.txt")
@@ -1013,6 +1021,8 @@ class Builder:
             "resources": self._goods(book, s["id"], "resources", s.get("starting_resources")),
             "income": self._goods(book, s["id"], "income", s.get("starting_income")),
             "buildings": many("building", s.get("starting_buildings")), "units": many("unit", s.get("starting_units")),
+            "buildingKinds": [self._building_kind(b, f"{book}: {s['id']}") for b in s.get("starting_buildings") or []],
+            "unitCards": starting_units(s.get("starting_units") or [], self.files["units"], f"{book}: {s['id']}"),
             "bonus": tr("bonus", s.get("starting_bonus_or_difficulty")), "ai": tr("enemies", s.get("ai_setup")),
             "rules": [compact({"t": t, "when": r.get("timing"), "spoiler": bool(r.get("spoiler")) or None})
                       for i, r in enumerate(s["additional_rules"]) if (t := tr(f"rule {i + 1}", r["text"])) is not None],
@@ -1028,6 +1038,13 @@ class Builder:
                               "spoiler": bool(i.get("spoiler")) or None})
                      for i in s.get("issues") or [] if i["kind"] not in ("typo", "other", "layout-mismatch")],
         })
+
+    def _building_kind(self, name: str, where: str) -> str:
+        """The kind of a starting building, or the name of a building that only one faction has."""
+        kind = {"Bronze Dwelling": "bronze", "Silver Dwelling": "silver", "City Hall": "city-hall", "Citadel": "citadel", "Mage Guild": "mage-guild"}.get(name, name)
+        if not any(kind in (b["kind"], b["name"]) for t in self.files["towns"] for b in t["buildings"]):
+            raise ContentError(f"{where}: no Town has the starting building '{name}'")
+        return kind
 
     def _goods(self, scope: str, id_: str, name: str, value: dict | None) -> dict | None:
         if not value:
@@ -1050,11 +1067,17 @@ class Builder:
                     result.append(cite)
             return result
 
-        takes = {int(n): families.split() for n, families in read_rows(CONTENT / "tutorial-takes.txt", 2)}
-        known = {f["family"] for f in self.files["storage"]["families"]}
-        for n, families in takes.items():
-            if n not in {s["n"] for s in data["setup_steps"]} or not known.issuperset(families):
-                raise ContentError(f"content/tutorial-takes.txt: unknown step or family in '{n} | {' '.join(families)}'")
+        families = {kind["id"]: kind["name"] for kind in self.files["storage"]["kinds"]}
+        takes: dict[int, list[dict]] = {}
+        draws: dict[int, list[str]] = {}
+        for n, family, shown in read_rows(CONTENT / "tutorial-takes.txt", 3):
+            where = f"content/tutorial-takes.txt: step {n}"
+            if int(n) not in {s["n"] for s in data["setup_steps"]} or family not in families and family != "draw":
+                raise ContentError(f"{where}: unknown step or family '{family}'")
+            if family == "draw":
+                draws[int(n)] = self.kits.drawings(shown, where)
+            else:
+                takes.setdefault(int(n), []).append(compact({"family": family, "label": families[family], **self.kits.words(shown, where)}))
 
         self.files["tutorial"] = {
             "id": data["id"], "title": localized(data["title"], "Úvodní scénář"),
@@ -1069,7 +1092,7 @@ class Builder:
             "decks": [{"player": d["player"], "cards": [{"name": card_name(c["name"]), "count": c["count"]} for c in d["cards"]]}
                       for d in data["starting_decks"]],
             "resources": data["starting_resources"]["per_player"], "income": data["starting_income"]["per_player"],
-            "setup": [compact({"n": s["n"], "take": takes.get(s["n"]), "title": tr(f"setup {s['n']} title", re.sub(r"^[IVX]+\.\s*", "", s["label"])),
+            "setup": [compact({"n": s["n"], "take": takes.get(s["n"]), "draw": draws.get(s["n"]), "title": tr(f"setup {s['n']} title", re.sub(r"^[IVX]+\.\s*", "", s["label"])),
                                "t": tr(f"setup {s['n']}", s["text"]), "c": cites(s)}) for s in data["setup_steps"]],
             "round": [compact({"n": s["n"], "who": s["who"].split(" ")[0], "t": tr(f"first round {s['n']}", s["text"]),
                                "exception": s.get("tutorial_exception"), "c": cites(s)}) for s in data["scripted_round"]],
@@ -1194,6 +1217,8 @@ class Builder:
         self.locations()
         self.symbols()
         self.components()
+        self.kits = Kits(self.files)
+        self.files["kits"] = self.kits.build()
         self.trays()
         self.storage()
         self.setup()

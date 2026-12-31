@@ -36,6 +36,8 @@ import cz.homm3guide.ui.pictures.fit
 // Our own drawings have ids, just as the pictures have, so that the enlarged view shows both:
 //   diagram/<name>                 one of DIAGRAMS
 //   map/<scenario>/<number>        a map of maps.json
+//   town/<faction>/<income>/<tiles>, level/<level>/<Hero or faction>, track/<round>     boards, see BoardDrawing.kt
+//   table, area or arena, with /<places that stand out>                                 see TableDrawing.kt
 
 fun mapId(scenario: String, index: Int): String = "map/$scenario/$index"
 
@@ -50,11 +52,25 @@ private fun ContentRepository.map(id: String): Pair<String, ScenarioMap>? {
 fun ContentRepository.drawingRatio(id: String): Float? = when (id.substringBefore('/')) {
     "diagram" -> DIAGRAMS[id.substringAfter('/')]?.second
     "map" -> map(id)?.second?.ratio
-    else -> null
+    "town" -> townBoard(id)?.let { TOWN_RATIO }
+    "level" -> levelTrack(id)?.let { HERO_RATIO }
+    "track" -> trackRound(id)?.let { TRACK_RATIO }
+    else -> TableKind.of(id)?.first?.ratio
 }
 
 /** The page that a drawing follows. */
-fun ContentRepository.drawingSource(id: String): Cite? = map(id)?.let { (scenario, map) -> scenarioHead(scenario)?.let { Cite(it.book, map.page) } }
+fun ContentRepository.drawingSource(id: String): Cite? = when (id.substringBefore('/')) {
+    "map" -> map(id)?.let { (scenario, map) -> scenarioHead(scenario)?.let { Cite(it.book, map.page) } }
+    "town" -> townBoard(id)?.let { board -> board.town?.cites?.firstOrNull() ?: TABLE_PAGES }
+    "level" -> levelTrack(id)?.let { track -> track.hero?.cites?.firstOrNull() ?: TABLE_PAGES }
+    "track" -> trackRound(id)?.let { pictures.pictures.getValue(kits.shared.getValue("round-tracker").pic) }?.let { Cite(pictures.documents[it.doc].id, it.page + 1) }
+    "table", "area" -> TABLE_PAGES
+    "arena" -> Cite("battlefield-rulebook", 4, 5)
+    else -> null
+}
+
+/** The picture of a table that is set up, and the steps next to it. */
+private val TABLE_PAGES = Cite("rulebook", 7, 9)
 
 /** The drawing with this id in the given room, which has the [drawingRatio]. */
 @Composable
@@ -63,6 +79,10 @@ fun DrawingCanvas(id: String, modifier: Modifier = Modifier, sharp: Boolean = fa
     when (id.substringBefore('/')) {
         "diagram" -> DiagramCanvas(id.substringAfter('/'), modifier)
         "map" -> content.map(id)?.let { MapDrawing(it.second, modifier, sharp) }
+        "town" -> content.townBoard(id)?.let { TownDrawing(it, modifier, sharp) }
+        "level" -> content.levelTrack(id)?.let { LevelDrawing(it, modifier, sharp) }
+        "track" -> trackRound(id)?.let { TrackDrawing(it, modifier, sharp) }
+        else -> TableKind.of(id)?.let { (kind, spots) -> TableDrawing(kind, spots, modifier) }
     }
 }
 

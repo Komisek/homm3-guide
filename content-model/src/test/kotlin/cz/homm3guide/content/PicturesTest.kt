@@ -134,6 +134,26 @@ class PicturesTest {
     }
 
     @Test
+    fun `models are shown for the units that have a picture of theirs`() {
+        val models = content.units.mapNotNull { it.model }.toSet()
+        assertEquals(emptySet<String>(), models - book.pictures.keys)
+        // The guide of the base game shows no single models. All other factions are complete.
+        val without = content.units.filter { it.kind == UnitKind.FACTION && it.model == null }
+        assertEquals(setOf("Castle", "Dungeon", "Necropolis"), without.map { it.faction }.toSet())
+        assertEquals(49, content.units.count { it.kind == UnitKind.FACTION && it.model != null })
+    }
+
+    @Test
+    fun `every Town has the seven kinds of Building tiles`() {
+        for (town in content.towns) {
+            assertEquals(town.faction, setOf("bronze", "silver", "gold", "citadel", "city-hall", "mage-guild", "faction"), town.buildings.map { it.kind }.toSet())
+            assertEquals(town.faction, 1, town.buildings.count { it.double })
+            assertEquals(town.faction, (1..7).toList(), town.buildings.map { it.slot }.sortedBy { it })
+            assertEquals("${town.faction}: every tile has its own front", 14, town.buildings.flatMap { it.pics }.toSet().size)
+        }
+    }
+
+    @Test
     fun `figures explain something that exists`() {
         val steps = content.setup.map { it.id }.toSet()
         for ((place, figures) in content.figures) {
@@ -145,7 +165,8 @@ class PicturesTest {
                 "setup" -> assertTrue(place, name in steps)
                 "location" -> assertNotNull(place, content.location(name))
                 "family" -> assertNotNull(place, content.storage.kind(name))
-                "tutorial" -> assertTrue(place, name.drop(1).toInt() in 1..tutorialSize(name.first()))
+                // s0 is the booklet itself.
+                "tutorial" -> assertTrue(place, name == "s0" || name.drop(1).toInt() in 1..tutorialSize(name.first()))
                 "play" -> Unit
                 else -> error("Unknown place '$place'")
             }

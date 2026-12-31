@@ -3,6 +3,8 @@
 
 package cz.homm3guide
 
+import androidx.activity.compose.setContent
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.test.assertIsEnabled
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.doubleClick
@@ -16,11 +18,19 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTouchInput
+import cz.homm3guide.content.Lang
 import cz.homm3guide.content.MarkKind
 import cz.homm3guide.content.ScenarioMap
-import cz.homm3guide.ui.drawings.backPicture
+import cz.homm3guide.data.UserData
+import cz.homm3guide.engine.Seat
+import cz.homm3guide.engine.SetupConfig
+import cz.homm3guide.engine.SetupPlanner
+import cz.homm3guide.ui.GuideState
+import cz.homm3guide.ui.LocalGuide
+import cz.homm3guide.ui.drawings.TableKind
 import cz.homm3guide.ui.drawings.drawingRatio
 import cz.homm3guide.ui.drawings.drawingSource
+import cz.homm3guide.ui.drawings.drawingText
 import cz.homm3guide.ui.drawings.mapId
 import cz.homm3guide.ui.drawings.tileKind
 import cz.homm3guide.ui.drawings.zoneSigns
@@ -75,6 +85,43 @@ class DrawingsTest : AppTest() {
     fun `no two tiles of a map cover each other`() {
         for ((id, map) in maps) for (first in map.tiles) for (second in map.tiles) {
             if (first !== second) assertTrue("$id: ${first.at} and ${second.at}", hypot(first.at[0] - second.at[0], first.at[1] - second.at[1]) > 4.4f)
+        }
+    }
+
+    private fun seat(faction: String) = Seat(faction, faction, content.heroes.first { it.faction == faction }.id)
+
+    /** The drawings of the setup of every scenario, with every number of players and all factions in turns, and those of open choices. */
+    private fun setupDrawings(): Set<String> {
+        val planner = SetupPlanner(content, content.storage)
+        val factions = content.factions.map { it.first }
+        val games = content.scenarioHeads.flatMapIndexed { index, head ->
+            val fewest = head.players.min ?: 1
+            (fewest..(head.players.max ?: maxOf(fewest, 2))).map { players -> SetupConfig(head.id, List(players) { seat(factions[(index + it) % factions.size]) }, battlefieldBoard = index % 3 == 0) }
+        }
+        val open = listOf(SetupConfig(null, listOf(Seat("Anna"), Seat("Petr", "Cove"))), SetupConfig("mb-core/brave-new-world", listOf(Seat("Anna"), Seat("Petr"))))
+        return (games + open).flatMap { planner.plan(it).parts }.flatMap { it.draw }.toSet() - "map"
+    }
+
+    @Test
+    fun `every drawing of the setup can be drawn and says what it shows`() {
+        val ids = setupDrawings() + TableKind.entries.flatMap { kind -> listOf(kind.id) + kind.places.keys.map { "${kind.id}/$it" } } + (1..16).map { "track/$it" }
+        for (kind in listOf("town/", "level/", "track/", "table/", "area/", "arena/")) assertTrue(kind, ids.any { it.startsWith(kind) })
+        for (id in ids) {
+            assertTrue(id, content.drawingRatio(id)!! in 0.5f..3f)
+            assertTrue(id, content.document(content.drawingSource(id)!!.document) != null)
+        }
+        for (wrong in listOf("table/no-such-place", "town/Castle/10-0-0/9", "town/Nowhere/10-0-0/-", "level/8/-", "track/17", "arena/map")) assertNull(wrong, content.drawingRatio(wrong))
+
+        val texts = mutableMapOf<String, String>()
+        for (lang in Lang.entries) {
+            compose.runOnUiThread {
+                compose.activity.setContent {
+                    CompositionLocalProvider(LocalGuide provides GuideState(content, UserData(), lang)) { for (id in ids) texts[id] = drawingText(id) }
+                }
+            }
+            compose.waitForIdle()
+            assertEquals(ids.size, texts.size)
+            for ((id, text) in texts) assertTrue("$id: $text", text.length > 10 && text.endsWith(".") && "null" !in text && "  " !in text)
         }
     }
 

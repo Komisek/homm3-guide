@@ -9,6 +9,7 @@ import cz.homm3guide.content.Cite
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.GameLength
 import cz.homm3guide.content.Hero
+import cz.homm3guide.content.KitPart
 import cz.homm3guide.content.LText
 import cz.homm3guide.content.Lang
 import cz.homm3guide.content.Link
@@ -33,10 +34,29 @@ data class PlannedPlace(val family: StorageFamily, val units: List<StorageUnit>,
     val state: String? get() = units.firstNotNullOfOrNull { it.state }
 }
 
-data class PlannedTake(val label: LText, val count: Int?, val places: List<PlannedPlace>)
+/** Single parts with their pictures. [owner] says whose they are when a step is for the whole table. */
+data class PartGroup(val owner: LText?, val parts: List<KitPart>)
 
-/** The part of a step that one player does, or the whole step when [seat] is null. Parts are what gets ticked. */
-data class PlannedPart(val id: String, val seat: Int?, val lines: List<PlannedLine>, val take: List<PlannedTake>)
+/**
+ * Something to take. [family] is the kind of component, [groups] hold the single parts, as far as the game decides them. [isAtHand] means
+ * that an earlier step has already taken them from the boxes, so there are no [places].
+ */
+data class PlannedTake(
+    val family: String,
+    val label: LText,
+    val count: Int?,
+    val places: List<PlannedPlace>,
+    val groups: List<PartGroup> = emptyList(),
+    val isAtHand: Boolean = false,
+) {
+    val parts: List<KitPart> get() = groups.flatMap { it.parts }
+}
+
+/**
+ * The part of a step that one player does, or the whole step when [seat] is null. Parts are what gets ticked. [draw] are the ids of our
+ * drawings of where everything goes; "map" stands for the map of the scenario.
+ */
+data class PlannedPart(val id: String, val seat: Int?, val lines: List<PlannedLine>, val take: List<PlannedTake>, val draw: List<String> = emptyList())
 
 data class PlannedStep(
     val id: String,
@@ -127,6 +147,17 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
 
     private fun tutorialSteps(head: ScenarioHead): List<PlannedStep> {
         val tutorial = content.tutorial
+        val finder = KitFinder(
+            content,
+            KitGame(
+                seats = tutorial.sides.map { KitSeat(content.phrase("setup.hero", "hero" to it.hero, "faction" to content.factionName(it.faction)), it.faction, content.heroByName(it.hero)) },
+                book = head.book,
+                named = tutorial.tiles.map { it.id },
+                buildings = listOf("bronze" to content.phrase("setup.bronze-dwelling")),
+                income = ResourceSet(tutorial.income["Gold"], tutorial.income["Building Materials"], tutorial.income["Valuables"]),
+            ),
+            owned,
+        )
         val first = PlannedStep(
             id = "tutorial/0",
             number = 1,
@@ -141,17 +172,14 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
                     lines = listOfNotNull(tutorial.choice?.let { PlannedLine(LineKind.SCENARIO, it) }) +
                         PlannedLine(LineKind.VALUE, content.phrase("setup.first-tutorial")),
                     // The booklet came with the second campaign, so look for it next to the later Mission Books.
-                    take = listOf(PlannedTake(tutorial.title, 1, places("books", content.products.map { it.id }, false).takeLast(1))),
+                    take = listOf(PlannedTake("books", tutorial.title, 1, places("books", content.products.map { it.id }, false).takeLast(1), finder.groups(BOOKLET, null))),
                 ),
             ),
         )
         val steps = tutorial.setup.map { step ->
-            val take = step.take.map { family ->
-                val places = places(family, listOf(CORE), firstOnly = true)
-                PlannedTake(places.firstOrNull()?.family?.title ?: LText.same(family), null, places)
-            }
+            val take = step.take.map { PlannedTake(it.family, it.label, null, places(it.family, listOf(CORE), firstOnly = true), finder.groups(it, null)) }
             val lines = listOf(PlannedLine(LineKind.SCENARIO, step.t)) +
-                listOfNotNull(PlannedLine(LineKind.WARNING, content.phrase("setup.dice-colour")).takeIf { "dice" in step.take })
+                listOfNotNull(PlannedLine(LineKind.WARNING, content.phrase("setup.dice-colour")).takeIf { take.any { it.family == "dice" } })
             PlannedStep(
                 id = "tutorial/${step.n}",
                 number = step.n + 1,
@@ -159,7 +187,7 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
                 cites = step.c,
                 related = emptyList(),
                 rulings = emptyList(),
-                parts = listOf(PlannedPart("tutorial/${step.n}", null, lines, take)),
+                parts = listOf(PlannedPart("tutorial/${step.n}", null, lines, take, finder.drawings(step.draw, null))),
             )
         }
         return listOf(first) + steps
@@ -176,6 +204,23 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
 
         /** Core first, then what the scenario and the factions bring along. */
         private val products: List<String> = (listOf(CORE) + head?.products.orEmpty() + factionProducts).distinct()
+
+        /** What the expansions add to the table. The Battlefield board is a choice of the players. */
+        private val modules = content.modules.filter { it.id in products || it.id == BATTLEFIELD && config.battlefieldBoard }
+
+        private val finder = KitFinder(
+            content,
+            KitGame(
+                seats = config.seats.mapIndexed { index, seat -> KitSeat(LText.same(seat.name), seat.faction, heroes[index]) },
+                book = head?.book ?: "mb-core",
+                tiles = scenario?.tiles.orEmpty(),
+                buildings = scenario?.run { buildingKinds.zip(buildings) }.orEmpty(),
+                units = scenario?.unitCards.orEmpty(),
+                income = scenario?.income ?: head?.start?.income,
+                level = scenario?.startLevel ?: 1,
+            ),
+            owned,
+        )
 
         fun step(step: SetupStep): PlannedStep? {
             val parts = if (step.perPlayer) {
@@ -198,41 +243,41 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
             val take = when (step.slot) {
                 "extras" -> moduleTakes()
                 "model" -> listOf(models(step.take.first(), seat!!, "hero"))
-                "units" -> step.take.filter { it.family != "combat-board" || !config.battlefieldBoard || head != null }.map { planned(it, listOf(CORE), true) }
-                "shared", "neutrals", "ai" -> step.take.map { planned(it, products, false) }
-                "map" -> step.take.map { planned(it, tileProducts(), false) }
-                "scenario" -> step.take.map { planned(it, listOf(head?.bookProduct ?: CORE), true) }
+                // Two Heroes who fight on the Battlefield board need no Combat board in a free game.
+                "units" -> step.take.filter { it.family != "combat-board" || !config.battlefieldBoard || head != null }.mapNotNull { take ->
+                    if (STARTING_UNITS in take.kit) atHand(take, null) else planned(take, null, listOf(CORE), true)
+                }
+                "buildings" -> step.take.mapNotNull { atHand(it, seat) }
+                "shared", "neutrals", "ai" -> step.take.map { planned(it, seat, products, false) }
+                "map" -> step.take.map { planned(it, seat, tileProducts(), false) }
+                // The book is called by its own name.
+                "scenario" -> step.take.map { planned(it, seat, listOf(head?.bookProduct ?: CORE), true) }.map { it.copy(label = it.parts.singleOrNull()?.name ?: it.label) }
                 else -> step.take.map { take ->
-                    if (take.family == "models") models(take, seat!!, "unit") else planned(take, seat?.let { listOf(factionProducts[it]) } ?: products, true)
+                    if (take.family == "models") models(take, seat!!, "unit") else planned(take, seat, seat?.let { listOf(factionProducts[it]) } ?: products, true)
                 }
             }
             val general = step.blocks.mapNotNull { block -> block.t?.let { PlannedLine(LineKind.GENERAL, it, block.c.firstOrNull()) } }
-            return PlannedPart(id, seat, general + values(step.slot, seat) + warnings(take), take)
+            return PlannedPart(id, seat, general + values(step.slot, seat) + warnings(take), take, finder.drawings(step.draw, seat))
         }
 
-        private fun planned(take: Take, products: Collection<String>, firstOnly: Boolean) =
-            PlannedTake(take.label, take.count, places(take.family, products, firstOnly))
+        private fun planned(take: Take, seat: Int?, products: Collection<String>, firstOnly: Boolean) =
+            PlannedTake(take.family, take.label, take.count, places(take.family, products, firstOnly), finder.groups(take, seat))
+
+        /** What the scenario gives out of the faction kits, which already lie on the table. Null when it gives nothing. */
+        private fun atHand(take: Take, seat: Int?): PlannedTake? =
+            finder.groups(take, seat).ifEmpty { null }?.let { PlannedTake(take.family, take.label, take.count, emptyList(), it, isAtHand = true) }
 
         /** The models of one player: the Hero for the map, or the units for the Battlefield board. */
         private fun models(take: Take, seat: Int, kind: String): PlannedTake {
             val cavities = config.seats[seat].faction?.let { modelPlaces(it, kind) }.orEmpty()
-            return if (cavities.isEmpty()) planned(take, listOf(factionProducts[seat]), true) else PlannedTake(take.label, take.count, cavities)
+            val planned = planned(take, seat, listOf(factionProducts[seat]), true)
+            return if (cavities.isEmpty()) planned else planned.copy(places = cavities)
         }
 
-        private fun moduleTakes(): List<PlannedTake> = content.modules.filter { it.id in products }.flatMap { module ->
-            module.take.map { planned(it, listOf(module.id), true) }
-        } + if (config.battlefieldBoard) {
-            listOf("battlefield-board", "battlefield-obstacles").map { family ->
-                val places = places(family, listOf("battlefield"), true)
-                PlannedTake(places.firstOrNull()?.family?.title ?: LText.same(family), null, places)
-            }
-        } else {
-            emptyList()
-        }
+        private fun moduleTakes(): List<PlannedTake> = modules.flatMap { module -> module.take.map { planned(it, null, listOf(module.id), true) } }
 
         private fun extraLinks(step: SetupStep): List<Link> = when (step.slot) {
-            "extras" -> content.modules.filter { it.id in products }.flatMap { it.related }.distinct() +
-                if (config.battlefieldBoard) listOf(Link(Link.ARTICLE, "rules/battlefield/regular")) else emptyList()
+            "extras" -> modules.flatMap { it.related }.distinct()
             else -> emptyList()
         }
 
@@ -354,10 +399,10 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
 
         private fun extraLines(): List<PlannedLine> {
             val special = scenario?.special.orEmpty().map(::scenarioLine)
-            val modules = content.modules.filter { it.id in products }.mapNotNull { content.product(it.id) }
+            val pulls = modules.filter { it.id != BATTLEFIELD }.mapNotNull { content.product(it.id) }
                 .map { value("setup.product-pull", "product" to it.name) }
             val town = scenario != null && (scenario.special + scenario.rules.map { it.t }).any { "Random Town" in it.en }
-            return special + modules + listOfNotNull(
+            return special + pulls + listOfNotNull(
                 value("setup.random-town").takeIf { town },
                 value("setup.battlefield").takeIf { config.battlefieldBoard },
             )
@@ -417,6 +462,9 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
 
     private companion object {
         val PHASES = listOf("before-start", "during", "end", "other")
+        const val STARTING_UNITS = "starting-units"
+        val BOOKLET = Take("books", label = LText(""), kit = listOf(KitFinder.BOOK))
+        const val BATTLEFIELD = "battlefield"
     }
 }
 

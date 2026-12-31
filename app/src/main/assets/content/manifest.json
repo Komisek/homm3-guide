@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "1238d593d0ec",
+ "version": "c90abbac28f1",
  "files": [
   "articles.json",
   "components.json",
@@ -9,6 +9,7 @@
   "figures.json",
   "glossary.json",
   "heroes.json",
+  "kits.json",
   "locations.json",
   "maps.json",
   "modules.json",

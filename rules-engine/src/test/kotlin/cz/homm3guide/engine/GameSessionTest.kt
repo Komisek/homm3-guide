@@ -98,7 +98,7 @@ class GameSessionTest {
 
     @Test
     fun `building pays the cost and uses the token`() {
-        val hall = Building("City Hall", 2, Cost(gold = 10, materials = 4))
+        val hall = Building("City Hall", 2, "city-hall", cost = Cost(gold = 10, materials = 4))
         val player = PlayerState("P", pool = Purse(12, 5, 0)).built(hall)
         assertEquals(Purse(2, 1, 0), player.pool)
         assertEquals(setOf(TownAction.BUILD), player.usedActions)

@@ -32,7 +32,7 @@ This file is updated after every milestone. The final summary is at the end once
 Generator: `tools/measure_pictures.py` (positions from the PDFs), `tools/build_content.py` (`pictures.json`, `figures.json`, `maps.json`), checked by
 `tools/check_content.py` and `PicturesTest`. Everything about the format is in `docs/pictures.md`.
 
-Coverage: 2194 pictures of 28 documents (one of the 29, Astrologers Answer, has none that would help).
+Coverage: 2195 pictures of 28 documents (one of the 29, Astrologers Answer, has none that would help). The cover of the Introduction Scenario came last.
 
 | Entries | With an official picture |
 |---|---|
@@ -85,3 +85,12 @@ tray pictures), no map for three players in "The Realm of Chaos".
   The direction of a tile is shown only where the book prints it. The chosen number of players selects the map. The pictures of the tiles
   lie on the drawing when they are on the device.
 - All 77 layouts were looked at in the app itself, with and without the downloaded pictures.
+- **Exact parts of every setup step** (`kits.json`, `KitFinder`): each step names its parts with picture, number and owner, for every scenario, number of players,
+  faction and Hero, for both Battlefield modes and for the Introduction Scenario. What a game leaves open is shown as a choice without a number. The steps for starting
+  buildings and starting units have parts of their own now. `KitFinderTest` goes through all scenarios with all numbers of players.
+- **Boards**: Town Board with income, tokens and built tiles, Hero card with the level cube, Round tracker. The places were measured on all ten boards. With the pictures
+  on the device the real board lies below. Looked at in light and dark, with and without pictures.
+- **Table**: sketches of the shared table, the area of a player and the Battlefield table, with the places of the step standing out and a caption in words.
+- Correction: the first version of the crop map (commit 8cfbecc) paired front and reverse of some Building tiles of Tower, Rampart, Fortress and Inferno wrongly, because the guides
+  print the reverse sides in another order. They are now paired by the signs on the tiles.
+- 147 Unit cards also have the picture of their model. The guide of the base game shows none for its 21 units.

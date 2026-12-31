@@ -320,6 +320,7 @@
    {"id": "intro-scenario/4/intro-player-area", "page": 4, "box": [306.0, 192.0, 564.0, 326.0], "shape": "rect", "print": "caabbaadb86779ac9667665a97763438866533587559cbcd6568aaadddcccbbc", "jpeg": 74803},
    {"id": "intro-scenario/5/intro-movement", "page": 5, "box": [28.0, 200.0, 292.0, 464.0], "shape": "rect", "print": "fffecb9eebcc997bc65579987655778dd55667aefcc7557efff8558efffd78cf", "jpeg": 116374},
    {"id": "intro-scenario/5/intro-board", "page": 5, "box": [304.0, 34.0, 566.0, 296.0], "shape": "rect", "print": "655555565555555655655656434366667756566666555588767667a9a9999999", "jpeg": 129702},
+   {"id": "intro-scenario/1/intro-cover", "page": 1, "box": [0.0, 0.0, 595.3, 841.9], "shape": "rect", "print": "7888888888888899999887686676666678945797676356534444333133323332", "jpeg": 505867},
    {"id": "intro-scenario/6/intro-map", "page": 6, "box": [18.0, 386.0, 300.0, 785.0], "shape": "rect", "print": "dd78abeedd88339ddddd9426dc5432ad7446bcee8435bbeecc6656deccddbbee", "jpeg": 111257},
    {"id": "intro-scenario/6/intro-combat-board", "page": 6, "box": [316.0, 262.0, 554.0, 382.0], "shape": "rect", "print": "998ab9788889a656899aa6668999a86788899857898aa7677889976788899768", "jpeg": 45351},
    {"id": "intro-scenario/6/intro-neutral-decks", "page": 6, "box": [310.0, 476.0, 562.0, 564.0], "shape": "rect", "print": "baaaaaab8788777986776769655647487566565875666668757666579889898a", "jpeg": 43790},

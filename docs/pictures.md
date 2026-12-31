@@ -2,7 +2,8 @@
 
 The app shows two kinds of pictures.
 
-* **Our own drawings**: icons, diagrams and the maps of the scenarios. They are drawn by the app from data in this repository.
+* **Our own drawings**: icons, diagrams, the maps of the scenarios, the boards with their cubes and tiles, and sketches of the table. They are
+  drawn by the app from data in this repository.
 * **Pictures of the game**: cards, tiles, tokens, boards and models. They belong to Archon Studio. **Neither this repository nor the
   APK holds any of them.** The app holds a *crop map*: a list of rectangles on the pages of the publisher's own PDF files. When the
   user asks for the pictures, the device downloads these PDFs from the publisher, cuts the rectangles out and deletes the PDFs.
@@ -20,7 +21,7 @@ The app shows two kinds of pictures.
 | `content/pictures/trays.txt` | by hand | tray pictures and the place of every compartment |
 | `content/pictures/maps.txt`, `tile-looks.txt` | by hand | which tiles on a printed map belong to which scenario; which bitmap shows which tile |
 | `content/pictures/sites.txt`, `wiki.txt` | by hand | web sites besides the publisher's, and which of their files the app may load |
-| `app/src/main/assets/content/pictures.json`, `figures.json`, `maps.json` | `tools/build_content.py` | what the app reads. The entries of `units.json`, `tiles.json` and the others name their pictures in `pics` |
+| `app/src/main/assets/content/pictures.json`, `figures.json`, `maps.json`, `kits.json` | `tools/build_content.py` | what the app reads. The entries of `units.json`, `tiles.json` and the others name their pictures in `pics` |
 
 ### Making the crop map again
 
@@ -124,6 +125,62 @@ neighbours lie at (±√3, 0) and (±√3/2, ±1.5). A tile is a field with its 
 The positions of the tiles were read from the vector data of the Mission Books and lie exactly as printed. `turn` is only set where the book
 prints a tile turned (three tiles). Tiles that the book prints face down have no orientation in the data: you decide how to turn them when you
 discover them. Where a book marks only the tile and not the field, the map says so below the drawing.
+
+## The parts of every setup step
+
+Every step of the setup names the parts to take, with a picture and a number. Three things come together:
+
+1. The last cell of a `take:` line in `content/setup.txt`, `content/modules.txt` and `content/tutorial-takes.txt` says what is meant.
+2. `tools/h3g/kits.py` turns fixed parts into pictures, names and numbers right away. The names and numbers come from the catalogue of the Content
+   Guides. What depends on a faction, a Hero or a book goes to `kits.json`.
+3. `KitFinder` in the module `rules-engine` puts in what the game decides: the factions, the Heroes, the tiles, starting buildings and units of the scenario.
+
+| Word in the cell | Meaning |
+|---|---|
+| `core/damage-token-p22` | all parts of this section of the catalogue |
+| `=core/spell-card-p12` | the section as one deck, with its printed total |
+| `cg-core/34/resource-dice-d6*2` | one picture, here with another number than in the box |
+| `neutral-decks`, `black-cube` | the four decks of Neutral Units, a single black cube |
+| `town-board` `buildings` `bronze` `units` `bronze-units` `unit-models` `models` `cubes` `cube` `build` `population` `spell-book` | parts of the faction |
+| `specialties` `specialty-1` `ability` | cards of the Hero |
+| `hero-card` `statistics` `magic-arrow` | cards of the Hero with the numbers of the Hero card |
+| `book` `tiles` `starting-buildings` `starting-units` | what the scenario says |
+
+When something is left open, the app does not decide it. If a player has not chosen a Hero, all Heroes of the faction are shown, without a number. If a scenario
+gives "2 × Few of bronze units" and the faction has three such cards, all three are shown, again without a number.
+
+**Building tiles.** The round sign on a tile says what it is. `analysis/data/town-buildings.json` describes the signs, and `signs()` in `kits.py` reads them:
+
+| Sign | Building | `kind` |
+|---|---|---|
+| bronze, silver or gold star | the Dwelling of this tier (Rulebook p. 17) | `bronze`, `silver`, `gold` |
+| fort | Citadel | `citadel` |
+| house with a pole or horn | City Hall | `city-hall` |
+| ring of rays | Mage Guild | `mage-guild` |
+| tent | the building that only this faction has | `faction` |
+
+One tile of every faction holds two buildings (`double`). Its reverse shows only the first one. The guides print the reverse sides in another order than the
+fronts, so the two sides are paired by their signs.
+
+## Our own drawings
+
+Every drawing has an id, so that the enlarged view can show it like a picture. `Drawings.kt` knows all of them. The words of a `draw:` line become such ids.
+
+| Id | Drawing | Follows |
+|---|---|---|
+| `map/<scenario>/<number>` | the map of a scenario | the page of the Mission Book |
+| `town/<faction>/<gold>-<materials>-<valuables>/<places>` | Town Board with the income cubes, the three action tokens and the built tiles. `r` after a place means that the reverse lies up, `?` that the book prints no value, `-` that nothing is there | Content Guide |
+| `level/<level>/<Hero or faction>` | Hero card with the level cube | Content Guide |
+| `track/<round>` | Round tracker with the black cube | Content Guide |
+| `table`, `area`, `arena`, with `/<place>+<place>` | sketch of the shared table, of the area of one player, and of the table for the Battlefield modes. The places after the slash stand out | Rulebook p. 7–9, Battlefield Rulebook p. 4–5 |
+| `diagram/<name>` | explanations in the rules | the articles that show them |
+
+The places on the boards were measured in the pictures of the Content Guides. They are the same for all ten Town Boards; the numbers on the income
+tracks too (all ten were looked at: Gold 10 to 45 in steps of 5, Building Materials 0 to 14 in steps of 2, Valuables 0 to 7). When the pictures are on the device, the
+real board lies below the drawing.
+
+The sketches of the table show what lies next to what, because that is all that the books say. They name no place for the Mission Book, the dice and the spare cubes; the caption
+says so.
 
 ## The download in the app
 

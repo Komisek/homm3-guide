@@ -249,6 +249,8 @@ data class GameUnit(
     val pack: String? = null,
     /** An official picture that shows the Pack sides of the whole faction, each of them very small. */
     val leaflet: String? = null,
+    /** The model of the unit. The guide of the base game shows none of its unit models. */
+    val model: String? = null,
 ) {
     operator fun get(lang: Lang): String = if (lang == Lang.CS) nameCs ?: name else name
 
@@ -283,10 +285,17 @@ data class Hero(
     val startingDeckSize: Int get() = attack + defense + power + knowledge + magicArrows + 2
 }
 
+/**
+ * A Building tile. [slot] is its place on the Town Board, counted from the left. [kind] is what its sign means: "bronze", "silver" or "gold"
+ * for the Dwellings, "citadel", "city-hall", "mage-guild", or "faction". A [double] tile holds two buildings: its reverse shows the one
+ * of its [kind], its front shows both of them.
+ */
 @Serializable
 data class Building(
     val name: String,
     val slot: Int? = null,
+    val kind: String,
+    val double: Boolean = false,
     val cost: Cost,
     val uncertain: List<String> = emptyList(),
     val pics: List<String> = emptyList(),
@@ -479,6 +488,8 @@ data class SetupStep(
     val related: List<Link> = emptyList(),
     val rulings: List<String> = emptyList(),
     val take: List<Take> = emptyList(),
+    /** Our drawings of where the parts go, see docs/pictures.md. */
+    val draw: List<String> = emptyList(),
     val blocks: List<Block> = emptyList(),
 )
 
@@ -486,9 +497,15 @@ data class SetupStep(
 @Serializable
 data class ModuleParts(val id: String, val take: List<Take>, val related: List<Link> = emptyList())
 
-/** A component to fetch. [family] leads to the storage profile. */
+/** A component to fetch. [family] leads to the storage profile. [parts] are the same in every game, the words in [kit] depend on the game. */
 @Serializable
-data class Take(val family: String, val count: Int? = null, val label: LText)
+data class Take(
+    val family: String,
+    val count: Int? = null,
+    val label: LText,
+    val parts: List<KitPart> = emptyList(),
+    val kit: List<String> = emptyList(),
+)
 
 @Serializable
 enum class Confidence {
@@ -718,6 +735,17 @@ data class TileNeed(
 ) {
     /** The printed count for this number of players, or null when the book prints none. */
     fun countFor(players: Int): Int? = count ?: byPlayers["$players"]
+
+    /** The back of these tiles as the maps write it, or null for a token. */
+    val drawnBack: String?
+        get() {
+            val levels = back ?: LEVELS[type] ?: return null
+            return if (variant == "sea" || variant == "subterranean") "$levels/$variant" else levels
+        }
+
+    private companion object {
+        val LEVELS = mapOf("starting" to "I", "far" to "II-III", "near" to "IV-V", "center" to "VI-VII")
+    }
 }
 
 /** Resources or income as printed. Null means that the book does not name this resource. */
@@ -765,7 +793,11 @@ data class Scenario(
     val resources: ResourceSet? = null,
     val income: ResourceSet? = null,
     val buildings: List<LText> = emptyList(),
+    /** For every one of the [buildings] its kind, or its name when only one faction has it. */
+    val buildingKinds: List<String> = emptyList(),
     val units: List<LText> = emptyList(),
+    /** For every one of the [units] the cards that are meant. */
+    val unitCards: List<StartingCard> = emptyList(),
     val bonus: LText? = null,
     val ai: LText? = null,
     val rules: List<ScenarioRule> = emptyList(),
@@ -831,7 +863,8 @@ data class DeckCard(val name: LText, val count: Int)
 @Serializable
 data class TutorialStep(
     val n: Int,
-    val take: List<String> = emptyList(),
+    val take: List<Take> = emptyList(),
+    val draw: List<String> = emptyList(),
     val title: LText? = null,
     val who: String? = null,
     val t: LText,

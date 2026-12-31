@@ -158,6 +158,16 @@ data class DrawnTile(
     val layer: String? get() = back.substringAfter('/', "").ifEmpty { null }
 }
 
+/** The back of a tile as the maps write it, for example "IV-V/sea". */
+val MapTile.drawnBack: String
+    get() = when (kind) {
+        "sea-near" -> "IV-V/sea"
+        "sea-center" -> "VI-VII/sea"
+        "subterranean-near" -> "IV-V/subterranean"
+        "subterranean-center" -> "VI-VII/subterranean"
+        else -> back
+    }
+
 @Serializable
 enum class MarkKind {
     @SerialName("hero") HERO,

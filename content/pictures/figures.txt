@@ -98,6 +98,7 @@ intro-movement | intro-scenario | 5 | 28 200 292 464 | rules/map/movement tutori
 intro-board | intro-scenario | 5 | 304 34 566 296 | rules/combat/board play/combat-units | Unit cards on the Combat board | Karty jednotek na desce bojiště
 
 # ---- Introductory scenario: setup
+intro-cover | intro-scenario | 1 | 0 0 595.3 841.9 | tutorial/s0 family/books | Introduction Scenario | Úvodní scénář (Introduction Scenario)
 intro-map | intro-scenario | 6 | 18 386 300 785 | tutorial/s1 | The map of the introductory scenario | Mapa úvodního scénáře
 intro-combat-board | intro-scenario | 6 | 316 262 554 382 | tutorial/s2 | Combat board | Deska bojiště
 intro-neutral-decks | intro-scenario | 6 | 310 476 562 564 | tutorial/s3 setup/neutral-decks rules/units/neutral | Four Neutral Unit decks; the star on the back shows the tier | Čtyři balíčky neutrálních jednotek; hvězda na rubu ukazuje úroveň

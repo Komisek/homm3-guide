@@ -65,6 +65,12 @@ setup.bonus-scenario = The scenario gives its own bonus instead:
 ~ Scénář dává místo toho vlastní bonus:
 setup.units = Starting units: {list}
 ~ Výchozí jednotky: {list}
+setup.card-few = {unit}, Few side up
+~ {unit}, stranou hrstky nahoru
+setup.card-pack = {unit}, Pack side up
+~ {unit}, stranou tlupy nahoru
+setup.bronze-dwelling = Bronze Dwelling
+~ bronzový příbytek
 setup.no-units = No starting units are printed for this scenario.
 ~ Pro tento scénář nejsou uvedeny žádné výchozí jednotky.
 setup.rounds = The game lasts {rounds} rounds.

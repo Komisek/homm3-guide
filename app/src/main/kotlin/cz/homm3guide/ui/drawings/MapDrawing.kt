@@ -38,7 +38,6 @@ import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.DrawnTile
 import cz.homm3guide.content.LText
 import cz.homm3guide.content.MapMark
-import cz.homm3guide.content.MapTile
 import cz.homm3guide.content.MapZone
 import cz.homm3guide.content.MarkKind
 import cz.homm3guide.content.ScenarioMap
@@ -71,19 +70,6 @@ fun tileKind(content: ContentRepository, back: String): LText {
     val layer = back.substringAfter('/', "").ifEmpty { return type }.let { content.phrase("tile.$it") }
     return LText("${type.en} ${layer.en}", "${type.cs} ${layer.cs}")
 }
-
-/** The back of a tile as the maps write it, for example "IV-V/sea". */
-val MapTile.drawnBack: String
-    get() = when (kind) {
-        "sea-near" -> "IV-V/sea"
-        "sea-center" -> "VI-VII/sea"
-        "subterranean-near" -> "IV-V/subterranean"
-        "subterranean-center" -> "VI-VII/subterranean"
-        else -> back
-    }
-
-/** What the back of such a tile looks like. */
-fun ContentRepository.backPicture(back: String): String? = tiles.firstOrNull { it.drawnBack == back }?.pics?.getOrNull(1)
 
 /** What lies on the table: the face of a tile that is known and lies face up, or the back. */
 private fun ContentRepository.pictureOf(tile: DrawnTile): String? =

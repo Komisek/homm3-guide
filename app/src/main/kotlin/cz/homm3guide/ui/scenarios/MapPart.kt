@@ -136,9 +136,9 @@ private fun KeyLine(name: String, sign: @Composable () -> Unit) {
 /** The sign for something that a scenario asks for: a tile with its back up, or a token. */
 @Composable
 fun NeedSign(need: TileNeed, modifier: Modifier = Modifier) {
-    val back = need.back
+    val back = need.drawnBack
     when {
-        back != null -> TileSign(if (need.variant == "sea" || need.variant == "subterranean") "$back/${need.variant}" else back, modifier)
+        back != null -> TileSign(back, modifier)
         need.variant == "subterranean-gate-token" -> MarkSign(MarkKind.GATE, modifier, size = 32.dp)
         need.variant == "one-way-monolith" -> MarkSign(MarkKind.MONOLITH_ONE, modifier, size = 32.dp)
         need.variant == "two-way-monolith" -> MarkSign(MarkKind.MONOLITH_TWO, modifier, size = 32.dp)

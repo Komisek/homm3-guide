@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Names in the drawings of the table -->
+    <string name="place_opponent">Soupeř</string>
+    <string name="place_you">Vy</string>
+    <string name="place_combat_board">Deska bojiště</string>
+    <string name="place_neutral_decks">Neutrální jednotky</string>
+    <string name="place_shared_decks">Dovednosti, artefakty, kouzla</string>
+    <string name="place_round_tracker">Počítadlo kol</string>
+    <string name="place_astrologers">Hvězdářské vyhlášky</string>
+    <string name="place_map">Mapa</string>
+    <string name="place_tokens">Společné žetony</string>
+    <string name="place_hero_card">Karta hrdiny</string>
+    <string name="place_town_board">Deska města</string>
+    <string name="place_buildings">Dílky budov</string>
+    <string name="place_deck">Balíček</string>
+    <string name="place_specialties">Karty zaměření</string>
+    <string name="place_resources">Suroviny</string>
+    <string name="place_units">Jednotky</string>
+    <string name="place_battlefield">Deska Battlefield</string>
+    <string name="place_obstacles">Překážky</string>
+    <string name="place_extra_decks">Balíčky morálky a Adventure</string>
+    <string name="place_dice">Kostky</string>
+    <!-- What the drawings show, in words -->
+    <string name="drawing_table">Společný stůl shora. Záleží na tom, co leží vedle čeho, ne na vzdálenostech. Pro Knihu misí, kostky a volné kostičky pravidla místo neurčují: dejte je tam, kam dosáhnou všichni.</string>
+    <string name="drawing_area">Místo jednoho hráče shora. Záleží na tom, co leží vedle čeho, ne na vzdálenostech.</string>
+    <string name="drawing_arena">Stůl pro Battlefield shora. Záleží na tom, co leží vedle čeho, ne na vzdálenostech.</string>
+    <string name="drawing_combat_board">Deska bojiště leží vedle mapy.</string>
+    <string name="drawing_neutral_decks">Čtyři balíčky leží lícem dolů. Vedle každého zůstává místo na odhazovací hromádku.</string>
+    <string name="drawing_shared_decks">Tři balíčky leží lícem dolů. Vedle každého je jeho vrchní karta lícem nahoru.</string>
+    <string name="drawing_round_tracker">Počítadlo kol leží vedle mapy.</string>
+    <string name="drawing_astrologers">Balíček leží lícem dolů vedle počítadla kol.</string>
+    <string name="drawing_map">Hrdina stojí na startovním dílku na políčku s městem.</string>
+    <string name="drawing_tokens">Hromádky žetonů leží tam, kam dosáhnou všichni.</string>
+    <string name="drawing_hero_card">Karta hrdiny leží vedle desky města.</string>
+    <string name="drawing_town_board">Deska města leží před vámi.</string>
+    <string name="drawing_buildings">Dílky budov, které ještě nestojí, leží vedle desky města.</string>
+    <string name="drawing_deck">Balíček leží lícem dolů vedle karty hrdiny.</string>
+    <string name="drawing_specialties">Karty zaměření leží u karty hrdiny.</string>
+    <string name="drawing_resources">Vaše suroviny leží vedle karty hrdiny.</string>
+    <string name="drawing_units">Vaše jednotky leží zvlášť na vlastní hromádce.</string>
+    <string name="drawing_battlefield">Deska Battlefield leží mezi hráči.</string>
+    <string name="drawing_obstacles">Žetony překážek a žeton iniciativy jsou vedle desky.</string>
+    <string name="drawing_extra_decks">Balíčky morálky leží u počítadla kol.</string>
+    <string name="drawing_dice">Kostky leží vedle žetonů.</string>
+    <string name="drawing_track">Černá kostička leží na poli %d počítadla kol.</string>
+    <string name="drawing_level">Kostička leží na úrovni %s karty hrdiny.</string>
+    <string name="drawing_level_of">%1$s: kostička leží na úrovni %2$s.</string>
+    <string name="drawing_town">Deska města.</string>
+    <string name="drawing_town_of">Deska města: %s.</string>
+    <string name="drawing_built">Stojí: %s.</string>
+    <string name="drawing_income">Příjem: zlato %1$s, stavební materiály %2$s, cennosti %3$s.</string>
+    <string name="drawing_income_unknown">Příjem kniha neuvádí, proto na stupnicích nic neleží.</string>
+    <string name="building_bronze">bronzový příbytek</string>
+    <string name="building_silver">stříbrný příbytek</string>
+    <string name="building_gold">zlatý příbytek</string>
+    <string name="building_citadel">Citadel</string>
+    <string name="building_city_hall">City Hall</string>
+    <string name="building_mage_guild">Mage Guild</string>
+</resources>
