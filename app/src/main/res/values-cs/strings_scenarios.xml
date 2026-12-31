@@ -134,4 +134,18 @@
         <item quantity="other">%d kroků</item>
     </plurals>
     <string name="step">Krok %d</string>
+    <!-- The drawn map -->
+    <string name="map_official">Nákres v knize, s. %d</string>
+    <string name="map_none_for_players">Pro tento počet hráčů kniha mapu nemá.</string>
+    <string name="map_tiles_of">%1$d× %2$s (%3$s)</string>
+    <string name="map_description">Mapa (%1$s) při pohledu shora: %2$s. Kde který dílek leží, se dočtete níže v části Jak se mapa vykládá.</string>
+    <string name="map_face_up">leží lícem nahoru</string>
+    <string name="mark_hero">tady začíná hrdina</string>
+    <string name="mark_blocked">dílek natočte tak, aby jeho blokované políčko leželo tady</string>
+    <string name="mark_gate">Subterranean Gate (podzemní brána), spojuje dvě políčka</string>
+    <string name="mark_whirlpool">žeton Whirlpool (vír)</string>
+    <string name="mark_monolith_one">One-way Monolith (jednosměrný monolit)</string>
+    <string name="mark_monolith_two">Two-way Monolith (obousměrný monolit)</string>
+    <string name="mark_monolith_entry">One-way Monolith, vchod</string>
+    <string name="mark_monolith_exit">One-way Monolith, východ</string>
 </resources>

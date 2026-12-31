@@ -127,6 +127,7 @@ fun PictureRow(pictures: List<Shown>, modifier: Modifier = Modifier, height: Dp 
     if (pictures.isEmpty()) return
     val book = LocalApp.current.pictures.book
     val navigator = LocalNavigator.current
+    val narrowest = NARROWEST * LocalDensity.current.fontScale
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(4.dp)) {
         BoxWithConstraints {
             val room = maxWidth
@@ -145,7 +146,7 @@ fun PictureRow(pictures: List<Shown>, modifier: Modifier = Modifier, height: Dp 
                             if (showTitles) {
                                 // The picture says its title itself. A stand-in does not.
                                 val words = if (isThere) Modifier.clearAndSetSemantics {} else Modifier
-                                Text(picture.title, words.width(maxOf(place.width, NARROWEST)), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
+                                Text(picture.title, words.width(min(room, maxOf(place.width, narrowest))), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
                             }
                         }
                     }
@@ -154,6 +155,13 @@ fun PictureRow(pictures: List<Shown>, modifier: Modifier = Modifier, height: Dp 
         }
         if (hint) PictureHint(pictures.map { it.id })
     }
+}
+
+/** Those of [pictures] that are on the device, small and with their titles. It stands where the words around it say the same without them. */
+@Composable
+fun SmallPictures(pictures: List<Shown>, modifier: Modifier = Modifier, height: Dp = 64.dp) {
+    val shown = pictures.filter { isOnDevice(it.id) }
+    if (shown.isNotEmpty()) PictureRow(shown, modifier, height, showTitles = true, hint = false)
 }
 
 /** Why there are stand-ins, and the way to the pictures. It shows nothing when all of [ids] are there or cannot be had. */
@@ -180,5 +188,5 @@ fun PictureHint(ids: List<String>, modifier: Modifier = Modifier) {
 /** The height of a stand-in. It only has to say what belongs there. */
 private val SMALL = 72.dp
 
-/** Titles below narrow pictures need at least this much room, so that no word breaks. */
+/** Titles below narrow pictures need at least this much room, so that no word breaks. It grows with the size of the letters. */
 private val NARROWEST = 92.dp

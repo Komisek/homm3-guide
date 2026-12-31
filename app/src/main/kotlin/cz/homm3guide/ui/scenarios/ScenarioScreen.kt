@@ -33,7 +33,6 @@ import cz.homm3guide.ui.components.Banner
 import cz.homm3guide.ui.components.BannerKind
 import cz.homm3guide.ui.components.BlockView
 import cz.homm3guide.ui.components.Bullet
-import cz.homm3guide.ui.components.CitedText
 import cz.homm3guide.ui.components.Expandable
 import cz.homm3guide.ui.components.Fact
 import cz.homm3guide.ui.components.GuideIcon
@@ -50,6 +49,8 @@ import cz.homm3guide.ui.components.Tag
 import cz.homm3guide.ui.components.TagRow
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.Shown
+import cz.homm3guide.ui.pictures.SmallPictures
 import cz.homm3guide.ui.text
 
 /** One scenario in our own words. The story itself is only in the book. */
@@ -74,7 +75,7 @@ fun ScenarioScreen(id: String) {
         } else {
             goal(scenario)
             players(scenario)
-            map(scenario)
+            map(scenario, head.title)
             start(scenario)
             rules(scenario)
             events(scenario)
@@ -167,17 +168,13 @@ private fun Paragraph(title: Int, value: LText) {
     }
 }
 
-private fun LazyListScope.map(scenario: Scenario) {
+private fun LazyListScope.map(scenario: Scenario, title: String) {
     item("map") {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             SectionTitle(stringResource(R.string.scenario_map))
+            ScenarioMaps(scenario.id, title)
             Panel { for (need in scenario.tiles) TileNeedRow(need) }
             scenario.pool?.let { Paragraph(R.string.scenario_pool, it) }
-            scenario.layout?.let { layout ->
-                Expandable(stringResource(R.string.scenario_layout), icon = "tiles", key = "layout") {
-                    CitedText(text(layout), listOfNotNull(scenario.layoutPage?.let { Cite(scenario.book, it) }))
-                }
-            }
         }
     }
 }
@@ -198,7 +195,9 @@ fun TileNeedRow(need: TileNeed) {
             }
             if (need.ids.isNotEmpty()) Text(need.ids.joinToString(", "), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.primary)
             need.note?.let { Text(text(it), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+            SmallPictures(need.ids.mapNotNull(guide.content::tile).mapNotNull { tile -> tile.pics.firstOrNull()?.let { Shown(it, tile.id) } })
         }
+        NeedSign(need)
     }
 }
 

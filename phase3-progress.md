@@ -77,3 +77,11 @@ tray pictures), no map for three players in "The Realm of Chaos".
 - Tests with a server of our own: 29 for the loader, 8 for the pages, 4 for the system (Android 8 and 15), 4 for the manifest.
 - Not tested: a download from the real servers on a real phone. There is no phone and no emulator on this machine. The real PDFs were cut with PDFium
   on this machine, and the servers answer requests for the rest of a file.
+
+### M4: our own drawings
+
+- **Maps of all 61 scenarios** (77 layouts with the Introduction Scenario and the tournament maps), drawn from the data in `maps.json`: kind and
+  level of every tile, the tiles that the book names, starting tiles with the Hero, gates, Monoliths, Whirlpools, blocked fields, areas of teams.
+  The direction of a tile is shown only where the book prints it. The chosen number of players selects the map. The pictures of the tiles
+  lie on the drawing when they are on the device.
+- All 77 layouts were looked at in the app itself, with and without the downloaded pictures.

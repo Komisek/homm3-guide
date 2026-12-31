@@ -210,8 +210,11 @@ class Pictures(
     /** A picture that was shown a moment ago, without waiting. */
     fun recent(id: String, width: Int, height: Int): ImageBitmap? = memory.get(key(id, width, height))
 
+    /** One picture after the other: a page with many of them must not fill the memory with half-read ones. */
+    private val reading = Dispatchers.IO.limitedParallelism(1)
+
     /** Reads a picture for a place of this size in pixels. Null when it is not on the device. */
-    suspend fun load(id: String, width: Int, height: Int): ImageBitmap? = recent(id, width, height) ?: withContext(Dispatchers.IO) {
+    suspend fun load(id: String, width: Int, height: Int): ImageBitmap? = recent(id, width, height) ?: withContext(reading) {
         store.read(id, step(width), step(height))?.asImageBitmap()?.also { memory.put(key(id, width, height), it) }
     }
 

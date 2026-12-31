@@ -1,45 +1,31 @@
 // MIT License - see LICENSE in the repository root.
 // Copyright (c) 2026 Pavel Rypien
 
-package cz.homm3guide.ui.components
+package cz.homm3guide.ui.drawings
 
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
-import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.Path
-import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.TextMeasurer
-import androidx.compose.ui.text.TextStyle
-import androidx.compose.ui.text.drawText
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import cz.homm3guide.R
+import cz.homm3guide.ui.pictures.Shown
 import kotlin.math.sqrt
 
 // Schematic drawings of our own. They show positions and names, not the look of the official components.
@@ -60,28 +46,30 @@ internal val DIAGRAMS: Map<String, Pair<Int, Float>> = mapOf(
 /** The drawing with this id, with a caption that says the same in words. */
 @Composable
 fun Diagram(id: String, modifier: Modifier = Modifier) {
-    val (caption, ratio) = DIAGRAMS[id] ?: return
+    val (caption, _) = DIAGRAMS[id] ?: return
     val description = stringResource(caption)
+    Column(modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Drawing(Shown("diagram/$id", description), description)
+        Text(description, Modifier.clearAndSetSemantics {}, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
+    }
+}
+
+@Composable
+internal fun DiagramCanvas(id: String, modifier: Modifier = Modifier) {
     val names = labels(id)
     val scheme = MaterialTheme.colorScheme
     val measurer = rememberTextMeasurer()
-    Column(modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
-        Canvas(
-            Modifier.widthIn(max = 520.dp).fillMaxWidth().clip(MaterialTheme.shapes.medium).background(scheme.surfaceContainerLow).padding(10.dp)
-                .aspectRatio(ratio).semantics { contentDescription = description },
-        ) {
-            val pen = Pen(this, measurer, scheme)
-            when (id) {
-                "round-track" -> pen.roundTrack(names)
-                "tile-anatomy" -> pen.tileAnatomy(names)
-                "tile-backs" -> pen.tileBacks(names)
-                "placement" -> pen.placement(names)
-                "unit-card" -> pen.unitCard(names)
-                "combat-board" -> pen.combatBoard(names, siege = false)
-                "siege" -> pen.combatBoard(names, siege = true)
-            }
+    Canvas(modifier.padding(10.dp)) {
+        val pen = DiagramPen(this, measurer, scheme)
+        when (id) {
+            "round-track" -> pen.roundTrack(names)
+            "tile-anatomy" -> pen.tileAnatomy(names)
+            "tile-backs" -> pen.tileBacks(names)
+            "placement" -> pen.placement(names)
+            "unit-card" -> pen.unitCard(names)
+            "combat-board" -> pen.combatBoard(names, siege = false)
+            "siege" -> pen.combatBoard(names, siege = true)
         }
-        Text(description, style = MaterialTheme.typography.bodySmall, color = scheme.onSurfaceVariant, textAlign = TextAlign.Center)
     }
 }
 
@@ -103,65 +91,7 @@ private fun labels(id: String): List<String> = when (id) {
     else -> emptyList()
 }.map { stringResource(it) }
 
-private class Pen(private val scope: DrawScope, private val measurer: TextMeasurer, private val scheme: ColorScheme) {
-    private val width = scope.size.width
-    private val height = scope.size.height
-    private val line = with(scope) { 1.5.dp.toPx() }
-    private val thick = with(scope) { 4.dp.toPx() }
-
-    // ---------------------------------------------------------------------------------------- tools
-
-    private fun words(value: String, center: Offset, size: Float = 12f, color: Color = scheme.onSurface, maxWidth: Float = width, bold: Boolean = false, align: TextAlign = TextAlign.Center) {
-        val style = TextStyle(color = color, fontSize = size.sp, lineHeight = (size * 1.15f).sp, textAlign = align, fontWeight = if (bold) FontWeight.SemiBold else FontWeight.Normal)
-        val result = measurer.measure(value, style, constraints = Constraints(maxWidth = maxWidth.toInt().coerceAtLeast(1)))
-        val x = if (align == TextAlign.Start) center.x else center.x - result.size.width / 2f
-        scope.drawText(result, topLeft = Offset(x, center.y - result.size.height / 2f))
-    }
-
-    private fun box(left: Float, top: Float, w: Float, h: Float, fill: Color, stroke: Color = scheme.outline, corner: Float = 6f) {
-        val radius = CornerRadius(with(scope) { corner.dp.toPx() })
-        scope.drawRoundRect(fill, Offset(left, top), Size(w, h), radius)
-        scope.drawRoundRect(stroke, Offset(left, top), Size(w, h), radius, style = Stroke(line))
-    }
-
-    /** A hexagon that stands on its point. */
-    private fun hexagon(center: Offset, r: Float): Path = Path().apply {
-        val half = r * SQRT3 / 2
-        moveTo(center.x, center.y - r)
-        lineTo(center.x + half, center.y - r / 2)
-        lineTo(center.x + half, center.y + r / 2)
-        lineTo(center.x, center.y + r)
-        lineTo(center.x - half, center.y + r / 2)
-        lineTo(center.x - half, center.y - r / 2)
-        close()
-    }
-
-    /** The seven fields of a tile: the middle one first, then clockwise from the upper right. */
-    private fun fields(center: Offset, r: Float): List<Offset> = listOf(
-        center,
-        center + Offset(SQRT3 / 2 * r, -1.5f * r),
-        center + Offset(SQRT3 * r, 0f),
-        center + Offset(SQRT3 / 2 * r, 1.5f * r),
-        center + Offset(-SQRT3 / 2 * r, 1.5f * r),
-        center + Offset(-SQRT3 * r, 0f),
-        center + Offset(-SQRT3 / 2 * r, -1.5f * r),
-    )
-
-    private fun tile(center: Offset, r: Float, fill: Color, dashed: Boolean = false) {
-        for (field in fields(center, r)) {
-            val path = hexagon(field, r)
-            scope.drawPath(path, fill)
-            val effect = if (dashed) PathEffect.dashPathEffect(floatArrayOf(r / 4, r / 6)) else null
-            scope.drawPath(path, scheme.outline, style = Stroke(line, join = StrokeJoin.Round, pathEffect = effect))
-        }
-    }
-
-    private fun pointer(from: Offset, to: Offset) {
-        scope.drawLine(scheme.primary, from, to, line)
-        scope.drawCircle(scheme.primary, line * 1.8f, to)
-    }
-
-    // ---------------------------------------------------------------------------------------- drawings
+private class DiagramPen(scope: DrawScope, measurer: TextMeasurer, scheme: ColorScheme) : Pen(scope, measurer, scheme) {
 
     fun roundTrack(names: List<String>) {
         val cell = minOf(width / 8.4f, height / 3.6f)

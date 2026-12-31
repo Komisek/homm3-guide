@@ -4,6 +4,7 @@
 package cz.homm3guide.ui.pictures
 
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.gestures.calculateCentroid
@@ -62,6 +63,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.DpSize
@@ -70,12 +72,17 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import cz.homm3guide.R
 import cz.homm3guide.content.Cite
+import cz.homm3guide.content.PictureShape
 import cz.homm3guide.ui.LocalApp
+import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.WithTextSize
 import cz.homm3guide.ui.components.GuideIcon
 import cz.homm3guide.ui.components.citeName
 import cz.homm3guide.ui.components.isLowWindow
 import cz.homm3guide.ui.components.rememberLinkOpener
+import cz.homm3guide.ui.drawings.DrawingCanvas
+import cz.homm3guide.ui.drawings.drawingRatio
+import cz.homm3guide.ui.drawings.drawingSource
 import cz.homm3guide.ui.nav.LocalNavigator
 import kotlinx.coroutines.launch
 
@@ -121,6 +128,7 @@ class ZoomState {
 
 private val Night = Color(0xFF0B1110)
 private val Paper = Color(0xFFE6ECEA)
+private val Link = Color(0xFF8CD0C9)
 
 /** Pictures over the whole screen. They can be enlarged with two fingers, a double tap or the buttons. */
 @Composable
@@ -156,11 +164,12 @@ private fun Pages(gallery: Gallery, onClose: () -> Unit) {
     }
 }
 
-/** One picture, as large as the room allows, times what the user wants. */
+/** One picture, or a drawing of our own, as large as the room allows, times what the user wants. */
 @Composable
 private fun Zoomable(picture: Shown, zoom: ZoomState) {
     val book = LocalApp.current.pictures.book
-    val ratio = book.ratio(picture.id) ?: 1f
+    val ownRatio = LocalGuide.current.content.drawingRatio(picture.id)
+    val ratio = ownRatio ?: book.ratio(picture.id) ?: 1f
     BoxWithConstraints(Modifier.fillMaxSize().padding(8.dp).clipToBounds(), contentAlignment = Alignment.Center) {
         val size = fit(ratio, maxWidth, maxHeight)
         with(LocalDensity.current) {
@@ -168,20 +177,21 @@ private fun Zoomable(picture: Shown, zoom: ZoomState) {
             zoom.picture = Size(size.width.toPx(), size.height.toPx())
         }
         Box(Modifier.fillMaxSize().zooming(zoom), contentAlignment = Alignment.Center) {
-            val bitmap = rememberPicture(picture.id, WHOLE)
-            if (bitmap != null) {
-                Image(
-                    bitmap,
-                    contentDescription = picture.title,
-                    contentScale = ContentScale.FillBounds,
-                    filterQuality = FilterQuality.Medium,
-                    modifier = Modifier.graphicsLayer {
-                        scaleX = zoom.scale
-                        scaleY = zoom.scale
-                        translationX = zoom.offset.x
-                        translationY = zoom.offset.y
-                    }.size(size).clip((book.pictures[picture.id]?.shape ?: cz.homm3guide.content.PictureShape.RECT).outline(ratio)),
-                )
+            val place = Modifier.graphicsLayer {
+                scaleX = zoom.scale
+                scaleY = zoom.scale
+                translationX = zoom.offset.x
+                translationY = zoom.offset.y
+            }.size(size)
+            if (ownRatio != null) {
+                Box(place.clip(MaterialTheme.shapes.small).background(MaterialTheme.colorScheme.surfaceContainerLow).semantics { contentDescription = picture.title }) {
+                    DrawingCanvas(picture.id, Modifier.fillMaxSize(), sharp = true)
+                }
+            } else {
+                rememberPicture(picture.id, WHOLE)?.let { bitmap ->
+                    val outline = (book.pictures[picture.id]?.shape ?: PictureShape.RECT).outline(ratio)
+                    Image(bitmap, contentDescription = picture.title, contentScale = ContentScale.FillBounds, filterQuality = FilterQuality.Medium, modifier = place.clip(outline))
+                }
             }
         }
     }
@@ -230,21 +240,28 @@ private fun Controls(gallery: Gallery, zoom: ZoomState, page: Int, onPage: suspe
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun Credit(id: String) {
+    val content = LocalGuide.current.content
     val book = LocalApp.current.pictures.book
     val navigator = LocalNavigator.current
     val open = rememberLinkOpener()
-    val colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.inversePrimary.takeIf { MaterialTheme.colorScheme.surface.red > 0.5f } ?: MaterialTheme.colorScheme.primary)
-    FlowRow(Modifier.fillMaxWidth().padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), verticalArrangement = Arrangement.Center) {
+    // The view is dark in both themes.
+    val colors = ButtonDefaults.textButtonColors(contentColor = Link)
+    val source = @Composable { cite: Cite -> TextButton(onClick = { navigator.open(cite) }, colors = colors) { Text(citeName(cite)) } }
+    FlowRow(Modifier.fillMaxWidth().padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)) {
+        val note = @Composable { text: String -> Text(text, Modifier.align(Alignment.CenterVertically), style = MaterialTheme.typography.bodySmall) }
         val area = book.pictures[id]
         val web = book.web[id]
         if (area != null) {
-            val cite = Cite(book.documents[area.doc].id, area.page + 1, area.page + 1)
-            Text(stringResource(R.string.picture_official), Modifier.align(Alignment.CenterVertically), style = MaterialTheme.typography.bodySmall)
-            TextButton(onClick = { navigator.open(cite) }, colors = colors) { Text(citeName(cite)) }
+            note(stringResource(R.string.picture_official))
+            source(Cite(book.documents[area.doc].id, area.page + 1, area.page + 1))
         } else if (web != null) {
             val site = book.sites[web.site]
-            Text(stringResource(R.string.picture_from, site.name), Modifier.align(Alignment.CenterVertically), style = MaterialTheme.typography.bodySmall)
+            note(stringResource(R.string.picture_from, site.name))
             TextButton(onClick = { open(site.home) }, colors = colors) { Text(stringResource(R.string.open_page)) }
+        } else {
+            val cite = content.drawingSource(id)
+            note(stringResource(if (cite == null) R.string.picture_own else R.string.picture_own_after))
+            if (cite != null) source(cite)
         }
     }
 }

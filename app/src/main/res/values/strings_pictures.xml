@@ -73,4 +73,6 @@
     <string name="picture_number">%1$d of %2$d</string>
     <string name="picture_official">© Archon Studio</string>
     <string name="picture_from">© Archon Studio, from %s</string>
+    <string name="picture_own">Our own drawing</string>
+    <string name="picture_own_after">Our own drawing after</string>
 </resources>

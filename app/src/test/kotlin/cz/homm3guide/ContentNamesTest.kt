@@ -8,7 +8,7 @@ import cz.homm3guide.content.BlockKind
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.FolderContentSource
 import cz.homm3guide.content.Link
-import cz.homm3guide.ui.components.DIAGRAMS
+import cz.homm3guide.ui.drawings.DIAGRAMS
 import cz.homm3guide.ui.icons.GuideIcons
 import cz.homm3guide.ui.nav.Navigator
 import cz.homm3guide.ui.nav.Route

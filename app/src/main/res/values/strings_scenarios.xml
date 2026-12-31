@@ -118,4 +118,18 @@
         <item quantity="other">%d steps</item>
     </plurals>
     <string name="step">Step %d</string>
+    <!-- The drawn map -->
+    <string name="map_official">Drawing in the book, p. %d</string>
+    <string name="map_none_for_players">The book has no map for this number of players.</string>
+    <string name="map_tiles_of">%1$d× %2$s (%3$s)</string>
+    <string name="map_description">Map (%1$s) seen from above: %2$s. Where the tiles lie can be read below under How the map is laid out.</string>
+    <string name="map_face_up">lies face up</string>
+    <string name="mark_hero">the Hero starts here</string>
+    <string name="mark_blocked">turn the tile so that its blocked field lies here</string>
+    <string name="mark_gate">Subterranean Gate, joins two fields</string>
+    <string name="mark_whirlpool">Whirlpool token</string>
+    <string name="mark_monolith_one">One-way Monolith</string>
+    <string name="mark_monolith_two">Two-way Monolith</string>
+    <string name="mark_monolith_entry">One-way Monolith, entry</string>
+    <string name="mark_monolith_exit">One-way Monolith, exit</string>
 </resources>

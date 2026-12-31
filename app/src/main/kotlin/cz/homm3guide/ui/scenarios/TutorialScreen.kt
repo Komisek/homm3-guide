@@ -62,9 +62,9 @@ fun TutorialScreen() {
     val toggle: ((Int) -> Unit)? = running?.let {
         { step -> app.sessions.change { game -> game.copy(tutorialDone = if (step in game.tutorialDone) game.tutorialDone - step else game.tutorialDone + step) } }
     }
-    // In the middle of the scripted round the page opens at the next step: below the introduction, the two sides and two headings.
+    // In the middle of the scripted round the page opens at the next step: below the introduction, the two sides, the map and two headings.
     val next = running?.takeIf { it.tutorialDone.isNotEmpty() }?.let { game -> tutorial.round.indexOfFirst { it.n !in game.tutorialDone } } ?: -1
-    val above = listOfNotNull("about", tutorial.choice, "setup", "round").size + tutorial.sides.size
+    val above = listOfNotNull("about", tutorial.choice, "map", "setup", "round").size + tutorial.sides.size
     Screen(title = text(tutorial.title), state = rememberLazyListState(if (next < 0) 0 else above + next)) {
         item("about") {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -76,6 +76,10 @@ fun TutorialScreen() {
         }
         items(tutorial.sides, key = { it.faction }) { SideCard(it) }
         tutorial.choice?.let { choice -> item("choice") { Bullet(text(choice)) } }
+        item("map") {
+            SectionTitle(stringResource(R.string.scenario_map))
+            ScenarioMaps(tutorial.id, text(tutorial.title), Modifier.padding(top = 8.dp))
+        }
         item("setup") {
             Expandable(stringResource(R.string.tutorial_setup), subtitle = pluralStringResource(R.plurals.steps, tutorial.setup.size, tutorial.setup.size), icon = "setup", key = "setup") {
                 for (step in tutorial.setup) StepRow(step, done = false, onToggle = null)

@@ -75,4 +75,6 @@
     <string name="picture_number">%1$d z %2$d</string>
     <string name="picture_official">© Archon Studio</string>
     <string name="picture_from">© Archon Studio, z webu %s</string>
+    <string name="picture_own">Naše vlastní schéma</string>
+    <string name="picture_own_after">Naše vlastní schéma podle</string>
 </resources>

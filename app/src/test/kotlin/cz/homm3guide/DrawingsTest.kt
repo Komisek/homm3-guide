@@ -1,0 +1,153 @@
+// MIT License - see LICENSE in the repository root.
+// Copyright (c) 2026 Pavel Rypien
+
+package cz.homm3guide
+
+import androidx.compose.ui.test.assertIsEnabled
+import androidx.compose.ui.test.assertIsNotEnabled
+import androidx.compose.ui.test.doubleClick
+import androidx.compose.ui.test.hasAnyAncestor
+import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasScrollToNodeAction
+import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.performTouchInput
+import cz.homm3guide.content.MarkKind
+import cz.homm3guide.content.ScenarioMap
+import cz.homm3guide.ui.drawings.backPicture
+import cz.homm3guide.ui.drawings.drawingRatio
+import cz.homm3guide.ui.drawings.drawingSource
+import cz.homm3guide.ui.drawings.mapId
+import cz.homm3guide.ui.drawings.tileKind
+import cz.homm3guide.ui.drawings.zoneSigns
+import cz.homm3guide.ui.nav.Tab
+import kotlin.math.hypot
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+/** Our own drawings: every one that the content asks for can be drawn, and the enlarged view shows it. */
+class DrawingsTest : AppTest() {
+    private val content get() = guide.content
+    private val maps: List<Pair<String, ScenarioMap>> get() = content.maps.flatMap { (scenario, maps) -> maps.mapIndexed { index, map -> mapId(scenario, index) to map } }
+
+    @Test
+    fun `every scenario with a printed map has a drawing`() {
+        val without = content.scenarioHeads.map { it.id }.filter { it !in content.maps }
+        // The Battlefield modes are played on their own board, without a map.
+        assertTrue("$without", without.all { it.startsWith("bf-") || "battlefield" in it || "bf-" in it })
+        assertEquals(61, content.scenarioHeads.count { it.id.startsWith("mb-") && it.id in content.maps })
+        for ((id, map) in maps) {
+            assertEquals(id, map.page, content.drawingSource(id)!!.first)
+            assertTrue(id, content.drawingRatio(id)!! in 0.2f..5f)
+        }
+        assertNull(content.drawingRatio("map/mb-core/no-such-scenario/0"))
+        assertNull(content.drawingRatio("map/${content.maps.keys.first()}/99"))
+        assertNull(content.drawingRatio("cg-core/3/reverse"))
+    }
+
+    @Test
+    fun `everything on the maps has a name, a sign and a place`() {
+        for ((id, map) in maps) {
+            for (tile in map.tiles) {
+                assertTrue("$id ${tile.back}", tileKind(content, tile.back).cs!!.isNotBlank())
+                assertTrue("$id ${tile.back}", content.backPicture(tile.back)!! in content.pictures.pictures)
+                assertTrue("$id ${tile.ids}", tile.ids.all { content.tile(it) != null })
+                // A tile reaches 2.6 field radii to the sides and 2.5 up and down from its middle.
+                assertTrue("$id ${tile.at}", tile.at[0] in 2.5f..map.width - 2.5f && tile.at[1] in 2.4f..map.height - 2.4f)
+            }
+            val signs = zoneSigns(map.zones)
+            assertEquals("$id $signs", signs.size, signs.distinct().size)
+            for (mark in map.marks) {
+                assertEquals("$id ${mark.kind}", if (mark.kind == MarkKind.GATE) 2 else 1, mark.at.size)
+                // The books print the Monoliths on the field right beside their tile.
+                for (place in mark.at) assertTrue("$id: a ${mark.kind} lies off the map", map.tiles.any { hypot(it.at[0] - place[0], it.at[1] - place[1]) < 3.1f })
+            }
+        }
+    }
+
+    @Test
+    fun `no two tiles of a map cover each other`() {
+        for ((id, map) in maps) for (first in map.tiles) for (second in map.tiles) {
+            if (first !== second) assertTrue("$id: ${first.at} and ${second.at}", hypot(first.at[0] - second.at[0], first.at[1] - second.at[1]) > 4.4f)
+        }
+    }
+
+    private fun drawing() = compose.onNode(hasContentDescription("při pohledu shora", substring = true) and hasAnyAncestor(hasTestTag("list")))
+
+    private fun openScenario(title: String) {
+        open(Tab.SCENARIOS)
+        tap(title)
+        compose.onAllNodes(hasScrollToNodeAction() and hasTestTag("list")).onFirst().performScrollToNode(hasContentDescription("při pohledu shora", substring = true))
+    }
+
+    private fun inViewer(text: String, substring: Boolean = false) = compose.onAllNodes(hasText(text, substring) and hasAnyAncestor(hasTestTag("viewer"))).fetchSemanticsNodes().size
+
+    @Test
+    fun `the map follows the number of players and can be enlarged`() {
+        openScenario("Dwarven Tunnels")
+        find("4× blízký podzemní (IV-V)").assertExists()
+        find("Subterranean Gate (podzemní brána), spojuje dvě políčka").assertExists()
+        find("3 hráči")
+        press("3 hráči")
+        find("6× blízký podzemní (IV-V)").assertExists()
+        picture("map-three-players")
+        compose.onAllNodes(hasScrollToNodeAction() and hasTestTag("list")).onFirst().performScrollToNode(hasContentDescription("při pohledu shora", substring = true))
+        drawing().performClick()
+        compose.waitForIdle()
+        assertEquals(1, inViewer("Dwarven Tunnels: 3 hráči"))
+        assertEquals(1, inViewer("Naše vlastní schéma podle"))
+        picture("viewer-map")
+
+        val (smaller, larger) = listOf("Oddálit", "Přiblížit").map { compose.onNode(hasContentDescription(it)) }
+        smaller.assertIsNotEnabled()
+        repeat(5) { larger.performClick() }
+        compose.waitForIdle()
+        larger.assertIsNotEnabled()
+        smaller.assertIsEnabled()
+        picture("viewer-map-large")
+        val map = compose.onNode(hasContentDescription("Dwarven Tunnels: 3 hráči") and hasAnyAncestor(hasTestTag("viewer")))
+        compose.onNodeWithTag("viewer").performTouchInput { doubleClick() }
+        compose.waitForIdle()
+        smaller.assertIsNotEnabled()
+        map.assertExists()
+
+        // The page of the book opens above the picture, and closes first.
+        compose.onNode(hasText("s. ", substring = true) and hasAnyAncestor(hasTestTag("viewer"))).performClick()
+        compose.waitForIdle()
+        assertTrue(count("Dwarven Tunnels", substring = true) > 0)
+        picture("viewer-source")
+        back()
+        assertEquals(1, inViewer("Dwarven Tunnels: 3 hráči"))
+        back()
+        compose.onNodeWithTag("viewer").assertDoesNotExist()
+        find("6× blízký podzemní (IV-V)").assertExists()
+    }
+
+    @Test
+    fun `the enlarged view survives when the device is turned`() {
+        openScenario("Brave New World")
+        drawing().performClick()
+        compose.waitForIdle()
+        compose.activityRule.scenario.recreate()
+        waitFor { inViewer("Brave New World", substring = true) == 1 }
+        compose.onNode(hasContentDescription("Zavřít") and hasAnyAncestor(hasTestTag("viewer"))).performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("viewer").assertDoesNotExist()
+    }
+
+    @Test
+    fun `the introduction scenario has its map too`() {
+        open(Tab.SCENARIOS)
+        tap("Úvodní scénář")
+        find("Mapa").assertExists()
+        tap("Jak se mapa vykládá")
+        find("S1: Startovní dílek Nekropole.").assertExists()
+        picture("tutorial-map")
+    }
+}

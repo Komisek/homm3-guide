@@ -39,6 +39,7 @@ import cz.homm3guide.content.BlockKind
 import cz.homm3guide.content.Cite
 import cz.homm3guide.content.GuideTable
 import cz.homm3guide.ui.LocalGuide
+import cz.homm3guide.ui.drawings.Diagram
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.text
 

@@ -11,6 +11,8 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.Shape
 import cz.homm3guide.content.PictureShape
+import kotlin.math.cos
+import kotlin.math.sin
 import kotlin.math.sqrt
 
 /** Half the width of a hexagon that stands on its point, for a radius of one. */
@@ -25,6 +27,14 @@ val TILE_FIELDS: List<Offset> = listOf(
 
 /** Width and height of a tile in field radii. */
 val TILE_SIZE = Size(3 * sqrt(3f), 5f)
+
+/** The 18 corners of a tile in field radii, clockwise. Each of the six outer fields adds three of them. */
+val TILE_BORDER: List<Offset> = (0..5).flatMap { index ->
+    val direction = index * 60 - 60
+    listOf(-90, -30, 30).map { TILE_FIELDS[index + 1] + corner(direction + it) }
+}
+
+private fun corner(degrees: Int): Offset = Math.toRadians(degrees.toDouble()).let { Offset(cos(it).toFloat(), sin(it).toFloat()) }
 
 /** Adds a hexagon that stands on its point. [rx] and [ry] are its radius across and down, which only differ in a squeezed picture. */
 fun Path.addHexagon(center: Offset, rx: Float, ry: Float = rx) {
@@ -42,9 +52,14 @@ fun Path.addHexagon(center: Offset, rx: Float, ry: Float = rx) {
 private const val INSET = 0.985f
 
 private val TileOutline = GenericShape { size, _ ->
-    val rx = size.width / TILE_SIZE.width
-    val ry = size.height / TILE_SIZE.height
-    for (field in TILE_FIELDS) addHexagon(Offset(size.width / 2 + field.x * rx * INSET, size.height / 2 + field.y * ry * INSET), rx, ry)
+    val rx = size.width / TILE_SIZE.width * INSET
+    val ry = size.height / TILE_SIZE.height * INSET
+    TILE_BORDER.forEachIndexed { index, corner ->
+        val x = size.width / 2 + corner.x * rx
+        val y = size.height / 2 + corner.y * ry
+        if (index == 0) moveTo(x, y) else lineTo(x, y)
+    }
+    close()
 }
 
 private val PointedHexOutline = GenericShape { size, _ -> addHexagon(Offset(size.width / 2, size.height / 2), size.width / 2 / HALF_HEX, size.height / 2) }
