@@ -158,6 +158,9 @@ Every step of the setup names the parts to take, with a picture and a number. Th
 with its obstacles, and both together. It becomes `combat` in `kits.json`; the page of a Combat shows the parts with their place in the box. The Content Guide prints the ruins of the
 Walls and the Gate first and calls the standing side their reverse. The app shows the side that lies up at the start (`STANDING` in `kits.py`).
 
+What is the same for all players stands above their names only once. The heading then says whose it is: "What each player takes" for the parts of a player, "The shared pile for
+everybody" for the piles of the whole table (`isPersonal`).
+
 When something is left open, the app does not decide it. If a player has not chosen a Hero, all Heroes of the faction are shown, without a number. If a scenario
 gives "2 × Few of bronze units" and the faction has three such cards, all three are shown, again without a number.
 

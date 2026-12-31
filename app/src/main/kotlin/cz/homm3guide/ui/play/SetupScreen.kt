@@ -221,10 +221,13 @@ private fun StepBody(step: PlannedStep, session: GameSession, onChange: ((GameSe
     val take = first.take.filter { take -> step.parts.all { take in it.take } }
     val draw = first.draw.filter { id -> step.parts.all { id in it.draw } }
     val single = step.parts.singleOrNull()
+    // "2 cards" for each of several players must not read like "2 cards" for all of them, and a pile for all not like the share of one.
+    val (own, shared) = take.partition { single == null && it.isPersonal }
     val scenario = session.config.scenarioId
     Column(Modifier.fillMaxWidth().padding(start = 14.dp, end = 14.dp, bottom = 8.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         StepLines(lines)
-        StepTakes(take)
+        StepTakes(shared, stringResource(if (single == null) R.string.step_take_shared else R.string.step_take))
+        StepTakes(own, stringResource(R.string.step_take_each))
         if (single == null) {
             for (part in step.parts) PlayerPart(part.copy(lines = part.lines - lines.toSet(), take = part.take - take.toSet(), draw = part.draw - draw.toSet()), session, onChange)
         }
@@ -258,7 +261,7 @@ private fun PlayerPart(part: PlannedPart, session: GameSession, onChange: ((Game
         Column(Modifier.weight(1f).padding(top = 13.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Text(name, style = MaterialTheme.typography.titleSmall)
             StepLines(part.lines)
-            StepTakes(part.take, heading = false)
+            StepTakes(part.take, heading = null)
             StepDrawings(part.draw, null, null, maxWidth = 300.dp, heading = false)
         }
     }

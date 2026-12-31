@@ -76,6 +76,8 @@
     </plurals>
     <string name="back_to_game">Zpět do hry</string>
     <string name="step_take">Co vzít</string>
+    <string name="step_take_each">Co si vezme každý hráč</string>
+    <string name="step_take_shared">Společná zásoba pro všechny</string>
     <string name="step_place">Kam to patří</string>
     <string name="take_at_hand">Vyberte z toho, co už leží na stole.</string>
     <string name="setup_check">Kontrola: takhle vypadá hotový stůl</string>

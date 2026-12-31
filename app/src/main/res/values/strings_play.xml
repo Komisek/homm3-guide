@@ -74,6 +74,8 @@
     </plurals>
     <string name="back_to_game">Back to the game</string>
     <string name="step_take">What to take</string>
+    <string name="step_take_each">What each player takes</string>
+    <string name="step_take_shared">The shared pile for everybody</string>
     <string name="step_place">Where it goes</string>
     <string name="take_at_hand">Pick it from what already lies on the table.</string>
     <string name="setup_check">Check: this is how the table looks</string>

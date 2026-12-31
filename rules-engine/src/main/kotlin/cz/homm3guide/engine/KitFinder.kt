@@ -61,6 +61,9 @@ internal class KitFinder(private val content: ContentRepository, private val gam
         return groups.filter { it.parts.isNotEmpty() }.map { it.copy(parts = summed(it.parts)) }
     }
 
+    /** True when every player takes these parts for themselves. The words of a pile for everybody name fixed parts. */
+    fun isPersonal(take: Take, seat: Int?): Boolean = seat != null && take.kit.any { it !in COMMON }
+
     /** Equal parts become one with the sum of their numbers. */
     private fun summed(parts: List<KitPart>): List<KitPart> = parts.groupBy { it.copy(count = null) }.map { (part, all) ->
         part.copy(count = if (all.any { it.count == null }) null else all.sumOf { it.count!! })

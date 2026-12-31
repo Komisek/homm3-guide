@@ -61,12 +61,12 @@ private fun Marked(icon: String, label: String, content: @Composable () -> Unit)
     }
 }
 
-/** What to take. With several players, the parts below each name need no [heading]. */
+/** What to take. The parts below the name of a player need no [heading]. */
 @Composable
-fun StepTakes(take: List<PlannedTake>, heading: Boolean = true) {
+fun StepTakes(take: List<PlannedTake>, heading: String? = stringResource(R.string.step_take)) {
     if (take.isEmpty()) return
     Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
-        if (heading) StepHeading(stringResource(R.string.step_take))
+        if (heading != null) StepHeading(heading)
         for (item in take) TakeRow(item)
     }
 }

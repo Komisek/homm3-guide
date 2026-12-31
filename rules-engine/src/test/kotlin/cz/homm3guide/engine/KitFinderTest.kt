@@ -95,6 +95,23 @@ class KitFinderTest {
     }
 
     @Test
+    fun `what every player takes is told from the piles for the whole table`() {
+        // Catherine and Mutare need the same Statistic cards and one Magic Arrow each.
+        val plan = plan("mb-core/brave-new-world", castle, dungeon)
+        for (id in listOf("statistic-cards", "magic-arrow")) {
+            val (anna, petr) = plan.step(id).parts.map { it.take }
+            assertEquals(id, anna, petr)
+            assertTrue(id, anna.isNotEmpty() && anna.all { it.isPersonal })
+        }
+        // Every player takes some of the resource tokens, but the numbers are those of the pile.
+        assertTrue(plan.step("resources").parts.flatMap { it.take }.none { it.isPersonal })
+        for ((where, one) in allPlans()) {
+            for (part in one.parts.filter { it.seat == null }) assertTrue("$where: ${part.id}", part.take.none { it.isPersonal })
+            for (part in one.steps.filter { it.id in listOf("hero", "kit", "bf-kit", "models") }.flatMap { it.parts }) assertTrue("$where: ${part.id}", part.take.all { it.isPersonal })
+        }
+    }
+
+    @Test
     fun `without a Hero the choice is shown, without a number`() {
         val plan = plan("mb-core/monks-retreat", Seat("Anna", "Castle"), Seat("Petr"))
         val heroes = plan.step("hero").parts(0)

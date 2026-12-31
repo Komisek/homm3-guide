@@ -53,6 +53,24 @@ class SetupPagesWithoutPicturesTest : SetupPagesTest() {
     }
 
     @Test
+    fun `parts for each player are not mistaken for parts of the whole table`() {
+        // Both Heroes need the same Statistic cards, so they are listed only once.
+        openStep("statistic-cards")
+        find("2× Útok").assertExists()
+        assertEquals(1, count("2× Útok"))
+        assertEquals(1, count("Co si vezme každý hráč"))
+        assertEquals(0, count("Co vzít"))
+        picture("setup-each-player")
+    }
+
+    @Test
+    fun `a pile for the whole table is not called the part of a player`() {
+        openStep("resources")
+        assertEquals(1, count("Společná zásoba pro všechny"))
+        assertEquals(0, count("Co si vezme každý hráč"))
+    }
+
+    @Test
     fun `the map and the boards are drawn without pictures`() {
         openStep("map")
         find("1× S3: Hrad").assertExists()
