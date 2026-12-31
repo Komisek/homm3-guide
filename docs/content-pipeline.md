@@ -39,6 +39,8 @@ whose English original no longer exists.
 * every English and Czech pair holds the same numbers. Reviewed exceptions are listed in `content/number-exceptions.txt`;
 * all links lead somewhere;
 * no Czech text uses a word of `content/wrong-terms.txt`, for which the official Czech Rulebook has another one;
+* every unit, hero, town, tile, location, symbol, tray and part of the catalogue has a picture reference, every rectangle lies on an
+  existing page of an official document, and every scenario with a printed map has a drawn one (see [pictures.md](pictures.md));
 * the project holds no PDF, scan, photo or font. Screenshots of the app itself in `docs/screenshots` are the only pictures.
 
 With `--against DIR… --run N` it also compares our texts with the plain text of the official books and lists runs of N or
@@ -100,7 +102,9 @@ page of the PDF. Examples: `RB30` Core Rulebook p. 30, `AA3` Astrologers Answer 
 | `rulings.txt` | open points: what each text says, the possible readings, the preselected one |
 | `setup.txt`, `phrases.txt` | steps of the setup wizard and the sentences the engine fills in |
 | `storage.txt` | the example storage profile, see below |
-| `component-names.txt`, `tray-names.txt` | names of the headings in the Content Guides and of the tray groups, and the storage family they belong to |
+| `component-names.txt`, `tray-names.txt` | names of the headings in the Content Guides and of the tray groups, and the storage family they belong to; names of parts whose printed caption is wrong |
+| `component-slips.txt` | what is wrong on a page of a Content Guide |
+| `pictures/*` | where the pictures of the components are printed, maps of the scenarios, illustrations; described in [pictures.md](pictures.md) |
 | `locations.txt`, `symbols.txt` | map locations and symbols |
 | `products.txt`, `sources.txt`, `links.txt`, `groups.txt`, `tables.txt` | names and labels |
 | `unit-abilities.txt` | abilities whose printed icons were identified with the Rulebook; what stays unreadable on the official pictures |
@@ -145,6 +149,7 @@ Czech form, for example "Near Tile". Every other part keeps its printed name.
 
 * All texts are our own wording. Facts, numbers and names may be used, sentences of the rulebooks may not. Short quotes
   only where the exact word decides, marked as quotes.
-* No official artwork, card images, scans, component photos, PDF pages or logos.
+* No official artwork, card images, scans, component photos, PDF pages or logos. The content only says where the official documents
+  show a component; the app cuts the pictures out on the device when the user wants them.
 * Nothing is guessed. What the data marks as unknown or uncertain is shown that way.
 * The storage profile never says more than the records of phase 1.

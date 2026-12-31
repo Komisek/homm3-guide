@@ -17,4 +17,5 @@ source code, not this folder.** See [NOTICE](../NOTICE).
 * Write in your own words. Never copy a sentence from a rulebook, a card or a fan text.
 * Name the official document and page for every statement.
 * Leave unknown what the official documents do not say.
-* No pictures, scans or PDF files.
+* No pictures, scans or PDF files. `pictures/` holds only positions: which rectangle of which official page shows a component. See
+  [docs/pictures.md](../docs/pictures.md).

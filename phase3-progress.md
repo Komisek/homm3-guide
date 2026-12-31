@@ -1,0 +1,67 @@
+# Phase 3 progress: images, previews and graphics
+
+Started on 31 December 2026 from commit 198a6c4 (version 0.8.0). Target: version 0.9.0.
+
+This file is updated after every milestone. The final summary is at the end once the phase is done.
+
+## Milestones
+
+- [x] M0 Read the code, the analysis and the documentation. The baseline build is green (206 tests, 0 failed; Gradle had nothing to
+      do again, so these are the stored results of phase 2).
+- [x] M1 Crop map: generator, JSON, contact sheets, visual check, coverage
+- [x] M2 Sources: which wikis exist, their terms, which of them may be used
+- [ ] M3 Downloader, cache, settings, first-run card, zoomable viewer
+- [ ] M4 Our own graphics: maps of the scenarios, player area, turn and round, combat, setup
+- [ ] M5 Pictures and diagrams in all parts of the app
+- [ ] M6 Tests
+- [ ] M7 Documentation, version 0.9.0, final build and check of the APK
+
+## Notes
+
+### M0: what the official PDFs look like (checked on 31 December 2026)
+
+- 29 English PDFs, 261.6 MB in total. All pages of all files are upright (rotation 0), without a separate crop box, and
+  start at the point 0, 0. All are A4, except the Trays Guide of box 2 (578 x 811 points).
+- Five local copies (the guides of Stronghold, Conflux, Cove, Naval Battles and Stretch Goals Crystal) have other bytes than the
+  files on the publisher's server. The published files were downloaded once each and compared: their SHA-256 values are those of
+  the registry, and the texts, the places of all pictures and the dates of change are the same as in the local copies. The crop
+  map is made from the published files.
+
+### M1: the crop map
+
+Generator: `tools/measure_pictures.py` (positions from the PDFs), `tools/build_content.py` (`pictures.json`, `figures.json`, `maps.json`), checked by
+`tools/check_content.py` and `PicturesTest`. Everything about the format is in `docs/pictures.md`.
+
+Coverage: 2194 pictures of 28 documents (one of the 29, Astrologers Answer, has none that would help).
+
+| Entries | With an official picture |
+|---|---|
+| Units | 198 of 198 |
+| Heroes | 64 of 64 |
+| Towns, buildings | 10 of 10, 70 of 70 |
+| Map tiles | 107 of 107 |
+| Locations | 70 of 70 |
+| Symbols | 55 of 55 |
+| Parts of the catalogue (cards, tokens, boards, books, dice, cubes, models) | 1397 of 1397 |
+| Trays, compartments | 5 of 5, 132 of 132 |
+| Scenarios with a printed map, drawn from data | 65 of 65 (61 Mission Book, 3 tournament, 1 introduction), 77 layouts, 793 tiles |
+
+Visual checks, all on 31 December 2026:
+
+- Contact sheets of **all** pictures, not only of samples, from all 28 documents: units, unit backs, heroes, tiles, towns, buildings, locations,
+  symbols, 200 figures, 1397 parts of the catalogue (15 sheets), 7 leaflets, 5 trays with all codes. 25 figures contained a line of text or
+  cut something off; they were corrected and looked at again.
+- The disagreements between names and pictures were wrong captions of the publisher (8 pages). The names now follow the pictures, with a note.
+- All 77 maps were drawn from the data and laid over the printed pages.
+- The same 2194 rectangles were rendered with PDFium, the engine of Android. The fingerprints agree: the mean difference per part is at most 0.45 of 16.
+
+Exceptions, explained in `docs/pictures.md`: Pack sides (official only as thumbnails for 49 units), models of the 21 core units (only in the
+tray pictures), no map for three players in "The Realm of Chaos".
+
+### M2: sources besides the publisher
+
+- **HoMM3 Board Game Wiki** (https://en.homm3bg.wiki/): the only wiki found for the board game. Fan project; no licence and no terms of use stated, neither on its
+  pages nor in its repository. Used only for the 75 Pack sides, by address and on request, with credits and with this fact stated openly.
+- **BoardGameGeek**: its terms could not be read by our reader (HTTP 403) and it shuts out automated clients. Permission is not established, so it is not used.
+- The wiki has no pictures of models. So the 21 unit models of the core box are shown only in the official tray pictures.
+- Details and links: `docs/pictures.md`, section "Sources".

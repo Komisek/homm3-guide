@@ -1,0 +1,159 @@
+# Pictures
+
+The app shows two kinds of pictures.
+
+* **Our own drawings**: icons, diagrams and the maps of the scenarios. They are drawn by the app from data in this repository.
+* **Pictures of the game**: cards, tiles, tokens, boards and models. They belong to Archon Studio. **Neither this repository nor the
+  APK holds any of them.** The app holds a *crop map*: a list of rectangles on the pages of the publisher's own PDF files. When the
+  user asks for the pictures, the device downloads these PDFs from the publisher, cuts the rectangles out and deletes the PDFs.
+
+`tools/check_content.py` stops when a PDF, picture or font gets into the project outside of `docs/screenshots`.
+
+## Files
+
+| File | Made by | Content |
+|---|---|---|
+| `content/pictures/measured.json` | `tools/measure_pictures.py` | every picture of the 29 official documents that the tool can find or is told to cut out: page, rectangle in points, outline, fingerprint; the tiles of all printed maps |
+| `content/pictures/wiki-measured.json` | `tools/measure_wiki.py` | size and fingerprint of the pictures from the community wiki |
+| `content/pictures/figures.txt` | by hand | illustrations of the books, and where the app shows them |
+| `content/pictures/symbols.txt` | by hand | printed symbols |
+| `content/pictures/trays.txt` | by hand | tray pictures and the place of every compartment |
+| `content/pictures/maps.txt`, `tile-looks.txt` | by hand | which tiles on a printed map belong to which scenario; which bitmap shows which tile |
+| `content/pictures/sites.txt`, `wiki.txt` | by hand | web sites besides the publisher's, and which of their files the app may load |
+| `app/src/main/assets/content/pictures.json`, `figures.json`, `maps.json` | `tools/build_content.py` | what the app reads. The entries of `units.json`, `tiles.json` and the others name their pictures in `pics` |
+
+### Making the crop map again
+
+The normal build needs neither the PDFs nor extra Python packages, because the measured positions are committed. To measure again:
+
+```
+python3 -m venv .venv && .venv/bin/pip install PyMuPDF numpy pillow
+.venv/bin/python -I tools/measure_pictures.py FOLDER_WITH_PDFS          # about half a minute
+.venv/bin/python -I tools/measure_wiki.py FOLDER_WITH_WIKI_PICTURES
+./gradlew generateContent checkContent
+```
+
+The first tool takes only files whose SHA-256 stands in `analysis/data/sources.json`. Both have `--check`, which compares with the
+committed file and writes nothing. Keep the folders outside of the project or in the ignored `work/`.
+
+## Page numbers
+
+There are three ways to count pages, so be careful:
+
+| Where | Counts from | Page 1 of the Rulebook is |
+|---|---|---|
+| number printed on the page, citations, `#page=` in links, `measured.json`, ids of pictures (`rulebook/1/...`) | 1 | 1 |
+| position of the page in the PDF file | 1 | 1 |
+| `page` in `pictures.json`, `PdfRenderer.openPage(index)`, PyMuPDF | **0** | **0** |
+
+In all official books the printed number equals the position in the file, because the publisher counts the cover as page 1. That
+was compared for every document. Only `pictures.json` counts from zero, since the app hands the number to `PdfRenderer` as it is.
+
+## Rectangles
+
+* `measured.json` and the authored files use points (1/72 inch) of the page **as a reader shows it**: the origin is the top left
+  corner, x runs to the right and y downwards. PDF files themselves count y from the bottom.
+* `pictures.json` holds `at: [left, top, right, bottom]` in 1/10000 of the width and height of the page, from the same corner. The app
+  multiplies them with the size that it draws the page in, so the values do not depend on a resolution.
+* **Rotated pages.** A PDF page can ask to be turned by 90, 180 or 270 degrees. PyMuPDF and `PdfRenderer` both report and draw the page
+  after this rotation, and the rectangles refer to that turned page too. At the moment no page of an official document is
+  rotated, none has a separate crop box, and all start at the point 0, 0.
+* All pages have A4 size, except those of the Trays Guide of box 2 (578.3 × 810.7 points). `size` of a document in `pictures.json` says so.
+* A page is drawn with `scale` pixels per point: 2.5 as a rule. The pictures of the cards lie in the PDFs with at most 2.1 pixels
+  per point, so more would not show more. Symbols use 8, trays 4.
+* The pixels of a picture are `floor(top) until ceil(bottom)` and the same from left to right.
+* `shape` is the outline: `rect` (the default), `tile` (seven fields), `circle`, `hex` or `free`. Parts with a free form lie on white.
+
+## Fingerprints
+
+If the publisher replaces a PDF by a new edition, old rectangles could cut out something else. So every picture has a fingerprint, `print`:
+the picture is divided into 8 × 8 parts, and each part gives one hexadecimal digit for its mean brightness (0.299 red + 0.587 green +
+0.114 blue, divided by 16). `tools/h3g/look.py` and the app calculate it in the same way.
+
+A file with the registered SHA-256 is taken as it is. For any other file the app compares every picture with its fingerprint. The PDF engines
+of Android (PDFium) and of the measuring tool (MuPDF) draw slightly differently, so small differences are normal. Measured on 31 December
+2026 with 2194 pictures: the mean difference per part is 0.05 in the middle and 0.45 at most, and no single part differs by more than 2.
+Two different pictures differ by 2.2 in the middle.
+
+When a document has changed: put the new file into the folder, register its SHA-256 and page count, run the measuring tool, look at contact sheets
+of the new crops, and raise `PICTURE_FORMAT` in `tools/build_content.py` if the format of the crop map changes.
+
+## What has a picture
+
+`tools/check_content.py` prints the coverage, and `PicturesTest` fails when an entry has none.
+
+| Entries | With a picture |
+|---|---|
+| Units (faction, neutral, summoned, Creature Bank, War Machine cards) | 198 of 198 |
+| Heroes | 64 of 64, with the other side of the card |
+| Towns and their buildings | 10 of 10 and 70 of 70, with the reverse sides |
+| Map tiles | 107 of 107, with the reverse sides |
+| Locations | 70 of 70 |
+| Symbols | 55 of 55 |
+| Parts of the catalogue: cards, tokens, boards, books, dice, cubes, models | 1397 of 1397 |
+| Trays and their compartments | 5 of 5 and 132 of 132 |
+| Scenarios with a printed map | 65 of 65 (61 of the Mission Books, 3 of the Tournament Book, the Introduction Scenario) |
+
+Known limits:
+
+* **Pack sides.** The Content Guides show only the Few side of the Unit cards. The leaflet of the Regular Stretch Goals shows both sides for
+  the units of seven factions, but each card is only about 75 pixels wide. The app shows the leaflet as the official picture and can load larger pictures from the
+  community wiki, see below. For the units of Stronghold, Conflux and Cove there is no official picture of the Pack side.
+* **Unit models of Castle, Necropolis and Dungeon.** The Content Guide of the core box shows only the six Hero models. The unit models are visible in the
+  pictures of the Trays Guide.
+* **"The Realm of Chaos"** allows two to four players, but the book prints maps for two and for four only. The app says so for three players.
+* **Wrong captions.** Eight captions of the Content Guides do not fit the picture above them. The name in the app then follows the picture, and
+  a note (`content/component-slips.txt`) says what is printed.
+* **Dice.** The booklet of the Introduction Scenario swaps the colours of the Resource and Treasure dice. Its picture is not used; the ones from the Rulebook and
+  the Content Guide agree.
+* The Attack dice, cubes and some tokens are the publisher's renderings, not photos.
+
+### How the pictures were checked
+
+All pictures were cut out, put on contact sheets with their names, and looked at on 31 December 2026: 198 units, 64 heroes, 107 tiles, 70
+buildings, 10 town boards, 92 pictures of locations, 30 card backs, 55 symbols, 200 figures and 1397 parts of the catalogue, from
+all 28 documents. Figures that contained a line of text or cut something off were corrected and checked again. The same
+crops were then made with PDFium, the engine of Android, and compared with the fingerprints. The tiles of the 77 printed maps were drawn from the
+data and laid over the printed pages.
+
+## Maps of the scenarios
+
+`maps.json` holds one map for each printed layout. Lengths are in field radii. A field is a hexagon that stands on a corner, so its
+neighbours lie at (±√3, 0) and (±√3/2, ±1.5). A tile is a field with its six neighbours.
+
+The positions of the tiles were read from the vector data of the Mission Books and lie exactly as printed. `turn` is only set where the book
+prints a tile turned (three tiles). Tiles that the book prints face down have no orientation in the data: you decide how to turn them when you
+discover them. Where a book marks only the tile and not the field, the map says so below the drawing.
+
+## Sources
+
+### Official documents (first choice)
+
+28 of the 29 English PDFs that the publisher offers at `archon-studio.com/files/manuals/homm/` hold pictures that the app uses, 255 MB in total. The cut-out pictures take
+about 82 MB on the device. The base game alone needs 42 MB of downloads. The addresses, sizes and SHA-256 values come from `analysis/data/sources.json`.
+
+### Community wiki (for the Pack sides)
+
+[HoMM3 Board Game Wiki](https://en.homm3bg.wiki/), read on 31 December 2026:
+
+* A fan project, "in no way official or affiliated with Archon Studio". It exists in English, Polish, Spanish and French. Its source is the
+  public repository [Mirzipan/Homm3_BG_Database](https://github.com/Mirzipan/Homm3_BG_Database), and GitHub Pages serves it.
+* **It states no licence and no terms of use**, neither on its pages nor in the repository. The card pictures are © Archon Studio in any case. The wiki credits
+  "FlatPanda" for its visual references.
+* Nothing on the pages that were read forbids linking to the pictures, and there is no `robots.txt`.
+* It has no photos of models.
+
+The app uses it for one gap only: the 75 Pack sides, 8.9 MB. They are a choice of their own in the download, labelled as pictures of a fan site, with
+the credits next to them. Each picture is loaded by its address, from the site itself; nothing of it is copied into this project. If the site ever
+asks us to stop, delete `content/pictures/wiki.txt` and `sites.txt` and build the content again.
+
+### BoardGameGeek (not used)
+
+Its pages with the terms of use and the terms of the API refused our automated reader (HTTP 403), and its `robots.txt` shuts out several automated clients and
+forbids the paths of the API. We could not establish that an app may load pictures from the gallery, so it does not. The
+pictures there belong to the people who uploaded them.
+
+### Others
+
+No other wiki for the board game was found. Fan-made rulebooks, mission books and map editors exist, but the official documents already cover what they could
+add, so they were not used for pictures.
