@@ -35,6 +35,10 @@ SINGULAR = {"Cerberi": "Cerberus", "Pit Lords": "Pit Lor", "Efreet": "Efreeti", 
             "Elves": "Elf", "Pegasi": "Pegasus", "Magi": "Mage", "Seamen": "Seaman", "Lizardmen": "Lizardman", "Phoenixes": "Phoenix", "Nixes": "Nix",
             "Sorceresses": "Sorceress", "Mummies": "Mummy", "Dragon Flies": "Dragon Fly", "Ballista": "Balista", "Satyrs": "Satyr"}
 
+# Models whose names in the Trays Guides and in the Content Guides differ. There is one yellow Hero, who is Tarnum.
+TRAY_MODELS = {"Tarnum Hero": "Hero Miniature", "Random Town": "Random City Miniature",
+               "Temple of Sea": "Temple of the Sea Miniature"}
+
 
 def signs(town: dict) -> list[tuple[str, bool, int]]:
     """For every Building tile: its kind, whether it holds two buildings, and the place of its front in the row of the guide."""
@@ -76,6 +80,23 @@ class Kits:
         if rest:
             raise ContentError(f"components.json: no unit card has the models {rest}")
 
+    def in_tray(self, cavity: dict, unit: dict | None) -> list[str]:
+        """
+        The pictures of the model in a compartment of a tray. No guide says which of the two Heroes of a faction stands where, so there are both.
+        The guides show no single models of the units of the base game.
+        """
+        if unit is not None:
+            return [unit["model"]] if "model" in unit else []
+        own = self.files["kits"]["factions"].get(cavity.get("group"))
+        if cavity["kind"] == "hero" and own is not None:
+            return [m["pic"] for m in own["models"]]
+        name = cavity["content"].replace(" (inferred)", "")
+        name = TRAY_MODELS.get(name, f"{name} Miniature")
+        found = [i["pics"][0] for _, _, i in self.items if self._printed(i) == name]
+        if len(found) != 1:
+            raise ContentError(f"trays.json: {len(found)} parts of the catalogue are called '{name}'")
+        return found
+
     # ------------------------------------------------------------------ parts
 
     @staticmethod
@@ -106,10 +127,20 @@ class Kits:
             raise ContentError(f"units.json: the Neutral Unit decks have {parts} cards, the guide counts {self.sections['core/neutral-unit-p8']['total']}")
         return parts
 
+    def _ai_kinds(self) -> list[dict]:
+        """The three kinds of AI cards that a scenario counts. The sign at the bottom of a card tells them apart (Rulebook p33, "Card Type")."""
+        kinds = [("Attack|Defense", "Might cards, helmet at the bottom", "karty síly, dole přilba"), ("Cast a spell", "Magic cards, hat at the bottom", "karty magie, dole klobouk"),
+                 ("Use a skill", "Skill cards, square cap at the bottom", "karty dovednosti, dole čtvercová čepice")]
+        cards = self.sections["core/ai-hero-card-p7"]["items"]
+        groups = [(en, cs, [i for i in cards if re.match(names, self._printed(i))]) for names, en, cs in kinds]
+        if sum(len(found) for _, _, found in groups) != len(cards):
+            raise ContentError("components.json: an AI card belongs to no kind")
+        return [self._part(found[0]["pics"][0], localized(en, cs), sum(i["count"] for i in found)) for en, cs, found in groups]
+
     def words(self, text: str, where: str) -> dict:
         """
         The last cell of a "take" line: section ids (all their parts), "=" and a section id (one deck), picture ids (with "*2" for another
-        number than in the box), or words that depend on the game.
+        number than in the box), "ai-kinds", "neutral-decks", "black-cube", or words that depend on the game.
         """
         parts, kit = [], []
         for word in text.split():
@@ -118,6 +149,8 @@ class Kits:
                 kit.append(word)
             elif word == "neutral-decks":
                 parts += self._neutral_decks()
+            elif word == "ai-kinds":
+                parts += self._ai_kinds()
             elif word == "black-cube":
                 parts.append(self._part(self._find("core", "Neutral Acrylic Cubes")["pics"][0], localized("black cube", "černá kostička"), 1))
             elif word.startswith("=") and word[1:] in self.sections:
@@ -171,7 +204,8 @@ class Kits:
             "build": [self._item(self._find(product, f"Build {name}"))],
             "population": [self._item(self._find(product, f"Population {name}"))],
             "spell-book": [self._item(self._find(product, f"Spell Book {name}", f"Spells Book {name}"))],
-            "models": [self._item(self._find(product, f"{name} Hero Miniature ({letter})")) for letter in "AB"],
+            # One of the two, so there is no number.
+            "models": [self._part(m["pics"][0], m["name"], None) for m in (self._find(product, f"{name} Hero Miniature ({letter})") for letter in "AB")],
         }
 
     def _hero(self, hero: dict) -> dict:

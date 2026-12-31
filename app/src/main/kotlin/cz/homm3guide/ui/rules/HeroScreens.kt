@@ -13,6 +13,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
@@ -22,6 +23,7 @@ import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
 import cz.homm3guide.content.Hero
 import cz.homm3guide.content.Link
+import cz.homm3guide.engine.startingDeck
 import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.components.Banner
 import cz.homm3guide.ui.components.Bullet
@@ -42,6 +44,11 @@ import cz.homm3guide.ui.components.containsWords
 import cz.homm3guide.ui.components.relatedLinks
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.PartPictures
+import cz.homm3guide.ui.pictures.PictureHint
+import cz.homm3guide.ui.pictures.PictureRow
+import cz.homm3guide.ui.pictures.Thumb
+import cz.homm3guide.ui.pictures.shownAs
 
 @Composable
 fun HeroList() {
@@ -56,6 +63,7 @@ fun HeroList() {
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 FilterField(query, { query = it }, stringResource(R.string.hero_filter))
                 FilterChips(guide.content.factions.map { it.first }, faction, { guide.faction(it).orEmpty() }, { faction = it })
+                PictureHint(guide.content.heroes.filter { guide.filter.fits(it.product) }.mapNotNull { it.pics.firstOrNull() })
             }
         }
         if (shown.isEmpty()) item("empty") { EmptyNote(stringResource(R.string.nothing_matches)) }
@@ -75,11 +83,15 @@ fun HeroRow(hero: Hero) {
         title = hero.name,
         onClick = { navigator.open(Route.Hero(hero.id)) },
         subtitle = listOfNotNull(hero.heroClass, hero.specialty, stringResource(R.string.not_owned).takeIf { !owned }).joinToString(" · "),
-        icon = if (hero.isMagic) "wand" else "sword",
+        leading = { HeroThumb(hero, muted = !owned) },
         muted = !owned,
         values = { HeroStats(hero) },
     )
 }
+
+/** The card of a Hero, or the sign for might or magic while the picture is not there. */
+@Composable
+fun HeroThumb(hero: Hero, muted: Boolean = false) = Thumb(hero.pics.shownAs(hero.name), if (hero.isMagic) "wand" else "sword", width = 64.dp, height = 48.dp, muted = muted)
 
 /** Attack, Defense, Power, Knowledge: the numbers printed on the Hero card. */
 @Composable
@@ -106,6 +118,11 @@ fun HeroScreen(id: String) {
                 ProductTags(listOf(hero.product))
             }
         }
+        val other = hero.otherSide?.let(guide.content::hero)
+        item("card") {
+            val sides = listOfNotNull(hero.pics.shownAs(hero.name), other?.let { it.pics.shownAs(stringResource(R.string.hero_other_card, it.name)) })
+            PictureRow(sides, height = 150.dp, icon = "helmet", showTitles = true)
+        }
         item("stats") {
             Panel {
                 BigStatRow {
@@ -119,11 +136,7 @@ fun HeroScreen(id: String) {
         item("deck") {
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 SectionTitle(stringResource(R.string.hero_deck))
-                Bullet("${hero.attack} × ${stringResource(R.string.attack)}")
-                Bullet("${hero.defense} × ${stringResource(R.string.defense)}")
-                Bullet("${hero.power} × ${stringResource(R.string.power)}")
-                Bullet("${hero.knowledge} × ${stringResource(R.string.knowledge)}")
-                Bullet(stringResource(R.string.hero_arrows, hero.magicArrows))
+                PartPictures(remember(guide.content, hero) { startingDeck(guide.content, hero) }, "might-magic-cards")
                 Bullet(stringResource(R.string.hero_ability, hero.ability))
                 Bullet(stringResource(R.string.hero_specialty, hero.specialty))
                 Text(
@@ -132,11 +145,10 @@ fun HeroScreen(id: String) {
                 )
             }
         }
-        val other = hero.otherSide?.let(guide.content::hero)
         if (other != null) {
             item("other") {
                 SectionTitle(stringResource(R.string.hero_other_side))
-                NavRow(other.name, onClick = { navigator.open(Route.Hero(other.id)) }, subtitle = other.heroClass, icon = if (other.isMagic) "wand" else "sword")
+                NavRow(other.name, onClick = { navigator.open(Route.Hero(other.id)) }, subtitle = other.heroClass, leading = { HeroThumb(other) })
                 if (!hero.pairVerified) Text(stringResource(R.string.hero_pair_unverified), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }

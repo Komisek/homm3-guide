@@ -5,6 +5,8 @@ package cz.homm3guide.ui.boxes
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
@@ -23,12 +25,14 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
 import cz.homm3guide.content.BlockKind
 import cz.homm3guide.content.Confidence
 import cz.homm3guide.content.PackingOrder
 import cz.homm3guide.content.StorageBox
+import cz.homm3guide.content.StorageFamily
 import cz.homm3guide.content.StorageProfile
 import cz.homm3guide.content.StorageUnit
 import cz.homm3guide.content.Tray
@@ -38,6 +42,7 @@ import cz.homm3guide.ui.components.Banner
 import cz.homm3guide.ui.components.BlockList
 import cz.homm3guide.ui.components.Expandable
 import cz.homm3guide.ui.components.GridTile
+import cz.homm3guide.ui.components.GuideIcon
 import cz.homm3guide.ui.components.IconBadge
 import cz.homm3guide.ui.components.Missing
 import cz.homm3guide.ui.components.NavRow
@@ -50,8 +55,15 @@ import cz.homm3guide.ui.components.Tag
 import cz.homm3guide.ui.components.TagRow
 import cz.homm3guide.ui.components.TileGrid
 import cz.homm3guide.ui.components.asTitle
+import cz.homm3guide.ui.drawings.Drawing
+import cz.homm3guide.ui.drawings.drawingText
+import cz.homm3guide.ui.drawings.trayId
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.PictureHint
+import cz.homm3guide.ui.pictures.Shown
+import cz.homm3guide.ui.pictures.Thumb
+import cz.homm3guide.ui.pictures.shownAs
 import cz.homm3guide.ui.text
 
 /** First screen of the tab: finding a component, the boxes of the storage profile, the trays. */
@@ -85,6 +97,7 @@ fun BoxesHome() {
             }
         }
         items(guide.profile.boxes, key = { "box/${it.id}" }) { box -> BoxCard(box) { navigator.open(Route.Box(box.id)) } }
+        item("hint") { PictureHint(guide.profile.families.mapNotNull { familyPicture(it.family)?.id } + guide.content.trays.mapNotNull { it.pic }) }
         item("more") {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 SectionTitle(stringResource(R.string.boxes_more))
@@ -105,11 +118,12 @@ fun BoxesHome() {
             }
         }
         items(guide.content.trays, key = { "tray/${it.id}" }) { tray ->
+            val title = trayTitle(tray)
             NavRow(
-                title = trayTitle(tray),
+                title = title,
                 onClick = { navigator.open(Route.Tray(tray.id)) },
                 subtitle = pluralStringResource(R.plurals.tray_count, tray.cavities.size, tray.cavities.size),
-                icon = "tray",
+                leading = { Thumb(listOfNotNull(tray.pic).shownAs(title), "tray", width = 72.dp, height = 48.dp) },
             )
         }
     }
@@ -139,7 +153,20 @@ private fun BoxCard(box: StorageBox, onClick: () -> Unit) {
                     style = MaterialTheme.typography.labelMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
+                Glance(LocalGuide.current.profile.families.filter { it.box == box.id })
             }
+        }
+    }
+}
+
+/** Small pictures or icons of all that lies in a box. The page of the box says it in words. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun Glance(families: List<StorageFamily>) {
+    FlowRow(Modifier.clearAndSetSemantics {}, horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        for (family in families.map { it.family }.distinct()) {
+            val icon = familyIcon(family)
+            Thumb(familyPicture(family), icon, width = 48.dp, height = 34.dp) { GuideIcon(icon, size = 20.dp, tint = MaterialTheme.colorScheme.outline) }
         }
     }
 }
@@ -170,7 +197,8 @@ private fun LazyListScope.places(title: Int, units: List<StorageUnit>) {
             Text(text(unit.title).asTitle(), style = MaterialTheme.typography.titleMedium)
             UnitTags(unit)
             if (unit.blocks.isNotEmpty()) BlockList(unit.blocks)
-            if (unit.confidence == Confidence.USER) UnitFamilies(unit)
+            Contents(LocalGuide.current.profile.families.filter { unit.id in it.units })
+            TrayView(unit)
         }
     }
 }
@@ -185,11 +213,12 @@ private fun UnitTags(unit: StorageUnit) {
     }
 }
 
-/** What a place holds, in words. */
+/** A tray for models from above. */
 @Composable
-private fun UnitFamilies(unit: StorageUnit) {
-    val families = LocalGuide.current.profile.families.filter { unit.id in it.units }
-    Text(families.map { text(it.title) }.joinToString(", "), style = MaterialTheme.typography.bodyMedium)
+private fun TrayView(unit: StorageUnit) {
+    val id = trayId(unit.tray ?: return)
+    val words = drawingText(id)
+    Drawing(Shown(id, words), words, maxWidth = 420.dp)
 }
 
 @Composable
@@ -222,7 +251,12 @@ fun PlaceScreen(id: String) {
         }
         if (unit.blocks.isNotEmpty()) item("blocks") { BlockList(unit.blocks) }
         unit.tray?.let { tray ->
-            item("tray") { OutlinedButton(onClick = { navigator.open(Route.Tray(tray)) }, modifier = Modifier.fillMaxWidth()) { Text(stringResource(R.string.place_tray_open)) } }
+            item("tray") {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    TrayView(unit)
+                    OutlinedButton(onClick = { navigator.open(Route.Tray(tray)) }, modifier = Modifier.fillMaxWidth()) { Text(stringResource(R.string.place_tray_open)) }
+                }
+            }
         }
         if (families.isNotEmpty()) item("title") { SectionTitle(stringResource(R.string.place_contents)) }
         items(families, key = { "family/${it.box}/${it.family}" }) { family ->
@@ -231,7 +265,7 @@ fun PlaceScreen(id: String) {
                     title = text(family.title),
                     onClick = { navigator.open(Route.Component(family.family)) },
                     subtitle = family.recognise?.let { text(it).asTitle() },
-                    icon = familyIcon(family.family),
+                    leading = { FamilyThumb(family.family) },
                 )
                 if (family.confidence == Confidence.USER) {
                     TextButton(onClick = { changing = family.family }, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.place_change)) }

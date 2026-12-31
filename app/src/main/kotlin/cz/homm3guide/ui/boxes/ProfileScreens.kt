@@ -63,7 +63,7 @@ fun GapsScreen() {
                 }
             }
             items(without, key = { "without/${it.id}" }) { kind ->
-                NavRow(text(kind.name), onClick = { navigator.open(Route.Component(kind.id)) }, icon = familyIcon(kind.id))
+                NavRow(text(kind.name), onClick = { navigator.open(Route.Component(kind.id)) }, leading = { FamilyThumb(kind.id) })
             }
         }
         for ((box, gaps) in profile.gaps.groupBy { it.box }) {
@@ -140,7 +140,7 @@ fun ProfileScreen() {
                 title = guide.profile.kind(place.family)?.let { text(it.name) } ?: place.family,
                 onClick = { changing = place.family },
                 subtitle = "${place.box} › ${place.place}",
-                icon = familyIcon(place.family),
+                leading = { FamilyThumb(place.family) },
             )
         }
     }

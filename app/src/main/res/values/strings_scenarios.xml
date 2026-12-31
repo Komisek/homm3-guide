@@ -71,6 +71,7 @@
     <string name="starting_bonus">Bonus</string>
     <string name="not_printed">not printed in the book</string>
     <string name="scenario_special">Special components</string>
+    <string name="scenario_parts">Special components: pictures, numbers and places</string>
     <string name="scenario_max_level">up to level %d</string>
     <string name="phase_before">Before the start</string>
     <string name="phase_during">Special rules</string>

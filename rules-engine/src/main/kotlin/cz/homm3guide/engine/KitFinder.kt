@@ -35,6 +35,13 @@ internal class KitGame(
     val level: Int = 1,
 )
 
+/** The cards of the first deck of a [hero], with their numbers. */
+fun startingDeck(content: ContentRepository, hero: Hero): List<KitPart> {
+    val game = KitGame(listOf(KitSeat(LText.same(hero.name), hero.faction, hero)), book = "")
+    val cards = Take("might-magic-cards", label = LText(""), kit = listOf("statistics", "magic-arrow", "ability", "specialty-1"))
+    return KitFinder(content, game, emptySet()).groups(cards, 0).flatMap { it.parts }
+}
+
 /**
  * Turns the words of the setup steps into single parts with pictures, and into the ids of our drawings (docs/pictures.md describes both).
  * What the scenario or the players leave open is not decided here: then there are all possible parts without a number, or none.

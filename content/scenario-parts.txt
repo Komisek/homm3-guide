@@ -1,0 +1,224 @@
+# The parts of a scenario that no other step of the setup shows, with the pictures and places in the box for the step "Extra components".
+# What the step on the map, the shared decks or the tokens puts on the table is not repeated. Free choices, such as "one unused faction",
+# stay words. The builder checks that every name stands in the text of the same scenario and that the boxes hold so many.
+#
+# First the kinds of parts: kind | storage family | English | Czech. "token / tokens": the first form stands after a number.
+heroes | models | Hero model for an enemy / Hero models for the enemies | figurka hrdiny pro nepřítele / figurky hrdinů pro nepřátele
+army | unit-cards | Unit cards for the enemies | karty jednotek pro nepřátele
+neutral | neutral-cards | Neutral Unit cards of this scenario | karty neutrálních jednotek pro tento scénář
+summoned | unit-cards | Summoned Unit cards | karty přivolaných jednotek (Summoned Units)
+spells | might-magic-cards | Spell cards for the AI | karty kouzel pro AI
+skill | might-magic-cards | card for the skill of the AI | karta jako dovednost AI
+cards | might-magic-cards | other cards | další karty
+bonus | might-magic-cards | cards for the starting bonus | karty pro počáteční bonus
+bonus-units | unit-cards | Unit cards for the starting bonus | karty jednotek pro počáteční bonus
+war-machines | ai-cards | War Machine cards | karty válečných strojů (War Machine)
+towns | ai-cards | Town cards | karty měst (Town)
+tokens | tokens | token / tokens | žeton / žetony
+cubes | cubes | faction cubes | kostičky frakce
+dice | dice | dice | kostky
+unit-models | models | model of a unit | figurka jednotky
+building | town-boards | Building tile | dílek budovy
+banks | naval | Creature Bank tiles | dílky Creature Bank (banky tvorů)
+bank-cards | naval | Creature Bank cards | karty Creature Bank (banky tvorů)
+naval-tokens | naval | tokens of the Naval Battles box | žetony z krabice Naval Battles
+empowered | naval | Empowered Ability cards | karty Empowered Ability (posílené dovednosti)
+naval-board | naval | Combat board with the Naval side | deska bojiště s námořní stranou
+
+# Then the parts: scenario | kind | parts. "2 Slow" is a number from the text, "all" stands for every part of a section of the
+# catalogue and "deck" for the section as one pile. Cards of a faction follow its name and a colon. The tier in brackets is only checked. "~" says
+# that the scenario uses other words for the part. Units with a Few and a Pack side are cards of a faction, even where the book does not name it.
+
+mb-core/all-for-one | tokens | 1 Grail
+mb-core/homecoming | heroes | 1 Dungeon
+mb-core/homecoming | army | Dungeon: Minotaurs, Troglodytes
+mb-core/homecoming | cubes | Dungeon
+mb-core/guardian-angels | heroes | 2 Dungeon
+mb-core/guardian-angels | army | Dungeon: Troglodytes, Evil Eyes, Minotaurs, Manticores, Black Dragons, Medusas
+mb-core/guardian-angels | spells | 2 Stone Skin, 2 Magic Arrow
+mb-core/guardian-angels | building | Castle: Glory of Erathia
+mb-core/guardian-angels | bonus-units | Castle: Zealots
+mb-core/guardian-angels | bonus | spell Bless
+mb-core/steadwicks-liberation | heroes | 2 Dungeon
+mb-core/steadwicks-liberation | army | Dungeon: Evil Eyes, Minotaurs, Manticores, Medusas, Black Dragons
+mb-core/steadwicks-liberation | spells | 2 Stone Skin, 2 Slow
+mb-core/steadwicks-liberation | skill | ability Armorer
+mb-core/steadwicks-liberation | bonus-units | Castle: Zealots
+mb-core/steadwicks-liberation | bonus | spell Bless
+
+mb-rampart/the-challenge | tokens | 1 Grail
+mb-rampart/dwarven-gold | tokens | 1 Grail
+mb-rampart/search-for-a-killer | heroes | 2 Necropolis
+mb-rampart/search-for-a-killer | army | Necropolis: Skeletons, Zombies, Vampires, Liches, Dread Knights
+mb-rampart/search-for-a-killer | army | Dungeon: Black Dragons
+mb-rampart/search-for-a-killer | neutral | Rogues (bronze), Mummies (silver)
+mb-rampart/search-for-a-killer | spells | 2 Haste, 1 Magic Arrow
+mb-rampart/search-for-a-killer | war-machines | Ammo Cart, Ballista
+mb-rampart/search-for-a-killer | dice | Treasure
+mb-rampart/final-peace | heroes | 1 Necropolis
+mb-rampart/final-peace | army | Necropolis: Skeletons, Zombies, Vampires, Liches, Dread Knights
+mb-rampart/final-peace | spells | 2 Stone Skin
+mb-rampart/agents-of-vengeance | heroes | 2 Necropolis
+mb-rampart/agents-of-vengeance | army | Necropolis: Skeletons, Zombies, Wraiths, Vampires, Liches, Dread Knights, Ghost Dragons
+mb-rampart/agents-of-vengeance | spells | 2 Haste, 2 Cure
+mb-rampart/agents-of-vengeance | skill | ability Sorcery
+mb-rampart/agents-of-vengeance | cards | specialty Sandro I, specialty Sandro VI
+
+mb-fortress/arrogance | tokens | 1 Grail
+mb-fortress/search-for-the-grail | tokens | 1 Grail
+mb-fortress/farming-towns | army | Necropolis: Vampires, Liches, Zombies
+mb-fortress/farming-towns | neutral | Rogues (bronze), Mummies (silver)
+mb-fortress/farming-towns | spells | 2 Curse
+mb-fortress/farming-towns | cards | 2 ability Diplomacy
+mb-fortress/march-of-the-undead | army | Necropolis: Dread Knights, Vampires, Wraiths, Liches, Zombies, Skeletons
+mb-fortress/march-of-the-undead | spells | 2 Magic Arrow, 2 Curse, 2 Slow
+mb-fortress/march-of-the-undead | skill | ability Sorcery
+mb-fortress/march-of-the-undead | bonus-units | Castle: Marksmen, Griffins, Crusaders
+mb-fortress/burning-of-tatalia | heroes | 2 Necropolis
+mb-fortress/burning-of-tatalia | army | Necropolis: Zombies, Vampires, Liches, Dread Knights, Ghost Dragons
+mb-fortress/burning-of-tatalia | army | Dungeon: Black Dragons
+mb-fortress/burning-of-tatalia | spells | 2 Curse, 1 Slow
+mb-fortress/burning-of-tatalia | skill | ability Offense
+mb-fortress/burning-of-tatalia | bonus-units | Castle: Marksmen, Crusaders
+
+mb-stronghold/war-of-the-mighty | army | Dungeon: Evil Eyes, Medusas, Minotaurs, Manticores, Black Dragons
+mb-stronghold/harvest | heroes | 2 Necropolis
+mb-stronghold/harvest | army | Necropolis: Skeletons, Zombies, Vampires, Liches, Dread Knights
+mb-stronghold/harvest | neutral | Skeletons (bronze)
+mb-stronghold/harvest | spells | 3 Magic Arrow, 1 Curse, 1 Blind, 1 Stone Skin
+mb-stronghold/harvest | skill | spell Fireball
+mb-stronghold/harvest | cubes | Necropolis
+mb-stronghold/gathering-the-legion | heroes | 2 Castle
+mb-stronghold/gathering-the-legion | army | Castle: Halberdiers, Marksmen, Griffins, Crusaders, Zealots, Champions
+mb-stronghold/gathering-the-legion | neutral | Peasants (bronze)
+mb-stronghold/gathering-the-legion | spells | 2 Magic Arrow, 1 Lightning Bolt, 2 Cure
+mb-stronghold/gathering-the-legion | skill | ability Offense
+mb-stronghold/gathering-the-legion | cards | artifact Arms of Legion, artifact Head of Legion, artifact Legs of Legion, artifact Loins of Legion, artifact Torso of Legion
+mb-stronghold/secrets-revealed | heroes | 1 Necropolis
+mb-stronghold/secrets-revealed | army | Necropolis: Skeletons, Zombies, Wraiths, Vampires, Liches, Dread Knights, Ghost Dragons
+mb-stronghold/secrets-revealed | neutral | Goblins (bronze), ~Wolf Raiders (bronze), Orcs (bronze), Ogres (silver), Liches (silver)
+mb-stronghold/secrets-revealed | spells | 3 Magic Arrow, 1 Lightning Bolt, 1 Slow
+mb-stronghold/secrets-revealed | skill | artifact Bowstring of the Unicorn’s Mane
+mb-stronghold/secrets-revealed | cards | ability Archery
+mb-stronghold/secrets-revealed | cubes | Necropolis
+
+mb-conflux/one-bad-day | tokens | 4 One-way Monolith token (Entrance), 4 One-way Monolith token (Exit), Two-way Monolith token
+mb-conflux/deluge | tokens | 6 Two-way Monolith token
+mb-conflux/too-many-monsters | tokens | One-way Monolith token (Entrance), One-way Monolith token (Exit)
+mb-conflux/troubled-walking-on-clouds | tokens | 1 One-way Monolith token
+mb-conflux/troubled-walking-on-clouds | neutral | Storm Elementals (bronze), Energy Elementals (silver)
+mb-conflux/troubled-walking-on-clouds | summoned | all
+mb-conflux/troubled-walking-on-clouds | spells | 2 Magic Arrow, Lightning Bolt, Chain Lightning
+mb-conflux/troubled-walking-on-clouds | skill | spell Summon Air Elemental
+mb-conflux/dancing-in-water-and-fire | tokens | 1 One-way Monolith token
+mb-conflux/dancing-in-water-and-fire | neutral | Ice Elementals (bronze), Energy Elementals (silver), Magma Elementals (silver), Phoenixes (azure)
+mb-conflux/dancing-in-water-and-fire | summoned | Fire Elementals, Water Elementals
+mb-conflux/dancing-in-water-and-fire | spells | 2 Magic Arrow, Weakness, Cure, Fire Shield, Fireball
+mb-conflux/hard-place | tokens | 1 One-way Monolith token
+mb-conflux/hard-place | heroes | 2 Dungeon
+mb-conflux/hard-place | army | Dungeon: Troglodytes, Evil Eyes, Medusas, Manticores, Black Dragons
+mb-conflux/hard-place | neutral | Mummies (silver)
+mb-conflux/hard-place | summoned | Earth Elementals
+mb-conflux/hard-place | spells | Weakness, Fire Shield
+mb-conflux/hard-place | skill | ability Armorer
+mb-conflux/hard-place | bonus | spell Summon Fire Elemental, spell Summon Water Elemental, spell Summon Air Elemental, ability Basic Fire Magic, ability Basic Water Magic, ability Basic Air Magic
+mb-conflux/master-of-the-elements | tokens | 4 One-way Monolith token
+mb-conflux/master-of-the-elements | army | ~Dungeon: Troglodytes, Black Dragons, Manticores
+mb-conflux/master-of-the-elements | neutral | Storm Elementals (bronze), Ice Elementals (bronze), Magma Elementals (silver), Archangels (gold), Diamond Golems (gold), Enchanters (gold), Azure Dragons (azure), Crystal Dragons (azure), Phoenixes (azure)
+mb-conflux/master-of-the-elements | spells | Lightning Bolt, Chain Lightning, Stone Skin, Blind, Fire Shield, Fireball, Weakness, Prayer
+
+mb-cove/strait-of-storms | tokens | 2 Whirlpool
+mb-cove/blazing-archipelago | tokens | 3 Whirlpool
+mb-cove/evenmorn | heroes | 1 Necropolis
+mb-cove/evenmorn | heroes | 1 Dungeon
+mb-cove/evenmorn | army | Dungeon: Medusas, Minotaurs, Manticores, Harpies
+mb-cove/evenmorn | army | Necropolis: Zombies, Wraiths, Vampires, Dread Knights, Ghost Dragons, Skeletons
+mb-cove/evenmorn | neutral | Nix (gold), Trolls (gold)
+mb-cove/evenmorn | spells | 3 Magic Arrow, 2 Slow
+mb-cove/evenmorn | skill | ability Armorer
+mb-cove/in-search-of-the-horn | tokens | 2 Whirlpool
+mb-cove/in-search-of-the-horn | army | Castle: Zealots, Halberdiers, Crusaders, Champions
+mb-cove/in-search-of-the-horn | neutral | Sharpshooters (silver), Sorceresses (silver), Manticores (gold), Crystal Dragons (azure), Haspids (gold)
+mb-cove/in-search-of-the-horn | spells | 3 Magic Arrow, 1 Lightning Bolt, 1 Slow
+mb-cove/in-search-of-the-horn | war-machines | Cannon
+mb-cove/in-search-of-the-horn | cards | ability Offense
+mb-cove/treachery | army | Castle: Halberdiers, Marksmen, Zealots, Crusaders, Champions
+mb-cove/treachery | neutral | Enchanters (gold), Nix (gold), Haspids (gold)
+mb-cove/treachery | spells | Magic Arrow, Lightning Bolt, Fireball, Blind
+mb-cove/treachery | war-machines | Cannon
+
+mb-sg/savaging-the-scavengers | heroes | 2 Castle
+mb-sg/savaging-the-scavengers | army | Dungeon: Black Dragons
+mb-sg/savaging-the-scavengers | spells | 2 Fire Shield, 2 Blind
+mb-sg/blood-of-the-dragon-father | heroes | 1 Castle
+mb-sg/blood-of-the-dragon-father | neutral | Sharpshooters (silver), ~Gold Golems (gold), ~Diamond Golems (gold), Enchanters (gold)
+mb-sg/blood-of-the-dragon-father | spells | 2 Curse
+mb-sg/blood-of-the-dragon-father | skill | ability Armorer
+mb-sg/blood-thirsty | heroes | 2 Castle
+mb-sg/blood-thirsty | heroes | 2 Necropolis
+mb-sg/blood-thirsty | army | Dungeon: Troglodytes, Evil Eyes, Manticores
+mb-sg/blood-thirsty | spells | 2 Blind, 2 Magic Arrow, 2 Slow, 2 Stone Skin
+mb-sg/blood-thirsty | dice | Attack
+mb-sg/target | heroes | 2 Dungeon
+mb-sg/target | army | Dungeon: Evil Eyes, Minotaurs, Medusas, Manticores
+mb-sg/target | neutral | Nomads (silver)
+mb-sg/target | spells | 1 Stone Skin, 2 Magic Arrow
+mb-sg/target | cards | specialty Alamar VI
+mb-sg/target | dice | Attack
+mb-sg/master | heroes | 1 Dungeon
+mb-sg/master | heroes | 1 Castle
+mb-sg/master | army | Dungeon: Minotaurs, Medusas, Evil Eyes, Manticores
+mb-sg/master | neutral | Nomads (silver)
+mb-sg/master | spells | 2 Stone Skin, 1 Magic Arrow
+mb-sg/master | skill | ability Archery
+mb-sg/duke-alarice | heroes | 2 Castle
+mb-sg/duke-alarice | army | Castle: Griffins, Crusaders
+mb-sg/duke-alarice | neutral | Sharpshooters (silver), Enchanters (gold), 2 Mummies (silver)
+mb-sg/duke-alarice | spells | 2 Bless, 1 Magic Arrow
+mb-sg/crystal-dragons | neutral | Crystal Dragons (azure), Sharpshooters (silver)
+mb-sg/crystal-dragons | spells | 3 Magic Arrow
+mb-sg/rust-dragons | neutral | 2 Rust Dragons (azure), 2 Gold Golems (gold)
+mb-sg/rust-dragons | spells | 2 Curse
+mb-sg/faerie-dragons | neutral | 2 Faerie Dragons (azure), Trolls (gold)
+mb-sg/faerie-dragons | dice | 2 Treasure
+mb-sg/azure-dragons | army | Dungeon: Black Dragons
+mb-sg/azure-dragons | neutral | Crystal Dragons (azure), Azure Dragons (azure)
+mb-sg/azure-dragons | spells | 2 Stone Skin, 2 Magic Arrow
+
+mb-sg2/realm-of-chaos | towns | deck
+mb-sg2/realm-of-chaos | spells | 2 Magic Arrow, 1 Lightning Bolt, 1 Haste, 1 Disrupting Ray
+mb-sg2/loss-of-innocence | tokens | 1 Grail
+mb-sg2/a-devilish-plan | heroes | Rampart
+mb-sg2/a-devilish-plan | heroes | Castle
+mb-sg2/a-devilish-plan | unit-models | Gold Dragons
+mb-sg2/a-devilish-plan | army | Rampart: Gold Dragons, Unicorns, Elves
+mb-sg2/a-devilish-plan | neutral | Black Dragons (gold), Faerie Dragons (azure)
+mb-sg2/a-devilish-plan | spells | Weakness
+mb-sg2/strike-the-iron-while-its-cold | heroes | Rampart
+mb-sg2/strike-the-iron-while-its-cold | heroes | Castle
+mb-sg2/strike-the-iron-while-its-cold | army | Rampart: Elves, Unicorns, Pegasi
+mb-sg2/strike-the-iron-while-its-cold | army | Castle: Zealots, Archangels, Marksmen, Crusaders
+mb-sg2/strike-the-iron-while-its-cold | spells | Cure, Weakness
+mb-sg2/strike-the-iron-while-its-cold | cards | ability Logistics
+mb-sg2/strike-the-iron-while-its-cold | cubes | 5 Castle
+mb-sg2/strike-the-iron-while-its-cold | neutral | Harpies (bronze), Evil Eyes (bronze), Troglodytes (bronze), Familiars (bronze), Magogs (bronze), Cerberi (bronze), Medusas (silver), Minotaurs (silver), Demons (silver), Pit Lords (silver), Manticores (gold), Black Dragons (gold), Efreet (gold), Arch Devils (gold)
+mb-sg2/strike-the-iron-while-its-cold | bonus-units | Inferno: Demons
+mb-sg2/strike-the-iron-while-its-cold | bonus-units | Dungeon: Evil Eyes, Medusas, Minotaurs
+mb-sg2/keepers-of-sorrows | army | Conflux: Storm Elementals, Ice Elementals, Magic Elementals, Magma Elementals, Energy Elementals, Phoenixes
+mb-sg2/keepers-of-sorrows | summoned | Fire Elementals, Earth Elementals, Water Elementals
+mb-sg2/keepers-of-sorrows | neutral | Enchanters (gold), Diamond Golems (gold), Crystal Dragons (azure), Phoenixes (azure)
+mb-sg2/keepers-of-sorrows | spells | Summon Water Elemental, Summon Earth Elemental, Summon Fire Elemental, Chain Lightning, Cure
+mb-sg2/keepers-of-sorrows | cubes | Conflux
+
+mb-naval/barbarian-breakout | naval-tokens | Empowered
+mb-naval/barbarian-breakout | empowered | deck
+mb-naval/gorlams-tentacle-swampland | naval-board | 1 ~Combat Boards
+mb-naval/gorlams-tentacle-swampland | banks | all
+mb-naval/gorlams-tentacle-swampland | bank-cards | deck
+mb-naval/gorlams-tentacle-swampland | naval-tokens | ~HP 1, ~Initiative 2, ~Attack, ~Defense, Empowered
+mb-naval/gorlams-tentacle-swampland | empowered | deck
+mb-naval/island-of-fire | banks | 2 Imp Cache, 1 Griffin Conservatory, 1 Naga Bank, 1 Pyramid, 1 Dragon Utopia
+mb-naval/island-of-fire | bank-cards | Familiars, Griffins, Nagas, Gold Golems, Diamond Golems, ~Black Dragons, ~Gold Dragons, ~Crystal Dragons, Faerie Dragons
+mb-naval/island-of-fire | naval-tokens | ~HP 1, ~Initiative 2, ~Attack, ~Defense, Empowered
+mb-naval/island-of-fire | empowered | deck
+mb-naval/island-of-fire | dice | 2 Attack

@@ -43,9 +43,15 @@ import cz.homm3guide.ui.components.Banner
 import cz.homm3guide.ui.components.BannerKind
 import cz.homm3guide.ui.components.GuideIcon
 import cz.homm3guide.ui.components.GuideSheet
+import cz.homm3guide.ui.components.asTitle
+import cz.homm3guide.ui.drawings.Drawing
+import cz.homm3guide.ui.drawings.drawingText
+import cz.homm3guide.ui.drawings.trayId
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
 import cz.homm3guide.ui.pictures.PartPictures
+import cz.homm3guide.ui.pictures.Shown
+import cz.homm3guide.ui.pictures.Thumb
 import cz.homm3guide.ui.text
 
 /** How sure a storage place is. The app never shows a place without it. */
@@ -92,11 +98,47 @@ fun TakeRow(take: PlannedTake) {
                 }
             }
         }
+        for (place in take.places) TrayMap(place)
         for (group in take.groups) {
             group.owner?.let { Text(text(it), style = MaterialTheme.typography.labelLarge) }
             PartPictures(group.parts, take.family)
         }
         take.note?.let { Text(text(it), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+    }
+}
+
+/** The tray from above with the compartments of this [place], when the models lie in one. */
+@Composable
+fun TrayMap(place: PlannedPlace) {
+    val tray = place.units.singleOrNull()?.tray ?: return
+    val id = trayId(tray, place.cavity?.split(", ") ?: return)
+    val words = drawingText(id)
+    Drawing(Shown(id, words), words, maxWidth = 340.dp)
+}
+
+/** How a family of components looks: the first of its pictures. */
+@Composable
+fun familyPicture(family: String): Shown? = LocalGuide.current.content.figures["family/$family"]?.firstOrNull()?.let { Shown(it.pic, text(it.title)) }
+
+/** The sign of a family of components in a list: how it looks, or our icon for it. */
+@Composable
+fun FamilyThumb(family: String, muted: Boolean = false) = Thumb(familyPicture(family), familyIcon(family), width = 64.dp, height = 52.dp, muted = muted)
+
+/** What lies in a place, at one glance: a picture or an icon for every family of components, with its name. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun Contents(families: List<StorageFamily>) {
+    val kinds = families.distinctBy { it.family }
+    if (kinds.isEmpty()) return
+    val pictures = kinds.mapNotNull { familyPicture(it.family) }
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        for (kind in kinds) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                val icon = familyIcon(kind.family)
+                Thumb(familyPicture(kind.family), icon, width = 52.dp, height = 40.dp, list = pictures) { GuideIcon(icon, size = 20.dp, tint = MaterialTheme.colorScheme.primary) }
+                Text(text(kind.title).asTitle(), style = MaterialTheme.typography.bodyMedium)
+            }
+        }
     }
 }
 

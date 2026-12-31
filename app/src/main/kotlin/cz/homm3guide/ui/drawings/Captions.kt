@@ -50,6 +50,7 @@ fun drawingText(id: String): String {
         return if (spots.isEmpty()) stringResource(whole) else spots.map { stringResource(PLACE_TEXTS.getValue(it)) }.joinToString(" ")
     }
     trackRound(id)?.let { return stringResource(R.string.drawing_track, it) }
+    content.trayPlaces(id)?.let { return if (it.marked.isEmpty()) stringResource(R.string.drawing_tray) else stringResource(R.string.drawing_tray_marked, it.marked.joinToString(", ")) }
     content.levelTrack(id)?.let { track ->
         val level = LEVELS[track.level - 1]
         return if (track.hero == null) stringResource(R.string.drawing_level, level) else stringResource(R.string.drawing_level_of, track.hero.name, level)

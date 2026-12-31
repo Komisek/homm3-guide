@@ -376,7 +376,7 @@ n: 23
 title: Enemy Heroes and AI decks
 title.cs: Nepřátelští hrdinové a balíčky AI
 cites: RB33
-take: ai-cards | ? | AI cards | karty AI | =core/ai-hero-card-p7
+take: ai-cards | ? | AI cards | karty AI | ai-kinds
 slot: ai
 s Prepare the enemy as the scenario lists it: armies, AI deck and Spell deck.
 ~ Připravte nepřítele podle scénáře: armády, balíček AI a balíček kouzel.

@@ -85,7 +85,7 @@
     <string name="battlefield">Battlefield</string>
     <string name="tournament">Turnaj</string>
     <!-- Symbols -->
-    <string name="symbols_about">Obrázky jsou nakreslené pro tohoto průvodce. Znamenají totéž co oficiální symboly, ale vypadají jinak.</string>
+    <string name="symbols_about">Se staženými obrázky tu uvidíte oficiální symboly. Do té doby jsou tu značky nakreslené pro tohoto průvodce: znamenají totéž, ale vypadají jinak.</string>
     <string name="symbols_cards">Na kartách z balíčku</string>
     <string name="symbols_hero">Na kartách hrdinů</string>
     <string name="symbols_unit">Na kartách jednotek</string>
@@ -99,6 +99,8 @@
     <string name="unit_machine">Válečné stroje</string>
     <string name="unit_few_side">Strana hrstka</string>
     <string name="unit_pack_yours">Strana tlupa, z vaší karty</string>
+    <string name="unit_leaflet">Leták s oběma stranami, malý</string>
+    <string name="unit_pack_wiki">Velký obrázek strany tlupa je jen na fanouškovské wiki.</string>
     <string name="unit_pack_side">Stranu tlupa oficiální knihy neuvádějí. Přečtěte ji z karty.</string>
     <string name="unit_no_ability">Karta nemá zvláštní schopnost.</string>
     <string name="unit_card">Cena a karta</string>
@@ -111,7 +113,6 @@
     <string name="hero_might">Síla</string>
     <string name="hero_magic">Magie</string>
     <string name="hero_deck">Výchozí balíček</string>
-    <string name="hero_arrows">%d × Magický šíp</string>
     <string name="hero_ability">Dovednost: %s</string>
     <string name="hero_specialty">Zaměření: %s, karta I</string>
     <plurals name="hero_deck_sum">
@@ -120,6 +121,7 @@
         <item quantity="many">celkem %d karet</item>
         <item quantity="other">celkem %d karet</item>
     </plurals>
+    <string name="hero_other_card">Druhá strana: %s</string>
     <string name="hero_other_side">Druhá strana karty</string>
     <string name="hero_pair_unverified">Dvojice vychází z obrázků v knihách a na skutečné kartě nebyla ověřená.</string>
     <string name="uncertain_values">Některé hodnoty se na oficiálním obrázku špatně čtou. Ověřte je na své kartě.</string>
@@ -133,7 +135,12 @@
     <string name="town_buildings">Budovy</string>
     <string name="town_effects">Efekty budov jsou vytištěné na desce města a na dílcích. Průvodce uvádí jen názvy a ceny.</string>
     <string name="town_income">Příjem města</string>
-    <string name="town_income_unknown">Čísla na stupnici příjmu desky města v oficiálních knihách nejsou. Přečtěte je z desky.</string>
+    <string name="town_income_scale">Všechny desky měst mají stejné tři stupnice: zlato od 10 do 45 po 5, stavební materiály od 0 do 14 po 2, cennosti od 0 do 7.</string>
+    <string name="town_board_front">Deska města, líc</string>
+    <string name="town_board_reverse">Deska města, rub</string>
+    <string name="town_tile_faction">má ji jen tato frakce</string>
+    <string name="town_tile_double">jeden dílek pro dvě budovy: %s</string>
+    <string name="town_tile_reverse">rub, jen %s</string>
     <!-- Locations -->
     <string name="location_filter">Najít lokaci</string>
     <string name="location_flaggable">K vlastnění</string>
@@ -147,6 +154,8 @@
     <!-- Tiles -->
     <string name="tile_title">Dílek %s</string>
     <string name="tile_no_group">Bez frakce</string>
+    <string name="tile_face">Dílek %s, líc</string>
+    <string name="tile_back_side">Dílek %s, rub</string>
     <string name="tile_back">Rub</string>
     <string name="tile_set">Sada</string>
     <string name="tile_element">Živel</string>

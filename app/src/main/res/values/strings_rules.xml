@@ -83,7 +83,7 @@
     <string name="battlefield">Battlefield</string>
     <string name="tournament">Tournament</string>
     <!-- Symbols -->
-    <string name="symbols_about">The pictures are drawn for this guide. They stand for the same idea as the official symbols but look different.</string>
+    <string name="symbols_about">Once the pictures are downloaded, you see the official symbols here. Until then there are signs drawn for this guide: they stand for the same idea but look different.</string>
     <string name="symbols_cards">On cards of the deck</string>
     <string name="symbols_hero">On Hero cards</string>
     <string name="symbols_unit">On unit cards</string>
@@ -97,6 +97,8 @@
     <string name="unit_machine">War Machines</string>
     <string name="unit_few_side">Few side</string>
     <string name="unit_pack_yours">Pack side, from your card</string>
+    <string name="unit_leaflet">Leaflet with both sides, in small</string>
+    <string name="unit_pack_wiki">A large picture of the Pack side is only on the fan wiki.</string>
     <string name="unit_pack_side">The official books do not print the Pack side of this card. Read it from the card.</string>
     <string name="unit_no_ability">No special ability is printed.</string>
     <string name="unit_card">Price and card</string>
@@ -109,13 +111,13 @@
     <string name="hero_might">Might</string>
     <string name="hero_magic">Magic</string>
     <string name="hero_deck">Starting deck</string>
-    <string name="hero_arrows">%d × Magic Arrow</string>
     <string name="hero_ability">Ability: %s</string>
     <string name="hero_specialty">Specialty: %s, card I</string>
     <plurals name="hero_deck_sum">
         <item quantity="one">%d card in total</item>
         <item quantity="other">%d cards in total</item>
     </plurals>
+    <string name="hero_other_card">Other side: %s</string>
     <string name="hero_other_side">Other side of the card</string>
     <string name="hero_pair_unverified">The pair comes from the pictures in the books and was not checked on a real card.</string>
     <string name="uncertain_values">Some values are hard to read in the official picture. Check your card.</string>
@@ -127,7 +129,12 @@
     <string name="town_buildings">Buildings</string>
     <string name="town_effects">The effects of the buildings are printed on the Town board and its tiles. The guide lists names and prices only.</string>
     <string name="town_income">Income of the Town</string>
-    <string name="town_income_unknown">The numbers on the income track of the Town board are not in the official books. Read them from the board.</string>
+    <string name="town_income_scale">The three tracks are the same on every Town Board: Gold from 10 to 45 in steps of 5, Building Materials from 0 to 14 in steps of 2, Valuables from 0 to 7.</string>
+    <string name="town_board_front">Town Board, front</string>
+    <string name="town_board_reverse">Town Board, reverse</string>
+    <string name="town_tile_faction">only this faction has it</string>
+    <string name="town_tile_double">one tile for two buildings: %s</string>
+    <string name="town_tile_reverse">the reverse, only %s</string>
     <!-- Locations -->
     <string name="location_filter">Find a location</string>
     <string name="location_flaggable">Flaggable</string>
@@ -141,6 +148,8 @@
     <!-- Tiles -->
     <string name="tile_title">Tile %s</string>
     <string name="tile_no_group">Without a faction</string>
+    <string name="tile_face">Tile %s, front</string>
+    <string name="tile_back_side">Tile %s, back</string>
     <string name="tile_back">Back</string>
     <string name="tile_set">Set</string>
     <string name="tile_element">Element</string>

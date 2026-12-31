@@ -16,6 +16,8 @@ data class Part(
     val count: Int? = null,
     val page: Int? = null,
     val spot: TraySpot? = null,
+    /** How it looks. For a model without a picture of its own it is the card of the unit. */
+    val pic: String? = null,
 )
 
 /** Finds parts by a name, a heading, a faction or the code of a tray, in Czech and English. */
@@ -39,7 +41,7 @@ class PartFinder(content: ContentRepository) {
         tray.cavities.map { cavity ->
             val group = cavity.groupName ?: cavity.group?.let(content::factionName)
             Entry(
-                Part(cavity.name, cavity.product.orEmpty(), MODELS, spot = TraySpot(tray, cavity)),
+                Part(cavity.name, cavity.product.orEmpty(), MODELS, spot = TraySpot(tray, cavity), pic = cavity.pics.firstOrNull() ?: cavity.unit?.let(content::unit)?.pics?.firstOrNull()),
                 TextNormalizer.indexText(cavity.name.en, cavity.name.cs, cavity.code),
                 TextNormalizer.indexText(group?.en, group?.cs, MODEL_WORDS),
             )
@@ -54,7 +56,7 @@ class PartFinder(content: ContentRepository) {
                 val first = same.first()
                 val count = if (same.any { it.count == null }) null else same.sumOf { it.count!! }
                 Entry(
-                    Part(first.name, product.product, first.family ?: section.family, section, count, first.page),
+                    Part(first.name, product.product, first.family ?: section.family, section, count, first.page, pic = first.pics.firstOrNull()),
                     TextNormalizer.indexText(first.name.en, first.name.cs),
                     TextNormalizer.indexText(section.title.en, section.title.cs) + " " + label,
                 )

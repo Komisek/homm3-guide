@@ -6,9 +6,12 @@ package cz.homm3guide.ui.drawings
 import androidx.compose.material3.ColorScheme
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.graphics.FilterQuality
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeJoin
@@ -23,12 +26,15 @@ import androidx.compose.ui.text.drawText
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import cz.homm3guide.ui.pictures.TILE_BORDER
 import cz.homm3guide.ui.pictures.TILE_FIELDS
 import cz.homm3guide.ui.pictures.addHexagon
+import kotlin.math.roundToInt
 
 /** The tools that all our drawings share. Lengths are pixels of the drawing. */
 internal open class Pen(protected val scope: DrawScope, private val measurer: TextMeasurer, protected val scheme: ColorScheme) {
@@ -96,6 +102,13 @@ internal open class Pen(protected val scope: DrawScope, private val measurer: Te
         scope.drawLine(scheme.primary, from, to, line)
         scope.drawCircle(scheme.primary, line * 1.8f, to)
     }
+
+    fun image(picture: ImageBitmap, place: Rect) = scope.drawImage(
+        picture,
+        dstOffset = IntOffset(place.left.roundToInt(), place.top.roundToInt()),
+        dstSize = IntSize(place.width.roundToInt(), place.height.roundToInt()),
+        filterQuality = FilterQuality.Medium,
+    )
 
     /** One of our pictograms with its middle at [center]. */
     fun icon(painter: Painter, center: Offset, size: Float, tint: Color) = scope.translate(center.x - size / 2, center.y - size / 2) {

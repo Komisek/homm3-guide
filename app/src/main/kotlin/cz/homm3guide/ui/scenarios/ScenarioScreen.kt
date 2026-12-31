@@ -15,6 +15,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -27,8 +28,10 @@ import cz.homm3guide.content.ResourceSet
 import cz.homm3guide.content.Scenario
 import cz.homm3guide.content.ScenarioHead
 import cz.homm3guide.content.TileNeed
+import cz.homm3guide.engine.SetupPlanner
 import cz.homm3guide.engine.tileType
 import cz.homm3guide.ui.LocalGuide
+import cz.homm3guide.ui.boxes.TakeRow
 import cz.homm3guide.ui.components.Banner
 import cz.homm3guide.ui.components.BannerKind
 import cz.homm3guide.ui.components.BlockView
@@ -49,8 +52,11 @@ import cz.homm3guide.ui.components.Tag
 import cz.homm3guide.ui.components.TagRow
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.PictureHint
 import cz.homm3guide.ui.pictures.Shown
 import cz.homm3guide.ui.pictures.SmallPictures
+import cz.homm3guide.ui.pictures.Thumb
+import cz.homm3guide.ui.pictures.shownAs
 import cz.homm3guide.ui.text
 
 /** One scenario in our own words. The story itself is only in the book. */
@@ -153,7 +159,12 @@ private fun LazyListScope.players(scenario: Scenario) {
             scenario.teams?.let { Paragraph(R.string.scenario_teams, it) }
             scenario.restriction?.let { Paragraph(R.string.scenario_restriction, it) }
             for (hero in scenario.heroes.mapNotNull(guide.content::heroByName)) {
-                NavRow(hero.name, onClick = { navigator.open(Route.Hero(hero.id)) }, subtitle = listOf(guide.faction(hero.faction), hero.heroClass).joinToString(" · "), icon = "helmet")
+                NavRow(
+                    hero.name,
+                    onClick = { navigator.open(Route.Hero(hero.id)) },
+                    subtitle = listOf(guide.faction(hero.faction), hero.heroClass).joinToString(" · "),
+                    leading = { Thumb(hero.pics.shownAs(hero.name), "helmet") },
+                )
             }
             scenario.ai?.let { Expandable(stringResource(R.string.scenario_ai), icon = "machine", key = "ai") { Text(text(it), style = MaterialTheme.typography.bodyLarge) } }
         }
@@ -217,7 +228,20 @@ private fun LazyListScope.start(scenario: Scenario) {
                 Text(stringResource(R.string.scenario_special), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 for (line in scenario.special) Bullet(text(line))
             }
+            ExtraParts(scenario)
         }
+    }
+}
+
+/** The cards, models and tokens that only this scenario needs, with their pictures and places. */
+@Composable
+private fun ExtraParts(scenario: Scenario) {
+    if (scenario.take.isEmpty()) return
+    val guide = LocalGuide.current
+    val parts = remember(guide.content, guide.profile, scenario) { SetupPlanner(guide.content, guide.profile, guide.owned).extras(scenario) }
+    Expandable(stringResource(R.string.scenario_parts), icon = "cards", key = "parts") {
+        Column(verticalArrangement = Arrangement.spacedBy(14.dp)) { for (take in parts) TakeRow(take) }
+        PictureHint(parts.flatMap { it.parts }.map { it.pic })
     }
 }
 

@@ -3,10 +3,14 @@
 
 package cz.homm3guide.ui.components
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -23,6 +27,9 @@ import cz.homm3guide.content.UnitKind
 import cz.homm3guide.content.UnitType
 import cz.homm3guide.engine.CardValues
 import cz.homm3guide.ui.LocalGuide
+import cz.homm3guide.ui.pictures.Thumb
+import cz.homm3guide.ui.pictures.isOnDevice
+import cz.homm3guide.ui.pictures.shownAs
 
 fun typeName(type: UnitType): Int = when (type) {
     UnitType.GROUND -> R.string.type_ground
@@ -74,11 +81,18 @@ fun CostLine(cost: Cost, modifier: Modifier = Modifier) {
     }
 }
 
-/** The sign of a unit in a list: the star of its tier, or a picture for cards without one. */
+/** The sign of a unit in a list: its card with the star of the tier in the corner, or only the star while the picture is not there. */
 @Composable
 fun UnitBadge(unit: GameUnit) {
     val tier = unit.tier
-    if (tier != null) TierStar(tier, size = 34.dp) else IconBadge(if (unit.kind == UnitKind.WAR_MACHINE) "machine" else "people", muted = true)
+    val icon = if (unit.kind == UnitKind.WAR_MACHINE) "machine" else "people"
+    val card = unit.pics.shownAs(unit[LocalGuide.current.lang])
+    Box(contentAlignment = Alignment.BottomEnd) {
+        Thumb(card, icon) { if (tier != null) TierStar(tier, size = 34.dp) else IconBadge(icon, muted = true) }
+        if (tier != null && card != null && isOnDevice(card.id)) {
+            TierStar(tier, Modifier.background(MaterialTheme.colorScheme.surface, CircleShape).padding(1.dp), size = 20.dp)
+        }
+    }
 }
 
 /** Where a unit card belongs: its faction, or the kind of card. */

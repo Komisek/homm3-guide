@@ -34,6 +34,8 @@ PATTERNS = [(re.compile(pattern + r"\Z"), czech) for pattern, czech in [
     (r"Defense / Paralysis", "Obrana / ochromení"),
     (r"Grail(?: Miniature)?", "Grál"),
     (r"Campfire Miniature", "Ohniště"),
+    (r"Treasure Chest Miniature", "Truhla"),
+    (r"Hourglass Miniature", "Přesýpací hodiny"),
     (r"Attack Dice \(D6\)", "Kostky útoku (D6)"),
     (r"Resource Dice \(D6\)", "Kostky surovin (D6)"),
     (r"Treasure Dice \(D6\)", "Kostky pokladu (D6)"),

@@ -52,7 +52,9 @@
         <item quantity="one">%d compartment</item>
         <item quantity="other">%d compartments</item>
     </plurals>
-    <string name="tray_order">Sorted by code. The Trays Guide shows how the compartments really lie.</string>
+    <string name="tray_order">The drawing shows where the compartments lie. The list below is sorted by code.</string>
+    <string name="cavity_either">The Trays Guide does not say which of the two models of this faction belongs here.</string>
+    <string name="cavity_card_picture">Unit card</string>
     <string name="tray_slip">Slip in the Trays Guide</string>
     <string name="tray_not_in_profile">Your storage profile does not name this tray.</string>
     <string name="kind_unit">Unit</string>

@@ -21,14 +21,16 @@ import cz.homm3guide.content.GameSymbol
 import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.components.Banner
 import cz.homm3guide.ui.components.CitedText
-import cz.homm3guide.ui.components.IconBadge
 import cz.homm3guide.ui.components.NotOwnedTag
 import cz.homm3guide.ui.components.Panel
 import cz.homm3guide.ui.components.Screen
 import cz.homm3guide.ui.components.SectionTitle
+import cz.homm3guide.ui.pictures.PictureHint
+import cz.homm3guide.ui.pictures.Thumb
+import cz.homm3guide.ui.pictures.shownAs
 import cz.homm3guide.ui.text
 
-/** What the symbols on cards, tiles and dice mean. The pictures are drawn for this app; they only resemble the idea. */
+/** What the symbols on cards, tiles and dice mean. Those that are not on the device yet are drawn for this app and only resemble the idea. */
 @Composable
 fun SymbolsScreen(id: String?) {
     val groups = LocalGuide.current.content.symbols.groupBy { it.group }
@@ -41,7 +43,12 @@ fun SymbolsScreen(id: String?) {
         }
     }
     Screen(title = stringResource(R.string.symbols), spacing = 8, state = rememberLazyListState(initialFirstVisibleItemIndex = wanted ?: 0)) {
-        item("about") { Banner(stringResource(R.string.symbols_about)) }
+        item("about") {
+            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Banner(stringResource(R.string.symbols_about))
+                PictureHint(groups.values.flatten().mapNotNull { it.pics.firstOrNull() })
+            }
+        }
         for ((group, symbols) in groups) {
             item("group/$group") { SectionTitle(groupName(group)) }
             items(symbols, key = { it.id }) { SymbolRow(it, highlight = it.id == id) }
@@ -53,7 +60,7 @@ fun SymbolsScreen(id: String?) {
 private fun SymbolRow(symbol: GameSymbol, highlight: Boolean) {
     val content: @Composable () -> Unit = {
         Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-            IconBadge(symbol.icon)
+            Thumb(symbol.pics.shownAs(text(symbol.name)), symbol.icon, height = 44.dp)
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text(text(symbol.name), style = MaterialTheme.typography.titleSmall)
                 CitedText(text(symbol.text), symbol.cites, style = MaterialTheme.typography.bodyMedium)

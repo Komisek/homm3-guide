@@ -4,6 +4,7 @@
 package cz.homm3guide.ui.play
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
@@ -38,8 +39,11 @@ import cz.homm3guide.engine.Stage
 import cz.homm3guide.engine.SweepItem
 import cz.homm3guide.ui.LocalApp
 import cz.homm3guide.ui.LocalGuide
+import cz.homm3guide.ui.boxes.Contents
+import cz.homm3guide.ui.boxes.FamilyThumb
 import cz.homm3guide.ui.boxes.RecordPlaceSheet
 import cz.homm3guide.ui.boxes.confidenceName
+import cz.homm3guide.ui.boxes.familyPicture
 import cz.homm3guide.ui.boxes.placeName
 import cz.homm3guide.ui.components.AskDialog
 import cz.homm3guide.ui.components.Banner
@@ -50,6 +54,7 @@ import cz.homm3guide.ui.components.SectionTitle
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
 import cz.homm3guide.ui.nav.Tab
+import cz.homm3guide.ui.pictures.PictureHint
 import cz.homm3guide.ui.text
 
 /** The way back into the boxes: first the table is sorted, then each box is filled from the bottom to the top. */
@@ -96,6 +101,7 @@ fun PutAwayScreen() {
             Column {
                 SectionTitle(stringResource(R.string.packing_sweep))
                 Text(stringResource(R.string.packing_sweep_note), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                PictureHint(plan.sweep.mapNotNull { familyPicture(it.family.family)?.id })
             }
         }
         items(plan.sweep, key = { it.id }) { item -> SweepRow(item, item.id in packed) { toggle(item.id) } }
@@ -107,7 +113,10 @@ fun PutAwayScreen() {
                 }
             }
             items(list.items, key = { it.id }) { item ->
-                CheckLine(text(item.text), item.id in packed, { toggle(item.id) }) { UnitLinks(item.units) }
+                CheckLine(text(item.text), item.id in packed, { toggle(item.id) }) {
+                    Contents(guide.profile.families.filter { family -> item.units.any { it.id in family.units } })
+                    UnitLinks(item.units)
+                }
             }
             if (list.notes.isNotEmpty()) item("notes/${list.box.id}") { BlockList(list.notes) }
         }
@@ -137,10 +146,11 @@ fun PutAwayScreen() {
 }
 
 @Composable
-private fun CheckLine(label: String, done: Boolean, onToggle: () -> Unit, more: @Composable () -> Unit = {}) {
+private fun CheckLine(label: String, done: Boolean, onToggle: () -> Unit, sign: @Composable () -> Unit = {}, more: @Composable () -> Unit = {}) {
     Row(Modifier.fillMaxWidth()) {
         Checkbox(done, { onToggle() }, Modifier.semantics { contentDescription = label })
-        Column(Modifier.weight(1f).padding(top = 12.dp, bottom = 4.dp)) {
+        sign()
+        Column(Modifier.weight(1f).padding(top = 12.dp, bottom = 4.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
             Text(label, style = MaterialTheme.typography.bodyLarge, color = if (done) MaterialTheme.colorScheme.outline else MaterialTheme.colorScheme.onSurface)
             more()
         }
@@ -151,7 +161,7 @@ private fun CheckLine(label: String, done: Boolean, onToggle: () -> Unit, more: 
 private fun SweepRow(item: SweepItem, done: Boolean, onToggle: () -> Unit) {
     var recording by rememberSaveable { mutableStateOf(false) }
     val family = item.family
-    CheckLine(text(family.title), done, onToggle) {
+    CheckLine(text(family.title), done, onToggle, sign = { Box(Modifier.padding(top = 8.dp, end = 12.dp)) { FamilyThumb(family.family) } }) {
         family.recognise?.let { Text(text(it), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
         Text(
             placeName(family)?.let { "$it (${confidenceName(family.confidence)})" } ?: stringResource(R.string.place_unknown),

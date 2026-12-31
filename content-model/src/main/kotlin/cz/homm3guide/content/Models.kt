@@ -301,13 +301,7 @@ data class Building(
     val pics: List<String> = emptyList(),
 )
 
-@Serializable
-data class TownIncome(
-    val gold: List<Int> = emptyList(),
-    val materials: List<Int> = emptyList(),
-    val valuables: List<Int> = emptyList(),
-)
-
+/** A faction with its Town Board. The numbers on the income tracks are in [IncomeScale]. */
 @Serializable
 data class Town(
     val faction: String,
@@ -315,8 +309,6 @@ data class Town(
     val product: String,
     val cites: List<Cite> = emptyList(),
     val buildings: List<Building> = emptyList(),
-    val income: TownIncome? = null,
-    val incomeState: String,
     val pics: List<String> = emptyList(),
 ) {
     operator fun get(lang: Lang): String = if (lang == Lang.CS) nameCs ?: faction else faction
@@ -436,7 +428,7 @@ data class Tray(val id: String, val box: String, val guide: String, val page: In
 /**
  * A place for a model in a tray insert. [group] is the faction, or the heading of the Trays Guide, which then has a
  * [groupName]. [unit] is the id of the unit card. [at] are the places of its code in the picture of the tray, each as x and y in
- * 1/10000 of the picture.
+ * 1/10000 of the picture. [pics] show the model; of a Hero there are both models of the faction, because no guide tells them apart.
  */
 @Serializable
 data class Cavity(
@@ -449,6 +441,7 @@ data class Cavity(
     val unit: String? = null,
     val note: LText? = null,
     val at: List<List<Int>> = emptyList(),
+    val pics: List<String> = emptyList(),
 )
 
 // ---------------------------------------------------------------------------------------------- numbers for the engine
@@ -499,7 +492,7 @@ data class ModuleParts(val id: String, val take: List<Take>, val related: List<L
 
 /**
  * A component to fetch. [family] leads to the storage profile. [parts] are the same in every game, the words in [kit] depend on the game.
- * [more] are the expansions that add to the piles of the base game.
+ * [more] are the expansions that add to the piles of the base game. The parts of a scenario say [from] which products they are.
  */
 @Serializable
 data class Take(
@@ -509,6 +502,7 @@ data class Take(
     val parts: List<KitPart> = emptyList(),
     val kit: List<String> = emptyList(),
     val more: List<String> = emptyList(),
+    val from: List<String> = emptyList(),
 )
 
 @Serializable
@@ -817,6 +811,8 @@ data class Scenario(
     val roundTypes: String? = null,
     val slips: List<Block> = emptyList(),
     val open: List<OpenPoint> = emptyList(),
+    /** The parts that only this scenario needs, such as the cards of the enemies. */
+    val take: List<Take> = emptyList(),
 )
 
 // ---------------------------------------------------------------------------------------------- tutorial

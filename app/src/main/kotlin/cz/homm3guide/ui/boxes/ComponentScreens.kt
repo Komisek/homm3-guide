@@ -46,6 +46,7 @@ import cz.homm3guide.ui.components.EmptyNote
 import cz.homm3guide.ui.components.Expandable
 import cz.homm3guide.ui.components.Fact
 import cz.homm3guide.ui.components.GuideIcon
+import cz.homm3guide.ui.components.IconBadge
 import cz.homm3guide.ui.components.Missing
 import cz.homm3guide.ui.components.NavRow
 import cz.homm3guide.ui.components.NotOwnedTag
@@ -58,6 +59,11 @@ import cz.homm3guide.ui.components.asTitle
 import cz.homm3guide.ui.components.rememberCatalogue
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.PictureHint
+import cz.homm3guide.ui.pictures.PictureRow
+import cz.homm3guide.ui.pictures.Shown
+import cz.homm3guide.ui.pictures.Thumb
+import cz.homm3guide.ui.pictures.shownAs
 import cz.homm3guide.ui.text
 
 /** The places of a family for all products or for one, ready to be shown. */
@@ -77,6 +83,7 @@ fun ComponentScreen(family: String) {
     val products = catalogue?.of(family).orEmpty()
     var recording by rememberSaveable { mutableStateOf(false) }
     Screen(title = text(kind.name)) {
+        guide.content.figures["family/$family"]?.let { figures -> item("figures") { PictureRow(figures.map { Shown(it.pic, text(it.title)) }, height = 120.dp, icon = familyIcon(family), showTitles = true) } }
         kind.recognise?.let { item("recognise") { Fact(stringResource(R.string.component_recognise), text(it).asTitle()) } }
         item("places") { SectionTitle(stringResource(R.string.component_places)) }
         items(entries.size, key = { "place/$it" }) { index ->
@@ -142,7 +149,10 @@ private fun SectionRow(section: ComponentSection, icon: Boolean = true, onClick:
         title = text(section.title),
         onClick = onClick,
         subtitle = listOfNotNull(pieces, lines).joinToString(" · "),
-        icon = familyIcon(section.family).takeIf { icon },
+        leading = {
+            val first = section.items.firstNotNullOfOrNull { it.pics.firstOrNull() }?.let { Shown(it, text(section.title)) }
+            Thumb(first ?: familyPicture(section.family), familyIcon(section.family), width = 52.dp, height = 52.dp) { if (icon) IconBadge(familyIcon(section.family)) }
+        },
         trailing = if (section.agree) null else ({ GuideIcon("question", label = stringResource(R.string.catalogue_differ)) }),
     )
 }
@@ -171,6 +181,7 @@ fun CatalogueScreen() {
                 SectionTitle(text(product.name))
                 NotOwnedTag(products = listOf(product.id))
                 CiteChips(listOf(Cite(product.guide, 1, 1)))
+                if (catalogue != null) PictureHint(catalogue.products.first { it.product == product.id }.sections.mapNotNull { section -> section.items.firstOrNull { it.pics.isNotEmpty() }?.pics?.first() })
             }
         }
         if (catalogue != null) {
@@ -212,6 +223,7 @@ fun SectionScreen(id: String) {
                     )
                 }
                 section.size?.let { Fact(stringResource(R.string.catalogue_size), it) }
+                PictureHint(section.items.mapNotNull { it.pics.firstOrNull() })
             }
         }
         slips(catalogue.issues(section))
@@ -219,12 +231,15 @@ fun SectionScreen(id: String) {
         items(section.families, key = { "family/$it" }) { family ->
             Panel {
                 val kind = guide.profile.kind(family)
-                NavRow(kind?.let { text(it.name) } ?: family, onClick = { navigator.open(Route.Component(family)) }, icon = familyIcon(family))
+                NavRow(kind?.let { text(it.name) } ?: family, onClick = { navigator.open(Route.Component(family)) }, leading = { FamilyThumb(family) })
                 PlaceLines(guide.placesOf(family, listOf(section.product)), family)
             }
         }
         if (section.items.isNotEmpty()) item("list") { SectionTitle(stringResource(R.string.catalogue_list)) }
-        items(section.items.size, key = { "item/$it" }) { ItemLine(section.items[it], showPage = section.cites.singleOrNull()?.let { cite -> cite.first == cite.last } != true) }
+        val pictures = section.items.flatMap { item -> item.pics.map { Shown(it, item.name[guide.lang].asTitle()) } }
+        items(section.items.size, key = { "item/$it" }) { index ->
+            ItemLine(section.items[index], pictures, familyIcon(section.items[index].family ?: section.family), showPage = section.cites.singleOrNull()?.let { cite -> cite.first == cite.last } != true)
+        }
         if (section.items.isEmpty() && section.pieces == null) item("empty") { EmptyNote(stringResource(R.string.catalogue_no_count)) }
         item("cites") {
             SectionTitle(stringResource(R.string.sources_of_text))
@@ -233,12 +248,14 @@ fun SectionScreen(id: String) {
     }
 }
 
+/** A part with its number. The [pictures] of the whole section follow the enlarged one. */
 @Composable
-private fun ItemLine(item: ComponentItem, showPage: Boolean) {
+private fun ItemLine(item: ComponentItem, pictures: List<Shown>, icon: String, showPage: Boolean) {
     val guide = LocalGuide.current
     val name = text(item.name)
     Row(Modifier.fillMaxWidth().heightIn(min = 32.dp).semantics(mergeDescendants = true) {}, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         Text(item.count?.let { "$it×" } ?: "–", style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.primary, modifier = Modifier.widthIn(min = 36.dp))
+        Thumb(item.pics.shownAs(name.asTitle()), icon, width = 64.dp, height = 64.dp, list = pictures) {}
         Column(Modifier.weight(1f)) {
             Text(name.asTitle(), style = MaterialTheme.typography.bodyLarge)
             // The printed name helps with the English cards on the table.

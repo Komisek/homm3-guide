@@ -44,6 +44,8 @@
     <string name="drawing_extra_decks">The Morale decks lie at the Round tracker.</string>
     <string name="drawing_dice">The dice lie next to the tokens.</string>
     <string name="drawing_track">The black cube lies on space %d of the Round tracker.</string>
+    <string name="drawing_tray">The tray from above, with the codes of its compartments.</string>
+    <string name="drawing_tray_marked">The tray from above. Marked: %s.</string>
     <string name="drawing_level">The cube lies on level %s of the Hero card.</string>
     <string name="drawing_level_of">%1$s: the cube lies on level %2$s.</string>
     <string name="drawing_town">Town Board.</string>

@@ -5,6 +5,7 @@ package cz.homm3guide.engine
 
 import cz.homm3guide.content.Block
 import cz.homm3guide.content.CORE
+import cz.homm3guide.content.Cavity
 import cz.homm3guide.content.Cite
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.GameLength
@@ -130,15 +131,21 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
         return (if (firstOnly) found.take(1) else found).map { entry -> PlannedPlace(entry, entry.units.mapNotNull(storage::unit)) }
     }
 
-    /** The cavities of a faction in the official trays, for its [kind] "hero" or "unit", if the profile has these trays. */
-    private fun modelPlaces(faction: String, kind: String): List<PlannedPlace> {
+    /** The cavities of [wanted] models in the official trays, if the profile has these trays. */
+    private fun modelPlaces(wanted: (Cavity) -> Boolean): List<PlannedPlace> {
         val storage = profile ?: return emptyList()
         return content.trays.mapNotNull { tray ->
-            val codes = tray.cavities.filter { it.kind == kind && it.group == faction }.map { it.code }
+            val codes = tray.cavities.filter(wanted).map { it.code }
             val unit = storage.unitOfTray(tray.id)
             val family = storage.family("models").firstOrNull { unit != null && unit.id in it.units }
             if (codes.isEmpty() || unit == null || family == null) null else PlannedPlace(family, listOf(unit), codes.joinToString(", "))
         }
+    }
+
+    /** What only this [scenario] needs, such as the cards of the enemies, from the boxes that hold it. */
+    fun extras(scenario: Scenario): List<PlannedTake> = scenario.take.map { take ->
+        val models = if (take.family == "models") modelPlaces { cavity -> take.parts.any { it.pic in cavity.pics } } else emptyList()
+        PlannedTake(take.family, take.label, take.count, models.ifEmpty { places(take.family, take.from, false) }, listOf(PartGroup(null, take.parts)))
     }
 
     private fun warnings(take: List<PlannedTake>): List<PlannedLine> =
@@ -242,7 +249,7 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
 
         private fun part(id: String, seat: Int?, step: SetupStep): PlannedPart {
             val take = when (step.slot) {
-                "extras" -> moduleTakes()
+                "extras" -> scenario?.let(::extras).orEmpty() + moduleTakes()
                 "model" -> listOf(models(step.take.first(), seat!!, "hero"))
                 // Two Heroes who fight on the Battlefield board need no Combat board in a free game.
                 "units" -> step.take.filter { it.family != "combat-board" || !config.battlefieldBoard || head != null }.mapNotNull { take ->
@@ -273,7 +280,7 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
 
         /** The models of one player: the Hero for the map, or the units for the Battlefield board. */
         private fun models(take: Take, seat: Int, kind: String): PlannedTake {
-            val cavities = config.seats[seat].faction?.let { modelPlaces(it, kind) }.orEmpty()
+            val cavities = config.seats[seat].faction?.let { faction -> modelPlaces { it.kind == kind && it.group == faction } }.orEmpty()
             val planned = planned(take, seat, listOf(factionProducts[seat]), true)
             return if (cavities.isEmpty()) planned else planned.copy(places = cavities)
         }

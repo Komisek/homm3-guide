@@ -15,7 +15,6 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.DrawScope
@@ -28,8 +27,6 @@ import androidx.compose.ui.text.TextMeasurer
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.DpSize
-import androidx.compose.ui.unit.IntOffset
-import androidx.compose.ui.unit.IntSize
 import cz.homm3guide.content.Building
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.Hero
@@ -39,7 +36,6 @@ import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.icons.GuideIcons
 import cz.homm3guide.ui.pictures.isOnDevice
 import cz.homm3guide.ui.pictures.rememberPicture
-import kotlin.math.roundToInt
 
 // The boards with the cubes, tokens and tiles that lie on them: Town Board, Hero card and Round tracker. With the pictures on the device they
 // look as on the table. Without them there is a sketch with the same places. All places are parts of the width and height, as measured in
@@ -109,7 +105,8 @@ internal fun drawnPicture(id: String?, width: Dp, ratio: Float): ImageBitmap? =
 
 private val TOWN_ICONS = listOf("star-bronze", "star-silver", "star-gold", "tower", "town", "book", "temple", "hammer", "people", "gold", "materials", "valuables")
 
-private fun signOf(kind: String): String = when (kind) {
+/** The pictogram for a kind of building. */
+internal fun buildingSign(kind: String): String = when (kind) {
     "bronze", "silver", "gold" -> "star-$kind"
     "citadel" -> "tower"
     "city-hall" -> "town"
@@ -172,13 +169,6 @@ private class BoardPen(scope: DrawScope, measurer: TextMeasurer, scheme: ColorSc
 
     private fun whole(picture: ImageBitmap) = image(picture, Rect(0f, 0f, width, height))
 
-    private fun image(picture: ImageBitmap, place: Rect) = scope.drawImage(
-        picture,
-        dstOffset = IntOffset(place.left.roundToInt(), place.top.roundToInt()),
-        dstSize = IntSize(place.width.roundToInt(), place.height.roundToInt()),
-        filterQuality = FilterQuality.Medium,
-    )
-
     // ---------------------------------------------------------------------------------------- Town Board
 
     fun town(board: TownBoard, back: ImageBitmap?, tiles: List<Triple<Building, Boolean, ImageBitmap?>>, tokens: List<ImageBitmap?>) {
@@ -228,7 +218,7 @@ private class BoardPen(scope: DrawScope, measurer: TextMeasurer, scheme: ColorSc
     }
 
     private fun sign(tile: Building, center: Offset, color: Color) {
-        icons[signOf(tile.kind)]?.let { icon(it, center, width * 0.06f, starColor(tile.kind) ?: color) }
+        icons[buildingSign(tile.kind)]?.let { icon(it, center, width * 0.06f, starColor(tile.kind) ?: color) }
     }
 
     private fun starColor(kind: String): Color? = when (kind) {

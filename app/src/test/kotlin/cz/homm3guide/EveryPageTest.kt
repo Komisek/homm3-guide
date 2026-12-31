@@ -17,10 +17,12 @@ import androidx.navigation.compose.rememberNavController
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.data.LegalText
 import cz.homm3guide.data.TextSize
+import cz.homm3guide.pictures.PicturesOnDevice
 import cz.homm3guide.ui.GuideApp
 import cz.homm3guide.ui.nav.Route
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
+import org.junit.Rule
 import org.junit.Test
 import org.robolectric.RuntimeEnvironment
 import org.robolectric.annotation.Config
@@ -112,6 +114,13 @@ class SmallScreenPagesTest : EveryPageTest(mayCutTitles = true)
 /** Twice the usual text size, the most that Android offers. */
 @Config(sdk = [35], qualifiers = "en-rUS-w411dp-h20000dp-hdpi")
 class DoubleTextPagesTest : EveryPageTest(size = TextSize.NORMAL, fontScale = 2f, mayCutTitles = true)
+
+/** With all pictures on the device, as after a complete download. */
+@Config(sdk = [35], qualifiers = "cs-rCZ-w411dp-h16000dp-hdpi")
+class PagesWithPicturesTest : EveryPageTest() {
+    @get:Rule(order = -5)
+    val pictures = PicturesOnDevice()
+}
 
 /** All places of the app with the ids of the content. [ContentNamesTest] checks that no kind of page is missing here. */
 fun everyRoute(content: ContentRepository): List<Route> = with(content) {

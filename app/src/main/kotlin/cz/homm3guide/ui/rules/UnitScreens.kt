@@ -64,6 +64,11 @@ import cz.homm3guide.ui.components.unitGroup
 import cz.homm3guide.ui.components.values
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.PictureHint
+import cz.homm3guide.ui.pictures.PictureRow
+import cz.homm3guide.ui.pictures.Shown
+import cz.homm3guide.ui.pictures.isOnDevice
+import cz.homm3guide.ui.pictures.shownAs
 import cz.homm3guide.ui.text
 
 /** What the list of units can be narrowed down to: a faction, or a kind of card outside the factions. */
@@ -91,6 +96,7 @@ fun UnitList() {
                     onSelect = { group = it },
                 )
                 FilterChips(Tier.entries, tier, { stringResource(tierName(it)) }, { tier = it })
+                PictureHint(guide.content.units.filter { guide.filter.fits(it.product) }.mapNotNull { it.pics.firstOrNull() })
             }
         }
         if (shown.isEmpty()) item("empty") { EmptyNote(stringResource(R.string.nothing_matches)) }
@@ -151,6 +157,7 @@ fun UnitScreen(id: String) {
                 }
             }
         }
+        item("pictures") { UnitPictures(unit) }
         if (unit.hp != null) item("stats") { StatPanel(unit) }
         item("ability") {
             SectionTitle(stringResource(R.string.ability))
@@ -173,6 +180,26 @@ fun UnitScreen(id: String) {
                 else -> listOf("rules/units/abilities")
             }.filter { guide.content.article(it) != null }.map { Link(Link.ARTICLE, it) },
         )
+    }
+}
+
+/** The card and the model. The Pack side comes from the fan wiki when it is loaded, otherwise the official leaflet shows it in small. */
+@Composable
+private fun UnitPictures(unit: GameUnit) {
+    val name = unit[LocalGuide.current.lang]
+    val pack = unit.pack?.takeIf { isOnDevice(it) }
+    val pictures = listOfNotNull(
+        unit.pics.shownAs(if (unit.hasPackSide) stringResource(R.string.unit_few_side) else name),
+        pack?.let { Shown(it, stringResource(R.string.side_pack)) } ?: unit.leaflet?.let { Shown(it, stringResource(R.string.unit_leaflet)) },
+        unit.model?.let { Shown(it, stringResource(R.string.kind_unit)) },
+    )
+    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        PictureRow(pictures, height = 176.dp, icon = "people", showTitles = true)
+        if (unit.hasPackSide && pack == null && unit.pics.all { isOnDevice(it) }) {
+            val navigator = LocalNavigator.current
+            Text(stringResource(R.string.unit_pack_wiki), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            TextButton(onClick = { navigator.open(Route.Pictures) }) { Text(stringResource(R.string.pictures_missing_open)) }
+        }
     }
 }
 

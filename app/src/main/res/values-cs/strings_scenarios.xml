@@ -83,6 +83,7 @@
     <string name="starting_bonus">Bonus</string>
     <string name="not_printed">v knize neuvedeno</string>
     <string name="scenario_special">Zvláštní komponenty</string>
+    <string name="scenario_parts">Zvláštní komponenty: obrázky, počty a místa</string>
     <string name="scenario_max_level">do úrovně %d</string>
     <string name="phase_before">Před začátkem</string>
     <string name="phase_during">Zvláštní pravidla</string>

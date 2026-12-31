@@ -52,6 +52,18 @@ class PartFinderTest {
     }
 
     @Test
+    fun `whatever is found has a picture`() {
+        assertEquals("cg-core/36/necropolis-hero-miniature-a", finder.find("n8").first().pic)
+        // The guides show no model of the units of the base game, so the card stands for it.
+        assertEquals(content.unit("core/castle/halberdiers")!!.pics.first(), finder.find("c1").first().pic)
+        for (query in listOf("card", "token", "tile", "model", "book", "dice", "board")) {
+            val found = finder.find(query)
+            assertTrue(query, found.isNotEmpty())
+            for (part in found) assertTrue("$query: ${part.name.en}", part.pic in content.pictures.pictures)
+        }
+    }
+
+    @Test
     fun `the parts of all families together are the whole catalogue`() {
         val catalogue = content.components
         val families = content.storage.kinds.flatMap { catalogue.of(it.id) }.flatMap { it.sections }

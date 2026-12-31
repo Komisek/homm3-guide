@@ -33,6 +33,7 @@ import cz.homm3guide.ui.drawings.drawingSource
 import cz.homm3guide.ui.drawings.drawingText
 import cz.homm3guide.ui.drawings.mapId
 import cz.homm3guide.ui.drawings.tileKind
+import cz.homm3guide.ui.drawings.trayId
 import cz.homm3guide.ui.drawings.zoneSigns
 import cz.homm3guide.ui.nav.Tab
 import kotlin.math.hypot
@@ -104,13 +105,14 @@ class DrawingsTest : AppTest() {
 
     @Test
     fun `every drawing of the setup can be drawn and says what it shows`() {
-        val ids = setupDrawings() + TableKind.entries.flatMap { kind -> listOf(kind.id) + kind.places.keys.map { "${kind.id}/$it" } } + (1..16).map { "track/$it" }
-        for (kind in listOf("town/", "level/", "track/", "table/", "area/", "arena/")) assertTrue(kind, ids.any { it.startsWith(kind) })
+        val trays = content.trays.flatMap { tray -> listOf(trayId(tray.id)) + tray.cavities.map { trayId(tray.id, listOf(it.code)) } + trayId(tray.id, tray.cavities.map { it.code }) }
+        val ids = setupDrawings() + trays + TableKind.entries.flatMap { kind -> listOf(kind.id) + kind.places.keys.map { "${kind.id}/$it" } } + (1..16).map { "track/$it" }
+        for (kind in listOf("town/", "level/", "track/", "table/", "area/", "arena/", "tray/")) assertTrue(kind, ids.any { it.startsWith(kind) })
         for (id in ids) {
             assertTrue(id, content.drawingRatio(id)!! in 0.5f..3f)
             assertTrue(id, content.document(content.drawingSource(id)!!.document) != null)
         }
-        for (wrong in listOf("table/no-such-place", "town/Castle/10-0-0/9", "town/Nowhere/10-0-0/-", "level/8/-", "track/17", "arena/map")) assertNull(wrong, content.drawingRatio(wrong))
+        for (wrong in listOf("table/no-such-place", "town/Castle/10-0-0/9", "town/Nowhere/10-0-0/-", "level/8/-", "track/17", "arena/map", "tray/B1-TM1/X1", "tray/B9/-", "tray/B1-TM1")) assertNull(wrong, content.drawingRatio(wrong))
 
         val texts = mutableMapOf<String, String>()
         for (lang in Lang.entries) {

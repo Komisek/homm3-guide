@@ -173,6 +173,11 @@ class PicturesTest {
         }
     }
 
+    @Test
+    fun `every family of components has a picture for the lists`() {
+        assertEquals(emptyList<String>(), content.storage.kinds.map { it.id }.filter { "family/$it" !in content.figures })
+    }
+
     private fun tutorialSize(list: Char) = when (list) {
         's' -> content.tutorial.setup.size
         'r' -> content.tutorial.round.size
@@ -253,6 +258,18 @@ class PicturesTest {
     }
 
     // ------------------------------------------------------------------------------------------ trays
+
+    @Test
+    fun `every compartment shows its model or the card of the unit`() {
+        val cavities = content.trays.flatMap { it.cavities }
+        for (cavity in cavities) {
+            assertTrue(cavity.code, book.pictures.keys.containsAll(cavity.pics))
+            assertTrue(cavity.code, cavity.pics.isNotEmpty() || content.unit(cavity.unit.orEmpty())!!.pics.isNotEmpty())
+            // No guide says which of the two Heroes of a faction stands in which place.
+            if (cavity.group in content.towns.map { it.faction }) assertEquals(cavity.code, if (cavity.kind == "hero") 2 else 1, cavity.pics.size.coerceAtLeast(1))
+        }
+        assertEquals(setOf("Castle", "Dungeon", "Necropolis"), cavities.filter { it.pics.isEmpty() }.map { it.group }.toSet())
+    }
 
     @Test
     fun `every compartment of a tray has its place in the picture`() {

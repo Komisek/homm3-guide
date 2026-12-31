@@ -37,6 +37,7 @@ import cz.homm3guide.ui.pictures.fit
 //   diagram/<name>                 one of DIAGRAMS
 //   map/<scenario>/<number>        a map of maps.json
 //   town/<faction>/<income>/<tiles>, level/<level>/<Hero or faction>, track/<round>     boards, see BoardDrawing.kt
+//   tray/<tray>/<codes>                                                                 see TrayDrawing.kt
 //   table, area or arena, with /<places that stand out>                                 see TableDrawing.kt
 
 fun mapId(scenario: String, index: Int): String = "map/$scenario/$index"
@@ -55,6 +56,7 @@ fun ContentRepository.drawingRatio(id: String): Float? = when (id.substringBefor
     "town" -> townBoard(id)?.let { TOWN_RATIO }
     "level" -> levelTrack(id)?.let { HERO_RATIO }
     "track" -> trackRound(id)?.let { TRACK_RATIO }
+    "tray" -> trayPlaces(id)?.let { trayRatio(it.tray) }
     else -> TableKind.of(id)?.first?.ratio
 }
 
@@ -64,6 +66,7 @@ fun ContentRepository.drawingSource(id: String): Cite? = when (id.substringBefor
     "town" -> townBoard(id)?.let { board -> board.town?.cites?.firstOrNull() ?: TABLE_PAGES }
     "level" -> levelTrack(id)?.let { track -> track.hero?.cites?.firstOrNull() ?: TABLE_PAGES }
     "track" -> trackRound(id)?.let { pictures.pictures.getValue(kits.shared.getValue("round-tracker").pic) }?.let { Cite(pictures.documents[it.doc].id, it.page + 1) }
+    "tray" -> trayPlaces(id)?.let { Cite(it.tray.guide, it.tray.page) }
     "table", "area" -> TABLE_PAGES
     "arena" -> Cite("battlefield-rulebook", 4, 5)
     else -> null
@@ -82,6 +85,7 @@ fun DrawingCanvas(id: String, modifier: Modifier = Modifier, sharp: Boolean = fa
         "town" -> content.townBoard(id)?.let { TownDrawing(it, modifier, sharp) }
         "level" -> content.levelTrack(id)?.let { LevelDrawing(it, modifier, sharp) }
         "track" -> trackRound(id)?.let { TrackDrawing(it, modifier, sharp) }
+        "tray" -> content.trayPlaces(id)?.let { TrayDrawing(it, modifier, sharp) }
         else -> TableKind.of(id)?.let { (kind, spots) -> TableDrawing(kind, spots, modifier) }
     }
 }

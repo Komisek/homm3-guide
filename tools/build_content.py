@@ -24,6 +24,7 @@ from h3g.kits import Kits, signs, starting_units  # noqa: E402
 from h3g.maps import back_name, drawing, read_layouts  # noqa: E402
 from h3g.parts import PartNames  # noqa: E402
 from h3g.pictures import FIGURE_PLACES, PLAY_PAGES, Pictures, Sides, caption_key, share  # noqa: E402
+from h3g.scenario_parts import ScenarioParts  # noqa: E402
 from h3g.text import ContentError, Record, localized, read_pairs, read_records, read_rows  # noqa: E402
 
 DATA = ROOT / "analysis" / "data"
@@ -47,6 +48,8 @@ WORDING = [(re.compile(pattern), text) for pattern, text in [
 # The data describes the small icons of the cards. Next to a word that already says it, the description is only noise.
 ICON_REMARK = re.compile(r" \((?:printed as a )?[A-Za-z-]+(?: [a-z-]+)? icon\)(?!\S*:)")
 
+# So many pictures stand for a family of components that the rulebooks do not show.
+FAMILY_FIGURES = 6
 
 # Names of the statistic cards in the Czech Rulebook. Ability and Specialty cards are printed in English in every edition.
 CARD_NAMES = {"Attack": "Útok", "Defense": "Obrana", "Power": "Moc", "Knowledge": "Vědomosti", "Magic Arrow": "Magický šíp"}
@@ -262,6 +265,16 @@ class Builder:
             raise ContentError(f"measured.json: no picture for '{caption}' on {source['doc']} page {source['page']}")
         return found.pop(0) if len(found) > 1 else found[0]
 
+    def _family_figures(self, family: str) -> list[dict]:
+        """The books show no picture of some component families. The first parts of every section of the catalogue say as much."""
+        sections = [(section["title"], items) for product in self.files["components"]["products"] for section in product["sections"]
+                    if (items := [i for i in section["items"] if i.get("family", section["family"]) == family and i.get("pics")])]
+        rows = [[(title, items[n]) for title, items in sections if len(items) > n] for n in range(FAMILY_FIGURES)]
+        chosen = [entry for row in rows for entry in row][:max(FAMILY_FIGURES, len(sections))]
+        # One part for each of many sections stands for its section.
+        by_section = len(chosen) == len(sections) > 1
+        return [{"pic": item["pics"][0], "title": title if by_section else item["name"]} for title, item in chosen]
+
     def picture_files(self) -> None:
         """What the app needs to cut the pictures out of the official documents."""
         figures: dict[str, list[dict]] = {}
@@ -275,6 +288,9 @@ class Builder:
                 if where not in known or not FIGURE_PLACES.match(where):
                     raise ContentError(f"content/pictures/figures.txt: '{name}' belongs to the unknown place '{where}'")
                 figures.setdefault(where, []).append({"pic": pic, "title": localized(en, cs)})
+        for family in sorted(self.family_ids):
+            if f"family/{family}" not in figures:
+                figures[f"family/{family}"] = self._family_figures(family)
         self.files["figures"] = figures
 
         documents, places, pictures = [], {}, {}
@@ -500,9 +516,6 @@ class Builder:
         self.factions = {}
         result = []
         for t in load("town-buildings.json")["town_boards"]:
-            tracks = t["income_tracks"]
-            values = {k: tracks.get(k) for k in ("gold", "building_materials", "valuables")}
-            certain = all(isinstance(v, list) for v in values.values())
             pics = self._card(t["source"], t["caption_as_printed"])
             marks = signs(t)
             tiles = self._building_tiles(t, [front for _, _, front in marks])
@@ -513,9 +526,7 @@ class Builder:
                     "name": b["name"], "slot": b["slot"], "cost": money(b["cost"]), "kind": kind, "double": double or None,
                     "uncertain": b.get("uncertain_fields") or [], "pics": pair,
                 }) for b, (kind, double, _), pair in zip(t["building_tiles"], marks, tiles)],
-                "income": {"gold": values["gold"], "materials": values["building_materials"],
-                           "valuables": values["valuables"]} if certain else None,
-                "incomeState": income_state(tracks, certain), "pics": pics,
+                "pics": pics,
             }))
             self.factions[t["faction"]] = t["product"]
         self.files["towns"] = result
@@ -661,6 +672,7 @@ class Builder:
                 "code": c["code"], "name": own(c["code"]) or self._cavity_name(c, unit), "kind": c["kind"],
                 "group": c.get("group"), "groupName": None if c.get("group") in self.factions else own(c.get("group")),
                 "product": c.get("product"), "unit": unit and unit["id"], "note": self.tr("trays", f"{tray} {c['code']}", c.get("note")),
+                "pics": self.kits.in_tray(c, unit) or None,
             })
 
         pictures = {row[0]: row[1:] for row in read_rows(CONTENT / "pictures" / "trays.txt", 5)}
@@ -933,6 +945,7 @@ class Builder:
             if key not in ("startLevel", "maxLevel", "roundTypes", "rounds", "start"):
                 raise ContentError(f"content/scenario-extras.txt: unknown key '{key}'")
             self.extras.setdefault(id_, {})[key] = int(value) if value.isdigit() else value
+        self.parts = ScenarioParts(CONTENT / "scenario-parts.txt", self.kits, self.family_ids, self.faction_names)
         books: dict[str, list] = {}
         for path in sorted((DATA / "scenarios").glob("mb-*.json")):
             data = json.loads(path.read_text(encoding="utf-8"))
@@ -966,10 +979,12 @@ class Builder:
         if unknown:
             raise ContentError(f"content/slips.txt: unknown scenarios {sorted(unknown)}")
         self.files["scenario-index"] = listing
+        needs = {e["id"]: e["products"] for e in listing}
         for book, scenarios in books.items():
-            self.files[f"scenarios/{book}"] = [self._scenario(book, s, slips.get(s["id"])) for s in scenarios]
+            self.files[f"scenarios/{book}"] = [self._scenario(book, s, slips.get(s["id"]), needs[s["id"]]) for s in scenarios]
         if self.extras:
             raise ContentError(f"content/scenario-extras.txt: unknown scenarios {sorted(self.extras)}")
+        self.parts.finish()
 
     def _extra(self, scenario: str, key: str):
         """Takes a value for the list of scenarios out of the extras; the remaining ones belong to the scenario itself."""
@@ -990,7 +1005,7 @@ class Builder:
             start[name] = dict(zip(("gold", "materials", "valuables"), map(int, amounts.split("-"))))
         return start
 
-    def _scenario(self, book: str, s: dict, slip: Record | None) -> dict:
+    def _scenario(self, book: str, s: dict, slip: Record | None, needed: list[str]) -> dict:
         def tr(path: str, value):
             return self.tr(book, f"{s['id']} {path}", value)
 
@@ -1032,6 +1047,7 @@ class Builder:
                                 "t": tr(f"event {i + 1}", e["effect"]), "spoiler": bool(e.get("spoiler")) or None})
                        for i, e in enumerate(s["timed_events"])],
             "special": many("component", s.get("special_components")),
+            "take": self.parts.take(s["id"], needed, json.dumps(s, ensure_ascii=False)),
             "carry": tr("campaign", s.get("campaign_carry_over")),
             "slips": self.blocks(slip) if slip else [], **self.extras.pop(s["id"], {}),
             "open": [compact({"t": squash(i["description"]), "c": f"{book}:{i['pdf_page']}" if i.get("pdf_page") else None,
@@ -1272,13 +1288,6 @@ def money(cost: dict | None) -> dict | None:
     if all(v is None for v in result.values()):
         return None
     return {k: v for k, v in result.items() if v or k == "gold"}
-
-
-def income_state(tracks: dict, certain: bool) -> str:
-    if not certain:
-        return "unknown"
-    note = (tracks.get("note") or "").lower()
-    return "uncertain" if any(w in note for w in ("best reading", "uncertain", "not certain", "low", "probable")) else "read"
 
 
 def length(value) -> dict:

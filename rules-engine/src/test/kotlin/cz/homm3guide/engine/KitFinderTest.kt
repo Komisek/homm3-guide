@@ -224,6 +224,42 @@ class KitFinderTest {
     }
 
     @Test
+    fun `the parts that only one scenario needs have their numbers and places`() {
+        val step = plan("mb-rampart/final-peace", seat("Rampart")).step("extras").parts.single()
+        val extras = planner.extras(content.scenario("mb-rampart/final-peace")!!)
+        assertEquals("the setup and the page of the scenario show the same", extras, step.take.take(extras.size))
+        val (model, units, spells) = extras
+        assertEquals("1 x Hero model for an enemy: Necropolis", "${model.count} x ${model.label.en}")
+        assertEquals("N8, N9", model.places.single().cavity)
+        assertEquals("either of the two models of the faction will do", 2, model.parts.size)
+        assertEquals("unit-cards", units.family)
+        assertEquals(listOf("Skeletons", "Zombies", "Vampires", "Liches", "Dread Knights"), units.parts.map { it.name.en })
+        assertEquals(listOf("2 Stone Skin"), spells.parts.shown())
+    }
+
+    @Test
+    fun `the extra parts of every scenario are complete`() {
+        var count = 0
+        for (head in content.scenarioHeads) for (take in planner.extras(content.scenario(head.id) ?: continue)) {
+            val where = "${head.id}: ${take.label.en}"
+            assertTrue(where, take.parts.isNotEmpty() && take.places.isNotEmpty())
+            assertTrue("$where: the number stands before the parts or with them", take.count == null || take.parts.none { it.count != null })
+            // The models of the enemies are found by the code of their compartment.
+            if (take.family == "models") assertTrue(where, take.places.all { it.cavity != null })
+            count++
+        }
+        assertTrue("$count", count > 150)
+    }
+
+    @Test
+    fun `the three kinds of AI cards are told apart`() {
+        val cards = plan("mb-rampart/final-peace", seat("Rampart")).step("ai").parts.single().take.single()
+        assertEquals("ai-cards", cards.family)
+        assertEquals(listOf(8, 8, 4), cards.parts.map { it.count })
+        assertEquals(3, cards.parts.map { it.pic }.toSet().size)
+    }
+
+    @Test
     fun `the book is the one with the scenario`() {
         fun book(scenario: String) = plan(scenario, castle, dungeon).step("scenario").parts[0].take.single()
         assertEquals("Tournament Book", book(content.scenarioHeads.first { it.book == "tournament-book" }.id).label.en)

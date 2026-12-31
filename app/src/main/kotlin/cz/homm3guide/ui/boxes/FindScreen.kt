@@ -29,7 +29,6 @@ import cz.homm3guide.ui.LocalApp
 import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.components.EmptyNote
 import cz.homm3guide.ui.components.FilterField
-import cz.homm3guide.ui.components.IconBadge
 import cz.homm3guide.ui.components.Panel
 import cz.homm3guide.ui.components.Screen
 import cz.homm3guide.ui.components.SectionTitle
@@ -40,6 +39,8 @@ import cz.homm3guide.ui.components.rememberListFor
 import cz.homm3guide.ui.components.rememberResult
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.Shown
+import cz.homm3guide.ui.pictures.Thumb
 import cz.homm3guide.ui.text
 import kotlinx.coroutines.delay
 
@@ -106,7 +107,7 @@ private fun KindCard(kind: ComponentKind) {
     val navigator = LocalNavigator.current
     Panel(onClick = { navigator.open(Route.Component(kind.id)) }) {
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            IconBadge(familyIcon(kind.id))
+            FamilyThumb(kind.id)
             Column(Modifier.weight(1f)) {
                 Text(text(kind.name).asTitle(), style = MaterialTheme.typography.titleSmall)
                 PlaceLines(guide.placesOf(kind.id), kind.id)
@@ -135,7 +136,7 @@ private fun PartCard(part: Part) {
         }
     }) {
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            IconBadge(familyIcon(part.family), muted = !owned)
+            Thumb(part.pic?.let { Shown(it, text(part.name).asTitle()) }, familyIcon(part.family), width = 64.dp, height = 72.dp, muted = !owned)
             Column(Modifier.weight(1f)) {
                 val name = text(part.name).asTitle()
                 Text(part.count?.let { "$it× $name" } ?: name, style = MaterialTheme.typography.titleSmall)

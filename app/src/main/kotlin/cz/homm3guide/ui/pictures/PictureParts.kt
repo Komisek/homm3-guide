@@ -70,6 +70,13 @@ fun isOnDevice(id: String): Boolean {
     return remember(id, ids) { derivedStateOf { id in ids.value } }.value
 }
 
+/** The front of something: the first of its pictures, with its name. */
+fun List<String>.shownAs(title: String): Shown? = firstOrNull()?.let { Shown(it, title) }
+
+/** Several books show the same thing: the first of these pictures that is on the device, or else the first one. */
+@Composable
+fun List<String>.anyShownAs(title: String): Shown? = (firstOrNull { isOnDevice(it) } ?: firstOrNull())?.let { Shown(it, title) }
+
 /** The largest size with this ratio of width to height that fits into both limits. */
 fun fit(ratio: Float, width: Dp, height: Dp): DpSize = if (height * ratio <= width) DpSize(height * ratio, height) else DpSize(width, width / ratio)
 
@@ -110,17 +117,30 @@ internal fun StandIn(id: String, size: DpSize, icon: String, modifier: Modifier 
 }
 
 /**
- * The sign of a list row: the picture, or our own icon while there is none. A tap on the picture enlarges it. Screen readers skip it,
- * because the row says the same in words and leads to a page with the same picture.
+ * The sign of a list row: the picture, or our own icon while there is none. A tap on the picture enlarges it, and the pictures of the whole
+ * [list] follow there. Screen readers skip it, because the row says the same in words and leads to a page with the same picture.
  */
 @Composable
-fun Thumb(picture: Shown?, icon: String, modifier: Modifier = Modifier, width: Dp = 44.dp, height: Dp = 60.dp, muted: Boolean = false, badge: @Composable () -> Unit = { IconBadge(icon, muted = muted) }) {
+fun Thumb(
+    picture: Shown?,
+    icon: String,
+    modifier: Modifier = Modifier,
+    width: Dp = 44.dp,
+    height: Dp = 60.dp,
+    muted: Boolean = false,
+    list: List<Shown> = emptyList(),
+    badge: @Composable () -> Unit = { IconBadge(icon, muted = muted) },
+) {
     if (picture == null || !isOnDevice(picture.id)) return badge()
     val navigator = LocalNavigator.current
+    val available = LocalPictureIds.current
     val ratio = LocalApp.current.pictures.book.ratio(picture.id) ?: 1f
-    Box(modifier.width(width).clearAndSetSemantics {}, contentAlignment = Alignment.Center) {
-        CutOut(picture.id, fit(ratio, width, height), Modifier.clickable { navigator.open(Gallery(listOf(picture))) })
+    val open = {
+        val others = list.filter { it.id in available.value }.distinctBy { it.id }
+        val index = others.indexOfFirst { it.id == picture.id }
+        navigator.open(if (index < 0) Gallery(listOf(picture)) else Gallery(others, index))
     }
+    Box(modifier.width(width).clearAndSetSemantics {}, contentAlignment = Alignment.Center) { CutOut(picture.id, fit(ratio, width, height), Modifier.clickable(onClick = open)) }
 }
 
 /**

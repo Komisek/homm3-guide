@@ -57,7 +57,10 @@ class SetupPlannerTest {
 
     @Test
     fun `the starting deck has nine cards for every Hero`() {
-        for (hero in content.heroes) assertEquals(hero.id, 9, hero.startingDeckSize)
+        for (hero in content.heroes) {
+            assertEquals(hero.id, 9, hero.startingDeckSize)
+            assertEquals(hero.id, 9, startingDeck(content, hero).sumOf { it.count!! })
+        }
         val plan = planner.plan(SetupConfig("mb-core/monks-retreat", listOf(castle, dungeon)))
         assertEquals("2 Attack, 2 Defense, 1 Power, 1 Knowledge", plan.step("statistic-cards").parts[0].lines.last().text.en)
         assertEquals("Check: 9 cards", plan.step("shuffle").parts[0].lines.last().text.en)

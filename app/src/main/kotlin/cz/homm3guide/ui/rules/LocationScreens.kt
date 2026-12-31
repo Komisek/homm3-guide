@@ -3,6 +3,8 @@
 
 package cz.homm3guide.ui.rules
 
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -10,6 +12,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
 import cz.homm3guide.content.BlockKind
 import cz.homm3guide.content.MapLocation
@@ -31,6 +34,11 @@ import cz.homm3guide.ui.components.containsWords
 import cz.homm3guide.ui.components.relatedLinks
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.Figures
+import cz.homm3guide.ui.pictures.PictureHint
+import cz.homm3guide.ui.pictures.PictureRow
+import cz.homm3guide.ui.pictures.Thumb
+import cz.homm3guide.ui.pictures.anyShownAs
 import cz.homm3guide.ui.text
 
 @Composable
@@ -39,7 +47,12 @@ fun LocationList() {
     var query by rememberSaveable { mutableStateOf("") }
     val shown = guide.content.locations.filter { containsWords(query, it.name.en, it.name.cs) }
     Screen(title = stringResource(R.string.locations), spacing = 2) {
-        item("filter") { FilterField(query, { query = it }, stringResource(R.string.location_filter)) }
+        item("filter") {
+            Column {
+                FilterField(query, { query = it }, stringResource(R.string.location_filter))
+                PictureHint(guide.content.locations.filter { guide.filter.fits(it.products) }.mapNotNull { it.pics.anyShownAs("")?.id })
+            }
+        }
         if (shown.isEmpty()) item("empty") { EmptyNote(stringResource(R.string.nothing_matches)) }
         for ((category, locations) in shown.groupBy { it.category }) {
             item("category/$category") { SectionTitle(categoryTitle(category)) }
@@ -60,7 +73,7 @@ fun LocationRow(location: MapLocation) {
             location.blocks.firstOrNull { it.k == BlockKind.SUMMARY }?.t?.let { text(it).replace("**", "") },
             stringResource(R.string.not_owned).takeIf { !owned },
         ).joinToString(" · "),
-        icon = location.icon,
+        leading = { Thumb(location.pics.anyShownAs(text(location.name)), location.icon, width = 72.dp, muted = !owned) },
         muted = !owned,
     )
 }
@@ -77,6 +90,7 @@ fun LocationScreen(id: String) {
             }
         }
         item("category") { Banner(categoryText(location.category), title = categoryTitle(location.category)) }
+        item("picture") { LocationPictures(location) }
         items(location.blocks) { BlockView(it) }
         if (location.rulings.isNotEmpty()) {
             item("rulings") { SectionTitle(stringResource(R.string.open_points_here)) }
@@ -89,6 +103,15 @@ fun LocationScreen(id: String) {
             }
         }
         relatedLinks(location.related)
+    }
+}
+
+/** The entry of the book with the picture of the field, and more pictures where the books have some. */
+@Composable
+private fun LocationPictures(location: MapLocation) {
+    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        PictureRow(listOfNotNull(location.pics.anyShownAs(text(location.name))), height = 150.dp, icon = location.icon)
+        Figures("location/${location.id}")
     }
 }
 

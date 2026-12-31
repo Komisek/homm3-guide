@@ -44,6 +44,8 @@
     <string name="drawing_extra_decks">Balíčky morálky leží u počítadla kol.</string>
     <string name="drawing_dice">Kostky leží vedle žetonů.</string>
     <string name="drawing_track">Černá kostička leží na poli %d počítadla kol.</string>
+    <string name="drawing_tray">Tác shora s kódy přihrádek.</string>
+    <string name="drawing_tray_marked">Tác shora. Vyznačeno: %s.</string>
     <string name="drawing_level">Kostička leží na úrovni %s karty hrdiny.</string>
     <string name="drawing_level_of">%1$s: kostička leží na úrovni %2$s.</string>
     <string name="drawing_town">Deska města.</string>

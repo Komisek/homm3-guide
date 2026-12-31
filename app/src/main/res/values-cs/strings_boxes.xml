@@ -58,7 +58,9 @@
         <item quantity="many">%d přihrádek</item>
         <item quantity="other">%d přihrádek</item>
     </plurals>
-    <string name="tray_order">Seřazeno podle kódů. Jak přihrádky opravdu leží, ukazuje průvodce tácy.</string>
+    <string name="tray_order">Schéma ukazuje, kde přihrádky leží. Seznam pod ním je seřazený podle kódů.</string>
+    <string name="cavity_either">Průvodce tácy neříká, která ze dvou figurek této frakce sem patří.</string>
+    <string name="cavity_card_picture">Karta jednotky</string>
     <string name="tray_slip">Chyba v průvodci tácy</string>
     <string name="tray_not_in_profile">Váš profil uložení tento tác neuvádí.</string>
     <string name="kind_unit">Jednotka</string>
