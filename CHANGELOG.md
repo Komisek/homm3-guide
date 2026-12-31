@@ -34,6 +34,11 @@ Pictures, previews and drawings everywhere: in the setup, in the course of play 
 * Factions are chosen by their board or colour, Heroes by their card.
 * Official pictures and drawn maps are no longer "not planned", see [docs/ROADMAP.md](docs/ROADMAP.md) and [docs/pictures.md](docs/pictures.md).
 
+### Fixed
+
+* After two quick taps, words typed for the place of one component or for the result of one campaign scenario could get to another one. A result that is
+  being typed now also stays when the device is turned.
+
 ## [0.8.0] - not released yet
 
 The first version of the source code. There is no download yet; see [docs/ROADMAP.md](docs/ROADMAP.md) for what is still missing.

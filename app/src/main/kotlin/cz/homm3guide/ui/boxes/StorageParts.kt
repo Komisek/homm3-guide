@@ -207,8 +207,9 @@ fun RecordPlaceSheet(family: String, onClose: () -> Unit) {
     val guide = LocalGuide.current
     val known = guide.profile.family(family).firstOrNull() ?: return onClose()
     val old = guide.data.places.firstOrNull { it.family == family }
-    var box by rememberSaveable { mutableStateOf(old?.box ?: guide.profile.box(known.box)?.title?.get(guide.lang).orEmpty()) }
-    var place by rememberSaveable { mutableStateOf(old?.place.orEmpty()) }
+    // After two quick taps the sheet changes over to another component, which must not get the words of the first one.
+    var box by rememberSaveable(family) { mutableStateOf(old?.box ?: guide.profile.box(known.box)?.title?.get(guide.lang).orEmpty()) }
+    var place by rememberSaveable(family) { mutableStateOf(old?.place.orEmpty()) }
     GuideSheet(stringResource(R.string.place_record_title), onClose) {
         Text(text(known.title), style = MaterialTheme.typography.titleMedium)
         OutlinedTextField(box, { box = it }, Modifier.fillMaxWidth(), label = { Text(stringResource(R.string.place_box)) }, singleLine = true)

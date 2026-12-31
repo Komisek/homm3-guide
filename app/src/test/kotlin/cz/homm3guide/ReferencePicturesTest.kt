@@ -76,6 +76,24 @@ class ReferencePicturesTest : AppTest() {
     }
 
     @Test
+    fun `after two quick taps the enlarged picture is the one of the second tap`() {
+        open(Tab.RULES)
+        tap("Hrdinové")
+        tap("Catherine")
+        findPicture("Magický šíp").performClick()
+        compose.waitForIdle()
+        val large = { title: String -> compose.onAllNodes(hasText(title, substring = true) and hasAnyAncestor(hasTestTag("viewer"))).fetchSemanticsNodes().size }
+        assertEquals(1, large("Magický šíp"))
+        // Until the enlarged view lies over the page, the page still takes taps. This card has fewer pictures than the deck.
+        findPicture("Druhá strana: Rion").performClick()
+        compose.waitForIdle()
+        assertEquals(1, large("Druhá strana: Rion"))
+        assertEquals(0, large("Magický šíp"))
+        back()
+        compose.onNodeWithTag("viewer").assertDoesNotExist()
+    }
+
+    @Test
     fun `a compartment of a tray is marked on its map and shows the model`() {
         useExample()
         open(Tab.BOXES)

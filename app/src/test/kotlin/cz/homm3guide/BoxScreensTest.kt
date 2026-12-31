@@ -131,6 +131,25 @@ class BoxScreensTest : AppTest() {
     }
 
     @Test
+    fun `a place that is typed for one component never gets to another one`() {
+        val dice = UserPlace("dice", "Krabice od bot", "sáček nahoře")
+        val tokens = UserPlace("tokens", "Zásuvka", "vlevo")
+        guide.launch { user.save(dice); user.save(tokens) }
+        waitFor { places.size == 2 }
+        open(Tab.MORE)
+        tap("Profil uložení")
+        tap("Krabice od bot › sáček nahoře")
+        type("Krabice", "Skříň")
+        // Two quick taps: the page still takes the second one, because the sheet is only just opening.
+        tap("Zásuvka › vlevo")
+        assertEquals("the sheet of the second component starts with its own place", 1, compose.onAllNodes(hasSetTextAction() and hasText("Zásuvka")).fetchSemanticsNodes().size)
+        type("Místo v krabici, třeba „malý sáček ve víku“", "vpravo")
+        press("Uložit")
+        waitFor { places.first { it.family == "tokens" } != tokens }
+        assertEquals(setOf(dice, tokens.copy(place = "vpravo")), places.toSet())
+    }
+
+    @Test
     fun `the catalogue shows counts, pages and slips`() {
         open(Tab.BOXES)
         tap("Komponenty")

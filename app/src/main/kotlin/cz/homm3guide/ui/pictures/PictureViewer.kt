@@ -43,6 +43,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.Stable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -135,7 +136,10 @@ private val Link = Color(0xFF8CD0C9)
 fun PictureViewer(gallery: Gallery, onClose: () -> Unit) {
     Dialog(onClose, DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
         WithTextSize {
-            Surface(Modifier.fillMaxSize().testTag("viewer"), color = Night, contentColor = Paper) { Pages(gallery, onClose) }
+            Surface(Modifier.fillMaxSize().testTag("viewer"), color = Night, contentColor = Paper) {
+                // After two quick taps another gallery takes the place of the first one. It starts with its own picture.
+                key(gallery) { Pages(gallery, onClose) }
+            }
         }
     }
 }

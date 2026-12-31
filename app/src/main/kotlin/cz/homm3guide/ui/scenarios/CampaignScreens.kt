@@ -17,7 +17,6 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
@@ -146,10 +145,11 @@ private fun EntryLine(entry: CampaignEntry) {
 private fun ResultSheet(campaign: String, head: ScenarioHead, entry: CampaignEntry?, onClose: () -> Unit) {
     val guide = LocalGuide.current
     val app = LocalApp.current
-    var outcome by remember { mutableStateOf(entry?.outcome) }
-    var difficulty by remember { mutableStateOf(entry?.difficulty) }
-    var hero by remember { mutableStateOf(entry?.heroId) }
-    var notes by remember { mutableStateOf(entry?.notes.orEmpty()) }
+    // What is typed belongs to this scenario: after two quick taps the sheet changes over to another one. It also stays when the device is turned.
+    var outcome by rememberSaveable(head.id) { mutableStateOf(entry?.outcome) }
+    var difficulty by rememberSaveable(head.id) { mutableStateOf(entry?.difficulty) }
+    var hero by rememberSaveable(head.id) { mutableStateOf(entry?.heroId) }
+    var notes by rememberSaveable(head.id) { mutableStateOf(entry?.notes.orEmpty()) }
     val heroes = guide.content.heroes.filter { it.faction == head.campaign?.faction }
     val save = { result: CampaignEntry? ->
         app.launch { user.save(campaign, head.id, result) }
