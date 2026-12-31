@@ -25,8 +25,8 @@ reader. That is most of the work before version 1.0.
 ### Needs the game, a phone or a decision by the owner of the project
 
 - [ ] **Try the app on a real phone.** It was only tested on the JVM (simulated Android 8 and 15), because this machine cannot run an emulator.
-      The optimised release build was started there too, once and by hand: a setup, a backup, a second start and random taps found no fault of
-      the optimisation. The APK itself has never run anywhere.
+      The classes of the optimised release build ran there too, once and by hand: a setup, a backup, a second start and thousands of random taps
+      found no fault of the optimisation. The APK itself has never run anywhere.
 - [ ] **Accessibility by hand:** TalkBack, a small phone, the largest text. The tests make sure that every button has a name and that no text is cut;
       whether the reading order makes sense can only be heard.
 - [ ] **Table tests** with the real game: 1. Introduction Scenario from the box to the last round; 2. a Clash scenario with an expansion

@@ -74,7 +74,7 @@ Newest milestone at the bottom. Times are not logged; the git history has them.
   - 863 of the 1397 parts keep their printed English name, because there is no official Czech one.
 - [done] More tab, and a walk through the whole app.
   - Settings (language of the app and of the content, text size, theme, defaults), products with presets, table rulings, sources with the day of the last
-    check, About with the required sentence in both languages, licences of all 114 libraries generated from the build itself.
+    check, About with the required sentence in both languages, licences of all libraries generated from the build itself.
   - Backup of all own data to a file and back, end the game, delete everything. All through the file picker, still without any permission.
   - The state of a running game can be shared as plain text, for example for the next evening.
   - A test opens every page of the app (more than 1200, one for each id of the content) in four looks: both languages on a normal phone with the largest
@@ -99,3 +99,90 @@ Newest milestone at the bottom. Times are not logged; the git history has them.
   - Any JDK from 17 on works; before, two modules insisted on exactly 17.
   - The optimised release build works (2.5 MB, unsigned, no permission of the platform, no pictures inside).
   - 193 tests: 50 in `content-model`, 83 in `rules-engine`, 60 in `app`.
+- [done] The finished app looked at once more from other sides: the optimised release build, landscape, large letters, data of an older version.
+  - The optimised classes of the release build were started on the JVM and walked through: setup, rounds, trackers, search, settings, a backup, reading the
+    backup of the normal build, a second start, and thousands of random taps. No fault of the optimisation.
+  - These walks showed a crash that the normal tests hide, because their test rule lays out a page before its effects run: search could ask for the focus of
+    a field that did not exist yet. Fixed; a new test opens every kind of page the other way round.
+  - Landscape: a camera or the system buttons could cover texts, the end of a list lay under the buttons of a tablet, and with large letters the fifth
+    tab was out of reach. Fixed with tests for both directions, a tablet and very low windows.
+  - Sheets and questions scroll now, so that "delete everything" can always be read to the end. Messages about links and a full storage were hidden
+    behind an open sheet; they now appear above it.
+  - A backup with a value in every field, written by version 0.8.0, is kept as a test file: later versions must be able to read it.
+  - 206 tests: 50 in `content-model`, 83 in `rules-engine`, 73 in `app`.
+
+## Final summary
+
+The app is built, tested on this machine and pushed. It is version 0.8.0, not released. It has never run on a real phone, and nobody has played with it yet.
+
+### What is implemented, by phase of APP-SPEC section 18
+
+| Phase | State |
+|---|---|
+| 1 Analysis | done before; `analysis/` is unchanged |
+| 2 Decisions and checks | partly: the decisions given for this phase are followed; the physical checks need the game |
+| 3 Content foundation | done: pipeline, checks, own icons and diagrams, 115 articles in 16 groups in Czech and English |
+| 4 Reference app | done: search in both languages, 198 official answers, 37 open points (12 can be decided by the table), 218 terms, 198 units, 64 Heroes, 10 Towns, 107 tiles, 70 locations, 55 symbols, settings, sources, About, licences |
+| 5 Scenarios and setup | done in code: 72 entries (61 Mission Book scenarios of ten books, 3 Tournament scenarios, 7 Battlefield modes, Introduction Scenario), setup list with box and tray, putting away; table test open |
+| 6 Rounds, turns, trackers | done in code: guide, trackers, saved game, undo; no whole game played yet |
+| 7 Combat | done in code: standard board, sieges, Battlefield board, unit browser, table rulings; the values of the Pack sides must be typed in once; table tests open |
+| 8 Expansions | done in code: all ten Mission Books, 10 campaigns with results, Battlefield, Tournament; table test open |
+| 9 Public release | open |
+
+Also there: the box and storage helper with the example profile, five trays with 132 compartments, 1397 catalogue lines, own places, exchange of profiles.
+
+### Checks
+
+- `./gradlew testDebugUnitTest assembleDebug`: successful, **206 tests, 0 failed** (50 `content-model`, 83 `rules-engine`, 73 `app`). The `app` tests run the real app
+  on the JVM (Android 15, the main paths also on Android 8) and open more than 1200 pages in four looks.
+- Lint: 0 errors, 55 known warnings (39 hints at newer versions, 16 false alarms).
+- Content: 7782 texts, 0 problems. It comes out identical when generated again.
+- Links: all 44 official PDFs exist and are unchanged. Four other pages refuse programs and must be opened by hand.
+- Copied text: long equal runs with the official books are only lists, short functional phrases and one title that players must find.
+- A new clone of the repository builds and passes its tests.
+- **Not possible here:** a real phone or an emulator, TalkBack by ear, installing the release APK, signing, table tests, a second Czech reader.
+
+### Build outputs (local, not in Git)
+
+- `dist/homm3-guide-debug.apk`, 12.9 MB, by `./scripts/build-apk.sh`.
+- `app/build/outputs/apk/release/app-release-unsigned.apk`, 2.5 MB, only as a check. `./scripts/build-release.sh` stops with an explanation, because no key is
+  configured. No keystore was made and nothing was signed.
+
+### Commits on `main`, all pushed to `Komisek/homm3-guide`
+
+| Commit | Content |
+|---|---|
+| `f3e8668` | Add phase 1 analysis: rules review, app specification and game data |
+| `67c0d98` | Add project skeleton, licences and local build scripts |
+| `c4c596d` | Add content pipeline, authored guide texts (EN and CS) and generated assets |
+| `f3460f5` | Add content model and rules engine with tests, Czech scenario texts |
+| `127165f` | Czech FAQ, clarifications and Core/Cove books; unit abilities with named icons |
+| `8b08198` | Finish the Czech scenario texts, correct flagged English texts, add recorded places |
+| `ee97887` | Add the app frame, rules reference, search and scenario screens |
+| `6256f6f` | Extend the rules engine: setup by game kind, team forms, round guide, fair ties, sieges, settlement |
+| `1efa9bd` | Add the Play tab: setup wizard, round and turn guide, trackers, combat guide, put away |
+| `e9d362b` | Name all components in both languages, find parts, general names in the storage profile |
+| `f0c4315` | Add the Boxes tab: boxes, trays, find a component, catalogue, open points, storage profile |
+| `ce8ffce` | Add the More tab, fit all pages to small screens and large text, survive a full storage |
+| `39b98c6` | Keep all user data in one file for the device backup, reopen lists at the next step |
+| `5496b7f` | Add READMEs in both languages, changelog, roadmap and developer docs |
+| `6f763b6` | Test that data saved by version 0.8.0 stays readable after an update |
+| `75edb98` | Open search fields safely, keep pages clear of cameras and system buttons |
+| `724438f` | Let sheets and questions scroll in low windows, tell trouble above open sheets |
+| the one with this summary | roadmap, progress notes |
+
+No force push, no GitHub release, no workflow, no secret, no official file or picture in the repository.
+
+### Deferred
+
+Everything open is in [docs/ROADMAP.md](docs/ROADMAP.md): what must happen before version 1.0, what is only partly there and why, what was put off. The next steps with
+the most use: try the APK on a phone, play the Introduction Scenario with it, answer the eleven questions of `analysis/REVIEW.md` section 8.
+
+### Good to know
+
+- One command of this run was refused, because nobody could approve it: copying the Gradle wrapper from `wifi-analyzer`. The wrapper was made with Gradle's
+  own task instead.
+- Outside the project, the builds filled the usual caches `~/.gradle` and `~/.m2` (about 290 MB of it are the two Android systems for the tests). Global Gradle settings,
+  `work/`, `.venv/` and the skill repository were not changed.
+- `.gitignore` got one line, so that `keystore.properties.example` can be committed.
+- `analysis-prompt.md`, `phase2-prompt.md`, `phase2-status.txt` and `run-status.txt` are not in Git; whether they should be is for the owner to decide.
