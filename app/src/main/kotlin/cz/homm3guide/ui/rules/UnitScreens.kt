@@ -5,8 +5,11 @@ package cz.homm3guide.ui.rules
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -124,7 +127,7 @@ fun UnitRow(unit: GameUnit) {
             ).joinToString(" · "),
             leading = { UnitBadge(unit) },
             muted = !owned,
-            trailing = { if (unit.hp != null) StatLine(unit.values) },
+            values = { if (unit.hp != null) StatLine(unit.values) },
         )
     }
 }
@@ -183,7 +186,7 @@ private fun StatPanel(unit: GameUnit) {
 
 @Composable
 private fun BigStats(values: CardValues) {
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
+    BigStatRow {
         BigStat("sword", values.attack, stringResource(R.string.attack))
         BigStat("shield", values.defense, stringResource(R.string.defense))
         BigStat("heart", values.hp, stringResource(R.string.hp))
@@ -214,9 +217,16 @@ private fun PackPanel(unit: GameUnit) {
     }
 }
 
+/** The [BigStat] values of a card next to each other, in two lines where one is too short. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun BigStatRow(content: @Composable () -> Unit) {
+    FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly, verticalArrangement = Arrangement.spacedBy(8.dp)) { content() }
+}
+
 @Composable
 fun BigStat(icon: String, value: Int?, label: String) {
-    Column(Modifier.semantics(mergeDescendants = true) {}, horizontalAlignment = Alignment.CenterHorizontally) {
+    Column(Modifier.padding(horizontal = 6.dp).semantics(mergeDescendants = true) {}, horizontalAlignment = Alignment.CenterHorizontally) {
         GuideIcon(icon, tint = MaterialTheme.colorScheme.primary)
         Text(value?.toString() ?: "?", style = MaterialTheme.typography.headlineSmall)
         Text(label, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -237,9 +247,5 @@ private fun Prices(unit: GameUnit) {
 
 @Composable
 private fun Price(label: Int, cost: Cost?) {
-    if (cost == null) return
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text(stringResource(label), Modifier.weight(0.42f), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        CostLine(cost, Modifier.weight(0.58f))
-    }
+    if (cost != null) Fact(stringResource(label)) { CostLine(cost) }
 }

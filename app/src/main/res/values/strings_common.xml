@@ -10,7 +10,6 @@
     <string name="loading">Opening the guide…</string>
     <string name="back">Back</string>
     <string name="search">Search</string>
-    <string name="close">Close</string>
     <string name="cancel">Cancel</string>
     <string name="save">Save</string>
     <string name="delete">Delete</string>
@@ -18,11 +17,8 @@
     <string name="done">Done</string>
     <string name="continue_">Continue</string>
     <string name="undo">Undo the last change</string>
-    <string name="share">Share</string>
     <string name="all">All</string>
-    <string name="none">None</string>
     <string name="unknown">unknown</string>
-    <string name="read_from_card">read it from the card</string>
     <string name="why">Why?</string>
     <string name="related">Related</string>
     <string name="sources_of_text">Where it says so</string>
@@ -45,6 +41,7 @@
     <string name="open_page">Open in the browser</string>
     <string name="copy_link">Copy link</string>
     <string name="copied">Copied</string>
+    <string name="not_saved">This could not be saved. Is the storage of the device full?</string>
     <string name="no_browser">No app on this device can open the link.</string>
     <!-- Units and their cards -->
     <string name="tier_bronze">Bronze</string>

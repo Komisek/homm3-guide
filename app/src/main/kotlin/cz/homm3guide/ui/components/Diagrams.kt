@@ -46,19 +46,21 @@ import kotlin.math.sqrt
 
 private val SQRT3 = sqrt(3f)
 
-/** The drawing with this id (a line "D id" in content/), with a caption that says the same in words. */
+/** The drawings by the id that content/ uses in a line "D id": the caption and the ratio of width to height. */
+internal val DIAGRAMS: Map<String, Pair<Int, Float>> = mapOf(
+    "round-track" to (R.string.diagram_round_track to 2.7f),
+    "tile-anatomy" to (R.string.diagram_tile_anatomy to 1.9f),
+    "tile-backs" to (R.string.diagram_tile_backs to 3.3f),
+    "placement" to (R.string.diagram_placement to 1.9f),
+    "unit-card" to (R.string.diagram_unit_card to 1.25f),
+    "combat-board" to (R.string.diagram_combat_board to 1.35f),
+    "siege" to (R.string.diagram_siege to 1.35f),
+)
+
+/** The drawing with this id, with a caption that says the same in words. */
 @Composable
 fun Diagram(id: String, modifier: Modifier = Modifier) {
-    val (caption, ratio) = when (id) {
-        "round-track" -> R.string.diagram_round_track to 2.7f
-        "tile-anatomy" -> R.string.diagram_tile_anatomy to 1.9f
-        "tile-backs" -> R.string.diagram_tile_backs to 3.3f
-        "placement" -> R.string.diagram_placement to 1.9f
-        "unit-card" -> R.string.diagram_unit_card to 1.25f
-        "combat-board" -> R.string.diagram_combat_board to 1.35f
-        "siege" -> R.string.diagram_siege to 1.35f
-        else -> return
-    }
+    val (caption, ratio) = DIAGRAMS[id] ?: return
     val description = stringResource(caption)
     val names = labels(id)
     val scheme = MaterialTheme.colorScheme

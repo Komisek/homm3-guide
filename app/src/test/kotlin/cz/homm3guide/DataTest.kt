@@ -3,6 +3,7 @@
 
 package cz.homm3guide
 
+import androidx.room.RoomDatabase
 import androidx.test.core.app.ApplicationProvider
 import cz.homm3guide.content.DocType
 import cz.homm3guide.content.Lang
@@ -11,6 +12,7 @@ import cz.homm3guide.content.UserPlace
 import cz.homm3guide.data.Backup
 import cz.homm3guide.data.ProfileChoice
 import cz.homm3guide.data.ProfileFile
+import cz.homm3guide.data.SearchDatabase
 import cz.homm3guide.data.SearchResult
 import cz.homm3guide.data.Settings
 import cz.homm3guide.data.TextSize
@@ -26,7 +28,9 @@ import cz.homm3guide.engine.Seat
 import cz.homm3guide.engine.SetupConfig
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.test.runTest
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -224,6 +228,48 @@ class DataTest {
     @Test
     fun `the search knows where things lie in the boxes`() {
         assertTrue(search("kostky").hits.any { it.type == DocType.STORAGE })
+    }
+
+    /** Lets a database grow no more, as on a device whose storage is full. */
+    private fun fillUp(name: String) {
+        val database = Guide::class.java.getDeclaredField(name).apply { isAccessible = true }.get(guide) as RoomDatabase
+        with(database.openHelper.writableDatabase) {
+            // The limit counts for one connection. A transaction holds the one that writes.
+            beginTransaction()
+            query("PRAGMA max_page_count = 1").use { it.moveToFirst() }
+            setTransactionSuccessful()
+            endTransaction()
+        }
+    }
+
+    @Test
+    fun `a full storage is told, and the game goes on`() {
+        run { guide.sessions.load() }
+        var told = 0
+        guide.scope.launch { guide.notSaved.collect { told++ } }
+        fillUp("userDatabase")
+        guide.sessions.start(game("A long evening ".repeat(500)))
+        settle { told == 1 }
+        guide.sessions.change { it.copy(round = 2) }
+        settle { told == 2 }
+        assertEquals(2, guide.sessions.session.value?.round)
+    }
+
+    @Test
+    fun `a full storage stops the search, but not the app`() {
+        fillUp("searchDatabase")
+        assertTrue(search("morálka").failed)
+    }
+
+    @Test
+    fun `closing in the middle of the work is quiet`() {
+        val file = ApplicationProvider.getApplicationContext<GuideApplication>().getDatabasePath(SearchDatabase.FILE + "-wal")
+        guide.start()
+        settle { file.length() > 200_000 }
+        guide.close()
+        Thread.sleep(500)
+        // Fails when something went wrong in the background.
+        runTest { }
     }
 
     private companion object {

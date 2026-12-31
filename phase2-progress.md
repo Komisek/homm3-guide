@@ -72,3 +72,17 @@ Newest milestone at the bottom. Times are not logged; the git history has them.
   - Places can be recorded everywhere ("recorded by you"); what nobody knows is a list with the reason and the smallest fix.
   - Profile: none, the example, or a file from another owner; export and import through the file picker of the system, without any permission.
   - 864 of the 1397 parts keep their printed English name, because there is no official Czech one.
+- [done] More tab, and a walk through the whole app.
+  - Settings (language of the app and of the content, text size, theme, defaults), products with presets, table rulings, sources with the day of the last
+    check, About with the required sentence in both languages, licences of all 114 libraries generated from the build itself.
+  - Backup of all own data to a file and back, end the game, delete everything. All through the file picker, still without any permission.
+  - The state of a running game can be shared as plain text, for example for the next evening.
+  - A test opens every page of the app (more than 1200, one for each id of the content) in four looks: both languages on a normal phone with the largest
+    letters, Czech on a small phone, English with twice the system text size. It looks for crashes, empty pages, unfinished texts, cut texts, words broken in
+    the middle and buttons without a name for screen readers. It found no crash and no leaked id, but about 250 names and labels that broke or were cut on
+    small screens with large letters; lists, tables, tiles and titles now adapt.
+  - The main paths also run on the simulated oldest system (Android 8). That needs one more library of 90 MB from Maven Central for the tests, not for the app.
+  - Full storage: a game goes on when it cannot be saved and the app says so; the search says that it is not available, everything else works.
+  - A test that failed once in many runs led to a fault in closing the app's databases in the middle of work (only tests close them). Fixed and repeated under load.
+  - Android lint: no error; unused texts removed, wrong Czech plurals ("1-6 hráči") corrected.
+  - 187 tests: 50 in `content-model`, 82 in `rules-engine`, 55 in `app`.

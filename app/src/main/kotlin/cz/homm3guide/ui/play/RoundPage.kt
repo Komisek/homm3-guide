@@ -25,6 +25,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
@@ -40,6 +41,7 @@ import cz.homm3guide.content.ScenarioHead
 import cz.homm3guide.engine.Countdown
 import cz.homm3guide.engine.GameKind
 import cz.homm3guide.engine.GameSession
+import cz.homm3guide.engine.GameSummary
 import cz.homm3guide.engine.RoundGuide
 import cz.homm3guide.engine.RoundTask
 import cz.homm3guide.engine.RoundTaskKind
@@ -62,6 +64,7 @@ import cz.homm3guide.ui.components.SectionTitle
 import cz.homm3guide.ui.components.Spoiler
 import cz.homm3guide.ui.components.Stepper
 import cz.homm3guide.ui.components.Tag
+import cz.homm3guide.ui.components.shareText
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
 import cz.homm3guide.ui.text
@@ -78,6 +81,7 @@ fun LazyListScope.roundPage(session: GameSession, change: Change, onPlayer: (Int
     item("events") { WaitingEvents(session, change) }
     item("countdowns") { Countdowns(session, change) }
     item("notes") { Notes(session, change) }
+    item("share") { ShareGame(session) }
     item("links") { GameLinks(session) }
     item("next") { NextRound(session, change) }
 }
@@ -356,6 +360,19 @@ private fun CountdownSheet(change: Change, onClose: () -> Unit) {
             onClose()
         }) { Text(stringResource(R.string.save)) }
     }
+}
+
+/** Sends the state of the game to another app as plain text. */
+@Composable
+private fun ShareGame(session: GameSession) {
+    val guide = LocalGuide.current
+    val context = LocalContext.current
+    NavRow(
+        stringResource(R.string.game_share),
+        onClick = { shareText(context, GameSummary(guide.content, guide.lang).of(session)) },
+        subtitle = stringResource(R.string.game_share_about),
+        icon = "share",
+    )
 }
 
 @Composable

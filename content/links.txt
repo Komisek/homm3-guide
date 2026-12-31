@@ -1,0 +1,16 @@
+# Links that are not citable documents. The addresses come from analysis/data/sources.json. Columns: id | title EN | title CS
+archon-downloads | Files for Heroes III (Archon Studio) | Soubory ke hře Heroes III (Archon Studio)
+archon-combat-article | Article about the combat system (Archon Studio) | Článek o systému soubojů (Archon Studio)
+archon-discord | Invitation to the Discord server of Archon Studio | Pozvánka na discordový server Archon Studia
+rewrite-repo | Rule Book Rewrite: the project | Rule Book Rewrite: projekt přepisu pravidel
+rewrite-v2.0.1 | Rule Book Rewrite 2.0.1 (PDF, in English) | Rule Book Rewrite 2.0.1 (PDF, anglicky)
+rewrite-cs-build | Rule Book Rewrite (PDF, in Czech, experimental) | Rule Book Rewrite (PDF, česky, pokusná verze)
+fan-mission-book-repo | Fan-Made Mission Book: the project | Fan-Made Mission Book: projekt se scénáři od hráčů
+fan-mission-book-v2.0 | Fan-Made Mission Book 2.0 (PDF, in English) | Fan-Made Mission Book 2.0 (PDF, anglicky)
+fan-mission-book-cs-build | Fan-Made Mission Book (PDF, in Czech, experimental) | Fan-Made Mission Book (PDF, česky, pokusná verze)
+wiki | Card database and wiki | Databáze karet a wiki
+bgg | The game on BoardGameGeek | Hra na webu BoardGameGeek
+bgg-rewrite-thread | Discussion about the Rule Book Rewrite (BoardGameGeek) | Diskuse o Rule Book Rewrite (BoardGameGeek)
+map-editor | Editor for scenario maps | Editor map ke scénářům
+zatrolene-hry | Discussion and files in Czech (Zatrolené hry) | Diskuse a soubory v češtině (Zatrolené hry)
+reddit | The game on Reddit | Hra na Redditu

@@ -82,7 +82,6 @@
     </string-array>
     <!-- The catalogue -->
     <string name="catalogue_about">What the official Content Guides list. Parts keep their printed name where no official Czech one is known.</string>
-    <string name="catalogue_guide">Content Guide</string>
     <plurals name="catalogue_lines">
         <item quantity="one">%d kind</item>
         <item quantity="other">%d kinds</item>

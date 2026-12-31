@@ -14,8 +14,9 @@ data class Manifest(val schema: Int, val version: String, val files: List<String
 
 // ---------------------------------------------------------------------------------------------- sources and products
 
+/** The official documents behind the content. [checked] is the day (ISO date) on which their addresses were last looked up. */
 @Serializable
-data class Sources(val documents: List<SourceDocument>, val links: List<SourceLink>)
+data class Sources(val checked: String, val documents: List<SourceDocument>, val links: List<SourceLink>)
 
 /** An official document. [chip] is the short label on citation chips, [code] the code used in the authored files. */
 @Serializable
@@ -34,7 +35,7 @@ data class SourceDocument(
 
 /** A link that is not a citable document. [kind] is "official" or "community". */
 @Serializable
-data class SourceLink(val id: String, val kind: String, val title: String, val url: String)
+data class SourceLink(val id: String, val kind: String, val title: LText, val url: String)
 
 @Serializable
 data class Product(

@@ -33,6 +33,7 @@ import androidx.compose.material3.OutlinedIconButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -41,6 +42,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -56,6 +59,18 @@ import cz.homm3guide.R
 import cz.homm3guide.content.Tier
 import cz.homm3guide.ui.icons.GuideIcons
 import cz.homm3guide.ui.theme.LocalGameColors
+
+/**
+ * How much text fits into a line: the width of the screen in dp, as if the letters had their normal size. Most phones have
+ * about 400; a small screen, large letters or both make it less.
+ */
+@Composable
+@ReadOnlyComposable
+fun lineWidth(): Float = LocalConfiguration.current.screenWidthDp / LocalDensity.current.fontScale
+
+/** Below these values of [lineWidth], things that usually stand side by side stand below each other, so that no word has to break. */
+const val SHORT_LINE = 335f
+const val VERY_SHORT_LINE = 290f
 
 /** One of our own pictograms. Without a [label] it is decoration and screen readers skip it. */
 @Composable
@@ -115,7 +130,10 @@ fun NavRow(
     muted: Boolean = false,
     leading: @Composable (() -> Unit)? = null,
     trailing: @Composable (() -> Unit)? = null,
+    /** The numbers of a card. They stand at the end, or below the name where a line is short. */
+    values: @Composable (() -> Unit)? = null,
 ) {
+    val isShort = lineWidth() < SHORT_LINE
     Row(
         modifier.fillMaxWidth().clip(MaterialTheme.shapes.medium)
             .then(if (onClick == null) Modifier else Modifier.clickable(role = Role.Button, onClick = onClick))
@@ -134,7 +152,9 @@ fun NavRow(
             if (!subtitle.isNullOrEmpty()) {
                 Text(subtitle, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
+            if (isShort) values?.invoke()
         }
+        if (!isShort) values?.invoke()
         trailing?.invoke()
     }
 }
@@ -190,11 +210,15 @@ fun TagRow(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
 @Composable
 fun TierStar(tier: Tier, modifier: Modifier = Modifier, size: Dp = 26.dp) {
     val label = stringResource(tierName(tier))
+    // The letter belongs to the drawing: it grows with the star, not with the text size.
+    val letter = with(LocalDensity.current) { (size * 0.42f).toSp() }
     Box(modifier.size(size).clearAndSetSemantics { contentDescription = label }, contentAlignment = Alignment.Center) {
         GuideIcon("star-gold", size = size, tint = LocalGameColors.current.of(tier))
         Text(
             label.take(1),
             style = MaterialTheme.typography.labelSmall,
+            fontSize = letter,
+            lineHeight = letter,
             fontWeight = FontWeight.Bold,
             color = LocalGameColors.current.onTier,
         )
@@ -308,9 +332,22 @@ fun EmptyNote(text: String, modifier: Modifier = Modifier, icon: String = "quest
 
 /** A name and its value on one line. */
 @Composable
-fun Fact(label: String, value: String, modifier: Modifier = Modifier) {
-    Row(modifier.fillMaxWidth().semantics(mergeDescendants = true) {}, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text(label, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.weight(0.42f))
-        Text(value, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(0.58f))
+fun Fact(label: String, value: String, modifier: Modifier = Modifier) = Fact(label, modifier) { Text(value, style = MaterialTheme.typography.bodyMedium) }
+
+/** A name and what belongs to it on one line, or below each other where a line is short. */
+@Composable
+fun Fact(label: String, modifier: Modifier = Modifier, value: @Composable () -> Unit) {
+    val name = @Composable { place: Modifier -> Text(label, place, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+    val whole = modifier.fillMaxWidth().semantics(mergeDescendants = true) {}
+    if (lineWidth() < VERY_SHORT_LINE) {
+        Column(whole) {
+            name(Modifier)
+            value()
+        }
+    } else {
+        Row(whole, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            name(Modifier.weight(0.42f))
+            Box(Modifier.weight(0.58f)) { value() }
+        }
     }
 }

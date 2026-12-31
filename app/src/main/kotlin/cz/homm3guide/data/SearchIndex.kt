@@ -3,6 +3,7 @@
 
 package cz.homm3guide.data
 
+import android.database.sqlite.SQLiteException
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.DocType
 import cz.homm3guide.content.LText
@@ -30,8 +31,11 @@ data class SearchHit(
     val owned: Boolean,
 )
 
-/** [partial] is true when no entry has all the words and the hits only contain some of them. */
-data class SearchResult(val hits: List<SearchHit>, val partial: Boolean = false) {
+/**
+ * [partial] is true when no entry has all the words and the hits only contain some of them. [failed] is true when the index
+ * could not be made, usually because the storage of the device is full.
+ */
+data class SearchResult(val hits: List<SearchHit>, val partial: Boolean = false, val failed: Boolean = false) {
     /** How many hits each type has, in the order of the types. */
     val counts: Map<DocType, Int> = hits.groupingBy { it.type }.eachCount().toSortedMap()
 }
@@ -58,7 +62,11 @@ class SearchIndex(private val content: ContentRepository, private val dao: Searc
     suspend fun find(text: String, lang: Lang, profile: StorageProfile?, filter: ProductFilter, onlyOwned: Boolean = false): SearchResult {
         val query = SearchQuery.parse(text)
         if (query.isEmpty) return SearchResult(emptyList())
-        prepare()
+        try {
+            prepare()
+        } catch (_: SQLiteException) {
+            return SearchResult(emptyList(), failed = true)
+        }
         return withContext(Dispatchers.Default) {
             var partial = false
             var ranked = rank(query, lang, profile, dao.find(query.matchAll()), all = true)

@@ -86,8 +86,8 @@ s In every Resource round except the first, one Event card is revealed after eve
 
 === rules/modules/empowered-statistics
 group: M
-title: Empowered Statistic cards and the Star Axis
-title.cs: Empowered Statistic cards (posílené základní karty) a Star Axis
+title: Empowered Statistic cards
+title.cs: Empowered Statistic cards (posílené základní karty)
 cites: MI3 MI12
 aliases: empowered statistics, empowered statistic card, posílená základní karta, star axis
 related: rules/cards/expert rules/cards/deck
@@ -150,7 +150,7 @@ s A neutral Town, held by a faction that nobody plays. You win it in a siege.
 === rules/modules/subterranean
 group: M
 title: Subterranean tiles and Gates
-title.cs: Podzemní dílky (Subterranean) a brány (Subterranean Gate)
+title.cs: Podzemní dílky a brány (Subterranean)
 cites: MH4 MH33 M24 M245
 aliases: subterranean, subterrain, underground, gate, podzemí, podzemní brána, town portal
 related: rules/map/discover-place rules/modules/monoliths
@@ -283,7 +283,7 @@ s Small tokens change the values of a unit.
 === rules/modules/elemental
 group: M
 title: Elemental tiles and elemental damage
-title.cs: Elemental dílky a elementální poškození (Elemental damage)
+title.cs: Elemental dílky a poškození (Elemental damage)
 status: undefined
 cites: MX4 MX6 M26
 findings: R-32
@@ -342,10 +342,10 @@ s At a Pandora's Box you may draw a Pandora's Box card instead of using the norm
 
 === rules/modules/advanced-settings
 group: M
-title: Advanced Settings: Chaos cards, Gold Pool, Draft Start, Neutral Army
-title.cs: Advanced Settings: Chaos cards, Gold Pool, Draft Start, Neutral Army
+title: Advanced Settings: four variants
+title.cs: Advanced Settings: čtyři varianty
 cites: M29 M210
-aliases: chaos cards, gold pool, draft, neutral army, varianty
+aliases: chaos cards, gold pool, draft start, neutral army, varianty
 related: rules/optional/list rules/town/recruit-reinforce rules/setup/starting-deck
 products: sg-regular
 s Four optional variants for any scenario. They change the balance of the game.

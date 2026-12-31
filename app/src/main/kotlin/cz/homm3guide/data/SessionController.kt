@@ -30,7 +30,10 @@ class SessionController(private val store: UserStore, private val scope: Corouti
 
     init {
         scope.launch {
-            for (session in writes) if (session == null) store.deleteSession() else store.save(session, now())
+            for (session in writes) {
+                // One by one, but on their own: when one state cannot be saved, the next one is still tried.
+                scope.launch { if (session == null) store.deleteSession() else store.save(session, now()) }.join()
+            }
         }
     }
 

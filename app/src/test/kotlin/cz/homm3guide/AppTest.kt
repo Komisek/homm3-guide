@@ -3,12 +3,16 @@
 
 package cz.homm3guide
 
+import android.app.Activity
 import android.content.Intent
 import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Color
+import android.net.Uri
 import android.view.KeyEvent
 import android.view.View
+import androidx.compose.ui.MotionDurationScale
+import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.SemanticsNodeInteraction
 import androidx.compose.ui.test.hasAnyAncestor
 import androidx.compose.ui.test.hasScrollToNodeAction
@@ -23,8 +27,10 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.test.core.app.ApplicationProvider
 import cz.homm3guide.ui.nav.Tab
+import java.io.File
 import org.junit.After
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Rule
 import org.junit.runner.RunWith
@@ -32,7 +38,6 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
-import java.io.File
 
 /**
  * Runs the real app on the JVM: the real activity, database and drawing code, without an emulator. Subclasses walk through the
@@ -43,8 +48,12 @@ import java.io.File
 @Config(sdk = [35], qualifiers = AppTest.CZECH)
 abstract class AppTest {
 
+    /** Without animations, as when somebody switches them off in the system. The tests get twice as fast. */
+    @OptIn(ExperimentalTestApi::class)
     @get:Rule
-    val compose = createAndroidComposeRule<MainActivity>()
+    val compose = createAndroidComposeRule<MainActivity>(object : MotionDurationScale {
+        override val scaleFactor = 0f
+    })
 
     protected val guide: Guide get() = ApplicationProvider.getApplicationContext<GuideApplication>().guide
 
@@ -104,6 +113,17 @@ abstract class AppTest {
         condition()
     }
 
+    /** How often a text is in view. */
+    protected fun count(text: String, substring: Boolean = false): Int = compose.onAllNodes(hasText(text, substring)).fetchSemanticsNodes().size
+
+    /** Plays the file picker that the app has just opened: the user has chosen [file]. */
+    protected fun chooseFile(file: Uri) {
+        val request = shadowOf(compose.activity).nextStartedActivityForResult
+        assertTrue(request.intent.action in listOf(Intent.ACTION_CREATE_DOCUMENT, Intent.ACTION_OPEN_DOCUMENT))
+        compose.runOnUiThread { shadowOf(compose.activity).receiveResult(request.intent, Activity.RESULT_OK, Intent().setData(file)) }
+        compose.waitForIdle()
+    }
+
     /** The address that the app has just handed over to the browser. */
     protected fun openedLink(): String {
         val intent = shadowOf(ApplicationProvider.getApplicationContext<GuideApplication>()).nextStartedActivity
@@ -139,9 +159,9 @@ abstract class AppTest {
     @Suppress("PrivateApi")
     private fun windows(): List<View> {
         val type = Class.forName("android.view.WindowManagerGlobal")
-        val global = type.getMethod("getInstance").invoke(null)
+        val views = type.getDeclaredField("mViews").apply { isAccessible = true }
         @Suppress("UNCHECKED_CAST")
-        return (type.getMethod("getWindowViews").invoke(global) as List<View>).filter { it.width > 0 }
+        return (views.get(type.getMethod("getInstance").invoke(null)) as List<View>).filter { it.width > 0 }
     }
 
     companion object {

@@ -3,8 +3,6 @@
 
 package cz.homm3guide
 
-import android.app.Activity
-import android.content.Intent
 import android.net.Uri
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.hasSetTextAction
@@ -36,8 +34,6 @@ class BoxScreensTest : AppTest() {
         guide.launch { settings.update { it.copy(profile = ProfileChoice.EXAMPLE, owned = content.products.filter { product -> product.exampleBox != null }.map { product -> product.id }.toSet()) } }
         waitFor { settings.profile == ProfileChoice.EXAMPLE }
     }
-
-    private fun count(text: String, substring: Boolean = false): Int = compose.onAllNodes(hasText(text, substring)).fetchSemanticsNodes().size
 
     private fun type(label: String, text: String) {
         compose.onNode(hasText(label) and hasSetTextAction()).performTextReplacement(text)
@@ -175,7 +171,7 @@ class BoxScreensTest : AppTest() {
         val written = ByteArrayOutputStream()
         shadowOf(compose.activity.contentResolver).registerOutputStream(file, written)
         press("Uložit do souboru")
-        answer(Intent.ACTION_CREATE_DOCUMENT, file)
+        chooseFile(file)
         waitFor { written.size() > 0 }
         waitFor { count("Uloženo") > 0 }
         val saved = ProfileFile.parse(written.toString())
@@ -186,7 +182,7 @@ class BoxScreensTest : AppTest() {
         val source = Uri.parse("content://test/other.json")
         shadowOf(compose.activity.contentResolver).registerInputStream(source, ByteArrayInputStream(written.toByteArray()))
         press("Načíst ze souboru")
-        answer(Intent.ACTION_OPEN_DOCUMENT, source)
+        chooseFile(source)
         waitFor { settings.profile == ProfileChoice.OWN }
         assertEquals(StorageProfile.PUBLISHED, guide.data.value!!.ownProfile!!.id)
         waitFor { count("Profil načten") > 0 }
@@ -197,16 +193,8 @@ class BoxScreensTest : AppTest() {
         guide.launch { user.save(null as StorageProfile?) }
         waitFor { guide.data.value!!.ownProfile == null }
         press("Načíst ze souboru")
-        answer(Intent.ACTION_OPEN_DOCUMENT, nonsense)
+        chooseFile(nonsense)
         waitFor { count("není profil uložení", substring = true) > 0 }
         assertNull(guide.data.value!!.ownProfile)
-    }
-
-    /** Plays the file picker of the system: the user has chosen [file]. */
-    private fun answer(action: String, file: Uri) {
-        val request = shadowOf(compose.activity).nextStartedActivityForResult
-        assertEquals(action, request.intent.action)
-        compose.runOnUiThread { shadowOf(compose.activity).receiveResult(request.intent, Activity.RESULT_OK, Intent().setData(file)) }
-        compose.waitForIdle()
     }
 }

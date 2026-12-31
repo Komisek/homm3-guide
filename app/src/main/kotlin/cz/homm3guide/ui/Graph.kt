@@ -16,6 +16,13 @@ import cz.homm3guide.ui.boxes.PlaceScreen
 import cz.homm3guide.ui.boxes.ProfileScreen
 import cz.homm3guide.ui.boxes.SectionScreen
 import cz.homm3guide.ui.boxes.TrayScreen
+import cz.homm3guide.ui.more.AboutScreen
+import cz.homm3guide.ui.more.LibrariesScreen
+import cz.homm3guide.ui.more.LicenceScreen
+import cz.homm3guide.ui.more.MoreHome
+import cz.homm3guide.ui.more.ProductsScreen
+import cz.homm3guide.ui.more.SettingsScreen
+import cz.homm3guide.ui.more.SourcesScreen
 import cz.homm3guide.ui.nav.Route
 import cz.homm3guide.ui.play.CombatScreen
 import cz.homm3guide.ui.play.GameScreen
@@ -112,5 +119,11 @@ fun NavGraphBuilder.boxScreens() {
 }
 
 fun NavGraphBuilder.moreScreens() {
-    composable<Route.More> { cz.homm3guide.ui.components.Missing() }
+    composable<Route.More> { MoreHome() }
+    composable<Route.Settings> { SettingsScreen() }
+    composable<Route.Products> { ProductsScreen() }
+    composable<Route.Sources> { SourcesScreen() }
+    composable<Route.About> { AboutScreen() }
+    composable<Route.Libraries> { LibrariesScreen() }
+    composable<Route.Licence> { LicenceScreen(it.toRoute<Route.Licence>().name) }
 }

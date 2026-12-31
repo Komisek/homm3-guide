@@ -90,7 +90,6 @@
     </string-array>
     <!-- The catalogue -->
     <string name="catalogue_about">Co uvádějí oficiální průvodci obsahem. Kde neznáme oficiální český název, zůstává ten natištěný.</string>
-    <string name="catalogue_guide">Průvodce obsahem</string>
     <plurals name="catalogue_lines">
         <item quantity="one">%d druh</item>
         <item quantity="few">%d druhy</item>

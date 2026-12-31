@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- First screen of the tab -->
+    <string name="settings">Nastavení</string>
+    <string name="settings_about">Jazyk, vzhled, obtížnost, vaše data</string>
+    <string name="products">Vaše produkty</string>
+    <string name="products_owned">%1$s z %2$s</string>
+    <string name="products_not_chosen">Zatím nevybráno</string>
+    <string name="rulings_changed">Rozhodnuto u stolu: %s</string>
+    <string name="rulings_unchanged">Platí návrhy průvodce.</string>
+    <string name="sources">Zdroje</string>
+    <string name="sources_subtitle">Oficiální dokumenty a další čtení</string>
+    <string name="about">O aplikaci</string>
+    <string name="about_subtitle">Verze, licence, hlášení chyb</string>
+    <!-- Settings -->
+    <string name="settings_language">Jazyk</string>
+    <string name="app_language">Jazyk aplikace</string>
+    <string name="content_language">Jazyk pravidel a dalších textů</string>
+    <string name="language_system">Podle systému</string>
+    <string name="language_same">Podle aplikace</string>
+    <string name="language_cs">Čeština</string>
+    <string name="language_en">English</string>
+    <string name="other_language">Ukazovat i druhý jazyk</string>
+    <string name="other_language_note">Názvy karet a žetonů v obou jazycích. Hodí se, když máte karty v tom druhém.</string>
+    <string name="settings_game">Hra</string>
+    <string name="default_difficulty">Obtížnost nových her</string>
+    <string name="difficulty_ask">Ptát se pokaždé</string>
+    <string name="spoilers">Ukazovat příběh kampaní předem</string>
+    <string name="spoilers_note">Jinak zůstane zavřený, dokud na něj nepřijde řada nebo ho neotevřete.</string>
+    <string name="screen_on">Během hry nezhasínat displej</string>
+    <string name="screen_on_note">Platí pro přípravu, hru a souboj.</string>
+    <string name="settings_display">Zobrazení</string>
+    <string name="theme">Barvy</string>
+    <string name="theme_system">Podle systému</string>
+    <string name="theme_light">Světlé</string>
+    <string name="theme_dark">Tmavé</string>
+    <string name="text_size">Velikost textů</string>
+    <string name="text_normal">Běžná</string>
+    <string name="text_large">Větší</string>
+    <string name="text_largest">Největší</string>
+    <string name="text_size_note">Navíc k velikosti písma v systému.</string>
+    <string name="settings_data">Vaše data</string>
+    <string name="data_note">Vše zůstává v tomto zařízení. Aplikace nemá přístup k internetu.</string>
+    <string name="data_export">Uložit vše do souboru</string>
+    <string name="data_import">Načíst vše ze souboru</string>
+    <string name="data_import_ask">Nahradit vaše data?</string>
+    <string name="data_import_text">Nastavení, rozehraná hra, rozhodnutí stolu, místa, výsledky kampaní a hodnoty karet se nahradí těmi ze souboru.</string>
+    <string name="data_import_confirm">Nahradit</string>
+    <string name="data_imported">Vaše data jsou načtená</string>
+    <string name="data_import_failed">Tento soubor není záloha tohoto průvodce.</string>
+    <string name="reset">Smazat všechna data</string>
+    <string name="reset_ask">Smazat všechna data?</string>
+    <string name="reset_text">Smaže se nastavení, rozehraná hra, rozhodnutí stolu, zapsaná místa, načtený profil, výsledky kampaní i hodnoty karet. Nejde to vrátit.</string>
+    <string name="reset_done">Všechna data jsou smazaná</string>
+    <!-- Owned products -->
+    <string name="products_about">Nic se neskrývá. Co patří k jiným produktům, je jen označené.</string>
+    <string name="products_quick">Rychlá volba</string>
+    <string name="products_wave_1">První kampaň (krabice 1)</string>
+    <string name="products_wave_2">Druhá kampaň (krabice 2)</string>
+    <string name="products_apart">Prodává se zvlášť</string>
+    <string name="products_clear">Zrušit výběr</string>
+    <string name="owned_yes">Mám</string>
+    <string name="owned_no">Nemám</string>
+    <string name="owned_unclear">Nepotvrzeno</string>
+    <string name="owned_unclear_note">„Nepotvrzeno“ se bere, jako byste produkt měli, dokud to nezjistíte.</string>
+    <!-- Sources -->
+    <string name="sources_about">Aplikace neobsahuje žádné oficiální PDF. Odkazy se otevřou v prohlížeči.</string>
+    <string name="sources_checked">Adresy dokumentů ověřeny %s</string>
+    <string name="sources_rules">Pravidla</string>
+    <string name="sources_mission_books">Knihy misí</string>
+    <string name="sources_clarifications">Odpovědi autorů</string>
+    <string name="sources_content_guides">Průvodci obsahem</string>
+    <string name="sources_tray_guides">Průvodci tácy</string>
+    <string name="sources_publisher">Další od vydavatele</string>
+    <string name="sources_community">Neoficiální – další čtení</string>
+    <string name="sources_community_note">Stránky od hráčů. Pro pravidla nejsou závazné.</string>
+    <plurals name="source_pages">
+        <item quantity="one">%d strana</item>
+        <item quantity="few">%d strany</item>
+        <item quantity="many">%d stran</item>
+        <item quantity="other">%d stran</item>
+    </plurals>
+    <string name="source_languages">anglicky a česky</string>
+    <string name="source_only_english">jen anglicky</string>
+    <!-- About -->
+    <string name="attribution_translated">Neoficiální fanouškovský průvodce. Heroes of Might &amp; Magic III: The Board Game © Archon Studio; Heroes of Might and Magic je ochranná známka společnosti Ubisoft. Aplikace není s těmito společnostmi nijak spojena.</string>
+    <string name="about_version">Verze</string>
+    <string name="about_content">Obsah</string>
+    <string name="about_content_value">%1$s, oficiální dokumenty ke dni %2$s</string>
+    <string name="about_licences">Dvě licence</string>
+    <string name="about_code">Kód aplikace: licence MIT, Copyright (c) 2026 Pavel Rypien.</string>
+    <string name="about_code_button">Celý text licence MIT</string>
+    <string name="about_game">Herní obsah: veškerý herní obsah, názvy a materiály patří společnosti Archon Studio. Texty v této aplikaci jsou naše vlastní shrnutí, nejsou to oficiální pravidla.</string>
+    <string name="about_game_button">Celý text upozornění</string>
+    <string name="about_downloads">Oficiální soubory ke stažení</string>
+    <string name="about_mistake">Našli jste chybu?</string>
+    <string name="about_mistake_text">Nahlaste ji na stránce projektu. Uveďte obrazovku a pokud možno i stranu oficiální knihy.</string>
+    <string name="libraries">Knihovny v aplikaci</string>
+    <string name="libraries_about">Všechny mají licenci Apache 2.0.</string>
+    <string name="libraries_licence">Text licence Apache 2.0</string>
+    <plurals name="libraries_count">
+        <item quantity="one">%d knihovna</item>
+        <item quantity="few">%d knihovny</item>
+        <item quantity="many">%d knihoven</item>
+        <item quantity="other">%d knihoven</item>
+    </plurals>
+    <string name="legal_mit">Licence MIT</string>
+    <string name="legal_notice">Upozornění</string>
+    <string name="legal_apache">Licence Apache 2.0</string>
+</resources>

@@ -73,8 +73,6 @@ setup.rounds-none = No last round is printed.
 ~ Poslední kolo není uvedeno.
 setup.events = Mark the event rounds with black cubes on the tracker: {rounds}
 ~ Kola s událostmi označte na počítadle černými kostičkami: {rounds}
-setup.cavity = Tray {tray}, compartment {code}
-~ Tác {tray}, přihrádka {code}
 setup.ai-models = Models of the Enemy Heroes stand on the map only if the scenario says so.
 ~ Figurky nepřátelských hrdinů stojí na mapě jen tehdy, když to scénář říká.
 setup.slip = Inconsistent in the book: {text}
@@ -133,8 +131,6 @@ storage.unknown = Place not recorded
 ~ Místo není zaznamenané
 storage.own = My boxes
 ~ Moje krabice
-storage.compartment = compartment not recorded
-~ přihrádka není zaznamenaná
 # ---------------------------------------------------------------- export of the table rulings
 ruling.export-title = Table rulings (not official)
 ~ Domácí pravidla stolu (neoficiální)
@@ -144,3 +140,22 @@ ruling.proposed = Proposed by the app
 ~ Návrh aplikace
 ruling.open = Not decided
 ~ Nerozhodnuto
+# ---------------------------------------------------------------- the state of a game as text
+game.round = Round {round}
+~ {round}. kolo
+game.round-of = Round {round} of {last}
+~ {round}. kolo z {last}
+game.level = Level {level}
+~ Úroveň {level}
+game.level-half = Level {level} and a half
+~ Úroveň {level} a půl
+game.resources = {gold} Gold, {bm} Building Materials, {val} Valuables
+~ zlato {gold}, stavební materiály {bm}, cennosti {val}
+game.army = Army: {list}
+~ Armáda: {list}
+game.pack = {unit} (Pack)
+~ {unit} (tlupa)
+game.buildings = Buildings: {list}
+~ Budovy: {list}
+game.notes = Notes: {text}
+~ Poznámky: {text}

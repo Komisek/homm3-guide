@@ -70,5 +70,7 @@ sealed interface Route {
     @Serializable data object Products : Route
     @Serializable data object Sources : Route
     @Serializable data object About : Route
-    @Serializable data object Licences : Route
+    @Serializable data object Libraries : Route
+    /** The full text of a licence, see [cz.homm3guide.data.LegalText]. */
+    @Serializable data class Licence(val name: String) : Route
 }

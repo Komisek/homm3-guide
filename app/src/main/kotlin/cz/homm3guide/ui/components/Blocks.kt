@@ -135,17 +135,18 @@ fun NumberBadge(number: Int, modifier: Modifier = Modifier, strong: Boolean = fa
 /** A table of the Rulebook. The first column names the row. */
 @Composable
 fun TableView(table: GuideTable, modifier: Modifier = Modifier, highlight: Int? = null) {
-    // Sentences do not fit into four columns side by side. Such a table is read row by row.
+    // Sentences do not fit into four columns side by side, and on a short line not even words do. Such a table is read row by row.
     val sentences = (1..table.columns.lastIndex).count { column -> table.rows.any { text(it[column]).length > 20 } }
-    if (sentences > 1) RowByRow(table, modifier) else Grid(table, modifier, highlight)
+    val isShort = lineWidth() < SHORT_LINE && table.columns.size > 2
+    if (sentences > 1 || isShort) RowByRow(table, modifier, highlight) else Grid(table, modifier, highlight)
 }
 
 @Composable
-private fun RowByRow(table: GuideTable, modifier: Modifier) {
+private fun RowByRow(table: GuideTable, modifier: Modifier, highlight: Int?) {
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         Text(text(table.title), style = MaterialTheme.typography.titleSmall, modifier = Modifier.semantics { heading() })
-        for (row in table.rows) {
-            Panel {
+        table.rows.forEachIndexed { index, row ->
+            Panel(color = if (index == highlight) MaterialTheme.colorScheme.secondaryContainer else null) {
                 Text(text(row.first()), style = MaterialTheme.typography.titleSmall)
                 for (column in 1..row.lastIndex) Fact(text(table.columns[column]), text(row[column]))
             }

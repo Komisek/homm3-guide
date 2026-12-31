@@ -41,16 +41,17 @@ import cz.homm3guide.data.SearchResult
 import cz.homm3guide.ui.LocalApp
 import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.components.Banner
+import cz.homm3guide.ui.components.BannerKind
 import cz.homm3guide.ui.components.EmptyNote
 import cz.homm3guide.ui.components.FilterField
 import cz.homm3guide.ui.components.IconBadge
 import cz.homm3guide.ui.components.Panel
 import cz.homm3guide.ui.components.Screen
 import cz.homm3guide.ui.components.Tag
+import cz.homm3guide.ui.components.TagRow
 import cz.homm3guide.ui.components.asTitle
 import cz.homm3guide.ui.components.rememberListFor
 import cz.homm3guide.ui.components.rememberResult
-import cz.homm3guide.ui.components.TagRow
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Navigator
 import cz.homm3guide.ui.text
@@ -94,6 +95,7 @@ fun SearchScreen(initial: String) {
         when {
             query.isBlank() -> item("examples") { Examples { query = it } }
             found == null -> item("wait") { LinearProgressIndicator(Modifier.fillMaxWidth()) }
+            found.failed -> item("failed") { Banner(stringResource(R.string.search_failed), kind = BannerKind.CAUTION) }
             found.hits.isEmpty() -> item("empty") { EmptyNote(stringResource(R.string.search_empty), icon = "find") }
             else -> {
                 if (found.partial) item("partial") { Banner(stringResource(R.string.search_partial)) }

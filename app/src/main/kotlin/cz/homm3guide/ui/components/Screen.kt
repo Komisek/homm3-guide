@@ -5,6 +5,7 @@ package cz.homm3guide.ui.components
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.WindowInsets
@@ -29,16 +30,24 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.ReadOnlyComposable
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.max
 import cz.homm3guide.R
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
@@ -79,9 +88,8 @@ fun Screen(
         snackbarHost = { SnackbarHost(LocalSnackbar.current) },
         topBar = {
             TopAppBar(
-                title = {
-                    Text(title.asTitle(), maxLines = 2, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.titleLarge, modifier = Modifier.semantics { heading() })
-                },
+                title = { ScreenTitle(title.asTitle()) },
+                expandedHeight = max(TopAppBarDefaults.TopAppBarExpandedHeight, titleHeight() + 6.dp),
                 navigationIcon = {
                     if (!isTab) {
                         IconButton(onClick = navigator::back) {
@@ -115,4 +123,31 @@ fun Screen(
             }
         }
     }
+}
+
+private const val TITLE_LINES = 2
+
+/** The sizes of a title, from the largest on. */
+@Composable
+@ReadOnlyComposable
+private fun titleSizes(): List<TextStyle> = with(MaterialTheme.typography) { listOf(titleLarge, titleMedium, titleSmall) }
+
+/** The room for the lines of the largest title. Compose keeps the ratio of line and letter when the system makes the letters larger. */
+@Composable
+@ReadOnlyComposable
+private fun titleHeight(): Dp {
+    val style = titleSizes().first()
+    return with(LocalDensity.current) { style.fontSize.toDp() } * (style.lineHeight.value / style.fontSize.value) * TITLE_LINES
+}
+
+/** The title in the largest letters that let it be read to the end. */
+@Composable
+private fun ScreenTitle(title: String) = BoxWithConstraints {
+    val measurer = rememberTextMeasurer()
+    val sizes = titleSizes()
+    val style = remember(title, constraints.maxWidth, LocalDensity.current) {
+        val width = Constraints(maxWidth = constraints.maxWidth)
+        sizes.firstOrNull { !measurer.measure(title, it, maxLines = TITLE_LINES, constraints = width).didOverflowHeight } ?: sizes.last()
+    }
+    Text(title, maxLines = TITLE_LINES, overflow = TextOverflow.Ellipsis, style = style, modifier = Modifier.semantics { heading() })
 }

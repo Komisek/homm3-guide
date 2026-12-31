@@ -163,9 +163,10 @@ fun ProductTags(products: List<String>) {
 
 data class GridTile(val icon: String, val title: String, val onClick: () -> Unit)
 
-/** Entrances side by side, two in a row. Tiles of one row are equally high. */
+/** Entrances side by side, two in a row where their names fit. Tiles of one row are equally high. */
 @Composable
-fun TileGrid(tiles: List<GridTile>, modifier: Modifier = Modifier, columns: Int = 2) {
+fun TileGrid(tiles: List<GridTile>, modifier: Modifier = Modifier) {
+    val columns = if (lineWidth() < VERY_SHORT_LINE) 1 else 2
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         for (row in tiles.chunked(columns)) {
             Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(10.dp)) {

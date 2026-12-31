@@ -41,6 +41,7 @@ import cz.homm3guide.engine.RulingSource
 import cz.homm3guide.engine.RulingState
 import cz.homm3guide.ui.LocalApp
 import cz.homm3guide.ui.LocalGuide
+import cz.homm3guide.ui.components.AskDialog
 import cz.homm3guide.ui.components.Banner
 import cz.homm3guide.ui.components.Bullet
 import cz.homm3guide.ui.components.CiteChips
@@ -78,10 +79,28 @@ fun RulingList() {
         },
     ) {
         item("about") { Banner(stringResource(R.string.rulings_about)) }
+        if (guide.rulings.all().any { it.source == RulingSource.TABLE }) item("reset") { ResetRulings() }
         item("choosable") { SectionTitle(stringResource(R.string.rulings_choosable)) }
         items(choosable, key = { it.ruling.id }) { RulingRow(it) }
         item("answered") { SectionTitle(stringResource(R.string.rulings_answered)) }
         items(answered, key = { it.ruling.id }) { RulingRow(it) }
+    }
+}
+
+/** Drops every decision of the table at once. */
+@Composable
+private fun ResetRulings() {
+    val app = LocalApp.current
+    var asking by rememberSaveable { mutableStateOf(false) }
+    TextButton(onClick = { asking = true }) { Text(stringResource(R.string.rulings_reset)) }
+    if (asking) {
+        AskDialog(
+            title = stringResource(R.string.rulings_reset_ask),
+            text = stringResource(R.string.rulings_unchanged),
+            confirm = stringResource(R.string.rulings_reset),
+            onConfirm = { app.launch { user.resetRulings() } },
+            onClose = { asking = false },
+        )
     }
 }
 

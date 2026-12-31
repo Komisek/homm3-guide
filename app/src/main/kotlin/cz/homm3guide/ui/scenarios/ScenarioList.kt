@@ -5,6 +5,7 @@ package cz.homm3guide.ui.scenarios
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
@@ -15,6 +16,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.Saver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -90,6 +92,7 @@ fun ScenarioList() {
                     GridTile("hex", stringResource(R.string.battlefield)) { navigator.open(Route.Battlefield) },
                     GridTile("trophy", stringResource(R.string.tournament)) { navigator.open(Route.Tournament) },
                 ),
+                Modifier.padding(bottom = 8.dp),
             )
         }
         item("filter") { Filters(filter) { filter = it } }
@@ -138,7 +141,7 @@ private fun Filters(filter: ScenarioFilter, onChange: (ScenarioFilter) -> Unit) 
 @Composable
 private fun lengthName(range: LengthRange): String = when (range) {
     LengthRange.SHORT -> stringResource(R.string.length_short, range.rounds.last)
-    LengthRange.MEDIUM -> stringResource(R.string.rounds_range, range.rounds.first, range.rounds.last)
+    LengthRange.MEDIUM -> pluralStringResource(R.plurals.rounds_range, range.rounds.last, range.rounds.first, range.rounds.last)
     LengthRange.LONG -> stringResource(R.string.length_long, range.rounds.first)
 }
 

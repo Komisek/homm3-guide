@@ -38,12 +38,14 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavDestination.Companion.hasRoute
 import androidx.navigation.NavHostController
@@ -61,19 +63,21 @@ import cz.homm3guide.ui.components.CiteSheet
 import cz.homm3guide.ui.components.GuideIcon
 import cz.homm3guide.ui.components.LocalSnackbar
 import cz.homm3guide.ui.components.currentActivity
+import cz.homm3guide.ui.components.tell
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Navigator
 import cz.homm3guide.ui.nav.Route
 import cz.homm3guide.ui.nav.Tab
 import cz.homm3guide.ui.theme.GuideTheme
 import cz.homm3guide.ui.theme.isDark
+import kotlin.math.min
 
 /** From this width on the tabs stand at the side instead of the bottom. */
 private val WIDE = 640.dp
 
 /** The whole user interface: waits for the content, then shows the tabs. */
 @Composable
-fun GuideApp(guide: Guide) {
+fun GuideApp(guide: Guide, controller: NavHostController = rememberNavController()) {
     LaunchedEffect(guide) { guide.start() }
     val isReady by guide.isReady.collectAsStateWithLifecycle()
     val data by guide.data.collectAsStateWithLifecycle()
@@ -82,17 +86,16 @@ fun GuideApp(guide: Guide) {
     GuideTheme(dark) {
         Surface(Modifier.fillMaxSize()) {
             val known = data
-            if (isReady && known != null) Main(guide, known) else Loading()
+            if (isReady && known != null) Main(guide, known, controller) else Loading()
         }
     }
 }
 
 @Composable
-private fun Main(guide: Guide, data: UserData) {
+private fun Main(guide: Guide, data: UserData, controller: NavHostController) {
     val lang = data.settings.contentLanguage ?: Lang.of(stringResource(R.string.language_code))
     val state = remember(data, lang) { GuideState(guide.content, data, lang) }
     var cite by remember { mutableStateOf<Cite?>(null) }
-    val controller = rememberNavController()
     val navigator = remember(controller) { Navigator(controller) { cite = it } }
     CompositionLocalProvider(
         LocalApp provides guide,
@@ -100,9 +103,18 @@ private fun Main(guide: Guide, data: UserData) {
         LocalNavigator provides navigator,
         LocalSnackbar provides remember { SnackbarHostState() },
     ) {
+        TellTrouble(guide)
         WithTextSize(data.settings.textSize) { Frame(controller, navigator) }
         cite?.let { CiteSheet(it) { cite = null } }
     }
+}
+
+/** A short message when something could not be saved. */
+@Composable
+private fun TellTrouble(guide: Guide) {
+    val snackbar = LocalSnackbar.current
+    val message = stringResource(R.string.not_saved)
+    LaunchedEffect(guide, message) { guide.notSaved.collect { snackbar.tell(message) } }
 }
 
 /** Applies the text size of the app on top of the one of the system. Sheets and dialogs start from the system's one again. */
@@ -153,7 +165,7 @@ private fun Frame(controller: NavHostController, navigator: Navigator) {
                                 selected = item == tab,
                                 onClick = { select(item) },
                                 icon = { GuideIcon(item.icon) },
-                                label = { Text(stringResource(item.label), maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                                label = { TabLabel(stringResource(item.label)) },
                                 modifier = Modifier.testTag("tab-${item.name}"),
                             )
                         }
@@ -161,6 +173,16 @@ private fun Frame(controller: NavHostController, navigator: Navigator) {
                 }
             }
         }
+    }
+}
+
+/** The names of the five tabs share one line, so on a small screen they cannot grow as far as the other texts. */
+@Composable
+private fun TabLabel(text: String) {
+    val density = LocalDensity.current
+    val scale = min(density.fontScale, LocalConfiguration.current.screenWidthDp / 360f)
+    CompositionLocalProvider(LocalDensity provides Density(density.density, scale)) {
+        Text(text, maxLines = 1, overflow = TextOverflow.Ellipsis, letterSpacing = 0.sp)
     }
 }
 

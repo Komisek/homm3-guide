@@ -142,7 +142,7 @@ fun UnitPicker(title: String, faction: String?, tier: Tier? = null, onClose: () 
                 subtitle = listOfNotNull(unit[guide.lang.other].takeIf { it != unit[guide.lang] }, unitGroup(unit)).joinToString(" · "),
                 leading = { UnitBadge(unit) },
                 muted = !guide.filter.fits(unit.product),
-                trailing = { if (unit.hp != null) StatLine(unit.values) },
+                values = { if (unit.hp != null) StatLine(unit.values) },
             )
         }
     }

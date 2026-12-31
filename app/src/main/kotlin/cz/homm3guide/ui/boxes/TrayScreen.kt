@@ -110,7 +110,7 @@ private const val CELL_WIDTH = 104
 @Composable
 private fun columnsOf(width: Int): Int {
     val room = minOf(LocalConfiguration.current.screenWidthDp, 760) - 32
-    return (room / (width * LocalDensity.current.fontScale)).toInt().coerceIn(2, 6)
+    return (room / (width * LocalDensity.current.fontScale)).toInt().coerceIn(1, 6)
 }
 
 /** The faction, or the heading of the Trays Guide. */

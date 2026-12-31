@@ -48,6 +48,8 @@
     <string name="ruling_options">Jak to budete hrát?</string>
     <string name="ruling_our_proposal">Náš návrh</string>
     <string name="ruling_reset">Zpět k návrhu</string>
+    <string name="rulings_reset">Všude zpět k návrhům</string>
+    <string name="rulings_reset_ask">Zrušit všechna rozhodnutí vašeho stolu?</string>
     <string name="ruling_own">Hrajeme to jinak</string>
     <string name="ruling_own_hint">Zapište si vlastní pravidlo.</string>
     <string name="ruling_own_label">Pravidlo našeho stolu</string>
@@ -163,6 +165,7 @@
     <string name="search_about">Hledá se v obou jazycích a najdou se i místa ve vašich krabicích. Zkuste:</string>
     <string name="search_only_owned">Jen co vlastním</string>
     <string name="search_empty">V průvodci nenalezeno. To neznamená, že o tom pravidla mlčí.</string>
+    <string name="search_failed">Hledání potřebuje v zařízení pár megabajtů volného místa a právě je nemá. Vše ostatní v průvodci funguje.</string>
     <string name="search_partial">Všechna slova najednou nejsou v žádné položce. Tyto obsahují aspoň jedno.</string>
     <string name="search_faq">Oficiální odpovědi</string>
     <string name="search_buildings">Budovy</string>

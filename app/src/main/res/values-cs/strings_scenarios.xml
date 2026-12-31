@@ -7,7 +7,12 @@
         <item quantity="many">%d hráčů</item>
         <item quantity="other">%d hráčů</item>
     </plurals>
-    <string name="players_range">%1$d-%2$d hráči</string>
+    <plurals name="players_range">
+        <item quantity="one">%1$d-%2$d hráč</item>
+        <item quantity="few">%1$d-%2$d hráči</item>
+        <item quantity="many">%1$d-%2$d hráčů</item>
+        <item quantity="other">%1$d-%2$d hráčů</item>
+    </plurals>
     <string name="players_any">libovolný počet hráčů</string>
     <plurals name="rounds">
         <item quantity="one">%d kolo</item>
@@ -15,8 +20,18 @@
         <item quantity="many">%d kol</item>
         <item quantity="other">%d kol</item>
     </plurals>
-    <string name="rounds_range">%1$d-%2$d kol</string>
-    <string name="rounds_by_difficulty">%1$d-%2$d kol podle obtížnosti</string>
+    <plurals name="rounds_range">
+        <item quantity="one">%1$d-%2$d kolo</item>
+        <item quantity="few">%1$d-%2$d kola</item>
+        <item quantity="many">%1$d-%2$d kol</item>
+        <item quantity="other">%1$d-%2$d kol</item>
+    </plurals>
+    <plurals name="rounds_by_difficulty">
+        <item quantity="one">%1$d-%2$d kolo podle obtížnosti</item>
+        <item quantity="few">%1$d-%2$d kola podle obtížnosti</item>
+        <item quantity="many">%1$d-%2$d kol podle obtížnosti</item>
+        <item quantity="other">%1$d-%2$d kol podle obtížnosti</item>
+    </plurals>
     <string name="mode_clash">Střet</string>
     <string name="mode_campaign">Kampaň</string>
     <string name="mode_alliance">Aliance</string>

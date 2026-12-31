@@ -103,15 +103,16 @@ fun CiteSheet(cite: Cite, onClose: () -> Unit) {
 }
 
 /** Opens a web address in another app, or offers to copy it when nothing can open it. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun OpenLinkButtons(url: String, label: String, modifier: Modifier = Modifier) {
     val context = LocalContext.current
     val snackbar = LocalSnackbar.current
     val scope = rememberCoroutineScope()
-    val noApp = stringResource(R.string.no_browser)
+    val open = rememberLinkOpener()
     val copied = stringResource(R.string.copied)
-    Row(modifier, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        Button(onClick = { if (!openUrl(context, url)) scope.launch { snackbar.tell(noApp) } }) {
+    FlowRow(modifier, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Button(onClick = { open(url) }) {
             GuideIcon("link", Modifier.padding(end = 8.dp).size(18.dp), size = 18.dp)
             Text(label)
         }
@@ -120,6 +121,16 @@ fun OpenLinkButtons(url: String, label: String, modifier: Modifier = Modifier) {
             scope.launch { snackbar.tell(copied) }
         }) { Text(stringResource(R.string.copy_link)) }
     }
+}
+
+/** Opens an address in the browser, or says that no app can do it. */
+@Composable
+fun rememberLinkOpener(): (String) -> Unit {
+    val context = LocalContext.current
+    val snackbar = LocalSnackbar.current
+    val scope = rememberCoroutineScope()
+    val noApp = stringResource(R.string.no_browser)
+    return { url -> if (!openUrl(context, url)) scope.launch { snackbar.tell(noApp) } }
 }
 
 /** The app itself has no access to the internet; the browser of the user does the work. */

@@ -92,6 +92,7 @@ private fun WelcomeCard() {
     Panel(color = MaterialTheme.colorScheme.primaryContainer) {
         Text(stringResource(R.string.welcome_title), style = MaterialTheme.typography.titleMedium)
         Text(stringResource(R.string.welcome_text), style = MaterialTheme.typography.bodyMedium)
+        Text(stringResource(R.string.welcome_unofficial), style = MaterialTheme.typography.bodyMedium)
         val products = guide.content.products
         PresetChips(guide.settings, products) { preset ->
             app.launch {

@@ -97,7 +97,7 @@ page of the PDF. Examples: `RB30` Core Rulebook p. 30, `AA3` Astrologers Answer 
 | `storage.txt` | the example storage profile, see below |
 | `component-names.txt`, `tray-names.txt` | names of the headings in the Content Guides and of the tray groups, and the storage family they belong to |
 | `locations.txt`, `symbols.txt` | map locations and symbols |
-| `products.txt`, `sources.txt`, `groups.txt`, `tables.txt` | names and labels |
+| `products.txt`, `sources.txt`, `links.txt`, `groups.txt`, `tables.txt` | names and labels |
 | `unit-abilities.txt` | abilities whose printed icons were identified with the Rulebook; what stays unreadable on the official pictures |
 | `modules.txt` | what an expansion adds to the table when its rules are used |
 | `scenario-extras.txt`, `tutorial-takes.txt` | facts from a scenario's text in a form the app can calculate with (levels, rounds, `start` for a different starting position); what the Introduction Scenario takes from the boxes |

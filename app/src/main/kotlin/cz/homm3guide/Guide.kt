@@ -4,13 +4,17 @@
 package cz.homm3guide
 
 import android.content.Context
+import android.database.sqlite.SQLiteException
+import androidx.datastore.core.handlers.ReplaceFileCorruptionHandler
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
+import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.preferencesDataStoreFile
 import androidx.room.Room
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.PartFinder
 import cz.homm3guide.data.AssetContentSource
 import cz.homm3guide.data.BackupService
+import cz.homm3guide.data.LegalTexts
 import cz.homm3guide.data.SearchDatabase
 import cz.homm3guide.data.SearchIndex
 import cz.homm3guide.data.SessionController
@@ -18,15 +22,21 @@ import cz.homm3guide.data.SettingsStore
 import cz.homm3guide.data.UserData
 import cz.homm3guide.data.UserDatabase
 import cz.homm3guide.data.UserStore
+import java.io.IOException
+import kotlinx.coroutines.CoroutineExceptionHandler
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.async
+import kotlinx.coroutines.cancel
 import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
@@ -36,11 +46,25 @@ import kotlinx.coroutines.withContext
 class Guide(context: Context) {
     private val app = context.applicationContext
 
+    private val storageTrouble = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
+
+    /** Speaks up when something could not be saved, usually because the storage of the device is full. */
+    val notSaved: SharedFlow<Unit> = storageTrouble.asSharedFlow()
+
+    /** Reading works even when saving does not, so trouble with the storage must not end the app. Any other error is a mistake in the code. */
+    private val onError = CoroutineExceptionHandler { _, error -> if (error is SQLiteException || error is IOException) storageTrouble.tryEmit(Unit) else throw error }
+
     /** For work that must not stop when a screen closes, such as saving. */
-    val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+    val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate + onError)
 
     val content = ContentRepository(AssetContentSource(app.assets))
-    val settings = SettingsStore(PreferenceDataStoreFactory.create { app.preferencesDataStoreFile("settings") })
+    val settings = SettingsStore(
+        PreferenceDataStoreFactory.create(
+            // Whoever loses the settings starts with the usual ones instead of a screen that never ends loading.
+            corruptionHandler = ReplaceFileCorruptionHandler { emptyPreferences() },
+            scope = CoroutineScope(scope.coroutineContext + Dispatchers.IO),
+        ) { app.preferencesDataStoreFile("settings") },
+    )
 
     private val userDatabase = Room.databaseBuilder(app, UserDatabase::class.java, UserDatabase.FILE).build()
     private val searchDatabase = Room.databaseBuilder(app, SearchDatabase::class.java, SearchDatabase.FILE)
@@ -52,6 +76,7 @@ class Guide(context: Context) {
     val sessions = SessionController(user, scope, System::currentTimeMillis)
     val search = SearchIndex(content, searchDatabase.dao())
     val parts = PartFinder(content)
+    val legal = LegalTexts(app.assets)
 
     /** The choices of the user; null until they are read for the first time. */
     val data: StateFlow<UserData?> = UserData.of(settings, user).stateIn(scope, SharingStarted.Eagerly, null)
@@ -94,6 +119,7 @@ class Guide(context: Context) {
     suspend fun <T> inBackground(block: () -> T): T = withContext(Dispatchers.Default) { block() }
 
     fun close() {
+        scope.cancel()
         userDatabase.close()
         searchDatabase.close()
     }

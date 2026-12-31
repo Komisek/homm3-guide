@@ -5,14 +5,23 @@
         <item quantity="one">%d player</item>
         <item quantity="other">%d players</item>
     </plurals>
-    <string name="players_range">%1$d-%2$d players</string>
+    <plurals name="players_range">
+        <item quantity="one">%1$d-%2$d players</item>
+        <item quantity="other">%1$d-%2$d players</item>
+    </plurals>
     <string name="players_any">any number of players</string>
     <plurals name="rounds">
         <item quantity="one">%d round</item>
         <item quantity="other">%d rounds</item>
     </plurals>
-    <string name="rounds_range">%1$d-%2$d rounds</string>
-    <string name="rounds_by_difficulty">%1$d-%2$d rounds by difficulty</string>
+    <plurals name="rounds_range">
+        <item quantity="one">%1$d-%2$d rounds</item>
+        <item quantity="other">%1$d-%2$d rounds</item>
+    </plurals>
+    <plurals name="rounds_by_difficulty">
+        <item quantity="one">%1$d-%2$d rounds by difficulty</item>
+        <item quantity="other">%1$d-%2$d rounds by difficulty</item>
+    </plurals>
     <string name="mode_clash">Clash</string>
     <string name="mode_campaign">Campaign</string>
     <string name="mode_alliance">Alliance</string>

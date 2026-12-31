@@ -187,13 +187,14 @@ class Builder:
         if labels:
             raise ContentError(f"content/sources.txt: unknown documents {sorted(labels)}")
         self.citations = Citations(codes, pages)
-        links = [{"id": x["id"], "kind": "official", "title": "Heroes III downloads (Archon Studio)", "url": x["url"]}
-                 for x in data["landing_pages"]]
-        links += [{"id": x["id"], "kind": "official", "title": x["title"], "url": x["url"]}
-                  for x in data["other_official_links"]]
-        links += [{"id": x["id"], "kind": "community", "title": x["title"], "url": x["url"]}
-                  for x in data["community_sources_unofficial"]]
-        self.files["sources"] = {"documents": documents, "links": links}
+        titles = {row[0]: row[1:] for row in read_rows(CONTENT / "links.txt", 3)}
+        links = []
+        for kind, group in (("official", "landing_pages"), ("official", "other_official_links"), ("community", "community_sources_unofficial")):
+            links += [{"id": x["id"], "kind": kind, "title": localized(*titles.pop(x["id"])), "url": x["url"]} for x in data[group]]
+        if titles:
+            raise ContentError(f"content/links.txt: unknown links {sorted(titles)}")
+        checked = max(d["http_check"]["date"] for d in data["documents"] if d.get("http_check"))
+        self.files["sources"] = {"checked": checked, "documents": documents, "links": links}
 
     def _products(self) -> None:
         texts = {r.id: r for r in read_records(CONTENT / "products.txt")}
@@ -585,7 +586,7 @@ class Builder:
         core = load("rules-core.json")
         titles = {r.id: r for r in read_records(CONTENT / "tables.txt")}
         L = localized
-        tier = {"bronze": L("bronze", "bronz."), "silver": L("silver", "stříbr."), "gold": L("gold", "zlatá"),
+        tier = {"bronze": L("bronze", "bronz."), "silver": L("silver", "stříbr."), "gold": L("gold", "zlat."),
                 "azure": L("azure", "azur.")}
         levels = core["level_effects"]["table"]
         gains = {

@@ -45,7 +45,7 @@ fun playersText(players: PlayerRange): String {
     return when {
         min == null || max == null -> stringResource(R.string.players_any)
         min == max -> pluralStringResource(R.plurals.players, min, min)
-        else -> stringResource(R.string.players_range, min, max)
+        else -> pluralStringResource(R.plurals.players_range, max, min, max)
     }
 }
 
@@ -59,10 +59,10 @@ fun lengthText(length: GameLength?): String? {
     val max = length.max
     return when {
         rounds != null -> pluralStringResource(R.plurals.rounds, rounds, rounds)
-        min != null && max != null -> stringResource(R.string.rounds_range, min, max)
+        min != null && max != null -> pluralStringResource(R.plurals.rounds_range, max, min, max)
         byDifficulty.isEmpty() -> null
         byDifficulty.min() == byDifficulty.max() -> pluralStringResource(R.plurals.rounds, byDifficulty.max(), byDifficulty.max())
-        else -> stringResource(R.string.rounds_by_difficulty, byDifficulty.min(), byDifficulty.max())
+        else -> pluralStringResource(R.plurals.rounds_by_difficulty, byDifficulty.max(), byDifficulty.min(), byDifficulty.max())
     }
 }
 

@@ -46,6 +46,8 @@
     <string name="ruling_options">How will you play it?</string>
     <string name="ruling_our_proposal">Our proposal</string>
     <string name="ruling_reset">Back to the proposal</string>
+    <string name="rulings_reset">Back to all proposals</string>
+    <string name="rulings_reset_ask">Drop all decisions of your table?</string>
     <string name="ruling_own">Our table plays it differently</string>
     <string name="ruling_own_hint">Write down your own rule.</string>
     <string name="ruling_own_label">Rule of our table</string>
@@ -157,6 +159,7 @@
     <string name="search_about">The search looks into both languages and also finds places in your boxes. Try:</string>
     <string name="search_only_owned">Only what I own</string>
     <string name="search_empty">Not found in this guide. That does not mean that the rules say nothing about it.</string>
+    <string name="search_failed">The search needs a few megabytes of free storage on this device and cannot get them now. Everything else in the guide works.</string>
     <string name="search_partial">No entry has all the words. These have at least one of them.</string>
     <string name="search_faq">Official answers</string>
     <string name="search_buildings">Buildings</string>

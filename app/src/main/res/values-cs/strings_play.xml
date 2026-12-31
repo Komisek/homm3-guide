@@ -21,6 +21,7 @@
     <string name="find_component">Najít komponentu</string>
     <string name="put_away">Uklidit hru</string>
     <string name="welcome_title">Které krabice máte?</string>
+    <string name="welcome_unofficial">Neoficiální fanouškovský průvodce. K použití potřebujete samotnou deskovou hru.</string>
     <string name="welcome_text">Průvodce pak označí, co nemáte. Nic se neskrývá a kdykoli to změníte v části Více.</string>
     <string name="preset_core">Jen základní hra</string>
     <string name="preset_first">Vše z první kampaně (krabice 1)</string>
@@ -114,6 +115,8 @@
     <string name="countdown_over">skončil</string>
     <string name="game_notes">Poznámky</string>
     <string name="notes_empty">Zatím nic</string>
+    <string name="game_share">Sdílet stav hry</string>
+    <string name="game_share_about">Jako prostý text, třeba pro příští večer</string>
     <string name="scenario_page">Pravidla scénáře</string>
     <string name="setup_reopen">Znovu si prohlédnout seznam přípravy</string>
     <string name="round_next">Začít %d. kolo</string>

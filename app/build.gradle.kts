@@ -1,6 +1,9 @@
 // MIT License - see LICENSE in the repository root.
 // Copyright (c) 2026 Pavel Rypien
 
+import org.gradle.api.artifacts.component.ModuleComponentIdentifier
+import org.gradle.api.artifacts.result.ResolvedComponentResult
+import org.gradle.api.artifacts.result.ResolvedDependencyResult
 import java.io.File
 import java.util.Properties
 
@@ -98,6 +101,10 @@ android {
         // Only the two languages of the app; drops the translations bundled in the libraries.
         localeFilters += listOf("en", "cs")
     }
+    bundle {
+        // The language can be changed inside the app, so a bundle must always bring both of them.
+        language { enableSplit = false }
+    }
     lint {
         // Both languages are first-class: a string missing in one of them must fail the check.
         error += listOf("MissingTranslation", "ExtraTranslation")
@@ -120,6 +127,52 @@ android {
 
 ksp {
     arg("room.schemaLocation", "$projectDir/schemas")
+}
+
+/** Puts LICENSE, NOTICE and the list of the libraries into the app, so that the About screen always fits the build. */
+abstract class LegalAssets : DefaultTask() {
+    @get:InputFiles
+    @get:PathSensitive(PathSensitivity.NAME_ONLY)
+    abstract val texts: ConfigurableFileCollection
+
+    /** Names as "group:module:version". */
+    @get:Input
+    abstract val libraries: ListProperty<String>
+
+    @get:OutputDirectory
+    abstract val output: DirectoryProperty
+
+    @TaskAction
+    fun write() {
+        val folder = output.get().asFile.resolve("legal")
+        folder.deleteRecursively()
+        folder.mkdirs()
+        for (text in texts) text.copyTo(folder.resolve("${text.name}.txt"))
+        folder.resolve("libraries.txt").writeText(libraries.get().joinToString("\n", postfix = "\n"))
+    }
+}
+
+/** Every library behind a component, directly or through another one. */
+fun librariesOf(root: ResolvedComponentResult): List<String> {
+    val seen = mutableSetOf(root)
+    val open = ArrayDeque(listOf(root))
+    while (open.isNotEmpty()) {
+        for (dependency in open.removeFirst().dependencies) {
+            if (dependency is ResolvedDependencyResult && seen.add(dependency.selected)) open.addLast(dependency.selected)
+        }
+    }
+    // A "bom" only lists versions; nothing of it gets into the app.
+    return seen.mapNotNull { it.id as? ModuleComponentIdentifier }.filter { !it.module.endsWith("-bom") }.map { it.displayName }.sorted()
+}
+
+androidComponents {
+    onVariants { variant ->
+        val legal = tasks.register<LegalAssets>("${variant.name}LegalAssets") {
+            texts.from(rootProject.file("LICENSE"), rootProject.file("NOTICE"))
+            libraries.set(variant.runtimeConfiguration.incoming.resolutionResult.rootComponent.map(::librariesOf))
+        }
+        variant.sources.assets?.addGeneratedSourceDirectory(legal, LegalAssets::output)
+    }
 }
 
 dependencies {

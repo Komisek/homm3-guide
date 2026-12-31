@@ -5,6 +5,8 @@ package cz.homm3guide.ui.play
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -83,6 +85,7 @@ fun GuardsScreen() {
 }
 
 /** What a trade costs. With a running game it can be booked right away. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun TradeScreen() {
     val app = LocalApp.current
@@ -120,7 +123,7 @@ fun TradeScreen() {
             val rate = tables.rate(sell, buy)
             if (rate != null) {
                 Panel(color = MaterialTheme.colorScheme.primaryContainer) {
-                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                         Amount(sell, rate.give * times)
                         // Not the icon with two arrows: the way back has another rate.
                         Text("→", style = MaterialTheme.typography.headlineSmall)

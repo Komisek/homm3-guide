@@ -77,7 +77,7 @@ fun HeroRow(hero: Hero) {
         subtitle = listOfNotNull(hero.heroClass, hero.specialty, stringResource(R.string.not_owned).takeIf { !owned }).joinToString(" · "),
         icon = if (hero.isMagic) "wand" else "sword",
         muted = !owned,
-        trailing = { HeroStats(hero) },
+        values = { HeroStats(hero) },
     )
 }
 
@@ -108,7 +108,7 @@ fun HeroScreen(id: String) {
         }
         item("stats") {
             Panel {
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
+                BigStatRow {
                     BigStat("sword", hero.attack, stringResource(R.string.attack))
                     BigStat("shield", hero.defense, stringResource(R.string.defense))
                     BigStat("star-circle", hero.power, stringResource(R.string.power))

@@ -10,7 +10,6 @@
     <string name="loading">Otevírám průvodce…</string>
     <string name="back">Zpět</string>
     <string name="search">Hledat</string>
-    <string name="close">Zavřít</string>
     <string name="cancel">Zrušit</string>
     <string name="save">Uložit</string>
     <string name="delete">Smazat</string>
@@ -18,11 +17,8 @@
     <string name="done">Hotovo</string>
     <string name="continue_">Pokračovat</string>
     <string name="undo">Vrátit poslední změnu</string>
-    <string name="share">Sdílet</string>
     <string name="all">Vše</string>
-    <string name="none">Nic</string>
     <string name="unknown">neznámé</string>
-    <string name="read_from_card">přečtěte z karty</string>
     <string name="why">Proč?</string>
     <string name="related">Související</string>
     <string name="sources_of_text">Kde to stojí</string>
@@ -31,7 +27,7 @@
     <string name="expanded">rozbaleno</string>
     <string name="collapsed">sbaleno</string>
     <string name="not_owned">nemáte ve sbírce</string>
-    <string name="only_english">Tento text je zatím jen anglicky.</string>
+    <string name="only_english">Tento text je jen anglicky.</string>
     <string name="clear">Vymazat</string>
     <!-- Page references and links -->
     <string name="cite">%1$s s. %2$s</string>
@@ -45,6 +41,7 @@
     <string name="open_page">Otevřít v prohlížeči</string>
     <string name="copy_link">Kopírovat odkaz</string>
     <string name="copied">Zkopírováno</string>
+    <string name="not_saved">Tohle se nepodařilo uložit. Není úložiště zařízení plné?</string>
     <string name="no_browser">V tomto zařízení není aplikace, která by odkaz otevřela.</string>
     <!-- Units and their cards -->
     <string name="tier_bronze">Bronzový</string>

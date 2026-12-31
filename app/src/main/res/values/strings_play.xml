@@ -21,6 +21,7 @@
     <string name="find_component">Find a component</string>
     <string name="put_away">Put the game away</string>
     <string name="welcome_title">Which boxes do you own?</string>
+    <string name="welcome_unofficial">Unofficial fan-made guide. You need the board game to use it.</string>
     <string name="welcome_text">The guide then marks what you do not have. Nothing is hidden, and you can change it any time under More.</string>
     <string name="preset_core">Core Game only</string>
     <string name="preset_first">All of the first campaign (box 1)</string>
@@ -112,6 +113,8 @@
     <string name="countdown_over">over</string>
     <string name="game_notes">Notes</string>
     <string name="notes_empty">Nothing written yet</string>
+    <string name="game_share">Share the state of the game</string>
+    <string name="game_share_about">As plain text, for example for the next evening</string>
     <string name="scenario_page">Rules of the scenario</string>
     <string name="setup_reopen">Look at the setup list again</string>
     <string name="round_next">Start round %d</string>

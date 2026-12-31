@@ -17,7 +17,9 @@ import cz.homm3guide.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import java.io.ByteArrayOutputStream
 import java.io.IOException
+import java.io.InputStream
 
 private const val JSON_TYPE = "application/json"
 
@@ -70,14 +72,23 @@ private fun started(launch: () -> Unit): Boolean = try {
 
 private suspend fun readText(context: Context, uri: Uri): String? = withContext(Dispatchers.IO) {
     try {
-        context.contentResolver.openInputStream(uri)?.use { stream ->
-            val bytes = stream.readNBytes(MAX_BYTES + 1)
-            if (bytes.size > MAX_BYTES) null else bytes.decodeToString()
-        }
+        context.contentResolver.openInputStream(uri)?.use { it.readAtMost(MAX_BYTES)?.decodeToString() }
     } catch (_: IOException) {
         null
     } catch (_: SecurityException) {
         null
+    }
+}
+
+/** The whole stream, or null when it is longer than [limit]. (Java has a method for it, but Android 12 and older do not.) */
+private fun InputStream.readAtMost(limit: Int): ByteArray? {
+    val bytes = ByteArrayOutputStream()
+    val buffer = ByteArray(DEFAULT_BUFFER_SIZE)
+    while (true) {
+        val count = read(buffer)
+        if (count < 0) return bytes.toByteArray()
+        if (bytes.size() + count > limit) return null
+        bytes.write(buffer, 0, count)
     }
 }
 
