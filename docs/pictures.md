@@ -272,7 +272,14 @@ The tests (`PictureDownloadTest`, `PictureScreensTest`, `PictureSystemTest`) use
 **Once with the real documents.** On 31 December 2026 the optimised release build ran on the JVM in a network without a way out. A server of our own answered under the names of the two sites and
 handed out local copies of all 28 documents and 75 wiki pictures; the pages were drawn by PDFium with the call that `PdfRenderer` makes. All 2270 pictures arrived and none was left out,
 the documents were deleted, and the largest bitmap had 12.5 MB. In a second run five guides had other bytes than the registered files: the app recognised them by their look. In a third
-run two guides of the same length were exchanged behind their addresses: both were refused. What such a trial cannot show is a real phone: its network, storage, PDF engine and battery.
+run two guides of the same length were exchanged behind their addresses: both were refused.
+
+Then somebody without any patience used the app: in six random walks of 3200 steps, 2285 of them while a download ran, the download was started, stopped and deleted, the network
+went away, became mobile data and came back, the device was turned and the app was closed. In the end everything that was ordered was there each time, and every picture had the same bytes as after
+the quiet run. Six copies of the folder from the middle of a download, as a sudden end of the process leaves them, were completed by the next start without a tap.
+
+On the same day all 28 addresses were asked for their first kilobyte in the way the app asks: no redirect, the registered sizes, and every file can be continued. The certificates of both
+sites lead to ISRG Root X1, which Android knows since version 7.1.1. What no such trial can show is a real phone: its network, storage, PDF engine and battery.
 
 ## Sources
 
