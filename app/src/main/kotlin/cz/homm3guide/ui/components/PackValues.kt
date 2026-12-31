@@ -22,16 +22,19 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
 import cz.homm3guide.engine.CardValues
+import cz.homm3guide.ui.pictures.Shown
+import cz.homm3guide.ui.pictures.SmallPictures
 
-/** Copies the four numbers of a card. The official books do not print the Pack sides, so the guide has to ask. */
+/** Copies the four numbers of a card. The official books do not print the Pack sides, so the guide has to ask. The [card] is shown if there is a picture. */
 @Composable
-fun CardValuesSheet(title: String, note: String, values: CardValues, onClose: () -> Unit, onSave: (CardValues) -> Unit) {
+fun CardValuesSheet(title: String, note: String, values: CardValues, onClose: () -> Unit, card: Shown? = null, onSave: (CardValues) -> Unit) {
     var attack by rememberSaveable { mutableStateOf(values.attack?.toString().orEmpty()) }
     var defense by rememberSaveable { mutableStateOf(values.defense?.toString().orEmpty()) }
     var hp by rememberSaveable { mutableStateOf(values.hp?.toString().orEmpty()) }
     var initiative by rememberSaveable { mutableStateOf(values.initiative?.toString().orEmpty()) }
     GuideSheet(title, onClose) {
         Text(note, style = MaterialTheme.typography.bodyMedium)
+        SmallPictures(listOfNotNull(card), height = 180.dp)
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             ValueField(attack, "sword", stringResource(R.string.attack), Modifier.weight(1f)) { attack = it }
             ValueField(defense, "shield", stringResource(R.string.defense), Modifier.weight(1f)) { defense = it }

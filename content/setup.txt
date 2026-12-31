@@ -320,7 +320,7 @@ title.cs: Deska bojiště a výchozí jednotky
 draw: table/combat-board area/units
 cites: RB9
 take: combat-board | 1 | Combat board | deska bojiště | core/combat-board-p30
-take: fortification | 5 | 3 Walls, 1 Gate, 1 Arrow Tower, for a siege | 3 hradby, 1 brána a 1 střílna pro obléhání | core/gates-walls-card-p18 core/arrow-tower-p20
+take: fortification | ? | 3 Walls, 1 Gate, 1 Arrow Tower, for a siege | 3 hradby, 1 brána a 1 střílna pro obléhání | core/gates-walls-card-p18 core/arrow-tower-p20
 take: unit-cards | ? | starting units | výchozí jednotky | starting-units
 slot: units
 s Put the Combat board next to the map. Every player lays out the starting units of the scenario.

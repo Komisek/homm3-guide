@@ -86,17 +86,17 @@ private fun SettlementPanel(table: CombatTable, settlement: Settlement) {
         Text(table.session.players[settlement.player].name, style = MaterialTheme.typography.titleMedium)
         if (settlement.changesNothing && !settlement.rewardFromScenario) Text(stringResource(R.string.end_nothing), style = MaterialTheme.typography.bodyLarge)
         when {
-            settlement.straightToLevel7 -> Bullet(stringResource(R.string.end_level_7))
-            settlement.experience > 0 -> Bullet(pluralStringResource(R.plurals.end_experience, settlement.experience, settlement.experience))
+            settlement.straightToLevel7 -> Bullet(stringResource(R.string.end_level_7), icon = "half-star")
+            settlement.experience > 0 -> Bullet(pluralStringResource(R.plurals.end_experience, settlement.experience, settlement.experience), icon = "half-star")
         }
-        if (settlement.rewardFromScenario) Bullet(stringResource(R.string.end_scenario_reward))
-        if (settlement.gold > 0) Bullet(stringResource(R.string.end_gold_gained, settlement.gold))
-        if (settlement.gold < 0) Bullet(stringResource(R.string.end_gold_paid, -settlement.gold))
-        if (settlement.negativeMorale) Bullet(stringResource(R.string.end_morale))
-        if (settlement.moves > 0) Bullet(pluralStringResource(R.plurals.end_moves, settlement.moves, settlement.moves))
-        if (settlement.secondaryHeroLeaves) Bullet(stringResource(R.string.end_secondary))
-        if (settlement.lost.isNotEmpty()) Bullet(stringResource(R.string.end_lost, names(settlement.lost)))
-        if (settlement.flipped.isNotEmpty()) Bullet(stringResource(R.string.end_flipped, names(settlement.flipped)))
+        if (settlement.rewardFromScenario) Bullet(stringResource(R.string.end_scenario_reward), icon = "map")
+        if (settlement.gold > 0) Bullet(stringResource(R.string.end_gold_gained, settlement.gold), icon = "gold")
+        if (settlement.gold < 0) Bullet(stringResource(R.string.end_gold_paid, -settlement.gold), icon = "gold")
+        if (settlement.negativeMorale) Bullet(stringResource(R.string.end_morale), icon = "morale-down")
+        if (settlement.moves > 0) Bullet(pluralStringResource(R.plurals.end_moves, settlement.moves, settlement.moves), icon = "boot")
+        if (settlement.secondaryHeroLeaves) Bullet(stringResource(R.string.end_secondary), icon = "helmet")
+        if (settlement.lost.isNotEmpty()) Bullet(stringResource(R.string.end_lost, names(settlement.lost)), icon = "drop")
+        if (settlement.flipped.isNotEmpty()) Bullet(stringResource(R.string.end_flipped, names(settlement.flipped)), icon = "cards")
     }
 }
 
@@ -110,21 +110,21 @@ private fun OnTheTable(table: CombatTable, ending: CombatEnding, settlements: Li
     val wipedOut = settlements.any { it.lost.isNotEmpty() && it.lost.size == table.session.players[it.player].army.size }
     Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
         SectionTitle(stringResource(R.string.end_table))
-        if (ending.way != EndWay.QUICK) Bullet(stringResource(R.string.end_table_damage))
+        if (ending.way != EndWay.QUICK) Bullet(stringResource(R.string.end_table_damage), icon = "heart")
         if (combat.opponent == Opponent.NEUTRAL) {
-            if (ending.way != EndWay.QUICK) Bullet(stringResource(R.string.end_table_guards))
-            if (ending.way == EndWay.RETREAT) Bullet(stringResource(R.string.end_table_retreat))
-            if (won) Bullet(stringResource(R.string.end_table_field))
+            if (ending.way != EndWay.QUICK) Bullet(stringResource(R.string.end_table_guards), icon = "cards")
+            if (ending.way == EndWay.RETREAT) Bullet(stringResource(R.string.end_table_retreat), icon = "return")
+            if (won) Bullet(stringResource(R.string.end_table_field), icon = "map")
         } else if (beaten) {
             val loser = ending.winner?.other
             when (loser?.let(combat::leader)) {
-                Leader.MAIN -> if (!table.isAi(loser)) Bullet(stringResource(R.string.end_table_hero, sideName(table, loser)))
-                Leader.SECONDARY -> Bullet(stringResource(R.string.end_table_cube, sideName(table, loser.other)))
+                Leader.MAIN -> if (!table.isAi(loser)) Bullet(stringResource(R.string.end_table_hero, sideName(table, loser)), icon = "town")
+                Leader.SECONDARY -> Bullet(stringResource(R.string.end_table_cube, sideName(table, loser.other)), icon = "box")
                 Leader.NOBODY, null -> Unit
             }
-            if (won && combat.siege) Bullet(stringResource(R.string.end_table_town))
+            if (won && combat.siege) Bullet(stringResource(R.string.end_table_town), icon = "town")
         }
-        if (wipedOut) Bullet(stringResource(R.string.end_table_start_units))
+        if (wipedOut) Bullet(stringResource(R.string.end_table_start_units), icon = "people")
         if (beaten && combat.opponent == Opponent.NEUTRAL && !won) RulingCard("R-03")
         // In a solo campaign a retreat is a lost fight for the scenario.
         if (ending.way == EndWay.RETREAT && gameContent(table.session).head?.campaign != null) RulingCard("R-08")

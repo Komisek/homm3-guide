@@ -8,12 +8,14 @@ import cz.homm3guide.content.BlockKind
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.FolderContentSource
 import cz.homm3guide.content.Link
+import cz.homm3guide.engine.TownAction
 import cz.homm3guide.ui.drawings.DIAGRAMS
 import cz.homm3guide.ui.drawings.drawingOf
 import cz.homm3guide.ui.drawings.drawingRatio
 import cz.homm3guide.ui.icons.GuideIcons
 import cz.homm3guide.ui.nav.Navigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.play.townAction
 import kotlinx.serialization.ExperimentalSerializationApi
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -47,6 +49,16 @@ class ContentNamesTest {
             assertTrue("$action", action.pic == null || action.pic in content.pictures.pictures)
         }
         assertTrue(blocks.filter { it.k != BlockKind.ACTION }.none { it.cost != null || it.link != null || it.pic != null })
+    }
+
+    @Test
+    fun `an action costs one of the three tokens of the Town or a Movement Point`() {
+        val actions = content.article("rules/rounds/turn")!!.blocks.filter { it.k == BlockKind.ACTION }
+        val (town, others) = actions.partition { content.kits.townAction(it) != null }
+        assertEquals(TownAction.entries, town.map { content.kits.townAction(it) })
+        val movement = content.kits.shared.getValue("movement").pic
+        assertEquals("Movement, turning up and placing tiles, using a field again, one more Combat round", 5, others.count { it.pic == movement })
+        for (faction in content.kits.factions.values) assertEquals(TownAction.entries.size, faction.getValue("used").size)
     }
 
     @Test

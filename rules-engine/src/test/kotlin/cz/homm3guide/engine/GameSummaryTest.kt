@@ -16,7 +16,7 @@ class GameSummaryTest {
         GameFactory(content).create("game", 0L, "Monk's Retreat", SetupConfig("mb-core/monks-retreat", seats, Difficulty.HARD), Lang.CS)
             .copy(round = 4, notes = "Petr hosts the next evening.")
             .player(0) {
-                it.copy(experience = 3, pool = Purse(15, 4, 1), army = emptyList(), buildings = setOf("City Hall"))
+                it.copy(experience = 3, pool = Purse(15, 4, 1), army = emptyList(), buildings = setOf("City Hall", "bronze"))
                     .withUnit(content.unit("core/castle/marksmen")!!, "Marksmen", pack = true).withUnit("Wolves", null)
             }
             .player(1) { it.copy(experience = 0, pool = Purse(), army = emptyList(), buildings = emptySet()) }
@@ -32,7 +32,7 @@ class GameSummaryTest {
             Anna · Castle · Catherine
             Level 2 and a half · 15 Gold, 4 Building Materials, 1 Valuables
             Army: Marksmen (Pack), Wolves
-            Buildings: City Hall
+            Buildings: City Hall, Bronze Dwelling
 
             Petr · Necropolis
             Level 1 · 0 Gold, 0 Building Materials, 0 Valuables
@@ -50,6 +50,7 @@ class GameSummaryTest {
         assertEquals("Anna · Hrad · Catherine", lines[3])
         assertEquals("Úroveň 2 a půl · zlato 15, stavební materiály 4, cennosti 1", lines[4])
         assertEquals("Armáda: elitní střelci (tlupa), Wolves", lines[5])
+        assertEquals("Budovy: City Hall, bronzový příbytek", lines[6])
         assertFalse(lines.any { "Poznámky" in it })
     }
 }

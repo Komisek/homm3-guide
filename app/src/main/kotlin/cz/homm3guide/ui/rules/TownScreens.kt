@@ -28,7 +28,6 @@ import cz.homm3guide.ui.components.Banner
 import cz.homm3guide.ui.components.CiteChips
 import cz.homm3guide.ui.components.CitedText
 import cz.homm3guide.ui.components.CostLine
-import cz.homm3guide.ui.components.GuideIcon
 import cz.homm3guide.ui.components.Missing
 import cz.homm3guide.ui.components.NavRow
 import cz.homm3guide.ui.components.NumberBadge
@@ -39,6 +38,7 @@ import cz.homm3guide.ui.components.SectionTitle
 import cz.homm3guide.ui.components.TagRow
 import cz.homm3guide.ui.components.relatedLinks
 import cz.homm3guide.ui.drawings.Drawing
+import cz.homm3guide.ui.drawings.BuildingSign
 import cz.homm3guide.ui.drawings.buildingNames
 import cz.homm3guide.ui.drawings.buildingSign
 import cz.homm3guide.ui.nav.LocalNavigator
@@ -139,7 +139,7 @@ private fun BuildingRow(building: Building) {
         Column(Modifier.weight(1f)) {
             Text(building.name, style = MaterialTheme.typography.bodyLarge)
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
-                GuideIcon(buildingSign(building.kind), size = 16.dp, tint = MaterialTheme.colorScheme.primary)
+                BuildingSign(building.kind, size = 16.dp)
                 val words = when {
                     building.double -> stringResource(R.string.town_tile_double, kinds.joinToString(" + "))
                     building.kind == "faction" -> stringResource(R.string.town_tile_faction)

@@ -9,19 +9,33 @@ import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.SemanticsNode
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.semantics.getOrNull
+import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isRoot
+import androidx.compose.ui.test.isSelectable
+import androidx.compose.ui.test.performClick
 import androidx.compose.ui.text.TextLayoutResult
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.rememberNavController
+import cz.homm3guide.SampleGames.Companion.ANNA
+import cz.homm3guide.SampleGames.Companion.EVA
+import cz.homm3guide.SampleGames.Companion.ended
+import cz.homm3guide.SampleGames.Companion.started
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.data.LegalText
 import cz.homm3guide.data.TextSize
+import cz.homm3guide.engine.EndWay
+import cz.homm3guide.engine.GameSession
+import cz.homm3guide.engine.Side
+import cz.homm3guide.engine.Stage
 import cz.homm3guide.pictures.PicturesOnDevice
 import cz.homm3guide.ui.GuideApp
 import cz.homm3guide.ui.nav.Route
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.robolectric.RuntimeEnvironment
@@ -33,11 +47,12 @@ import org.robolectric.annotation.Config
  */
 abstract class EveryPageTest(private val size: TextSize = TextSize.LARGEST, private val fontScale: Float = 1f, private val mayCutTitles: Boolean = false) : AppTest() {
 
-    @Test
-    fun `every page opens, has only finished texts and shows them whole`() {
+    private lateinit var controller: NavHostController
+
+    @Before
+    fun startInThisLook() {
         RuntimeEnvironment.setFontScale(fontScale)
         runBlocking { guide.settings.update { it.copy(textSize = size) } }
-        lateinit var controller: NavHostController
         compose.runOnUiThread {
             compose.activity.setContent {
                 controller = rememberNavController()
@@ -45,18 +60,76 @@ abstract class EveryPageTest(private val size: TextSize = TextSize.LARGEST, priv
             }
         }
         compose.waitForIdle()
+    }
+
+    private fun go(route: Route) {
+        compose.runOnUiThread { controller.navigate(route) { popUpTo(Route.Play) } }
+        compose.waitForIdle()
+    }
+
+    @Test
+    fun `every page opens, has only finished texts and shows them whole`() {
         val problems = mutableSetOf<String>()
         for (route in everyRoute(guide.content)) {
-            compose.runOnUiThread { controller.navigate(route) { popUpTo(Route.Play) } }
-            compose.waitForIdle()
-            val texts = compose.onAllNodes(hasTestTag("list")).fetchSemanticsNodes().flatMap(::read)
-            if (texts.isEmpty()) problems += "$route is empty"
-            // The licences and the names of the libraries may look like anything.
-            if (route !is Route.Licence) texts.filter { !ADDRESS.containsMatchIn(it) && UNFINISHED.containsMatchIn(it) }.mapTo(problems) { "$route: unfinished: $it" }
-            if (route != Route.Libraries) compose.onAllNodes(isRoot(), useUnmergedTree = true).fetchSemanticsNodes().flatMap(::cutTexts).mapTo(problems) { "$route: $it" }
-            compose.onAllNodes(isRoot()).fetchSemanticsNodes().flatMap(::namelessButtons).mapTo(problems) { "$route: $it" }
+            go(route)
+            problemsHere(route).mapTo(problems) { "$route: $it" }
         }
         assertEquals("", problems.joinToString("\n"))
+    }
+
+    /** The pages that need a game, each with everything on it that can be opened. */
+    @Test
+    fun `the pages of a running game show their texts whole too`() {
+        val problems = mutableSetOf<String>()
+        fun visit(name: String, game: GameSession, route: Route, player: String? = null) {
+            compose.runOnUiThread { guide.sessions.start(game) }
+            go(route)
+            if (player != null) compose.onNode(hasText(player) and isSelectable()).performClick()
+            compose.waitForIdle()
+            val opened = mutableSetOf<String>()
+            do {
+                problemsHere(route).mapTo(problems) { "$name: $it" }
+                val next = compose.onAllNodes(isClosed()).fetchSemanticsNodes().indexOfFirst { opened.add(read(it).joinToString()) }
+                if (next >= 0) compose.onAllNodes(isClosed())[next].performClick()
+                compose.waitForIdle()
+            } while (next >= 0)
+            // The steps of the setup and the panels of a page that were read.
+            if (route == Route.Setup) assertTrue("$name: ${opened.size}", opened.size > 10)
+        }
+        val games = SampleGames(guide.content)
+        visit("setup of a campaign", games.game("mb-rampart/final-peace", EVA, stage = Stage.SETUP), Route.Setup)
+        visit("setup of a Clash", games.game("mb-stronghold/dwarven-tunnels", stage = Stage.SETUP), Route.Setup)
+        visit("setup for the Battlefield", games.game("battlefield/bf-adventure-small", stage = Stage.SETUP), Route.Setup)
+        for ((name, game) in mapOf("first round" to games.game(), "round 6" to games.later(), "round 7" to games.later().copy(round = 7), "Adventure" to games.game("battlefield/bf-adventure-small"))) {
+            visit(name, game, Route.Game)
+            for (player in game.players) visit("$name, ${player.name}", game, Route.Game, player.name)
+        }
+        val campaign = games.guarded(games.game("mb-core/steadwicks-liberation", ANNA))
+        val siege = games.siege()
+        val hexes = games.siege(battlefieldBoard = true)
+        val fights = mapOf(
+            "guards" to games.guarded(), "guards in a campaign" to campaign, "siege" to siege, "siege on hexes" to hexes, "round" to games.guarded().started(), "round of a campaign" to campaign.started(),
+            "round of a siege" to siege.started(), "round on hexes" to hexes.started(), "shooter" to games.guarded(games.game(), "medusas").started(),
+            "victory" to games.guarded().ended(EndWay.DEFEAT, Side.ATTACKER), "defeat" to campaign.ended(EndWay.DEFEAT, Side.DEFENDER), "retreat" to campaign.ended(EndWay.RETREAT, Side.DEFENDER),
+            "surrender" to siege.ended(EndWay.SURRENDER, Side.DEFENDER), "final battle" to games.game("battlefield/bf-skirmish-large"),
+        )
+        for ((name, game) in fights) visit(name, game, Route.Combat)
+        val tournament = games.game("tournament/the-great-race")
+        for (route in listOf(Route.Trade, Route.Guards, Route.Score)) visit("$route", tournament, route)
+        visit("putting away", games.later().copy(stage = Stage.PUT_AWAY), Route.PutAway)
+        assertEquals("", problems.joinToString("\n"))
+    }
+
+    private fun isClosed() = SemanticsMatcher.expectValue(SemanticsProperties.StateDescription, compose.activity.getString(R.string.collapsed))
+
+    /** What is wrong on the page that is open now. */
+    private fun problemsHere(route: Route): List<String> {
+        val texts = compose.onAllNodes(hasTestTag("list")).fetchSemanticsNodes().flatMap(::read)
+        // The licences and the names of the libraries may look like anything.
+        val unfinished = if (route is Route.Licence) emptyList() else texts.filter { !ADDRESS.containsMatchIn(it) && UNFINISHED.containsMatchIn(it) }.map { "unfinished: $it" }
+        val cut = if (route == Route.Libraries) emptyList() else compose.onAllNodes(isRoot(), useUnmergedTree = true).fetchSemanticsNodes().flatMap(::cutTexts)
+        val nameless = compose.onAllNodes(isRoot()).fetchSemanticsNodes().flatMap(::namelessButtons)
+        return listOfNotNull("empty".takeIf { texts.isEmpty() }) + unfinished + cut + nameless
     }
 
     private fun read(node: SemanticsNode): List<String> = with(node.config) {

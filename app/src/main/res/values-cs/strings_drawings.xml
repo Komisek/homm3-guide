@@ -48,10 +48,14 @@
     <string name="drawing_tray_marked">Tác shora. Vyznačeno: %s.</string>
     <string name="drawing_level">Kostička leží na úrovni %s karty hrdiny.</string>
     <string name="drawing_level_of">%1$s: kostička leží na úrovni %2$s.</string>
+    <string name="drawing_level_half">Kostička leží v dolní řadě karty hrdiny, mezi úrovněmi %1$s a %2$s.</string>
+    <string name="drawing_level_half_of">%1$s: kostička leží v dolní řadě, mezi úrovněmi %2$s a %3$s.</string>
     <string name="drawing_town">Deska města.</string>
     <string name="drawing_town_of">Deska města: %s.</string>
     <string name="drawing_built">Stojí: %s.</string>
     <string name="drawing_income">Příjem: zlato %1$s, stavební materiály %2$s, cennosti %3$s.</string>
+    <string name="drawing_income_off">Číslo, které na stupnici není, kostičku nemá.</string>
+    <string name="drawing_used">Použité žetony: %s.</string>
     <string name="drawing_income_unknown">Příjem kniha neuvádí, proto na stupnicích nic neleží.</string>
     <string name="building_bronze">bronzový příbytek</string>
     <string name="building_silver">stříbrný příbytek</string>

@@ -69,7 +69,6 @@ import cz.homm3guide.ui.drawings.CaptionedDrawing
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
 import cz.homm3guide.ui.pictures.Figures
-import cz.homm3guide.ui.pictures.PictureHint
 import cz.homm3guide.ui.text
 import cz.homm3guide.ui.theme.LocalGameColors
 
@@ -160,8 +159,7 @@ private fun TableCheck(kind: GameKind) {
     val place = if (isBattlefield) "play/setup-battlefield" else "play/setup"
     Expandable(stringResource(R.string.setup_check), subtitle = stringResource(R.string.setup_check_about), icon = "table", key = "check") {
         for (id in if (isBattlefield) listOf("arena") else listOf("table", "area")) CaptionedDrawing(id)
-        Figures(place, height = 180.dp)
-        PictureHint(LocalGuide.current.content.figures[place].orEmpty().map { it.pic })
+        Figures(place, height = 180.dp, hint = true)
     }
 }
 

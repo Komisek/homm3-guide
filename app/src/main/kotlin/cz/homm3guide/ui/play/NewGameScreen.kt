@@ -3,11 +3,15 @@
 
 package cz.homm3guide.ui.play
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.text.KeyboardOptions
@@ -26,6 +30,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardCapitalization
@@ -55,8 +60,10 @@ import cz.homm3guide.ui.components.SectionTitle
 import cz.homm3guide.ui.components.Stepper
 import cz.homm3guide.ui.components.SwitchRow
 import cz.homm3guide.ui.components.containsWords
+import cz.homm3guide.ui.drawings.factionColor
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.SmallToken
 import cz.homm3guide.ui.scenarios.lengthText
 import cz.homm3guide.ui.scenarios.modeIcon
 import cz.homm3guide.ui.scenarios.modeName
@@ -233,6 +240,7 @@ private fun SeatPanel(rules: GameFormRules, form: GameForm, index: Int, seat: Se
             none = open,
             onPick = { onChange(rules.withFaction(form, index, it)) },
             enabled = !fixed,
+            sign = { FactionSign(it) },
             note = { faction -> if (faction in taken) takenText else notOwned.takeIf { !guide.filter.fits(guide.content.town(faction)?.product) } },
             isFree = { it !in taken },
         )
@@ -245,10 +253,19 @@ private fun SeatPanel(rules: GameFormRules, form: GameForm, index: Int, seat: Se
                 none = open,
                 onPick = { onChange(rules.withHero(form, index, it)) },
                 enabled = !fixed,
+                sign = { id -> guide.content.hero(id)?.pics?.firstOrNull()?.let { SmallToken(it, size = 64.dp) } },
                 note = { id -> guide.content.hero(id)?.let { "${it.heroClass} · ${it.specialty}" } },
             )
         }
     }
+}
+
+/** A faction by its Town Board, or by the colour of its cubes and models as long as that picture is not on the device. */
+@Composable
+private fun FactionSign(faction: String) {
+    val cube = @Composable { Box(Modifier.size(24.dp).clip(MaterialTheme.shapes.extraSmall).background(factionColor(faction)).border(1.dp, MaterialTheme.colorScheme.outline, MaterialTheme.shapes.extraSmall)) }
+    val board = LocalGuide.current.content.town(faction)?.pics?.firstOrNull()
+    if (board == null) cube() else SmallToken(board, size = 64.dp, instead = cube)
 }
 
 /** A free game can have a last round; a scenario brings its own. */

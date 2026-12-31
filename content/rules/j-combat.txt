@@ -255,8 +255,8 @@ D siege
 ~ Hradby a brána zaplní čtyři pole prostřední řady. Pořadí určí obránce.
 2 [tower] The Arrow Tower lies next to the board and acts as one more Ranged unit of the defender. It cannot strike back. @@ IS25
 ~ Střílna leží vedle desky a jedná jako další střílející jednotka obránce. Úder nevrací.
-- **Breaking a Wall or the Gate**: a Ground or Flying unit next to it attacks and it falls at once. No die, no cards, no Attack Action abilities. @@ RB30 IS25
-~ **Zničení hradby nebo brány**: zaútočí na ni sousední pozemní nebo létající jednotka a ona hned padne. Bez kostky, karet a schopností typu útočná akce.
+- **Breaking a Wall or the Gate**: a Ground or Flying unit next to it attacks and it falls at once: turn the card over. No die, no cards, no Attack Action abilities. @@ RB30 IS25
+~ **Zničení hradby nebo brány**: zaútočí na ni sousední pozemní nebo létající jednotka a ona hned padne: otočte kartu. Bez kostky, karet a schopností typu útočná akce.
 - You may break your own Walls to open a way out. @@ IS26
 ~ Můžete zničit i vlastní hradby a otevřít si cestu ven.
 - **Arrow Tower**: only spells and Ranged attacks can damage it. It falls by itself when the last Wall and the Gate are gone. You do not have to destroy it to win. @@ IS26

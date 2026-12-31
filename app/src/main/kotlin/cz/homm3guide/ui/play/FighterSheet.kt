@@ -35,6 +35,7 @@ import cz.homm3guide.ui.components.GuideSheet
 import cz.homm3guide.ui.components.Stepper
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.SmallPictures
 import cz.homm3guide.ui.text
 
 /** Everything about one unit in Combat that can be changed by hand: spells, tokens, corrections. */
@@ -47,6 +48,7 @@ fun FighterSheet(table: CombatTable, fighter: Fighter, onClose: () -> Unit) {
     val key = fighter.key
     val update = { transform: (Fighter) -> Fighter -> table.edit { it.changed(key, transform) } }
     GuideSheet(fighterName(fighter), onClose) {
+        SmallPictures(fighter.cards(), height = 190.dp)
         FighterStats(fighter)
         if (!fighter.pack) unit?.ability?.let { Text(text(it), style = MaterialTheme.typography.bodyMedium) }
         val damage = stringResource(R.string.damage)
@@ -64,9 +66,9 @@ fun FighterSheet(table: CombatTable, fighter: Fighter, onClose: () -> Unit) {
             if (unit?.hasPackSide == true || fighter.pack) Mark(R.string.side_pack, fighter.pack) { update { it.copy(pack = !it.pack) } }
             Mark(R.string.mark_acted, fighter.activated) { table.edit { if (fighter.activated) it.changed(key) { unit -> unit.copy(actedAt = null) } else it.activated(key) } }
             if (!fighter.tower) {
-                Mark(R.string.mark_retaliated, fighter.retaliated) { update { it.copy(retaliated = !it.retaliated) } }
-                Mark(R.string.mark_defends, fighter.defending) { update { it.copy(defending = !it.defending) } }
-                Mark(R.string.mark_paralysed, fighter.paralysed) { update { it.copy(paralysed = !it.paralysed) } }
+                Mark(R.string.mark_retaliated, fighter.retaliated, "return") { update { it.copy(retaliated = !it.retaliated) } }
+                Mark(R.string.mark_defends, fighter.defending, "shield") { update { it.copy(defending = !it.defending) } }
+                Mark(R.string.mark_paralysed, fighter.paralysed, "blocked") { update { it.copy(paralysed = !it.paralysed) } }
             }
             Mark(R.string.mark_beaten, fighter.defeated) { update { if (it.defeated) it.revived() else it.copy(defeated = true) } }
         }
@@ -95,8 +97,9 @@ private fun movesUp(combat: CombatState, fighter: Fighter): Boolean {
 }
 
 @Composable
-private fun Mark(label: Int, on: Boolean, onClick: () -> Unit) {
-    FilterChip(on, onClick, { Text(stringResource(label)) }, leadingIcon = if (on) ({ GuideIcon("check", size = 18.dp) }) else null)
+private fun Mark(label: Int, on: Boolean, icon: String? = null, onClick: () -> Unit) {
+    val sign = if (on) "check" else icon
+    FilterChip(on, onClick, { Text(stringResource(label)) }, leadingIcon = if (sign != null) ({ GuideIcon(sign, size = 18.dp) }) else null)
 }
 
 /** For spells and artifacts that change a value for some time. */
@@ -131,6 +134,7 @@ fun CardValuesButton(table: CombatTable, fighter: Fighter) {
             note = stringResource(if (fighter.pack) R.string.values_pack_note else R.string.values_note),
             values = fighter.values,
             onClose = { isOpen = false },
+            card = fighter.cards().firstOrNull(),
         ) { values ->
             val id = fighter.unitId
             if (fighter.pack && id != null) {

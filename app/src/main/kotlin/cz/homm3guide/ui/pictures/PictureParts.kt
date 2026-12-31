@@ -37,10 +37,13 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.toRect
+import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.Paint
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
@@ -149,6 +152,13 @@ fun Thumb(
     Box(modifier.width(width).clearAndSetSemantics {}, contentAlignment = Alignment.Center) { CutOut(picture.id, fit(ratio, width, height), Modifier.clickable(onClick = open)) }
 }
 
+/** A token as large as a line of text, or [instead] while its picture is not on the device. The words next to it say what it is. */
+@Composable
+fun SmallToken(id: String, modifier: Modifier = Modifier, size: Dp = 22.dp, instead: @Composable () -> Unit = {}) {
+    if (!isOnDevice(id)) return instead()
+    CutOut(id, fit(LocalApp.current.pictures.book.ratio(id) ?: 1f, size, size), modifier)
+}
+
 /**
  * Pictures that belong together, side by side as far as they fit, with their titles below. A tap enlarges one. As long as a picture is not on
  * the device, a small stand-in takes its place, and [PictureHint] below tells how to get it. [inOneLine] is for places where the text is more
@@ -199,12 +209,15 @@ private fun Line(isOne: Boolean, content: @Composable () -> Unit) {
     val space = Arrangement.spacedBy(12.dp)
     if (!isOne) return FlowRow(horizontalArrangement = space, verticalArrangement = space) { content() }
     val state = rememberScrollState()
-    val page = MaterialTheme.colorScheme.background
     // The end of the line fades out as long as more pictures follow.
     val fade = Modifier.drawWithContent {
+        if (!state.canScrollForward) return@drawWithContent drawContent()
+        val canvas = drawContext.canvas
+        canvas.saveLayer(size.toRect(), Paint())
         drawContent()
         val start = size.width - 44.dp.toPx()
-        if (state.canScrollForward) drawRect(Brush.horizontalGradient(listOf(page.copy(alpha = 0f), page), start, size.width), Offset(start, 0f))
+        drawRect(Brush.horizontalGradient(listOf(Color.Black, Color.Transparent), start, size.width), Offset(start, 0f), blendMode = BlendMode.DstIn)
+        canvas.restore()
     }
     Row(fade.horizontalScroll(state), horizontalArrangement = space) { content() }
 }
@@ -216,10 +229,21 @@ fun SmallPictures(pictures: List<Shown>, modifier: Modifier = Modifier, height: 
     if (shown.isNotEmpty()) PictureRow(shown, modifier, height, showTitles = true, hint = false, inOneLine = inOneLine)
 }
 
-/** What the official books show for a place in the app, for example "setup/map" or "rules/combat/siege", as far as it is on the device. */
+/**
+ * What the official books show for a place in the app, for example "setup/map" or "rules/combat/siege", as far as it is on the device. With
+ * [hint] there is a way to the missing ones.
+ */
 @Composable
-fun Figures(place: String, modifier: Modifier = Modifier, height: Dp = 100.dp, inOneLine: Boolean = false) =
-    SmallPictures(LocalGuide.current.content.figures[place].orEmpty().map { Shown(it.pic, text(it.title)) }, modifier, height, inOneLine)
+fun Figures(place: String, modifier: Modifier = Modifier, height: Dp = 100.dp, inOneLine: Boolean = false, hint: Boolean = false) = Figures(listOf(place), modifier, height, inOneLine, hint)
+
+/** The figures of several places, one after the other. */
+@Composable
+fun Figures(places: List<String>, modifier: Modifier = Modifier, height: Dp = 100.dp, inOneLine: Boolean = true, hint: Boolean = false) {
+    val all = LocalGuide.current.content.figures
+    val figures = places.flatMap { all[it].orEmpty() }.distinctBy { it.pic }
+    SmallPictures(figures.map { Shown(it.pic, text(it.title)) }, modifier, height, inOneLine)
+    if (hint) PictureHint(figures.map { it.pic })
+}
 
 /** Why there are stand-ins, and the way to the pictures. It shows nothing when all of [ids] are there or cannot be had. */
 @Composable

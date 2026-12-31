@@ -3,6 +3,7 @@
 
 package cz.homm3guide.engine
 
+import cz.homm3guide.content.BuildingStep
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.GameUnit
 import cz.homm3guide.content.Lang
@@ -11,6 +12,7 @@ import cz.homm3guide.content.Scenario
 import cz.homm3guide.content.ScenarioHead
 import cz.homm3guide.content.Tier
 import cz.homm3guide.content.UnitKind
+import cz.homm3guide.content.startingTiles
 
 /** The 7 units of a faction. Dungeon has a second version of its Manticores, which is not in a normal set. */
 fun List<GameUnit>.ofFaction(faction: String?): List<GameUnit> =
@@ -44,21 +46,25 @@ class GameFactory(private val content: ContentRepository) {
     }
 
     private fun player(seat: Seat, scenario: Scenario?, lang: Lang): PlayerState {
-        val names = seat.faction?.let(content::town)?.buildings.orEmpty().map { it.name }.toSet()
         val army = StartingArmy(content.units, seat.faction).read(scenario?.units.orEmpty())
         return army.fold(start(seat)) { player, (unit, pack) -> player.withUnit(unit, unit[lang], pack) }.copy(
             experience = Experience.stepsFor(scenario?.startLevel ?: 1),
             pool = Purse.of(scenario?.resources),
             income = Purse.of(scenario?.income),
-            buildings = scenario?.buildings.orEmpty().map { it.en }.filter { it in names }.toSet(),
-        )
+        ).withBuildings(scenario?.run { buildingKinds.zip(buildings) }.orEmpty())
+    }
+
+    /** The starting buildings, as far as the Town has them. */
+    private fun PlayerState.withBuildings(given: List<Pair<String, LText>>): PlayerState {
+        val tiles = faction?.let(content::town)?.startingTiles(given).orEmpty()
+        return tiles.fold(this) { player, placed -> player.with(BuildingStep(placed.building, placed.isReversed)) }
     }
 
     private fun tutorialPlayer(seat: Seat, lang: Lang): PlayerState {
         fun purse(values: Map<String, Int>) = Purse(values[Resource.GOLD.id] ?: 0, values[Resource.MATERIALS.id] ?: 0, values[Resource.VALUABLES.id] ?: 0)
         val bronze = content.units.ofFaction(seat.faction).filter { it.tier == Tier.BRONZE }
         return bronze.fold(start(seat)) { player, unit -> player.withUnit(unit, unit[lang]) }
-            .copy(pool = purse(content.tutorial.resources), income = purse(content.tutorial.income))
+            .copy(pool = purse(content.tutorial.resources), income = purse(content.tutorial.income)).withBuildings(listOf("bronze" to content.phrase("building.bronze")))
     }
 
     /**

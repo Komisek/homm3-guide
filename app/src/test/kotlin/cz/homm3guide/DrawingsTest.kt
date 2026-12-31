@@ -4,10 +4,15 @@
 package cz.homm3guide
 
 import androidx.activity.compose.setContent
+import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Canvas
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.drawscope.CanvasDrawScope
 import androidx.compose.ui.test.assertIsEnabled
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.doubleClick
@@ -21,6 +26,12 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.text.TextMeasurer
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.createFontFamilyResolver
+import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.LayoutDirection
 import cz.homm3guide.content.Lang
 import cz.homm3guide.content.MarkKind
 import cz.homm3guide.content.ScenarioMap
@@ -31,12 +42,14 @@ import cz.homm3guide.engine.SetupPlanner
 import cz.homm3guide.ui.GuideState
 import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.drawings.DIAGRAMS
+import cz.homm3guide.ui.drawings.Pen
 import cz.homm3guide.ui.drawings.TableKind
 import cz.homm3guide.ui.drawings.drawingOf
 import cz.homm3guide.ui.drawings.drawingRatio
 import cz.homm3guide.ui.drawings.drawingSource
 import cz.homm3guide.ui.drawings.drawingText
 import cz.homm3guide.ui.drawings.guardsId
+import cz.homm3guide.ui.drawings.levelId
 import cz.homm3guide.ui.drawings.mapId
 import cz.homm3guide.ui.drawings.tileKind
 import cz.homm3guide.ui.drawings.trayId
@@ -141,12 +154,50 @@ class DrawingsTest : AppTest() {
     }
 
     @Test
+    fun `the boards say which cubes and tokens lie where`() {
+        val expected = mapOf(
+            "town/Castle/20-4-1/2+3r/build+spell-book" to "Deska města: Hrad. Stojí: City Hall, bronzový příbytek. Příjem: zlato 20, stavební materiály 4, cennosti 1. Použité žetony: Výstavba, Kniha kouzel.",
+            "town/Castle/20-4-1/3/-" to "Deska města: Hrad. Stojí: bronzový příbytek, Blacksmith. Příjem: zlato 20, stavební materiály 4, cennosti 1.",
+            // The track for Gold has steps of 5, and that for Building Materials steps of 2.
+            "town/Castle/12-4-1/-/-" to "Deska města: Hrad. Příjem: zlato 12, stavební materiály 4, cennosti 1. Číslo, které na stupnici není, kostičku nemá.",
+            levelId(5, "castle/catherine-knight") to "Catherine: kostička leží v dolní řadě, mezi úrovněmi III a IV.",
+            levelId(12, null) to "Kostička leží na úrovni VII karty hrdiny.",
+        )
+        val said = mutableMapOf<String, String>()
+        compose.runOnUiThread { compose.activity.setContent { CompositionLocalProvider(LocalGuide provides GuideState(content, UserData(), Lang.CS)) { for (id in expected.keys) said[id] = drawingText(id) } } }
+        compose.waitForIdle()
+        assertEquals(expected, said)
+        for (id in expected.keys) assertTrue(id, content.drawingRatio(id) != null)
+    }
+
+    /** Twice the usual text size and the longest names in a room of 40 x 30: the words get smaller, but they stay whole. */
+    @Test
+    fun `words in a drawing fit their room`() {
+        val density = Density(2f, 2f)
+        val measurer = TextMeasurer(createFontFamilyResolver(compose.activity), density, LayoutDirection.Ltr)
+        CanvasDrawScope().draw(density, LayoutDirection.Ltr, Canvas(ImageBitmap(100, 100)), Size(100f, 100f)) {
+            val pen = Pen(this, measurer, lightColorScheme())
+            fun lines(value: String, size: Float) = measurer.measure(value, TextStyle(fontSize = size.toSp(), lineHeight = (size * 1.15f).toSp()), constraints = Constraints(maxWidth = 40))
+            for (names in listOf(listOf("destroyed"), listOf("Zadní linie nepřítele", "Prostřední řada"), listOf("II-III", "I"))) {
+                val size = pen.fitting(names, 24f, 40f, 30f)
+                assertTrue("$names: $size", size in 5f..23f)
+                for (name in names) with(lines(name, size)) {
+                    assertTrue(name, this.size.height <= 30 && !didOverflowHeight)
+                    val ends = (0 until lineCount - 1).map(::getLineEnd)
+                    assertTrue("$name at $ends", ends.none { name[it - 1].isLetter() && name[it].isLetter() })
+                }
+            }
+            assertEquals("Words with room enough keep their size", 10f, pen.fitting(listOf("I"), 10f, 40f, 30f))
+        }
+    }
+
+    @Test
     fun `the words of the guards follow their places`() {
         var id by mutableStateOf(guardsId(listOf("core/neutral/nomads", "core/neutral/medusas", "core/neutral/trolls", "core/neutral/griffins")))
         var text = ""
         compose.runOnUiThread { compose.activity.setContent { CompositionLocalProvider(LocalGuide provides GuideState(content, UserData(), Lang.CS)) { text = drawingText(id) } } }
         compose.waitForIdle()
-        assertTrue(text, "Přední řada zleva: Griffins (iniciativa 8), Trolls (iniciativa 7), Nomads (iniciativa 7). Zadní linie zleva: Medusas (iniciativa 6)." in text)
+        assertTrue(text, "Přední řada zleva: gryfové (iniciativa 8), Trolls (iniciativa 7), Nomads (iniciativa 7). Zadní linie zleva: medúzy (iniciativa 6)." in text)
         // Trolls are a gold unit and Nomads a silver one, so their order is fixed. Boars and Rogues are equal in everything.
         assertTrue(text, "vyměnit" !in text)
         id = guardsId(listOf("core/neutral/boars", "core/neutral/rogues"))

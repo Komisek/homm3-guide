@@ -51,7 +51,6 @@ import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.drawings.CaptionedDrawing
 import cz.homm3guide.ui.drawings.drawingOf
 import cz.homm3guide.ui.nav.LocalNavigator
-import cz.homm3guide.ui.pictures.Shown
 import cz.homm3guide.ui.text
 
 /** Turns the marks for bold print into real bold print. */
@@ -114,13 +113,16 @@ fun BlockAt(blocks: List<Block>, index: Int, modifier: Modifier = Modifier, show
     }
 }
 
-/** What a player may do, with the price of each action. A tap opens the rule. [picture] can put the token of this player in place of [Block.pic]. */
+/** What pays for an action: the picture of its [token], and in [spent] the words for it when there is none left at the moment. */
+class ActionPrice(val token: String?, val spent: String? = null)
+
+/** What a player may do, with the price of each action. A tap opens the rule. [price] can look at the tokens of a certain player. */
 @Composable
-fun ActionGrid(actions: List<Block>, modifier: Modifier = Modifier, picture: (Block) -> String? = Block::pic) {
+fun ActionGrid(actions: List<Block>, modifier: Modifier = Modifier, price: @Composable (Block) -> ActionPrice = { ActionPrice(it.pic) }) {
     val navigator = LocalNavigator.current
     val tiles = actions.map { action ->
-        val title = action.t?.let { text(it) }.orEmpty()
-        GridTile(action.icon.orEmpty(), title, action.cost?.let { text(it) }, picture(action)?.let { Shown(it, title) }) { action.link?.let { navigator.open(it) } }
+        val now = price(action)
+        GridTile(action.icon.orEmpty(), action.t?.let { text(it) }.orEmpty(), now.spent ?: action.cost?.let { text(it) }, now.token, muted = now.spent != null) { action.link?.let { navigator.open(it) } }
     }
     TileGrid(tiles, modifier)
 }

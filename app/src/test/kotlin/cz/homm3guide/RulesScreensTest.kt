@@ -67,7 +67,7 @@ class RulesScreensTest : AppTest() {
         tap("Souboj")
         tap("Příprava souboje s neutrálními jednotkami")
         findPicture("Nemožná: 1 stříbr. + 3 zlat.")
-        findPicture("Přední řada zleva: Griffins (iniciativa 8), Trolls (iniciativa 7), Nomads (iniciativa 7).")
+        findPicture("Přední řada zleva: gryfové (iniciativa 8), Trolls (iniciativa 7), Nomads (iniciativa 7).")
         picture("rules-guards")
         // The figures of the books are not on the device: one hint for all of them.
         find("Obrázky nejsou stažené.").assertExists()

@@ -48,10 +48,14 @@
     <string name="drawing_tray_marked">The tray from above. Marked: %s.</string>
     <string name="drawing_level">The cube lies on level %s of the Hero card.</string>
     <string name="drawing_level_of">%1$s: the cube lies on level %2$s.</string>
+    <string name="drawing_level_half">The cube lies in the lower row of the Hero card, between levels %1$s and %2$s.</string>
+    <string name="drawing_level_half_of">%1$s: the cube lies in the lower row, between levels %2$s and %3$s.</string>
     <string name="drawing_town">Town Board.</string>
     <string name="drawing_town_of">Town Board: %s.</string>
     <string name="drawing_built">Built: %s.</string>
     <string name="drawing_income">Income: Gold %1$s, Building Materials %2$s, Valuables %3$s.</string>
+    <string name="drawing_income_off">A number that is not on the track has no cube.</string>
+    <string name="drawing_used">Used tokens: %s.</string>
     <string name="drawing_income_unknown">The book prints no income, so nothing lies on the tracks.</string>
     <string name="building_bronze">Bronze Dwelling</string>
     <string name="building_silver">Silver Dwelling</string>

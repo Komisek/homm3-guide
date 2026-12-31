@@ -19,6 +19,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
 import cz.homm3guide.content.Cost
@@ -27,6 +28,7 @@ import cz.homm3guide.content.UnitKind
 import cz.homm3guide.content.UnitType
 import cz.homm3guide.engine.CardValues
 import cz.homm3guide.ui.LocalGuide
+import cz.homm3guide.ui.pictures.Shown
 import cz.homm3guide.ui.pictures.Thumb
 import cz.homm3guide.ui.pictures.isOnDevice
 import cz.homm3guide.ui.pictures.shownAs
@@ -81,18 +83,30 @@ fun CostLine(cost: Cost, modifier: Modifier = Modifier) {
     }
 }
 
-/** The sign of a unit in a list: its card with the star of the tier in the corner, or only the star while the picture is not there. */
+/**
+ * The sign of a unit in a list: its card with the star of the tier in the corner, or only the star while the picture is not there. A [pack]
+ * shows its Pack side, if that picture is on the device. The other side follows in the enlarged view.
+ */
 @Composable
-fun UnitBadge(unit: GameUnit) {
+fun UnitBadge(unit: GameUnit, pack: Boolean = false, height: Dp = 60.dp) {
     val tier = unit.tier
     val icon = if (unit.kind == UnitKind.WAR_MACHINE) "machine" else "people"
-    val card = unit.pics.shownAs(unit[LocalGuide.current.lang])
+    val sides = unit.sides()
+    val card = if (pack) sides.lastOrNull { isOnDevice(it.id) } ?: sides.firstOrNull() else sides.firstOrNull()
     Box(contentAlignment = Alignment.BottomEnd) {
-        Thumb(card, icon) { if (tier != null) TierStar(tier, size = 34.dp) else IconBadge(icon, muted = true) }
+        Thumb(card, icon, width = height * 0.74f, height = height, list = sides) { if (tier != null) TierStar(tier, size = 34.dp) else IconBadge(icon, muted = true) }
         if (tier != null && card != null && isOnDevice(card.id)) {
             TierStar(tier, Modifier.background(MaterialTheme.colorScheme.surface, CircleShape).padding(1.dp), size = 20.dp)
         }
     }
+}
+
+/** The Few side of a Unit card, and its Pack side when some site shows one. */
+@Composable
+fun GameUnit.sides(): List<Shown> {
+    val name = this[LocalGuide.current.lang]
+    val front = pics.shownAs(if (pack == null) name else "$name · ${stringResource(R.string.side_few)}")
+    return listOfNotNull(front, pack?.let { Shown(it, "$name · ${stringResource(R.string.side_pack)}") })
 }
 
 /** Where a unit card belongs: its faction, or the kind of card. */

@@ -224,6 +224,26 @@ class KitFinderTest {
     }
 
     @Test
+    fun `a siege and the Battlefield board name what they need beyond the usual table`() {
+        assertEquals(emptyList<PlannedTake>(), planner.combatParts(siege = false, battlefieldBoard = false))
+        val siege = planner.combatParts(siege = true, battlefieldBoard = false).single()
+        assertEquals(listOf("1 Gate", "1 Wall 1", "1 Wall 2", "1 Wall 3", "1 Arrow Tower"), siege.parts.shown())
+        assertTrue("the Walls lie with the side up on which they stand", siege.parts.dropLast(1).all { it.pic.startsWith("cg-core/18/reverse-") })
+        assertEquals("B1", siege.places.single().family.box)
+
+        val board = planner.combatParts(siege = false, battlefieldBoard = true)
+        assertEquals(listOf(1, 10, 1), board.map { take -> take.parts.sumOf { it.count!! } })
+        val both = planner.combatParts(siege = true, battlefieldBoard = true)
+        // Four Walls and the Gate are sides of the obstacle tokens, so there are no cards and no Arrow Tower.
+        assertEquals(listOf(1, 5, 1), both.map { take -> take.parts.sumOf { it.count!! } })
+        assertTrue(both.flatMap { it.parts }.none { "Wall 1" in it.name.en || "Arrow Tower" in it.name.en })
+        for (take in board + both) {
+            assertEquals(take.label.en, listOf(take.family), take.places.map { it.family.family })
+            for (part in take.parts) assertTrue(part.pic, part.pic in content.pictures.pictures)
+        }
+    }
+
+    @Test
     fun `the parts that only one scenario needs have their numbers and places`() {
         val step = plan("mb-rampart/final-peace", seat("Rampart")).step("extras").parts.single()
         val extras = planner.extras(content.scenario("mb-rampart/final-peace")!!)

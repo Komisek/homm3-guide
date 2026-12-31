@@ -11,8 +11,8 @@ This file is updated after every milestone. The final summary is at the end once
 - [x] M1 Crop map: generator, JSON, contact sheets, visual check, coverage
 - [x] M2 Sources: which wikis exist, their terms, which of them may be used
 - [x] M3 Downloader, cache, settings, first-run card, zoomable viewer
-- [ ] M4 Our own graphics: maps of the scenarios, player area, turn and round, combat, setup
-- [ ] M5 Pictures and diagrams in all parts of the app
+- [x] M4 Our own graphics: maps of the scenarios, player area, turn and round, combat, setup
+- [x] M5 Pictures and diagrams in all parts of the app
 - [ ] M6 Tests
 - [ ] M7 Documentation, version 0.9.0, final build and check of the APK
 
@@ -111,5 +111,15 @@ tray pictures), no map for three players in "The Realm of Chaos".
   catalogue, the search, the storage profile and when the game is put away.
 - **Rules**: every procedure has a sign for each step and a line that leads from one to the next; the actions of a turn are tiles with sign, token, price and the way to their rule; the
   table of guards shows stars instead of words; every article shows the figures of the books right after its short answer (78 of 115 articles have some).
+- **Round and turn**: the Round tracker with the cube on its space, the tasks of the round with signs and with the figures of the books, the order of turns with the Hero cards. The page of a player
+  shows the table as it should look now: Movement tokens (green side or spent side), the Town Board with income cubes, built tiles and used tokens turned over, the Hero card with the cube (also
+  half way between two levels), the Morale token, the cards of the army with the side that lies up. "What you can do" lists all ten actions with their price; an action without a token left says so.
+  A tile with two buildings is now built in two steps, as in the game. Saved games of version 0.8 are read correctly (tested).
+- **Combat**: the cards of all units in every list and sheet, also next to the fields where their numbers are typed in; the drawing of the board for exactly this Combat (Combat board, siege,
+  Battlefield board, siege on it); in solo, cooperative and campaign games the drawn guards stand on their places; the parts for a siege with their place in the box; where the active unit may go,
+  when a shot has a penalty and when a Wall gives cover.
+- **New game**: factions are chosen by their Town Board or colour, Heroes by their cards.
 - Without a download every page shows our own signs and drawings and says once how to get the pictures.
-- Looked at with and without the real pictures: all kinds of reference pages and box pages, the extra parts of five scenarios.
+- Looked at with and without the real pictures: all kinds of reference pages and box pages, the extra parts of five scenarios, the round and player pages of a Clash (rounds 1, 6 and 7) and of a
+  Battlefield game, a Combat against guards, a siege on both boards, a round with a flying unit and with a shooter, the end of a Combat, all sheets. Also dark, on 320 dp and with letters of 150 %.
+- Corrections found while looking: words of some drawings overlapped or broke with very large letters; they now always fit their room. The ruins of the Walls were shown instead of the standing side.

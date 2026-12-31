@@ -26,15 +26,20 @@ import androidx.compose.ui.text.TextMeasurer
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.DpSize
+import androidx.compose.ui.unit.dp
 import cz.homm3guide.content.Building
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.Hero
 import cz.homm3guide.content.IncomeScale
+import cz.homm3guide.content.Tier
 import cz.homm3guide.content.Town
+import cz.homm3guide.engine.Experience
 import cz.homm3guide.ui.LocalGuide
+import cz.homm3guide.ui.components.GuideIcon
 import cz.homm3guide.ui.icons.GuideIcons
 import cz.homm3guide.ui.pictures.isOnDevice
 import cz.homm3guide.ui.pictures.rememberPicture
+import cz.homm3guide.ui.theme.LocalGameColors
 
 // The boards with the cubes, tokens and tiles that lie on them: Town Board, Hero card and Round tracker. With the pictures on the device they
 // look as on the table. Without them there is a sketch with the same places. All places are parts of the width and height, as measured in
@@ -61,31 +66,45 @@ internal val SILVER = Color(0xFF94A0A6)
 internal val GOLD = Color(0xFFD9A514)
 internal val AZURE = Color(0xFF2E9BD6)
 
-/** A Town Board: the faction, the income (null means that nothing lies there yet) and the tiles that are built. */
-internal class TownBoard(val town: Town?, val income: List<Int?>?, val built: List<Pair<Building, Boolean>>)
+/** A Town Board: the faction, the income (null means that nothing lies there yet), the tiles that are built and the tokens that were used. */
+internal class TownBoard(val town: Town?, val income: List<Int?>?, val built: List<Pair<Building, Boolean>>, val used: Set<String>)
 
-/** A Hero card with its level. */
-internal class LevelTrack(val level: Int, val hero: Hero?, val faction: String?)
+/** A Hero card with its level. [steps] are half levels above level 1. */
+internal class LevelTrack(val steps: Int, val hero: Hero?, val faction: String?)
 
-/** town/<faction or ->/<gold>-<materials>-<valuables> or -/<places of the tiles, with an r when the reverse lies up, or -> */
+/** The tokens on the Town Board from the left to the right, by the words of the kits. */
+internal val TOWN_TOKENS = listOf("build", "population", "spell-book")
+
+/**
+ * town/<faction or ->/<gold>-<materials>-<valuables> or -/<places of the tiles, with an r when the reverse lies up, or ->, and optionally
+ * /<tokens that were used, or ->
+ */
 internal fun ContentRepository.townBoard(id: String): TownBoard? {
-    val (faction, income, slots) = id.split('/').drop(1).takeIf { it.size == 3 } ?: return null
+    val parts = id.split('/').drop(1).takeIf { it.size in 3..4 } ?: return null
+    val (faction, income, slots) = parts
+    val used = parts.getOrNull(3)?.takeIf { it != "-" }?.split('+').orEmpty().toSet()
+    if (!TOWN_TOKENS.containsAll(used)) return null
     val town = town(faction)
     val built = if (slots == "-") emptyList() else slots.split('+').map { slot ->
         val place = slot.removeSuffix("r").toIntOrNull()
         (town?.buildings?.firstOrNull { it.slot == place } ?: return null) to slot.endsWith("r")
     }
     if (town == null && faction != "-") return null
-    return TownBoard(town, if (income == "-") null else income.split('-').map { it.toIntOrNull() }, built)
+    return TownBoard(town, if (income == "-") null else income.split('-').map { it.toIntOrNull() }, built, used)
 }
 
-/** level/<level>/<id of the Hero, or a faction, or -> */
+/** level/<level, with .5 for the place on the way to the next one>/<id of the Hero, or a faction, or -> */
 internal fun ContentRepository.levelTrack(id: String): LevelTrack? {
-    val level = id.split('/').getOrNull(1)?.toIntOrNull()?.takeIf { it in 1..7 } ?: return null
+    val steps = (0..Experience.stepsFor(Experience.MAX_LEVEL)).firstOrNull { levelWord(it) == id.split('/').getOrNull(1) } ?: return null
     val owner = id.split('/', limit = 3).getOrNull(2) ?: return null
     val hero = hero(owner)
-    return if (hero == null && owner != "-" && town(owner) == null) null else LevelTrack(level, hero, hero?.faction ?: owner.takeIf { it != "-" })
+    return if (hero == null && owner != "-" && town(owner) == null) null else LevelTrack(steps, hero, hero?.faction ?: owner.takeIf { it != "-" })
 }
+
+private fun levelWord(steps: Int) = "${Experience.level(steps)}" + if (Experience.isHalfway(steps)) ".5" else ""
+
+/** The Hero card of [owner], who is a Hero, a faction or nobody yet, with the cube after so many half levels. */
+fun levelId(steps: Int, owner: String?): String = "level/${levelWord(steps)}/${owner ?: "-"}"
 
 /** track/<round> */
 internal fun trackRound(id: String): Int? = id.removePrefix("track/").toIntOrNull()?.takeIf { it in 1..ROUNDS }
@@ -100,7 +119,7 @@ internal const val TRACK_RATIO = 2.688f
 internal fun drawnPicture(id: String?, width: Dp, ratio: Float): ImageBitmap? =
     if (id == null) null else key(id) { if (isOnDevice(id)) rememberPicture(id, DpSize(width, width / ratio)) else null }
 
-private val TOWN_ICONS = listOf("star-bronze", "star-silver", "star-gold", "tower", "town", "book", "temple", "hammer", "people", "gold", "materials", "valuables")
+private val TOWN_ICONS = listOf("star-bronze", "star-silver", "star-gold", "tower", "town", "book", "temple", "hammer", "people", "gold", "materials", "valuables", "blocked")
 
 /** The pictogram for a kind of building. */
 internal fun buildingSign(kind: String): String = when (kind) {
@@ -109,6 +128,13 @@ internal fun buildingSign(kind: String): String = when (kind) {
     "city-hall" -> "town"
     "mage-guild" -> "book"
     else -> "temple"
+}
+
+/** The same sign next to the name of a building. The star of a Dwelling has the colour of its units. */
+@Composable
+internal fun BuildingSign(kind: String, size: Dp = 24.dp) {
+    val tier = Tier.entries.firstOrNull { it.name.equals(kind, ignoreCase = true) }
+    GuideIcon(buildingSign(kind), size = size, tint = tier?.let(LocalGameColors.current::of) ?: MaterialTheme.colorScheme.primary)
 }
 
 @Composable
@@ -121,7 +147,7 @@ internal fun TownDrawing(board: TownBoard, modifier: Modifier = Modifier, sharp:
         val width = maxWidth * if (sharp) 2f else 1f
         val back = drawnPicture(board.town?.pics?.firstOrNull(), width, TOWN_RATIO)
         val tiles = board.built.map { (tile, reversed) -> Triple(tile, reversed, drawnPicture(tile.pics.getOrNull(if (reversed) 1 else 0), width * SLOT.width, 0.47f)) }
-        val tokens = listOf("build", "population", "spell-book").map { word -> drawnPicture(kit[word]?.firstOrNull()?.pic, width * 0.11f, 1f) }
+        val tokens = TOWN_TOKENS.mapIndexed { index, word -> drawnPicture(if (word in board.used) kit["used"]?.getOrNull(index)?.pic else kit[word]?.firstOrNull()?.pic, width * 0.11f, 1f) }
         Canvas(Modifier.fillMaxSize()) { BoardPen(this, measurer, scheme, icons).town(board, back, tiles, tokens) }
     }
 }
@@ -178,7 +204,7 @@ private class BoardPen(scope: DrawScope, measurer: TextMeasurer, scheme: ColorSc
             scope.drawRect(scheme.primary, place.topLeft, place.size, style = Stroke(width * 0.007f))
         }
         val income = board.income ?: return
-        SPOTS.forEachIndexed { index, spot -> token(index, at(spot), tokens[index]) }
+        SPOTS.forEachIndexed { index, spot -> token(index, at(spot), tokens[index], isUsed = TOWN_TOKENS[index] in board.used) }
         val scales = listOf(IncomeScale.GOLD, IncomeScale.MATERIALS, IncomeScale.VALUABLES)
         scales.forEachIndexed { track, scale ->
             val step = income.getOrNull(track)?.let(scale::indexOf) ?: -1
@@ -232,16 +258,16 @@ private class BoardPen(scope: DrawScope, measurer: TextMeasurer, scheme: ColorSc
         if (tile.double && !reversed) icons["temple"]?.let { icon(it, place.center + Offset(0f, height * 0.07f), width * 0.06f, scheme.onPrimaryContainer) }
     }
 
-    /** The three tokens for the actions in the Town. The Spell Book is a rectangle, the others are round. */
-    private fun token(index: Int, center: Offset, picture: ImageBitmap?) {
+    /** The three tokens for the actions in the Town. The Spell Book is a rectangle, the others are round. A used one is turned over. */
+    private fun token(index: Int, center: Offset, picture: ImageBitmap?, isUsed: Boolean) {
         val half = if (index < 2) Offset(width * 0.053f, width * 0.053f) else Offset(width * 0.057f, width * 0.053f)
         val place = Rect(center - half, center + half)
         val outline = Path().apply { if (index < 2) addOval(place) else addRect(place) }
         if (picture != null) {
             scope.clipPath(outline) { image(picture, place) }
         } else {
-            scope.drawPath(outline, scheme.primary)
-            icons[listOf("hammer", "people", "book")[index]]?.let { icon(it, center, width * 0.062f, scheme.onPrimary) }
+            scope.drawPath(outline, if (isUsed) scheme.surfaceVariant else scheme.primary)
+            icons[if (isUsed) "blocked" else listOf("hammer", "people", "book")[index]]?.let { icon(it, center, width * 0.062f, if (isUsed) scheme.onSurfaceVariant else scheme.onPrimary) }
         }
         scope.drawPath(outline, scheme.primary, style = Stroke(width * 0.006f))
     }
@@ -250,7 +276,8 @@ private class BoardPen(scope: DrawScope, measurer: TextMeasurer, scheme: ColorSc
 
     fun level(track: LevelTrack, back: ImageBitmap?) {
         if (back != null) whole(back) else heroSketch()
-        cube(at(Offset(0.12f + 0.12667f * (track.level - 1), 0.701f)), width * 0.05f, factionColor(track.faction))
+        // The half levels have their own places, in the row below and between the levels.
+        cube(at(Offset(0.12f + 0.12667f * track.steps / 2, if (Experience.isHalfway(track.steps)) 0.864f else 0.701f)), width * 0.05f, factionColor(track.faction))
     }
 
     private fun heroSketch() {

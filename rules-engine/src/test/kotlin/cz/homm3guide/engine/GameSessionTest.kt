@@ -4,7 +4,10 @@
 package cz.homm3guide.engine
 
 import cz.homm3guide.content.Building
+import cz.homm3guide.content.BuildingStep
 import cz.homm3guide.content.Cost
+import cz.homm3guide.content.boardPlaces
+import cz.homm3guide.content.steps
 import kotlinx.serialization.json.Json
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -99,10 +102,48 @@ class GameSessionTest {
     @Test
     fun `building pays the cost and uses the token`() {
         val hall = Building("City Hall", 2, "city-hall", cost = Cost(gold = 10, materials = 4))
-        val player = PlayerState("P", pool = Purse(12, 5, 0)).built(hall)
+        val player = PlayerState("P", pool = Purse(12, 5, 0)).built(BuildingStep(hall, isFirst = false))
         assertEquals(Purse(2, 1, 0), player.pool)
         assertEquals(setOf(TownAction.BUILD), player.usedActions)
         assertEquals(setOf("City Hall"), player.buildings)
+    }
+
+    @Test
+    fun `a tile with two buildings is built in two steps`() {
+        for (town in TestContent.repository.towns) {
+            assertEquals(town.faction, 8, town.steps.size)
+            val (first, second) = town.steps.filter { it.tile.double }
+            assertTrue("The upper building comes first", first.isFirst && !second.isFirst && first.cost == null)
+            val none = PlayerState("P", faction = town.faction, pool = Purse(40, 20, 7))
+            val one = none.built(first)
+            assertEquals("Its price is only on the Town Board, so it is paid by hand", none.pool, one.pool)
+            assertEquals(listOf(first.tile to true), one.tiles(town))
+            val both = one.built(second)
+            assertEquals(listOf(first.tile to false), both.tiles(town))
+            assertEquals("${first.tile.slot}", boardPlaces(both.tiles(town)))
+            assertEquals("${first.tile.slot}r", boardPlaces(one.tiles(town)))
+            assertEquals(both, none.with(second).copy(pool = both.pool, usedActions = both.usedActions))
+            assertEquals(one, both.without(second).copy(pool = one.pool))
+            assertEquals("The second one cannot stand alone", emptyList<Any>(), both.without(first).tiles(town))
+        }
+    }
+
+    @Test
+    fun `games of version 0_8 only know the second building of a tile`() {
+        val town = TestContent.repository.town("Castle")!!
+        val old = PlayerState("P", faction = "Castle", buildings = setOf("Blacksmith", "City Hall"))
+        assertEquals("2+3", boardPlaces(old.tiles(town)))
+        assertEquals(listOf("City Hall", "bronze", "Blacksmith"), town.steps.filter(old::has).map { it.id })
+    }
+
+    @Test
+    fun `the starting buildings of the scenario stand on the Town Board`() {
+        fun tiles(scenario: String, vararg factions: String): List<String> =
+            factory.create("1", 0, "", SetupConfig(scenario, factions.map { Seat(it, it) })).players.map { boardPlaces(it.tiles(TestContent.repository.town(it.faction!!)!!)) }
+        // Bronze Dwelling, City Hall and Citadel. The Dwelling of the Castle shares its tile with the Blacksmith, the Citadel of the Rampart with the Saplings.
+        assertEquals(listOf("2+3r+6", "1+4+6", "1+2r+5"), tiles("mb-core/all-for-one", "Castle", "Necropolis", "Rampart"))
+        assertEquals("The Introduction Scenario gives the Bronze Dwelling", listOf("1", "1"), tiles("intro/introduction-scenario", "Necropolis", "Dungeon"))
+        assertEquals(listOf("-"), tiles("battlefield/bf-skirmish-short", "Castle"))
     }
 
     @Test

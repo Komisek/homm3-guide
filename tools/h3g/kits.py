@@ -35,6 +35,9 @@ SINGULAR = {"Cerberi": "Cerberus", "Pit Lords": "Pit Lor", "Efreet": "Efreeti", 
             "Elves": "Elf", "Pegasi": "Pegasus", "Magi": "Mage", "Seamen": "Seaman", "Lizardmen": "Lizardman", "Phoenixes": "Phoenix", "Nixes": "Nix",
             "Sorceresses": "Sorceress", "Mummies": "Mummy", "Dragon Flies": "Dragon Fly", "Ballista": "Balista", "Satyrs": "Satyr"}
 
+# The Content Guide shows the ruins of the Walls and the Gate as the front. They come on the board with their other side up, which stands.
+STANDING = {"core/gates-walls-card-p18"}
+
 # Models whose names in the Trays Guides and in the Content Guides differ. There is one yellow Hero, who is Tarnum.
 TRAY_MODELS = {"Tarnum Hero": "Hero Miniature", "Random Town": "Random City Miniature",
                "Temple of Sea": "Temple of the Sea Miniature"}
@@ -157,12 +160,14 @@ class Kits:
                 section = self.sections[word[1:]]
                 parts.append(self._part(section["items"][0]["pics"][0], section["title"], section["total"]))
             elif word in self.sections:
-                parts += [self._item(i) for i in self.sections[word]["items"]]
+                side = 1 if word in STANDING else 0
+                parts += [self._item(i) | {"pic": i["pics"][side]} for i in self.sections[word]["items"]]
             else:
-                found = next((i for _, _, i in self.items if i.get("pics", [None])[0] == word), None)
+                # The front of a part, or else its other side.
+                found = next((i for side in (0, 1) for _, _, i in self.items if i.get("pics", [])[side:side + 1] == [word]), None)
                 if found is None:
                     raise ContentError(f"{where}: nothing to show is called '{word}'")
-                parts.append(self._item(found) | ({"count": int(count)} if count else {}))
+                parts.append(self._item(found) | {"pic": word} | ({"count": int(count)} if count else {}))
         return {"parts": parts, "kit": kit}
 
     def more(self, take: dict) -> list[str]:
@@ -183,6 +188,10 @@ class Kits:
 
     # ------------------------------------------------------------------ factions, Heroes, books
 
+    def _reverse(self, item: dict) -> dict:
+        """The other side of a token, which shows that it was used. There is one picture for tokens with the same reverse."""
+        return self._part(item["pics"][1], item["name"], None)
+
     def _faction(self, town: dict) -> dict:
         name, product = town["faction"], town["product"]
         board = self._find(product, f"{name} Town Board")
@@ -191,6 +200,8 @@ class Kits:
         cards = {u["id"]: self._part(u["pics"][0], localized(u["name"], u.get("nameCs")), 1) for u in units}
         if len(cards) != 7:
             raise ContentError(f"units.json: {name} has {len(cards)} Unit cards")
+        build, population = (self._find(product, f"{word} {name}") for word in ("Build", "Population"))
+        book = self._find(product, f"Spell Book {name}", f"Spells Book {name}")
         # With two buildings on a tile, the reverse shows the first one alone.
         bronze = next(b for b in town["buildings"] if b["kind"] == "bronze")
         return {
@@ -201,9 +212,9 @@ class Kits:
             "bronze-units": [cards[u["id"]] for u in units if u["tier"] == "bronze"],
             "unit-models": [cards[u["id"]] | {"pic": u["model"]} for u in units if "model" in u],
             "cubes": [cubes], "cube": [self._part(cubes["pic"], cubes["name"], None)],
-            "build": [self._item(self._find(product, f"Build {name}"))],
-            "population": [self._item(self._find(product, f"Population {name}"))],
-            "spell-book": [self._item(self._find(product, f"Spell Book {name}", f"Spells Book {name}"))],
+            "build": [self._item(build)], "population": [self._item(population)], "spell-book": [self._item(book)],
+            # Not for the setup: how the three tokens look after they were used, in the same order.
+            "used": [self._reverse(token) for token in (build, population, book)],
             # One of the two, so there is no number.
             "models": [self._part(m["pics"][0], m["name"], None) for m in (self._find(product, f"{name} Hero Miniature ({letter})") for letter in "AB")],
         }
@@ -228,13 +239,17 @@ class Kits:
         """Parts whose number depends on the Hero or on the scenario. Of the Monoliths, which have several colours, the first ones are shown."""
         found = {key: self._find("core", name) for key, name in [
             ("attack", "Attack"), ("defense", "Defense"), ("power", "Power"), ("knowledge", "Knowledge"), ("magic-arrow", "Magic Arrow"),
-            ("round-tracker", "Round Tracker")]}
+            ("round-tracker", "Round Tracker"), ("arrow-tower", "Arrow Tower")]}
         found["subterranean-gate-token"] = self.sections["stronghold/subterranean-gate-token-p17"]["items"][0]
         monoliths = self.sections["conflux/monolith-token-double-sided-p17"]["items"]
         for key, name in [("one-way-monolith", "One-way Monolith token (Entrance)"), ("two-way-monolith", "Two-way Monolith token")]:
             found[key] = next(i for i in monoliths if self._printed(i) == name)
         parts = {key: self._part(item["pics"][0], item["name"], None) for key, item in found.items()}
         parts["magic-arrow"]["name"] = localized("Magic Arrow", "Magický šíp")
+        # Both sides of these two are used in the game.
+        for key, name in [("movement", "Movement"), ("morale", "Morale")]:
+            token = self._find("core", name)
+            parts[key], parts[f"{key}-reverse"] = self._part(token["pics"][0], token["name"], None), self._reverse(token)
         return parts
 
     def _books(self) -> dict:

@@ -148,6 +148,15 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
         PlannedTake(take.family, take.label, take.count, models.ifEmpty { places(take.family, take.from, false) }, listOf(PartGroup(null, take.parts)))
     }
 
+    /** What comes on the table for a siege or for a Combat on the Battlefield board. An ordinary Combat needs nothing that is not there already. */
+    fun combatParts(siege: Boolean, battlefieldBoard: Boolean): List<PlannedTake> {
+        val kind = listOfNotNull("battlefield".takeIf { battlefieldBoard }, "siege".takeIf { siege }).joinToString("-")
+        val product = if (battlefieldBoard) BATTLEFIELD else CORE
+        return content.kits.combat[kind].orEmpty().map { take ->
+            PlannedTake(take.family, take.label, take.count, places(take.family, listOf(product), firstOnly = true), listOf(PartGroup(null, take.parts)))
+        }
+    }
+
     private fun warnings(take: List<PlannedTake>): List<PlannedLine> =
         take.flatMap { it.places }.mapNotNull { it.state }.distinct().map { PlannedLine(LineKind.WARNING, content.phrase("setup.$it")) }
 
@@ -161,7 +170,7 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
                 seats = tutorial.sides.map { KitSeat(content.phrase("setup.hero", "hero" to it.hero, "faction" to content.factionName(it.faction)), it.faction, content.heroByName(it.hero)) },
                 book = head.book,
                 named = tutorial.tiles.map { it.id },
-                buildings = listOf("bronze" to content.phrase("setup.bronze-dwelling")),
+                buildings = listOf("bronze" to content.phrase("building.bronze")),
                 income = ResourceSet(tutorial.income["Gold"], tutorial.income["Building Materials"], tutorial.income["Valuables"]),
             ),
             owned,

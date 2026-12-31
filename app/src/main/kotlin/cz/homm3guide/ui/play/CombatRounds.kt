@@ -45,7 +45,7 @@ import cz.homm3guide.engine.Leader
 import cz.homm3guide.engine.Opponent
 import cz.homm3guide.engine.Side
 import cz.homm3guide.ui.LocalGuide
-import cz.homm3guide.ui.components.BlockView
+import cz.homm3guide.ui.components.BlockList
 import cz.homm3guide.ui.components.Expandable
 import cz.homm3guide.ui.components.GuideIcon
 import cz.homm3guide.ui.components.IconValue
@@ -58,6 +58,8 @@ import cz.homm3guide.ui.components.Tag
 import cz.homm3guide.ui.components.TagRow
 import cz.homm3guide.ui.components.typeIcon
 import cz.homm3guide.ui.components.typeName
+import cz.homm3guide.ui.drawings.CaptionedDrawing
+import cz.homm3guide.ui.pictures.Figures
 import cz.homm3guide.ui.text
 import cz.homm3guide.ui.theme.LocalGameColors
 
@@ -148,7 +150,7 @@ private fun RoundOver(table: CombatTable) {
         if (combat.fighters.isEmpty()) {
             // Nobody listed the units: the steps of a Combat round help all the same.
             Text(stringResource(R.string.combat_no_units), style = MaterialTheme.typography.bodyLarge)
-            for (block in content.article("rules/combat/round")?.blocks.orEmpty()) if (block.k == BlockKind.STEP) BlockView(block)
+            BlockList(content.article("rules/combat/round")?.blocks.orEmpty().filter { it.k == BlockKind.STEP })
         } else {
             Text(stringResource(R.string.combat_all_acted), style = MaterialTheme.typography.titleMedium)
         }
@@ -180,8 +182,8 @@ private fun Activation(table: CombatTable, fighter: Fighter, onAttack: (Fighter)
     val combat = table.combat
     val unit = guide.units.unit(fighter.unitId)
     Panel(color = MaterialTheme.colorScheme.primaryContainer) {
-        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            FighterBadge(fighter)
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            FighterBadge(fighter, height = 92.dp)
             Column(Modifier.weight(1f)) {
                 Text(stringResource(R.string.combat_turn, sideName(table, fighter.side)), style = MaterialTheme.typography.labelLarge)
                 Text(fighterName(fighter), style = MaterialTheme.typography.titleLarge)
@@ -203,8 +205,9 @@ private fun Activation(table: CombatTable, fighter: Fighter, onAttack: (Fighter)
             Button(onClick = { table.edit { it.activated(fighter.key) } }) { Text(stringResource(R.string.act_paralysed_done)) }
             return@Panel
         }
-        activationSteps(table, fighter).forEachIndexed { index, step ->
-            NumberedLine(index + 1, strong = true) { Text(step, style = MaterialTheme.typography.bodyLarge) }
+        val steps = activationSteps(table, fighter)
+        steps.forEachIndexed { index, (icon, step) ->
+            NumberedLine(index + 1, strong = true, icon = icon, goesOn = index < steps.lastIndex) { Text(step, style = MaterialTheme.typography.bodyLarge) }
         }
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Button(onClick = { onAttack(fighter) }) { Text(stringResource(R.string.act_attack)) }
@@ -213,15 +216,19 @@ private fun Activation(table: CombatTable, fighter: Fighter, onAttack: (Fighter)
         }
         if (table.isAi(fighter.side)) {
             Expandable(stringResource(R.string.act_ai_targets), key = "ai-targets") {
-                for (block in guide.content.article("rules/solo/ai-combat")?.blocks.orEmpty()) if (block.k == BlockKind.BULLET) BlockView(block)
+                BlockList(guide.content.article("rules/solo/ai-combat")?.blocks.orEmpty().filter { it.k == BlockKind.BULLET })
             }
+        }
+        // Whoever knows the rule closes it once, and it stays closed for the units that follow.
+        movesOf(table, fighter)?.let { drawing ->
+            Expandable(stringResource(R.string.act_reach), open = true, icon = "hex", key = "reach") { CaptionedDrawing(drawing) }
         }
     }
 }
 
-/** What a unit does in its activation, in the order that its type and the board ask for. */
+/** What a unit does in its activation, in the order that its type and the board ask for, with the sign of each step. */
 @Composable
-private fun activationSteps(table: CombatTable, fighter: Fighter): List<String> {
+private fun activationSteps(table: CombatTable, fighter: Fighter): List<Pair<String, String>> {
     val combat = table.combat
     val hexes = combat.battlefieldBoard
     // The Few side only stands in for the order. How far a unit moves must not be guessed.
@@ -235,17 +242,17 @@ private fun activationSteps(table: CombatTable, fighter: Fighter): List<String> 
         },
     )
     val steps = when {
-        fighter.tower -> listOf(stringResource(R.string.act_tower))
-        fighter.type == UnitType.RANGED && hexes -> listOf(reach?.let { pluralStringResource(R.plurals.act_shoot_or_move, it, it) } ?: stringResource(R.string.act_shoot_or_move_unknown))
-        fighter.type == UnitType.RANGED -> listOf(stringResource(R.string.act_shoot), stringResource(R.string.act_shoot_move))
+        fighter.tower -> listOf("bow" to stringResource(R.string.act_tower))
+        fighter.type == UnitType.RANGED && hexes -> listOf("bow" to (reach?.let { pluralStringResource(R.plurals.act_shoot_or_move, it, it) } ?: stringResource(R.string.act_shoot_or_move_unknown)))
+        fighter.type == UnitType.RANGED -> listOf("bow" to stringResource(R.string.act_shoot), "boot" to stringResource(R.string.act_shoot_move))
         else -> listOf(
-            when {
+            typeIcon(fighter.type ?: UnitType.GROUND) to when {
                 hexes -> reach?.let { pluralStringResource(R.plurals.act_move_hexes, it, it) } ?: stringResource(R.string.act_move_hexes_unknown)
                 fighter.type == UnitType.FLYING -> stringResource(R.string.act_move_flying)
                 fighter.type == UnitType.GROUND -> stringResource(R.string.act_move_ground)
                 else -> stringResource(R.string.act_move)
             },
-            stringResource(R.string.act_strike),
+            "sword" to stringResource(R.string.act_strike),
         )
     }
     val defend = when {
@@ -253,7 +260,7 @@ private fun activationSteps(table: CombatTable, fighter: Fighter): List<String> 
         fighter.defending -> stringResource(R.string.act_was_defending)
         else -> null
     }
-    return listOf(cards) + steps + listOfNotNull(defend)
+    return listOf("cards" to cards) + steps + listOfNotNull(defend?.let { "shield" to it })
 }
 
 /** The values with the Health Points that are left. */
@@ -303,11 +310,11 @@ private fun FighterRow(table: CombatTable, fighter: Fighter, onOpen: (Fighter) -
 @Composable
 private fun Marks(fighter: Fighter) {
     val marks = listOfNotNull(
-        R.string.mark_defends.takeIf { fighter.defending },
-        R.string.mark_retaliated.takeIf { fighter.retaliated },
-        R.string.mark_paralysed.takeIf { fighter.paralysed },
+        ("shield" to R.string.mark_defends).takeIf { fighter.defending },
+        ("return" to R.string.mark_retaliated).takeIf { fighter.retaliated },
+        ("blocked" to R.string.mark_paralysed).takeIf { fighter.paralysed },
     )
-    if (marks.isNotEmpty() && !fighter.defeated) TagRow { for (mark in marks) Tag(stringResource(mark)) }
+    if (marks.isNotEmpty() && !fighter.defeated) TagRow { for ((icon, mark) in marks) Tag(stringResource(mark), icon = icon) }
 }
 
 // ------------------------------------------------------------------------------------------------ rules and the way out
@@ -326,7 +333,9 @@ private fun CombatRules(table: CombatTable) {
         addAll(listOf("round", "attack", "retaliation", "ranged", "cards").map { "rules/combat/$it" })
         if (combat.battlefieldBoard) add("rules/battlefield/combat")
     }
+    val figures = if (combat.battlefieldBoard) listOf("play/battlefield") else listOfNotNull("play/combat-initiative", "play/combat-move", "play/attack", "play/siege".takeIf { combat.siege })
     Expandable(stringResource(R.string.combat_rules), subtitle = stringResource(R.string.combat_rules_about), icon = "book", key = "combat-rules") {
+        Figures(figures, hint = true)
         for (id in rulings) RulingCard(id)
         for (id in articles) LinkRow(Link(Link.ARTICLE, id))
     }

@@ -143,6 +143,10 @@
     <string name="turn_end_discard">Konec tahu: odhoďte celou ruku (druhá negativní morálka).</string>
     <string name="turn_adventure">Vyhodnoťte svou kartu Adventure, nebo ji odložte lícem dolů na kartu hrdiny. Městské akce fungují jako v běžné hře.</string>
     <string name="turn_finish">Ukončit tah</string>
+    <string name="turn_options">Co můžete udělat</string>
+    <string name="turn_options_about">Všechny akce tahu a co stojí</string>
+    <string name="moves_spent">Body pohybu došly</string>
+    <string name="token_spent">Žeton je v tomto kole použitý</string>
     <string name="combat_start">Začít souboj</string>
     <string name="combat_back">Zpět k souboji</string>
     <string name="combat_final">Začít závěrečnou bitvu</string>
@@ -200,6 +204,10 @@
     <string name="remove">Odebrat: %s</string>
     <string name="buildings_count">postaveno %1$d z %2$d</string>
     <string name="build_and_pay">Postavit a zaplatit</string>
+    <string name="build_only">Postavit</string>
+    <string name="building_price">Cena je na desce města. Zaplaťte ji sami.</string>
+    <string name="building_first">dokud stojí sama, leží dílek rubem nahoru</string>
+    <string name="building_second">na stejném dílku; nejdřív musí stát %s</string>
     <string name="buildings_note">Budovu, kterou jste dostali bez placení, jen zaškrtněte.</string>
     <string name="town_page">Budovy a ceny</string>
     <string name="locations_enter">Co dělat na políčku</string>
@@ -237,6 +245,7 @@
     <string name="combat_token_attacker">Na začátku ho má útočník.</string>
     <string name="combat_token_is">Žeton iniciativy: %s</string>
     <string name="combat_deploy">Rozmístění na desce</string>
+    <string name="combat_deploy_steps">Jak jednotky rozmístit</string>
     <string name="combat_deploy_about">Kroky přesně pro tento souboj</string>
     <string name="combat_begin">Začít první klání</string>
     <!-- Combat: the rounds -->
@@ -300,6 +309,7 @@
     <string name="act_paralysed">Ochromená: sundejte žeton. Jednotka nejedná.</string>
     <string name="act_paralysed_done">Žeton je pryč</string>
     <string name="act_ai_targets">Na koho AI útočí</string>
+    <string name="act_reach">Kam smí a na koho útočí</string>
     <string name="act_attack">Zaútočit</string>
     <string name="act_defend">Bránit se</string>
     <string name="act_done">Ukončit aktivaci</string>
@@ -329,6 +339,8 @@
     <string name="attack_cover">Cíl je za hradbou nebo bránou</string>
     <string name="attack_cover_about">Pak dostane o 1 poškození méně.</string>
     <string name="attack_penalty">Bojový postih: hoďte 2 kostkami a použijte nižší, pokud karta neříká jinak.</string>
+    <string name="attack_help">Kdy platí bojový postih</string>
+    <string name="attack_help_siege">Kdy platí bojový postih a kryt</string>
     <string name="attack_total">Útok se všemi bonusy</string>
     <string name="defense_total">Obrana se všemi bonusy</string>
     <string name="attack_second_die">Na druhé kostce je +1</string>

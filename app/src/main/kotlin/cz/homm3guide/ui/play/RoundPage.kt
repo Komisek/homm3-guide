@@ -42,6 +42,7 @@ import cz.homm3guide.engine.Countdown
 import cz.homm3guide.engine.GameKind
 import cz.homm3guide.engine.GameSession
 import cz.homm3guide.engine.GameSummary
+import cz.homm3guide.engine.PlayerState
 import cz.homm3guide.engine.RoundGuide
 import cz.homm3guide.engine.RoundTask
 import cz.homm3guide.engine.RoundTaskKind
@@ -50,7 +51,7 @@ import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.components.AskDialog
 import cz.homm3guide.ui.components.Banner
 import cz.homm3guide.ui.components.BannerKind
-import cz.homm3guide.ui.components.BlockView
+import cz.homm3guide.ui.components.BlockList
 import cz.homm3guide.ui.components.CitedText
 import cz.homm3guide.ui.components.Expandable
 import cz.homm3guide.ui.components.GuideIcon
@@ -60,13 +61,21 @@ import cz.homm3guide.ui.components.LinkRow
 import cz.homm3guide.ui.components.NavRow
 import cz.homm3guide.ui.components.NumberBadge
 import cz.homm3guide.ui.components.Panel
+import cz.homm3guide.ui.components.SHORT_LINE
 import cz.homm3guide.ui.components.SectionTitle
 import cz.homm3guide.ui.components.Spoiler
 import cz.homm3guide.ui.components.Stepper
 import cz.homm3guide.ui.components.Tag
+import cz.homm3guide.ui.components.lineWidth
 import cz.homm3guide.ui.components.shareText
+import cz.homm3guide.ui.drawings.Drawing
+import cz.homm3guide.ui.drawings.drawingText
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.Figures
+import cz.homm3guide.ui.pictures.Shown
+import cz.homm3guide.ui.pictures.Thumb
+import cz.homm3guide.ui.pictures.shownAs
 import cz.homm3guide.ui.text
 import cz.homm3guide.ui.theme.LocalGameColors
 
@@ -118,6 +127,12 @@ private fun RoundHead(session: GameSession, change: Change) {
                 Text(listOfNotNull(type, left).joinToString(" · "), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             TextButton(onClick = { editing = true }) { Text(stringResource(R.string.change)) }
+        }
+        // Where the black cube should lie now. A game that goes on after the last space has no place for it.
+        if (game.kind != GameKind.SKIRMISH) {
+            val track = "track/${session.round}"
+            val words = drawingText(track)
+            Drawing(Shown(track, words), words, maxWidth = 440.dp)
         }
         if (session.isLastRound) {
             Banner(game.scenario?.limit?.let { text(it) } ?: stringResource(R.string.last_round_text), kind = BannerKind.CAUTION, title = stringResource(R.string.last_round_title))
@@ -183,11 +198,34 @@ private fun StartOfRound(session: GameSession, change: Change) {
         }
         if (tasks.isEmpty()) Text(stringResource(R.string.round_first), style = MaterialTheme.typography.bodyLarge)
         for (task in tasks) TaskRow(task, session, game, change)
+        Figures(tasks.mapNotNull { it.kind.figures }, Modifier.padding(top = 4.dp), hint = true)
         game.guide.nextEvent(session.round)?.let {
             Text(stringResource(R.string.round_next_event, it), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp))
         }
     }
 }
+
+private val RoundTaskKind.icon: String
+    get() = when (this) {
+        RoundTaskKind.TRACKER -> "clock"
+        RoundTaskKind.REFRESH -> "loop"
+        RoundTaskKind.INCOME -> "gold"
+        RoundTaskKind.ASTROLOGERS -> "star"
+        RoundTaskKind.RAISE_INCOME -> "plus"
+        RoundTaskKind.EVENT -> "campaign"
+        RoundTaskKind.ADVENTURE_CARDS -> "cards"
+        RoundTaskKind.LAST_PURCHASES -> "trade"
+    }
+
+/** The place in figures.json with the pictures of the books for this task. */
+private val RoundTaskKind.figures: String?
+    get() = when (this) {
+        RoundTaskKind.TRACKER -> "play/round-end"
+        RoundTaskKind.REFRESH -> "play/round-start"
+        RoundTaskKind.INCOME -> "play/round-resource"
+        RoundTaskKind.ASTROLOGERS -> "play/round-astrologers"
+        else -> null
+    }
 
 @Composable
 private fun TaskRow(task: RoundTask, session: GameSession, game: GameContent, change: Change) {
@@ -205,6 +243,7 @@ private fun TaskRow(task: RoundTask, session: GameSession, game: GameContent, ch
     }
     Row(Modifier.fillMaxWidth()) {
         Checkbox(done, { change { it.toggledTask(task.id) } }, Modifier.semantics { contentDescription = label })
+        GuideIcon(task.kind.icon, Modifier.padding(top = 12.dp, end = 10.dp), size = 22.dp, tint = if (done) MaterialTheme.colorScheme.outline else MaterialTheme.colorScheme.primary)
         Column(Modifier.weight(1f).padding(top = 12.dp, bottom = 4.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             val color = if (done) MaterialTheme.colorScheme.outline else MaterialTheme.colorScheme.onSurface
             if (task.kind == RoundTaskKind.EVENT) {
@@ -252,7 +291,7 @@ private fun TurnOrder(session: GameSession, change: Change, onPlayer: (Int) -> U
                 title = player.name,
                 onClick = { onPlayer(index) },
                 subtitle = listOf(heroLine(player.faction, player.heroId), stringResource(R.string.level_short, player.level)).filter { it.isNotEmpty() }.joinToString(" · "),
-                leading = { NumberBadge(position + 1) },
+                leading = { Place(position + 1, player) },
                 trailing = {
                     when {
                         player.turnDone -> GuideIcon("check", label = stringResource(R.string.turn_done), tint = LocalGameColors.current.good)
@@ -274,7 +313,7 @@ private fun TurnOrder(session: GameSession, change: Change, onPlayer: (Int) -> U
                     Text(label, style = MaterialTheme.typography.bodyLarge)
                 }
                 guide.content.article("rules/solo/ai-movement")?.let { article ->
-                    for (block in article.blocks) if (block.k == BlockKind.STEP || block.k == BlockKind.SUMMARY) BlockView(block)
+                    BlockList(article.blocks.filter { it.k == BlockKind.STEP || it.k == BlockKind.SUMMARY })
                     LinkRow(Link(Link.ARTICLE, article.id))
                 }
                 LinkRow(Link(Link.ARTICLE, "rules/solo/ai-combat"))
@@ -282,6 +321,16 @@ private fun TurnOrder(session: GameSession, change: Change, onPlayer: (Int) -> U
                 Text(text(ai), style = MaterialTheme.typography.bodyMedium)
             }
         }
+    }
+}
+
+/** The place in the order of turns, with the card of the Hero where the line has room for it. */
+@Composable
+private fun Place(number: Int, player: PlayerState) {
+    val hero = player.heroId?.let(LocalGuide.current.content::hero)
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        NumberBadge(number)
+        if (hero != null && lineWidth() >= SHORT_LINE) Thumb(hero.pics.shownAs(hero.name), "helmet", width = 60.dp, height = 44.dp) { }
     }
 }
 

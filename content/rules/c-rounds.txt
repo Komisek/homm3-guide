@@ -69,13 +69,13 @@ s Fix your hand, then act in any order you like: move, visit, fight, use the Tow
 ~ Co můžete udělat
 > [boot cg-core/24/movement] Move your Hero one field | 1 Movement Point | rules/map/movement
 ~ Posunout hrdinu o políčko | 1 bod pohybu
-> [eye] Turn up a tile next to your Hero | 1 Movement Point | rules/map/discover-place
+> [eye cg-core/24/movement] Turn up a tile next to your Hero | 1 Movement Point | rules/map/discover-place
 ~ Otočit dílek vedle hrdiny | 1 bod pohybu
-> [tiles] Place a Far tile from your pool | 1 Movement Point | rules/map/discover-place
+> [tiles cg-core/24/movement] Place a Far tile from your pool | 1 Movement Point | rules/map/discover-place
 ~ Přiložit daleký dílek ze zásoby | 1 bod pohybu
-> [loop] Use the field you stand on again | 1 Movement Point | rules/map/fields
+> [loop cg-core/24/movement] Use the field you stand on again | 1 Movement Point | rules/map/fields
 ~ Znovu použít políčko, kde stojíte | 1 bod pohybu
-> [swords] Fight Neutral Units for one more Combat round | 1 Movement Point | rules/combat/length
+> [swords cg-core/24/movement] Fight Neutral Units for one more Combat round | 1 Movement Point | rules/combat/length
 ~ Přidat klání s neutrálními jednotkami | 1 bod pohybu
 > [hammer cg-core/21/build-castle] Build one building | Build token, once per round | rules/town/build
 ~ Postavit jednu budovu | žeton výstavby, jednou za kolo

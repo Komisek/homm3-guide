@@ -8,8 +8,10 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Clear
@@ -33,15 +35,23 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
-import cz.homm3guide.content.Link
+import cz.homm3guide.content.Block
+import cz.homm3guide.content.BlockKind
+import cz.homm3guide.content.BuildingStep
+import cz.homm3guide.content.Kits
+import cz.homm3guide.content.Town
+import cz.homm3guide.content.boardPlaces
+import cz.homm3guide.content.steps
 import cz.homm3guide.engine.ArmyUnit
 import cz.homm3guide.engine.Experience
+import cz.homm3guide.engine.FixedCosts
 import cz.homm3guide.engine.GameKind
 import cz.homm3guide.engine.GameSession
 import cz.homm3guide.engine.Morale
@@ -51,6 +61,8 @@ import cz.homm3guide.engine.RoundType
 import cz.homm3guide.engine.RuleTables
 import cz.homm3guide.engine.TownAction
 import cz.homm3guide.ui.LocalGuide
+import cz.homm3guide.ui.components.ActionGrid
+import cz.homm3guide.ui.components.ActionPrice
 import cz.homm3guide.ui.components.Banner
 import cz.homm3guide.ui.components.BannerKind
 import cz.homm3guide.ui.components.CostLine
@@ -61,31 +73,51 @@ import cz.homm3guide.ui.components.NavRow
 import cz.homm3guide.ui.components.NumberedLine
 import cz.homm3guide.ui.components.Panel
 import cz.homm3guide.ui.components.RulingCard
+import cz.homm3guide.ui.components.SHORT_LINE
 import cz.homm3guide.ui.components.Stepper
 import cz.homm3guide.ui.components.SwitchRow
 import cz.homm3guide.ui.components.TierStar
 import cz.homm3guide.ui.components.UnitBadge
+import cz.homm3guide.ui.components.VERY_SHORT_LINE
 import cz.homm3guide.ui.components.asTitle
+import cz.homm3guide.ui.components.lineWidth
+import cz.homm3guide.ui.drawings.BuildingSign
+import cz.homm3guide.ui.drawings.Drawing
+import cz.homm3guide.ui.drawings.TOWN_TOKENS
+import cz.homm3guide.ui.drawings.actionName
+import cz.homm3guide.ui.drawings.buildingNames
+import cz.homm3guide.ui.drawings.buildingSign
+import cz.homm3guide.ui.drawings.drawingText
+import cz.homm3guide.ui.drawings.levelId
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
+import cz.homm3guide.ui.pictures.Figures
+import cz.homm3guide.ui.pictures.Shown
+import cz.homm3guide.ui.pictures.SmallToken
+import cz.homm3guide.ui.pictures.Thumb
+import cz.homm3guide.ui.pictures.shownAs
 import cz.homm3guide.ui.text
 import cz.homm3guide.ui.theme.LocalGameColors
 
 private typealias Update = ((PlayerState) -> PlayerState) -> Unit
 
-/** The page of one player: the turn as a short checklist and all trackers. Battlefield modes have no map and no tokens for Morale. */
+/**
+ * The page of one player: the turn as a short checklist, what can be done in it, and all trackers. The boards and tokens are drawn as they
+ * should lie on the table now. Battlefield modes have no map and no tokens for Morale.
+ */
 fun LazyListScope.playerPage(session: GameSession, index: Int, change: Change, onNext: (Int?) -> Unit) {
     val player = session.players[index]
     val update: Update = { transform -> change { it.player(index, transform) } }
     val item: (String, @Composable (GameKind) -> Unit) -> Unit = { key, content -> item("$index/$key") { content(gameContent(session).kind) } }
     item("turn") { kind -> if (kind != GameKind.SKIRMISH) TurnCard(session, index, player, kind, change, onNext) }
+    item("actions") { kind -> if (kind.hasMap) TurnActions(player, "$index/actions") }
     item("moves") { kind -> if (kind.hasMap) Moves(player, update) }
     item("town") { kind -> if (kind != GameKind.SKIRMISH) TownActions(player, update) }
+    item("buildings") { kind -> if (kind != GameKind.SKIRMISH) Buildings(player, "$index/buildings", update) }
     item("purse") { kind -> if (kind != GameKind.SKIRMISH) Resources(session, player, update) }
     item("level") { Level(session, player, update) }
     item("morale") { kind -> if (kind.hasMap) MoralePanel(player, update) }
     item("army") { ArmyPanel(player, "$index/army", update) }
-    item("buildings") { kind -> if (kind != GameKind.SKIRMISH) Buildings(player, "$index/buildings", update) }
     item("links") { PlayerLinks(player) }
 }
 
@@ -105,16 +137,19 @@ private fun Tracker(title: String, icon: String, article: String? = null, conten
     }
 }
 
-/** A name with a counter at the end of the line. */
+/** A name with a counter at the end of the line, or below it if the line is too short. [below] is how the number looks on the table. */
 @Composable
-private fun CountRow(label: String, icon: String? = null, note: String? = null, counter: @Composable () -> Unit) {
+private fun CountRow(label: String, icon: String? = null, note: String? = null, below: @Composable () -> Unit = {}, counter: @Composable () -> Unit) {
+    val isShort = lineWidth() < VERY_SHORT_LINE
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         if (icon != null) GuideIcon(icon, size = 20.dp, tint = MaterialTheme.colorScheme.primary)
         Column(Modifier.weight(1f)) {
             Text(label, style = MaterialTheme.typography.bodyLarge)
             if (note != null) Text(note, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            below()
+            if (isShort) counter()
         }
-        counter()
+        if (!isShort) counter()
     }
 }
 
@@ -142,11 +177,12 @@ private fun TurnCard(session: GameSession, index: Int, player: PlayerState, kind
             Text(stringResource(R.string.turn_adventure), style = MaterialTheme.typography.bodyLarge)
         } else {
             val limit = remember(guide.content) { RuleTables(guide.content.engine) }.handLimit(player.level)
-            NumberedLine(1, strong = true) { Text(stringResource(R.string.turn_hand, limit), style = MaterialTheme.typography.bodyLarge) }
-            NumberedLine(2, strong = true) { Text(stringResource(R.string.turn_act), style = MaterialTheme.typography.bodyLarge) }
-            NumberedLine(3, strong = true) { Text(stringResource(if (player.discardHand) R.string.turn_end_discard else R.string.turn_end), style = MaterialTheme.typography.bodyLarge) }
+            val steps = listOf("cards" to stringResource(R.string.turn_hand, limit), "bolt" to stringResource(R.string.turn_act), "check" to stringResource(if (player.discardHand) R.string.turn_end_discard else R.string.turn_end))
+            steps.forEachIndexed { step, (icon, words) ->
+                NumberedLine(step + 1, strong = true, icon = icon, goesOn = step < steps.lastIndex) { Text(words, style = MaterialTheme.typography.bodyLarge) }
+            }
         }
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Button(onClick = {
                 change { it.turnEnded(index) }
                 val after = session.turnEnded(index)
@@ -163,24 +199,73 @@ private fun TurnCard(session: GameSession, index: Int, player: PlayerState, kind
     }
 }
 
+/** The actions of the rules with the tokens of this player. What there is no token left for is greyed out. */
+@Composable
+private fun TurnActions(player: PlayerState, key: String) {
+    val kits = LocalGuide.current.content.kits
+    val actions = LocalGuide.current.content.article("rules/rounds/turn")?.blocks.orEmpty().filter { it.k == BlockKind.ACTION }
+    val own = kits.factions[player.faction].orEmpty()
+    val isTired = player.moves == 0 && (!player.secondaryHero || player.secondaryMoves == 0)
+    Expandable(stringResource(R.string.turn_options), subtitle = stringResource(R.string.turn_options_about), icon = "bolt", key = key) {
+        ActionGrid(actions) { action ->
+            val token = kits.townAction(action)
+            when {
+                token != null && token in player.usedActions -> ActionPrice(own["used"]?.get(token.ordinal)?.pic, stringResource(R.string.token_spent))
+                token != null -> ActionPrice(own[TOWN_TOKENS[token.ordinal]]?.firstOrNull()?.pic)
+                isTired && action.pic == kits.shared["movement"]?.pic -> ActionPrice(kits.shared["movement-reverse"]?.pic, stringResource(R.string.moves_spent))
+                else -> ActionPrice(action.pic)
+            }
+        }
+        Figures(listOf("play/turn", "play/move", "play/discover", "play/town", "play/recruit"), Modifier.padding(top = 6.dp), hint = true)
+    }
+}
+
+/** The rules show the tokens of one faction. This is the one that pays for [action]. */
+internal fun Kits.townAction(action: Block): TownAction? =
+    TownAction.entries.firstOrNull { token -> factions.values.any { kit -> kit[TOWN_TOKENS[token.ordinal]]?.firstOrNull()?.pic == action.pic } }
+
 @Composable
 private fun Moves(player: PlayerState, update: Update) {
     Tracker(stringResource(R.string.moves), "boot", "rules/rounds/movement-points") {
         val main = stringResource(R.string.main_hero)
-        CountRow(main) { Stepper(player.moves, main, { by -> update { it.copy(moves = it.moves + by) } }, max = 20) }
+        CountRow(main, below = { MoveTokens(player.moves, FixedCosts.MAIN_HERO_MOVES) }) { Stepper(player.moves, main, { by -> update { it.copy(moves = it.moves + by) } }, max = 20) }
         if (player.secondaryHero) {
             val second = stringResource(R.string.secondary_hero)
-            CountRow(second) { Stepper(player.secondaryMoves, second, { by -> update { it.copy(secondaryMoves = it.secondaryMoves + by) } }, max = 20) }
+            CountRow(second, below = { MoveTokens(player.secondaryMoves, FixedCosts.SECONDARY_HERO_MOVES) }) {
+                Stepper(player.secondaryMoves, second, { by -> update { it.copy(secondaryMoves = it.secondaryMoves + by) } }, max = 20)
+            }
         }
         SwitchRow(stringResource(R.string.secondary_on_map), player.secondaryHero, { present -> update { it.withSecondaryHero(present) } })
     }
 }
 
-/** A lit chip is a token that can still be used in this round. */
+/** The Movement tokens in front of the player: the green side of those that are left, and the other side of the spent ones. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun MoveTokens(left: Int, perRound: Int) {
+    val shared = LocalGuide.current.content.kits.shared
+    FlowRow(Modifier.padding(top = 4.dp).clearAndSetSemantics {}, horizontalArrangement = Arrangement.spacedBy(5.dp), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+        for (number in 1..maxOf(left, perRound).coerceAtMost(TOKENS_SHOWN)) {
+            val isLeft = number <= left
+            SmallToken(shared.getValue(if (isLeft) "movement" else "movement-reverse").pic, size = 28.dp) {
+                GuideIcon("boot", size = 22.dp, tint = if (isLeft) LocalGameColors.current.good else MaterialTheme.colorScheme.outlineVariant)
+            }
+        }
+    }
+}
+
+/** More of them would only be a pattern. The number stands next to them. */
+private const val TOKENS_SHOWN = 8
+
+/** The Town Board as it should look now. A lit chip is a token that can still be used in this round. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun TownActions(player: PlayerState, update: Update) {
+    val town = player.faction?.let(LocalGuide.current.content::town)
     Tracker(stringResource(R.string.town_actions), "town", "rules/rounds/town-actions") {
+        val board = townId(player, town)
+        val words = drawingText(board)
+        Drawing(Shown(board, words), words, maxWidth = 420.dp, more = listOfNotNull(town?.pics?.shownAs(stringResource(R.string.drawing_town_of, town[LocalGuide.current.lang]))))
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             for (action in TownAction.entries) {
                 val used = action in player.usedActions
@@ -188,7 +273,7 @@ private fun TownActions(player: PlayerState, update: Update) {
                 FilterChip(
                     selected = !used,
                     onClick = { update { it.toggled(action) } },
-                    label = { Text(stringResource(action.label), textDecoration = if (used) TextDecoration.LineThrough else null) },
+                    label = { Text(stringResource(actionName(action)), textDecoration = if (used) TextDecoration.LineThrough else null) },
                     leadingIcon = { GuideIcon(action.icon, size = FilterChipDefaults.IconSize) },
                     modifier = Modifier.semantics { stateDescription = state },
                 )
@@ -202,12 +287,12 @@ private fun TownActions(player: PlayerState, update: Update) {
     }
 }
 
-private val TownAction.label: Int
-    get() = when (this) {
-        TownAction.BUILD -> R.string.action_build
-        TownAction.POPULATION -> R.string.action_population
-        TownAction.SPELL_BOOK -> R.string.action_spell_book
-    }
+/** The Town Board of a player: the cubes on the income tracks, the tiles of the buildings and the tokens, turned over when they were used. */
+internal fun townId(player: PlayerState, town: Town?): String {
+    val income = with(player.income) { "$gold-$materials-$valuables" }
+    val used = player.usedActions.sorted().joinToString("+") { TOWN_TOKENS[it.ordinal] }.ifEmpty { "-" }
+    return "town/${town?.faction ?: "-"}/$income/${boardPlaces(town?.let(player::tiles).orEmpty())}/$used"
+}
 
 private val TownAction.icon: String
     get() = when (this) {
@@ -255,6 +340,10 @@ private fun Level(session: GameSession, player: PlayerState, update: Update) {
     val tables = remember(guide.content) { RuleTables(guide.content.engine) }
     val row = tables.level(player.level)
     Tracker(stringResource(R.string.level_and_cards), "half-star", "rules/heroes/levels") {
+        val hero = player.heroId?.let(guide.content::hero)
+        val card = levelId(player.experience, hero?.id ?: player.faction)
+        val words = drawingText(card)
+        Drawing(Shown(card, words), words, maxWidth = 280.dp, more = listOfNotNull(hero?.pics?.shownAs(hero.name)))
         val level = stringResource(R.string.level)
         CountRow(level, note = stringResource(R.string.level_step)) {
             Stepper(player.experience, level, { by -> update { it.withExperience(by, session.maxLevel) } }, max = Experience.stepsFor(session.maxLevel), shown = levelText(player.experience), big = true)
@@ -272,6 +361,7 @@ private fun Level(session: GameSession, player: PlayerState, update: Update) {
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun MoralePanel(player: PlayerState, update: Update) {
+    val shared = LocalGuide.current.content.kits.shared
     Tracker(stringResource(R.string.morale), "morale-up", "rules/rounds/morale") {
         if (player.ignoresMorale) {
             Text(stringResource(R.string.morale_ignored), style = MaterialTheme.typography.bodyMedium)
@@ -280,8 +370,8 @@ private fun MoralePanel(player: PlayerState, update: Update) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             when (player.morale) {
                 Morale.NONE -> Unit
-                Morale.POSITIVE -> GuideIcon("morale-up", tint = LocalGameColors.current.good)
-                Morale.NEGATIVE -> GuideIcon("morale-down", tint = MaterialTheme.colorScheme.error)
+                Morale.POSITIVE -> SmallToken(shared.getValue("morale").pic, size = 48.dp) { GuideIcon("morale-up", tint = LocalGameColors.current.good) }
+                Morale.NEGATIVE -> SmallToken(shared.getValue("morale-reverse").pic, size = 48.dp) { GuideIcon("morale-down", tint = MaterialTheme.colorScheme.error) }
             }
             Text(
                 stringResource(
@@ -329,12 +419,19 @@ private fun ArmyRow(entry: ArmyUnit, update: Update) {
     val guide = LocalGuide.current
     val unit = entry.unitId?.let(guide.content::unit)
     val name = (unit?.get(guide.lang) ?: entry.name).asTitle()
-    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        if (unit != null) UnitBadge(unit) else IconBadge("people", muted = true)
-        Text(name, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+    val side = @Composable {
         if (unit?.hasPackSide != false) {
             FilterChip(entry.pack, { update { it.flipped(entry.key) } }, { Text(stringResource(if (entry.pack) R.string.side_pack else R.string.side_few)) })
         }
+    }
+    val isShort = lineWidth() < SHORT_LINE
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        if (unit != null) UnitBadge(unit, entry.pack) else IconBadge("people", muted = true)
+        Column(Modifier.weight(1f)) {
+            Text(name, style = MaterialTheme.typography.bodyLarge)
+            if (isShort) side()
+        }
+        if (!isShort) side()
         val remove = stringResource(R.string.remove, name)
         IconButton(onClick = { update { it.withoutUnit(entry.key) } }) { Icon(Icons.Filled.Clear, contentDescription = remove) }
     }
@@ -344,25 +441,45 @@ private fun ArmyRow(entry: ArmyUnit, update: Update) {
 private fun Buildings(player: PlayerState, key: String, update: Update) {
     val guide = LocalGuide.current
     val town = player.faction?.let(guide.content::town) ?: return
-    Expandable(stringResource(R.string.starting_buildings), subtitle = stringResource(R.string.buildings_count, player.buildings.size, town.buildings.size), icon = "town", key = key) {
-        for (building in town.buildings) {
-            val built = building.name in player.buildings
-            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                Checkbox(built, { checked -> update { it.copy(buildings = if (checked) it.buildings + building.name else it.buildings - building.name) } }, Modifier.semantics { contentDescription = building.name })
-                Column(Modifier.weight(1f)) {
-                    Text(building.name, style = MaterialTheme.typography.bodyLarge)
-                    CostLine(building.cost)
-                }
-                if (!built) {
-                    TextButton(
-                        onClick = { update { it.built(building) } },
-                        enabled = player.pool.canPay(building.cost) && TownAction.BUILD !in player.usedActions,
-                    ) { Text(stringResource(R.string.build_and_pay)) }
-                }
-            }
-        }
+    Expandable(stringResource(R.string.starting_buildings), subtitle = stringResource(R.string.buildings_count, town.steps.count(player::has), town.steps.size), icon = "town", key = key) {
+        for (step in town.steps) BuildingRow(player, step, update)
         Text(stringResource(R.string.buildings_note), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         RulingCard("R-18")
+    }
+}
+
+/** One building with its tile as it lies on the board, and its price. */
+@Composable
+private fun BuildingRow(player: PlayerState, step: BuildingStep, update: Update) {
+    val tile = step.tile
+    val built = player.has(step)
+    val kinds = buildingNames(tile, reversed = false)
+    val name = if (step.isFirst) kinds.first() else tile.name
+    val label = name.asTitle()
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Checkbox(built, { checked -> update { if (checked) it.with(step) else it.without(step) } }, Modifier.semantics { contentDescription = label })
+        Thumb(tile.pics.getOrNull(if (step.isFirst) 1 else 0)?.let { Shown(it, label) }, buildingSign(tile.kind), width = 30.dp, height = 64.dp) {
+            BuildingSign(if (tile.double && !step.isFirst) "faction" else tile.kind)
+        }
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+            Text(label, style = MaterialTheme.typography.bodyLarge)
+            val about = when {
+                step.isFirst -> stringResource(R.string.building_first)
+                tile.double -> stringResource(R.string.building_second, kinds.first())
+                tile.kind == "faction" -> stringResource(R.string.town_tile_faction)
+                else -> kinds.single().takeIf { it != tile.name }
+            }
+            if (about != null) Text(about, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            val cost = step.cost
+            if (cost != null) CostLine(cost) else Text(stringResource(R.string.building_price), style = MaterialTheme.typography.bodyMedium)
+            if (!built) {
+                TextButton(
+                    onClick = { update { it.built(step) } },
+                    enabled = TownAction.BUILD !in player.usedActions && cost?.let(player.pool::canPay) != false,
+                    contentPadding = PaddingValues(horizontal = 0.dp),
+                ) { Text(stringResource(if (cost == null) R.string.build_only else R.string.build_and_pay)) }
+            }
+        }
     }
 }
 
@@ -371,8 +488,12 @@ private fun PlayerLinks(player: PlayerState) {
     val guide = LocalGuide.current
     val navigator = LocalNavigator.current
     Column {
-        player.heroId?.let(guide.content::hero)?.let { hero -> NavRow(hero.name, { navigator.open(Route.Hero(hero.id)) }, subtitle = "${hero.ability} · ${hero.specialty}", icon = "helmet") }
-        player.faction?.let { faction -> NavRow(guide.faction(faction).orEmpty(), { navigator.open(Route.Town(faction)) }, subtitle = stringResource(R.string.town_page), icon = "town") }
+        player.heroId?.let(guide.content::hero)?.let { hero ->
+            NavRow(hero.name, { navigator.open(Route.Hero(hero.id)) }, subtitle = "${hero.ability} · ${hero.specialty}", leading = { Thumb(hero.pics.shownAs(hero.name), "helmet", width = 60.dp, height = 44.dp) })
+        }
+        player.faction?.let(guide.content::town)?.let { town ->
+            NavRow(town[guide.lang], { navigator.open(Route.Town(town.faction)) }, subtitle = stringResource(R.string.town_page), leading = { Thumb(town.pics.shownAs(town[guide.lang]), "town", width = 60.dp, height = 44.dp) })
+        }
         NavRow(stringResource(R.string.locations), { navigator.open(Route.Locations) }, subtitle = stringResource(R.string.locations_enter), icon = "map")
     }
 }

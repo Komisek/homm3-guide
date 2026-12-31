@@ -122,6 +122,7 @@ page of the PDF. Examples: `RB30` Core Rulebook p. 30, `AA3` Astrologers Answer 
 | `unit-abilities.txt` | abilities whose printed icons were identified with the Rulebook; what stays unreadable on the official pictures |
 | `modules.txt` | what an expansion adds to the table when its rules are used |
 | `scenario-extras.txt`, `tutorial-takes.txt` | facts from a scenario's text in a form the app can calculate with (levels, rounds, `start` for a different starting position); what the Introduction Scenario takes from the boxes |
+| `combat-parts.txt` | what comes on the table only for a siege or for the Battlefield board |
 | `scenario-parts.txt` | the parts that only one scenario needs, with their numbers; described in [pictures.md](pictures.md) |
 | `aliases.txt`, `glossary-extra.txt` | other words for the search; expansion terms without a verified Czech form |
 | `number-exceptions.txt`, `wrong-terms.txt` | lists for the checks: texts whose numbers may differ between the languages; Czech words to avoid |

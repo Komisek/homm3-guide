@@ -4,8 +4,11 @@
 package cz.homm3guide.engine
 
 import cz.homm3guide.content.Building
+import cz.homm3guide.content.BuildingStep
 import cz.homm3guide.content.Cost
 import cz.homm3guide.content.GameUnit
+import cz.homm3guide.content.Town
+import cz.homm3guide.content.steps
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
@@ -91,9 +94,23 @@ data class PlayerState(
 
     fun withIncome(): PlayerState = if (incomeTaken) this else copy(pool = pool + income, incomeTaken = true)
 
-    /** Pays the cost, uses the Build token and remembers the building. */
-    fun built(building: Building): PlayerState =
-        copy(pool = pool.paid(building.cost), usedActions = usedActions + TownAction.BUILD, buildings = buildings + building.name)
+    /** The second building of a tile stands only together with the first one, also in games that were saved without the first one. */
+    fun has(step: BuildingStep): Boolean = step.id in buildings || step.isFirst && step.tile.name in buildings
+
+    fun with(step: BuildingStep): PlayerState = copy(buildings = buildings + if (step.tile.double && !step.isFirst) setOf(step.tile.kind, step.id) else setOf(step.id))
+
+    /** Without the first building of a tile, the second one goes too. Without the second one, the first one stays. */
+    fun without(step: BuildingStep): PlayerState = when {
+        step.isFirst -> copy(buildings = buildings - step.id - step.tile.name)
+        step.tile.double -> copy(buildings = buildings - step.id + step.tile.kind)
+        else -> copy(buildings = buildings - step.id)
+    }
+
+    /** The tiles that lie on the Town Board, and whether their reverse lies up. */
+    fun tiles(town: Town): List<Pair<Building, Boolean>> = town.steps.filter(::has).groupBy { it.tile }.map { (tile, steps) -> tile to steps.all { it.isFirst } }
+
+    /** Pays the cost, uses the Build token and remembers the building. The price of a building without a [BuildingStep.cost] is paid by hand. */
+    fun built(step: BuildingStep): PlayerState = with(step).copy(pool = step.cost?.let(pool::paid) ?: pool, usedActions = usedActions + TownAction.BUILD)
 
     fun paid(cost: Cost): PlayerState = copy(pool = pool.paid(cost))
 

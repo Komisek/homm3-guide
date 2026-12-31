@@ -1,0 +1,16 @@
+# What comes on the table only for some Combats, by their kind: a siege on the Combat board, the Battlefield board, and a siege on that one.
+# take: family | count, or ? when the words name the numbers | English | Czech | what the app shows (docs/pictures.md). The Walls and the Gate of the Battlefield board are sides
+# of its obstacle tokens (BF12 BF13).
+
+=== siege
+take: fortification | ? | 3 Walls, 1 Gate, 1 Arrow Tower | 3 hradby, 1 brána a 1 střílna | core/gates-walls-card-p18 core/arrow-tower-p20
+
+=== battlefield
+take: battlefield-board | 1 | Battlefield board | deska Battlefield | battlefield/battlefield-board-p9
+take: battlefield-obstacles | 10 | obstacle tokens | žetony překážek | battlefield/obstacle-token-p10
+take: battlefield-obstacles | 1 | Initiative token | žeton iniciativy | battlefield/initiative-token-p9
+
+=== battlefield-siege
+take: battlefield-board | 1 | Battlefield board | deska Battlefield | battlefield/battlefield-board-p9
+take: battlefield-obstacles | ? | 4 Walls and 1 Gate, which are sides of obstacle tokens | 4 hradby a 1 brána, jsou to strany žetonů překážek | cg-battlefield/10/4-hex-obstacle cg-battlefield/10/reverse-2-hex-obstacle-a cg-battlefield/11/reverse-2-hex-obstacle-b cg-battlefield/11/reverse-1-hex-obstacle-a cg-battlefield/11/reverse-1-hex-obstacle-b
+take: battlefield-obstacles | 1 | Initiative token | žeton iniciativy | battlefield/initiative-token-p9

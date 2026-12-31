@@ -39,11 +39,14 @@ import cz.homm3guide.engine.Side
 import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.components.Banner
 import cz.homm3guide.ui.components.BannerKind
+import cz.homm3guide.ui.components.Expandable
 import cz.homm3guide.ui.components.GuideIcon
 import cz.homm3guide.ui.components.GuideSheet
 import cz.homm3guide.ui.components.Stepper
 import cz.homm3guide.ui.components.SwitchRow
 import cz.homm3guide.ui.components.asTitle
+import cz.homm3guide.ui.drawings.CaptionedDrawing
+import cz.homm3guide.ui.drawings.drawingOf
 import cz.homm3guide.ui.text
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
@@ -139,6 +142,12 @@ private fun ColumnScope.RollPart(table: CombatTable, by: Fighter, target: Fighte
     // Only the defender stands behind the Walls, and they help only against shots.
     val mayBeCovered = shoots && !strike.adjacent && combat.siege && !combat.battlefieldBoard && target.side == Side.DEFENDER && !target.tower
     if (mayBeCovered) SwitchRow(stringResource(R.string.attack_cover), covered, { covered = it }, subtitle = stringResource(R.string.attack_cover_about))
+    if (shoots && !strike.back && !by.tower && !combat.battlefieldBoard) {
+        Expandable(stringResource(if (combat.siege) R.string.attack_help_siege else R.string.attack_help), icon = "bow", key = "ranged") {
+            CaptionedDrawing(drawingOf("ranged"))
+            if (combat.siege) CaptionedDrawing(drawingOf("cover"))
+        }
+    }
     if (by.values.attack == null) CardValuesButton(table, by) else if (target.values.defense == null) CardValuesButton(table, target)
     ValueLine(R.string.attack_total, "sword", attack) { attack += it }
     ValueLine(R.string.defense_total, "shield", defense) { defense += it }

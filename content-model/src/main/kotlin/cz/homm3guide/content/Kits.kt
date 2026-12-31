@@ -22,8 +22,10 @@ data class Kits(
     val heroes: Map<String, Map<String, List<KitPart>>>,
     /** The Mission Book of a product. */
     val books: Map<String, KitPart>,
-    /** Parts whose number depends on the Hero or on the scenario. */
+    /** Parts whose number depends on the Hero or on the scenario, or on what happens in the game. */
     val shared: Map<String, KitPart>,
+    /** What only some Combats need on the table: "siege", "battlefield" and "battlefield-siege". */
+    val combat: Map<String, List<Take>>,
 )
 
 /** The side of a Unit card that lies up. The cards of Neutral Units have only one. */
@@ -53,6 +55,24 @@ fun Town.startingTiles(given: List<Pair<String, LText>>): List<PlacedTile> = bui
     if (names.isEmpty()) return@mapNotNull null
     PlacedTile(tile, isReversed = tile.double && second == null, LText(names.joinToString(" + ") { it.en }, names.joinToString(" + ") { it[Lang.CS] }))
 }
+
+/**
+ * One building that a player can put up. A tile with two buildings is built in two steps: after the first one, [isFirst], it lies on the board
+ * with its reverse up, after the second one with its front.
+ */
+data class BuildingStep(val tile: Building, val isFirst: Boolean) {
+    /** The word for it in a saved game: the printed name, or the kind of a first building, whose name no tile prints. */
+    val id: String get() = if (isFirst) tile.kind else tile.name
+
+    /** Null for a first building: its price stands only on the Town Board, too small to be read in the guides. */
+    val cost: Cost? get() = tile.cost.takeIf { !isFirst }
+}
+
+/** Everything that can be built in this Town, from the left to the right. Of a tile with two buildings, the first one has to stand before the other. */
+val Town.steps: List<BuildingStep> get() = buildings.flatMap { tile -> if (tile.double) listOf(BuildingStep(tile, true), BuildingStep(tile, false)) else listOf(BuildingStep(tile, false)) }
+
+/** The places of tiles for the id of a drawing, for example "2+5r". An "r" means that the reverse lies up. */
+fun boardPlaces(tiles: List<Pair<Building, Boolean>>): String = tiles.joinToString("+") { (tile, isReversed) -> "${tile.slot}${if (isReversed) "r" else ""}" }.ifEmpty { "-" }
 
 /** The numbers on the income tracks of the Town Board. They are the same on the boards of all factions. */
 object IncomeScale {

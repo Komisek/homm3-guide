@@ -57,6 +57,7 @@ import cz.homm3guide.ui.components.TierStar
 import cz.homm3guide.ui.components.UnitBadge
 import cz.homm3guide.ui.components.containsWords
 import cz.homm3guide.ui.components.relatedLinks
+import cz.homm3guide.ui.components.sides
 import cz.homm3guide.ui.components.tierName
 import cz.homm3guide.ui.components.typeIcon
 import cz.homm3guide.ui.components.typeName
@@ -238,7 +239,7 @@ private fun PackPanel(unit: GameUnit) {
         TextButton(onClick = { editing = true }) { Text(stringResource(if (isEmpty) R.string.values_enter else R.string.change)) }
     }
     if (editing) {
-        CardValuesSheet("${unit[LocalGuide.current.lang]} · ${stringResource(R.string.side_pack)}", stringResource(R.string.values_pack_note), values, onClose = { editing = false }) { typed ->
+        CardValuesSheet("${unit[LocalGuide.current.lang]} · ${stringResource(R.string.side_pack)}", stringResource(R.string.values_pack_note), values, onClose = { editing = false }, card = unit.sides().getOrNull(1)) { typed ->
             app.launch { user.savePack(unit.id, typed) }
         }
     }

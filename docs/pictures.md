@@ -131,7 +131,7 @@ discover them. Where a book marks only the tile and not the field, the map says 
 
 Every step of the setup names the parts to take, with a picture and a number. Three things come together:
 
-1. The last cell of a `take:` line in `content/setup.txt`, `content/modules.txt` and `content/tutorial-takes.txt` says what is meant.
+1. The last cell of a `take:` line in `content/setup.txt`, `content/modules.txt`, `content/tutorial-takes.txt` and `content/combat-parts.txt` says what is meant.
 2. `tools/h3g/kits.py` turns fixed parts into pictures, names and numbers right away. The names and numbers come from the catalogue of the Content
    Guides. What depends on a faction, a Hero or a book goes to `kits.json`.
 3. `KitFinder` in the module `rules-engine` puts in what the game decides: the factions, the Heroes, the tiles, starting buildings and units of the scenario.
@@ -140,13 +140,20 @@ Every step of the setup names the parts to take, with a picture and a number. Th
 |---|---|
 | `core/damage-token-p22` | all parts of this section of the catalogue |
 | `=core/spell-card-p12` | the section as one deck, with its printed total |
-| `cg-core/34/resource-dice-d6*2` | one picture, here with another number than in the box |
+| `cg-core/34/resource-dice-d6*2` | one picture, here with another number than in the box. It can also be the picture of a reverse; name and number are those of its part |
 | `neutral-decks`, `black-cube` | the four decks of Neutral Units, a single black cube |
 | `ai-kinds` | the three kinds of AI cards with the sign at their bottom |
 | `town-board` `buildings` `bronze` `units` `bronze-units` `unit-models` `models` `cubes` `cube` `build` `population` `spell-book` | parts of the faction |
 | `specialties` `specialty-1` `ability` | cards of the Hero |
 | `hero-card` `statistics` `magic-arrow` | cards of the Hero with the numbers of the Hero card |
 | `book` `tiles` `starting-buildings` `starting-units` | what the scenario says |
+
+`kits.json` also names the other sides of the tokens that are turned over in the game: `used` of every faction (Build, Population, Spell Book), `movement-reverse` and
+`morale-reverse`. The pages of the running game show them.
+
+**Parts of a Combat.** `content/combat-parts.txt` lists what an ordinary Combat does not need: Walls, Gate and Arrow Tower for a siege, the board of the Battlefield expansion
+with its obstacles, and both together. It becomes `combat` in `kits.json`; the page of a Combat shows the parts with their place in the box. The Content Guide prints the ruins of the
+Walls and the Gate first and calls the standing side their reverse. The app shows the side that lies up at the start (`STANDING` in `kits.py`).
 
 When something is left open, the app does not decide it. If a player has not chosen a Hero, all Heroes of the faction are shown, without a number. If a scenario
 gives "2 × Few of bronze units" and the faction has three such cards, all three are shown, again without a number.
@@ -185,8 +192,8 @@ Every drawing has an id, so that the enlarged view can show it like a picture. `
 | Id | Drawing | Follows |
 |---|---|---|
 | `map/<scenario>/<number>` | the map of a scenario | the page of the Mission Book |
-| `town/<faction>/<gold>-<materials>-<valuables>/<places>` | Town Board with the income cubes, the three action tokens and the built tiles. `r` after a place means that the reverse lies up, `?` that the book prints no value, `-` that nothing is there | Content Guide |
-| `level/<level>/<Hero or faction>` | Hero card with the level cube | Content Guide |
+| `town/<faction>/<gold>-<materials>-<valuables>/<places>/<used>` | Town Board with the income cubes, the three action tokens and the built tiles. `r` after a place means that the reverse lies up, `?` that the book prints no value, `-` that nothing is there. The last part is optional and names the tokens that were used: `build+population+spell-book` | Content Guide |
+| `level/<level>/<Hero or faction>` | Hero card with the level cube; `3.5` is the place between levels III and IV | Content Guide |
 | `track/<round>` | Round tracker with the black cube | Content Guide |
 | `tray/<tray>/<code>+<code>` | a tray from above with these compartments marked, or `-` for none | Trays Guide |
 | `table`, `area`, `arena`, with `/<place>+<place>` | sketch of the shared table, of the area of one player, and of the table for the Battlefield modes. The places after the slash stand out | Rulebook p. 7–9, Battlefield Rulebook p. 4–5 |
@@ -199,6 +206,8 @@ real board lies below the drawing. The codes of a tray were measured in the same
 
 The diagrams of the Combat board, of the siege, of Naval Battles, of the Creature Banks and of the Battlefield board were compared with the pictures in the official books.
 `CombatBoard` also works out how far a unit gets, so the drawing cannot say anything else than the rule.
+
+Words in a drawing follow the text size of the device as long as they have room; then they get smaller, so that no word is broken and nothing is covered (`fitting` in `Pen.kt`).
 
 The sketches of the table show what lies next to what, because that is all that the books say. They name no place for the Mission Book, the dice and the spare cubes; the caption
 says so.

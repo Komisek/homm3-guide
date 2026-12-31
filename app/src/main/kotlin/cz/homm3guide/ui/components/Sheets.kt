@@ -122,7 +122,7 @@ fun AskDialog(title: String, text: String, confirm: String, onConfirm: () -> Uni
     )
 }
 
-/** A labelled choice from a short list. Null means "not chosen", which [none] puts into words. */
+/** A labelled choice from a short list. Null means "not chosen", which [none] puts into words. [sign] shows what an option looks like. */
 @Composable
 fun <T : Any> PickField(
     label: String,
@@ -134,6 +134,7 @@ fun <T : Any> PickField(
     modifier: Modifier = Modifier,
     enabled: Boolean = true,
     note: @Composable (T) -> String? = { null },
+    sign: (@Composable (T) -> Unit)? = null,
     isFree: (T) -> Boolean = { true },
 ) {
     var isOpen by remember { mutableStateOf(false) }
@@ -146,7 +147,8 @@ fun <T : Any> PickField(
             color = MaterialTheme.colorScheme.surface,
             modifier = Modifier.fillMaxWidth(),
         ) {
-            Row(Modifier.heightIn(min = 56.dp).padding(start = 14.dp, end = 10.dp, top = 6.dp, bottom = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.heightIn(min = 56.dp).padding(start = 14.dp, end = 10.dp, top = 6.dp, bottom = 6.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                if (selected != null) sign?.invoke(selected)
                 Column(Modifier.weight(1f)) {
                     Text(label, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     Text(
@@ -175,6 +177,7 @@ fun <T : Any> PickField(
                                 }
                             },
                             onClick = { pick(option) },
+                            leadingIcon = sign?.let { sign -> { sign(option) } },
                             enabled = isFree(option),
                         )
                     }

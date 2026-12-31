@@ -50,8 +50,7 @@ import cz.homm3guide.ui.GuideState
 import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.nav.LocalNavigator
 import cz.homm3guide.ui.nav.Route
-import cz.homm3guide.ui.pictures.Shown
-import cz.homm3guide.ui.pictures.Thumb
+import cz.homm3guide.ui.pictures.SmallToken
 import cz.homm3guide.ui.text
 
 /** The activity behind the screens, for the few things that need one. */
@@ -167,8 +166,8 @@ fun ProductTags(products: List<String>) {
     NotOwnedTag(guide, products)
 }
 
-/** An entrance: a sign or, when it is on the device, a [picture], and perhaps a second line. */
-data class GridTile(val icon: String, val title: String, val subtitle: String? = null, val picture: Shown? = null, val onClick: () -> Unit)
+/** An entrance, perhaps with a second line. The [token] is a small picture in front of that line, when it is on the device. A [muted] tile still opens. */
+data class GridTile(val icon: String, val title: String, val subtitle: String? = null, val token: String? = null, val muted: Boolean = false, val onClick: () -> Unit)
 
 /** Entrances side by side, two in a row where their names fit. Tiles of one row are equally high. */
 @Composable
@@ -197,10 +196,15 @@ private fun TileCard(tile: GridTile, modifier: Modifier) {
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(10.dp),
         ) {
-            Thumb(tile.picture, tile.icon, width = 38.dp, height = 38.dp) { GuideIcon(tile.icon, tint = MaterialTheme.colorScheme.primary) }
-            Column {
-                Text(tile.title, style = MaterialTheme.typography.titleSmall)
-                if (tile.subtitle != null) Text(tile.subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            GuideIcon(tile.icon, tint = if (tile.muted) MaterialTheme.colorScheme.outline else MaterialTheme.colorScheme.primary)
+            Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                Text(tile.title, style = MaterialTheme.typography.titleSmall, color = if (tile.muted) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.onSurface)
+                if (tile.subtitle != null) {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        tile.token?.let { SmallToken(it) }
+                        Text(tile.subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
             }
         }
     }

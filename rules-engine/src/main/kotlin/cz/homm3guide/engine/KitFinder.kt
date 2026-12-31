@@ -18,6 +18,7 @@ import cz.homm3guide.content.Take
 import cz.homm3guide.content.TileNeed
 import cz.homm3guide.content.Town
 import cz.homm3guide.content.UnitKind
+import cz.homm3guide.content.boardPlaces
 import cz.homm3guide.content.startingTiles
 
 /** Whose parts are meant: a faction and a Hero, as far as they are chosen. [owner] is the name for them on the page. */
@@ -172,9 +173,8 @@ internal class KitFinder(private val content: ContentRepository, private val gam
     /** Gold, materials and valuables, with a question mark for what the book does not print. */
     private fun income(): String = listOf(game.income?.gold, game.income?.materials, game.income?.valuables).joinToString("-") { it?.toString() ?: "?" }
 
-    /** The places of the starting buildings on the Town Board. An "r" means that the reverse lies up. */
-    private fun slots(seat: KitSeat): String =
-        buildings(seat).joinToString("+") { "${it.building.slot}${if (it.isReversed) "r" else ""}" }.ifEmpty { NONE }
+    /** The places of the starting buildings on the Town Board. */
+    private fun slots(seat: KitSeat): String = boardPlaces(buildings(seat).map { it.building to it.isReversed })
 
     companion object {
         /** The words for parts that do not depend on a player. */

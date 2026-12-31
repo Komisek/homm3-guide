@@ -32,8 +32,10 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import cz.homm3guide.R
 import cz.homm3guide.content.BlockKind
+import cz.homm3guide.content.CORE
 import cz.homm3guide.content.Link
 import cz.homm3guide.content.Tier
+import cz.homm3guide.content.UnitKind
 import cz.homm3guide.content.UnitType
 import cz.homm3guide.engine.ArmyUnit
 import cz.homm3guide.engine.CombatEnding
@@ -48,10 +50,9 @@ import cz.homm3guide.engine.RuleTables
 import cz.homm3guide.engine.Side
 import cz.homm3guide.ui.LocalGuide
 import cz.homm3guide.ui.components.Banner
-import cz.homm3guide.ui.components.BlockView
+import cz.homm3guide.ui.components.BlockList
 import cz.homm3guide.ui.components.ChoiceChips
 import cz.homm3guide.ui.components.Expandable
-import cz.homm3guide.ui.components.IconBadge
 import cz.homm3guide.ui.components.LinkRow
 import cz.homm3guide.ui.components.Panel
 import cz.homm3guide.ui.components.RulingCard
@@ -59,8 +60,13 @@ import cz.homm3guide.ui.components.SectionTitle
 import cz.homm3guide.ui.components.Stepper
 import cz.homm3guide.ui.components.SwitchRow
 import cz.homm3guide.ui.components.TierStar
+import cz.homm3guide.ui.components.UnitBadge
 import cz.homm3guide.ui.components.asTitle
 import cz.homm3guide.ui.components.tierName
+import cz.homm3guide.ui.drawings.CaptionedDrawing
+import cz.homm3guide.ui.pictures.Figures
+import cz.homm3guide.ui.pictures.Shown
+import cz.homm3guide.ui.pictures.Thumb
 
 /** The questions before a Combat. Only what changes the rules is asked. */
 fun LazyListScope.combatForm(table: CombatTable) {
@@ -222,6 +228,7 @@ private fun Field(table: CombatTable) {
             GuardsPanel(level, difficulty)
         }
         SwitchRow(stringResource(R.string.combat_battlefield), combat.battlefieldBoard, { board -> table.edit { it.copy(battlefieldBoard = board) } }, subtitle = stringResource(R.string.combat_battlefield_guards))
+        StepTakes(partsOf(table))
     }
 }
 
@@ -230,17 +237,19 @@ fun DifficultyChips(selected: Difficulty, onSelect: (Difficulty) -> Unit) {
     ChoiceChips(Difficulty.entries, selected, { difficultyName(it) }, { choice -> choice?.let(onSelect) })
 }
 
-/** Which cards guard a field of this level. */
+/** Which cards guard a field of this level. The back of a card tells from which deck it comes. */
 @Composable
 fun GuardsPanel(level: Int, difficulty: Difficulty) {
     val content = LocalGuide.current.content
     val guards = remember(content, level, difficulty) { RuleTables(content.engine).guards(level, difficulty) }
+    val decks = remember(content) { content.units.filter { it.kind == UnitKind.NEUTRAL && it.product == CORE }.associate { it.tier to it.pics.getOrNull(1) } }
     Panel {
         Text(stringResource(R.string.guards_draw, RuleTables.roman(level), difficultyName(difficulty)), style = MaterialTheme.typography.labelLarge)
         for ((tier, count) in guards) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                TierStar(tier)
-                Text(stringResource(R.string.guards_count, count, stringResource(tierName(tier))), style = MaterialTheme.typography.titleMedium)
+                val name = stringResource(R.string.guards_count, count, stringResource(tierName(tier)))
+                Thumb(decks[tier]?.let { Shown(it, name) }, "cards", width = 36.dp, height = 50.dp) { TierStar(tier) }
+                Text(name, style = MaterialTheme.typography.titleMedium)
             }
         }
     }
@@ -250,11 +259,12 @@ fun GuardsPanel(level: Int, difficulty: Difficulty) {
 @Composable
 private fun Place(table: CombatTable) {
     val combat = table.combat
-    Column {
+    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
         SectionTitle(stringResource(R.string.combat_place))
         SwitchRow(stringResource(R.string.combat_siege), combat.siege, { siege -> table.edit { it.copy(siege = siege).withTower() } }, subtitle = stringResource(R.string.combat_siege_about))
         SwitchRow(stringResource(R.string.combat_battlefield), combat.battlefieldBoard, { board -> table.edit { it.copy(battlefieldBoard = board).withTower() } }, subtitle = stringResource(R.string.form_battlefield_about))
         if (combat.siege) RulingCard("R-13")
+        StepTakes(partsOf(table))
     }
 }
 
@@ -317,9 +327,11 @@ private fun ArmyChoice(table: CombatTable, side: Side, entry: ArmyUnit, fighters
             enabled = fighter != null || table.combat.size(side) < table.limit,
             modifier = Modifier.semantics { contentDescription = name },
         )
-        unit?.tier?.let { TierStar(it) }
-        Text(name, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
-        Text(stringResource(if (entry.pack) R.string.side_pack else R.string.side_few), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        if (unit != null) UnitBadge(unit, entry.pack)
+        Column(Modifier.weight(1f).padding(start = 4.dp)) {
+            Text(name, style = MaterialTheme.typography.bodyLarge)
+            Text(stringResource(if (entry.pack) R.string.side_pack else R.string.side_few), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
     }
 }
 
@@ -332,12 +344,6 @@ private fun FormUnitRow(fighter: Fighter, onRemove: () -> Unit) {
         val remove = stringResource(R.string.remove, name)
         IconButton(onClick = onRemove) { Icon(Icons.Filled.Clear, contentDescription = remove) }
     }
-}
-
-@Composable
-fun FighterBadge(fighter: Fighter) {
-    val tier = fighter.tier
-    if (tier != null) TierStar(tier, size = 34.dp) else IconBadge(if (fighter.tower) "tower" else "people", muted = true)
 }
 
 // ------------------------------------------------------------------------------------------------ board
@@ -355,7 +361,7 @@ fun TokenChoice(table: CombatTable) {
     }
 }
 
-/** The rules for putting the units on the board, for exactly this kind of Combat. */
+/** The board with everything on its place, and the rules for putting it there, for exactly this kind of Combat. */
 @Composable
 private fun Deployment(table: CombatTable) {
     val combat = table.combat
@@ -371,11 +377,16 @@ private fun Deployment(table: CombatTable) {
         }
         if (combat.opponent == Opponent.AI_HERO) add("rules/solo/ai-combat")
     }
-    Expandable(stringResource(R.string.combat_deploy), subtitle = stringResource(R.string.combat_deploy_about), icon = "hex", key = "deploy") {
-        for (article in ids.mapNotNull(content::article)) {
-            val steps = article.blocks.filter { it.k == BlockKind.STEP }.ifEmpty { article.blocks.filter { it.k == BlockKind.BULLET } }
-            for (block in steps) BlockView(block)
-            LinkRow(Link(Link.ARTICLE, article.id))
+    val figures = if (combat.battlefieldBoard) listOf("play/battlefield") else listOfNotNull("play/siege".takeIf { combat.siege }, "play/combat-board", "play/combat-units")
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        SectionTitle(stringResource(R.string.combat_deploy))
+        CaptionedDrawing(boardOf(table), maxWidth = 440.dp)
+        Expandable(stringResource(R.string.combat_deploy_steps), subtitle = stringResource(R.string.combat_deploy_about), icon = "hex", key = "deploy") {
+            for (article in ids.mapNotNull(content::article)) {
+                BlockList(article.blocks.filter { it.k == BlockKind.STEP }.ifEmpty { article.blocks.filter { it.k == BlockKind.BULLET } })
+                LinkRow(Link(Link.ARTICLE, article.id))
+            }
+            Figures(figures, hint = true)
         }
     }
 }

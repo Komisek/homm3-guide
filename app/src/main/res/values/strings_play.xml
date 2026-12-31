@@ -138,6 +138,10 @@
     <string name="turn_end">End of the turn.</string>
     <string name="turn_end_discard">End of the turn: discard your whole hand (second Negative Morale).</string>
     <string name="turn_adventure">Resolve your Adventure card or keep it face down on the Hero card. Use Town actions as in a normal game.</string>
+    <string name="turn_options">What you can do</string>
+    <string name="turn_options_about">All actions of a turn and what they cost</string>
+    <string name="moves_spent">No Movement Points left</string>
+    <string name="token_spent">The token was used in this round</string>
     <string name="turn_finish">End the turn</string>
     <string name="combat_start">Start a Combat</string>
     <string name="combat_back">Back to the Combat</string>
@@ -192,6 +196,10 @@
     <string name="remove">Remove: %s</string>
     <string name="buildings_count">%1$d of %2$d built</string>
     <string name="build_and_pay">Build and pay</string>
+    <string name="build_only">Build</string>
+    <string name="building_price">The price is on the Town Board. Pay it yourself.</string>
+    <string name="building_first">as long as it stands alone, the tile lies with its reverse up</string>
+    <string name="building_second">on the same tile; first there has to be the %s</string>
     <string name="buildings_note">Tick a building without paying when an effect gives it to you.</string>
     <string name="town_page">Buildings and costs</string>
     <string name="locations_enter">What to do on a field</string>
@@ -229,6 +237,7 @@
     <string name="combat_token_attacker">The attacker starts with it.</string>
     <string name="combat_token_is">Initiative token: %s</string>
     <string name="combat_deploy">Put the units on the board</string>
+    <string name="combat_deploy_steps">How to place the units</string>
     <string name="combat_deploy_about">The steps for exactly this fight</string>
     <string name="combat_begin">Start the first Combat round</string>
     <!-- Combat: the rounds -->
@@ -288,6 +297,7 @@
     <string name="act_paralysed">Paralysed: take the token off. The unit does not act.</string>
     <string name="act_paralysed_done">The token is off</string>
     <string name="act_ai_targets">Whom the AI attacks</string>
+    <string name="act_reach">Where it may go and whom it may attack</string>
     <string name="act_attack">Attack</string>
     <string name="act_defend">Defend</string>
     <string name="act_done">End the activation</string>
@@ -317,6 +327,8 @@
     <string name="attack_cover">The target is behind a Wall or the Gate</string>
     <string name="attack_cover_about">Then it takes 1 damage less.</string>
     <string name="attack_penalty">Combat penalty: roll 2 dice and use the lower one, unless the card says otherwise.</string>
+    <string name="attack_help">When the Combat penalty applies</string>
+    <string name="attack_help_siege">When the Combat penalty and cover apply</string>
     <string name="attack_total">Attack with all bonuses</string>
     <string name="defense_total">Defense with all bonuses</string>
     <string name="attack_second_die">The second die shows +1</string>

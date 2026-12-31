@@ -64,7 +64,7 @@ class CombatScreensTest : AppTest() {
         pick("Zombie")
         find("Začít první klání")
         picture("combat-form-2")
-        tap("Rozmístění na desce")
+        tap("Jak jednotky rozmístit")
         picture("combat-deploy")
         tap("Začít první klání")
         picture("combat-round")

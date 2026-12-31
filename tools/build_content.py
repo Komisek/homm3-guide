@@ -751,6 +751,13 @@ class Builder:
             result.append({"id": record.id, "take": takes, "related": record.words("related")})
         self.files["modules"] = result
 
+    def combat_parts(self) -> None:
+        """What only some Combats need on the table."""
+        parts = {record.id: self._takes(record) for record in read_records(CONTENT / "combat-parts.txt")}
+        if set(parts) != {"siege", "battlefield", "battlefield-siege"}:
+            raise ContentError(f"content/combat-parts.txt: the app does not ask for {sorted(parts)}")
+        self.files["kits"]["combat"] = parts
+
     @staticmethod
     def _modes(record: Record) -> list[str] | None:
         """The games that have a setup step; None stands for standard games only."""
@@ -1250,6 +1257,7 @@ class Builder:
         self.storage()
         self.setup()
         self.modules()
+        self.combat_parts()
         self.tables()
         self.scenarios()
         self.tutorial()
