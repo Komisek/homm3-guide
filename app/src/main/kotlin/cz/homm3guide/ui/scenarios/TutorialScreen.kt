@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material3.Button
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.MaterialTheme
@@ -61,7 +62,10 @@ fun TutorialScreen() {
     val toggle: ((Int) -> Unit)? = running?.let {
         { step -> app.sessions.change { game -> game.copy(tutorialDone = if (step in game.tutorialDone) game.tutorialDone - step else game.tutorialDone + step) } }
     }
-    Screen(title = text(tutorial.title)) {
+    // In the middle of the scripted round the page opens at the next step: below the introduction, the two sides and two headings.
+    val next = running?.takeIf { it.tutorialDone.isNotEmpty() }?.let { game -> tutorial.round.indexOfFirst { it.n !in game.tutorialDone } } ?: -1
+    val above = listOfNotNull("about", tutorial.choice, "setup", "round").size + tutorial.sides.size
+    Screen(title = text(tutorial.title), state = rememberLazyListState(if (next < 0) 0 else above + next)) {
         item("about") {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Text(stringResource(R.string.tutorial_about), style = MaterialTheme.typography.bodyLarge)

@@ -94,11 +94,10 @@ fun ProfileScreen() {
     val failed = stringResource(R.string.profile_import_failed)
     val load = rememberFileOpener { text ->
         val profile = app.inBackground { ProfileFile.parse(text) }
-        if (profile != null) {
-            app.user.save(profile)
-            app.settings.update { it.copy(profile = ProfileChoice.OWN) }
+        when {
+            profile == null -> snackbar.tell(failed)
+            app.succeeds { user.save(profile); settings.update { it.copy(profile = ProfileChoice.OWN) } } -> snackbar.tell(loaded)
         }
-        snackbar.tell(if (profile != null) loaded else failed)
     }
     val save = rememberFileSaver("homm3-guide-boxes.json") {
         val title = if (guide.data.places.isEmpty()) guide.profile.title else guide.content.phrase("storage.own")

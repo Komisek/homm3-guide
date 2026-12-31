@@ -25,6 +25,7 @@ import androidx.compose.ui.test.onLast
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
+import androidx.room.RoomDatabase
 import androidx.test.core.app.ApplicationProvider
 import cz.homm3guide.ui.nav.Tab
 import java.io.File
@@ -167,5 +168,17 @@ abstract class AppTest {
     companion object {
         const val CZECH = "cs-rCZ-w411dp-h891dp-xhdpi"
         const val ENGLISH = "en-rUS-w411dp-h891dp-xhdpi"
+    }
+}
+
+/** Lets one of the two databases grow no more, as on a device whose storage is full. */
+fun Guide.fillUp(name: String) {
+    val database = Guide::class.java.getDeclaredField(name).apply { isAccessible = true }.get(this) as RoomDatabase
+    with(database.openHelper.writableDatabase) {
+        // The limit counts for one connection. A transaction holds the one that writes.
+        beginTransaction()
+        query("PRAGMA max_page_count = 1").use { it.moveToFirst() }
+        setTransactionSuccessful()
+        endTransaction()
     }
 }

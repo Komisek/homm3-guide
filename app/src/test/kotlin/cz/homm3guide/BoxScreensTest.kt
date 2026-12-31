@@ -196,5 +196,12 @@ class BoxScreensTest : AppTest() {
         chooseFile(nonsense)
         waitFor { count("není profil uložení", substring = true) > 0 }
         assertNull(guide.data.value!!.ownProfile)
+
+        guide.fillUp("userDatabase")
+        shadowOf(compose.activity.contentResolver).registerInputStream(source, ByteArrayInputStream(written.toByteArray()))
+        press("Načíst ze souboru")
+        chooseFile(source)
+        waitFor { count("nepodařilo uložit", substring = true) > 0 }
+        assertNull(guide.data.value!!.ownProfile)
     }
 }

@@ -71,6 +71,12 @@ class SetupPlannerTest {
     }
 
     @Test
+    fun `an open Hero or faction reads as something to choose`() {
+        val plan = planner.plan(SetupConfig("mb-core/monks-retreat", listOf(Seat("Anna", "Castle"), Seat("Petr"))))
+        assertEquals(listOf("Choose a Hero of Castle.", "Choose a Hero of your faction."), plan.step("hero").texts(LineKind.VALUE))
+    }
+
+    @Test
     fun `components of both boxes are found where they are`() {
         val stronghold = Seat("Eva", "Stronghold", content.heroes.first { it.faction == "Stronghold" }.id)
         val plan = planner.plan(SetupConfig("mb-core/monks-retreat", listOf(castle, stronghold)))

@@ -303,12 +303,14 @@ class SetupPlanner(private val content: ContentRepository, private val profile: 
         }
 
         private fun heroLines(seat: Int): List<PlannedLine> {
-            val place = config.seats[seat]
-            val hero = heroes[seat] ?: return listOf(value("setup.hero-open", "player" to place.name, "faction" to factionOf(place)))
+            val hero = heroes[seat]
+            if (hero == null) {
+                val faction = config.seats[seat].faction ?: return listOf(value("setup.hero-free"))
+                return listOf(value("setup.hero-open", "faction" to content.factionName(faction)))
+            }
             val other = hero.otherSide?.let(content::hero)
-            return listOf(
-                value("setup.player-hero", "player" to place.name, "hero" to hero.name, "faction" to content.factionName(hero.faction)),
-            ) + listOfNotNull(other?.let { value("setup.hero-other-side", "hero" to hero.name, "other" to it.name) })
+            return listOf(value("setup.hero", "hero" to hero.name, "faction" to content.factionName(hero.faction))) +
+                listOfNotNull(other?.let { value("setup.hero-other-side", "hero" to hero.name, "other" to it.name) })
         }
 
         private fun levelLines(): List<PlannedLine> =

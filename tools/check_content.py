@@ -7,7 +7,9 @@ Usage: tools/check_content.py [--against DIR ...]
 2. No text mentions private notes, local paths or remarks about how the data was read.
 3. English and Czech texts name the same numbers.
 4. Links inside texts lead somewhere.
-5. With --against: no text shares a run of 8 or more words with the reference texts in DIR (plain .txt files of the
+5. No Czech text uses a word of content/wrong-terms.txt, for which the official Czech Rulebook has another one.
+6. The project holds no PDF, scan, photo or font. The only pictures are screenshots of the app itself, in docs/screenshots.
+7. With --against: no text shares a run of 8 or more words with the reference texts in DIR (plain .txt files of the
    official books, which are not part of this project). Long lists of names are not counted.
 """
 from __future__ import annotations
@@ -15,6 +17,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import subprocess
 import sys
 import tempfile
 import unicodedata
@@ -27,6 +30,10 @@ PRIVATE = re.compile(
     r"pavel|komisek|rypien|homm3-board-game-skill|skill/|SKILL\.md|/home/|\bdpi\b|text layer|text-layer|placeholder|"
     r"\bbrief's\b|low-resolution|low resolution|barcode|\bwork/|our count from|\bmy count|this job|machine-readable|data set|"
     r"\b[a-z]+_[a-z_]+\b|counts match|\bsee issues\b|\bmy (?:multiplication|addition|reading|guess)\b", re.IGNORECASE)
+# Files that could hold official material. The icons and diagrams of the app are drawings written as code or XML.
+PICTURES = {".pdf", ".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp", ".tif", ".tiff", ".svg", ".ico", ".heic", ".avif", ".psd", ".ttf", ".otf", ".zip"}
+SCREENSHOTS = "docs/screenshots/"
+OUTPUT = {".git", ".gradle", ".kotlin", ".idea", ".venv", "build", "dist", "work"}
 # Number words. "both", "second" and the like are left out: they rarely match one to one between the languages.
 WORDS = {
     "en": {"two": 2, "twice": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10},
@@ -70,6 +77,21 @@ def same_numbers(english: str, czech: str) -> bool:
     return en - in_names == cs - in_names
 
 
+def wrong_terms() -> list[tuple[re.Pattern, str]]:
+    lines = (CONTENT / "wrong-terms.txt").read_text(encoding="utf-8").splitlines()
+    pairs = [line.rsplit(" | ", 1) for line in lines if line.strip() and not line.startswith("#")]
+    return [(re.compile(pattern, re.IGNORECASE), right) for pattern, right in pairs]
+
+
+def project_files() -> list[str]:
+    """The files of the project. In a downloaded archive, where Git knows nothing, everything but the build folders."""
+    listed = subprocess.run(["git", "ls-files", "-z"], cwd=ROOT, capture_output=True, text=True)
+    if listed.returncode == 0:
+        return listed.stdout.split("\0")[:-1]
+    found = (path.relative_to(ROOT) for path in ROOT.rglob("*") if path.is_file())
+    return [path.as_posix() for path in found if not OUTPUT & set(path.parts)]
+
+
 def words(text: str) -> list[str]:
     folded = unicodedata.normalize("NFKD", text.lower()).replace("’", "'")
     folded = "".join(c for c in folded if not unicodedata.combining(c))
@@ -107,6 +129,7 @@ def main() -> int:
     exceptions = {line.strip() for line in (CONTENT / "number-exceptions.txt").read_text(encoding="utf-8").splitlines()
                   if line.strip() and not line.startswith("#")}
     used = set()
+    wrong = wrong_terms()
     links = builder.article_ids | {f"faq/{i}" for i in builder.faq_ids} | builder.ruling_ids | builder.location_ids
     checked = 0
     for name, data in expected.items():
@@ -119,6 +142,9 @@ def main() -> int:
                 for link in re.findall(r"\[\[([^|\]]+)\|", text):
                     if link not in links:
                         problems.append(f"{where}: broken link '{link}'")
+            for pattern, right in wrong:
+                if czech and (match := pattern.search(czech)):
+                    problems.append(f"{where}: '{match.group(0)}' should be {right}")
             if czech and not same_numbers(english, czech):
                 if english in exceptions:
                     used.add(english)
@@ -127,6 +153,10 @@ def main() -> int:
                                     f"    EN {english}\n    CS {czech}")
     for english in sorted(exceptions - used):
         problems.append(f"content/number-exceptions.txt: not needed: {english[:70]}")
+
+    for name in project_files():
+        if Path(name).suffix.lower() in PICTURES and not name.startswith(SCREENSHOTS):
+            problems.append(f"{name}: no official or foreign pictures and documents in this project")
 
     if args.against:
         runs = references(args.against, args.run)

@@ -9,12 +9,14 @@ setup.free = Free game without a scenario: agree on the map, the starting values
 ~ Volná hra bez scénáře: na mapě, výchozích hodnotách a cíli se domluvte sami.
 setup.player-faction = {player}: {faction}
 ~ {player}: {faction}
-setup.player-hero = {player}: {hero} ({faction})
-~ {player}: {hero} ({faction})
+setup.hero = {hero} ({faction})
+~ {hero} ({faction})
 setup.faction-open = not chosen yet
 ~ zatím nevybráno
-setup.hero-open = {player}: choose a Hero of {faction}.
-~ {player}: zvolte hrdinu frakce {faction}.
+setup.hero-open = Choose a Hero of {faction}.
+~ Zvolte hrdinu frakce {faction}.
+setup.hero-free = Choose a Hero of your faction.
+~ Zvolte hrdinu své frakce.
 setup.restriction = The scenario says:
 ~ Scénář říká:
 setup.hero-other-side = Take the Hero card with {hero}. Its other side shows {other}.

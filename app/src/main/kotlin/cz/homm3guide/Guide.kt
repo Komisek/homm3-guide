@@ -10,6 +10,8 @@ import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.preferencesDataStoreFile
 import androidx.room.Room
+import androidx.room.RoomDatabase
+import androidx.room.withTransaction
 import cz.homm3guide.content.ContentRepository
 import cz.homm3guide.content.PartFinder
 import cz.homm3guide.data.AssetContentSource
@@ -66,7 +68,10 @@ class Guide(context: Context) {
         ) { app.preferencesDataStoreFile("settings") },
     )
 
-    private val userDatabase = Room.databaseBuilder(app, UserDatabase::class.java, UserDatabase.FILE).build()
+    private val userDatabase = Room.databaseBuilder(app, UserDatabase::class.java, UserDatabase.FILE)
+        // Without a second file for the latest changes, so that the backup of the device always gets everything.
+        .setJournalMode(RoomDatabase.JournalMode.TRUNCATE)
+        .build()
     private val searchDatabase = Room.databaseBuilder(app, SearchDatabase::class.java, SearchDatabase.FILE)
         // The index is only a copy of the content: when its form changes, it is simply made again.
         .fallbackToDestructiveMigration()
@@ -80,7 +85,7 @@ class Guide(context: Context) {
 
     /** The choices of the user; null until they are read for the first time. */
     val data: StateFlow<UserData?> = UserData.of(settings, user).stateIn(scope, SharingStarted.Eagerly, null)
-    val backup = BackupService(settings, user, sessions, System::currentTimeMillis)
+    val backup = BackupService(settings, user, sessions, System::currentTimeMillis) { change -> userDatabase.withTransaction(change) }
 
     private val loaded = MutableStateFlow(false)
     private var starting: Job? = null
@@ -114,6 +119,13 @@ class Guide(context: Context) {
     /** Runs a change of the user's data. */
     fun launch(block: suspend Guide.() -> Unit) {
         scope.launch { block() }
+    }
+
+    /** Like [launch], but waits for the end. False when the change could not be saved, which [notSaved] has already told. */
+    suspend fun succeeds(block: suspend Guide.() -> Unit): Boolean {
+        val change = scope.launch { block() }
+        change.join()
+        return !change.isCancelled
     }
 
     suspend fun <T> inBackground(block: () -> T): T = withContext(Dispatchers.Default) { block() }

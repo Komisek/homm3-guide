@@ -87,8 +87,14 @@ data class ProfileFile(@EncodeDefault val format: String = FORMAT, @EncodeDefaul
     }
 }
 
-/** Reads and writes complete backups. */
-class BackupService(private val settings: SettingsStore, private val user: UserStore, private val sessions: SessionController, private val now: () -> Long) {
+/** Reads and writes complete backups. [allOrNothing] runs changes of the database that must not stop half-way. */
+class BackupService(
+    private val settings: SettingsStore,
+    private val user: UserStore,
+    private val sessions: SessionController,
+    private val now: () -> Long,
+    private val allOrNothing: suspend (suspend () -> Unit) -> Unit,
+) {
 
     suspend fun create(): Backup = Backup(
         settings = settings.settings.first(),
@@ -100,21 +106,23 @@ class BackupService(private val settings: SettingsStore, private val user: UserS
         packValues = user.packValues.first(),
     )
 
-    /** Replaces all user data with the ones of the backup. */
+    /** Replaces all user data with the ones of the backup. When that fails, the old data are still there. */
     suspend fun restore(backup: Backup) {
-        user.deleteEverything()
+        allOrNothing {
+            user.deleteEverything()
+            backup.rulings.forEach { (id, choice) -> user.save(id, choice) }
+            backup.places.forEach { user.save(it) }
+            backup.campaigns.forEach { user.save(it) }
+            backup.profile?.let { user.save(it) }
+            user.savePacks(backup.packValues)
+            backup.session?.let { user.save(it, now()) }
+        }
         backup.settings?.let { restored -> settings.update { restored } }
-        backup.rulings.forEach { (id, choice) -> user.save(id, choice) }
-        backup.places.forEach { user.save(it) }
-        backup.campaigns.forEach { user.save(it) }
-        backup.profile?.let { user.save(it) }
-        user.savePacks(backup.packValues)
-        backup.session?.let { user.save(it, now()) }
         sessions.load()
     }
 
     suspend fun reset() {
-        user.deleteEverything()
+        allOrNothing(user::deleteEverything)
         settings.update { Settings() }
         sessions.load()
     }

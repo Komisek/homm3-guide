@@ -3,10 +3,12 @@
 
 package cz.homm3guide
 
+import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import cz.homm3guide.content.Lang
 import cz.homm3guide.engine.Difficulty
@@ -14,7 +16,9 @@ import cz.homm3guide.engine.GameFactory
 import cz.homm3guide.engine.GameSession
 import cz.homm3guide.engine.Seat
 import cz.homm3guide.engine.SetupConfig
+import cz.homm3guide.engine.SetupPlanner
 import cz.homm3guide.engine.Stage
+import cz.homm3guide.ui.nav.Tab
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -84,6 +88,25 @@ class PlayScreensTest : AppTest() {
         tap("Ukončit hru")
         press("Ukončit hru")
         assertTrue(guide.sessions.session.value == null)
+    }
+
+    @Test
+    fun `whoever comes back finds the next open step`() {
+        val tutorial = guide.content.tutorial
+        val config = SetupConfig(tutorial.id, tutorial.sides.map { Seat(it.faction, it.faction) })
+        val steps = SetupPlanner(guide.content, guide.content.storage).plan(config).steps
+        val done = steps.take(15).flatMap { step -> step.parts.map { it.id } }.toSet()
+        val session = GameFactory(guide.content).create("test", 0, tutorial.title[Lang.CS], config, Lang.CS).copy(setupDone = done, tutorialDone = tutorial.round.take(20).map { it.n }.toSet())
+        compose.runOnUiThread { guide.sessions.start(session) }
+        compose.waitForIdle()
+        tap("Pokračovat")
+        compose.onNodeWithText(steps[15].title[Lang.CS]).assertIsDisplayed()
+        picture("setup-again")
+
+        open(Tab.SCENARIOS)
+        tap("Úvodní scénář")
+        compose.onNodeWithContentDescription("Krok ${tutorial.round[20].n}").assertIsDisplayed()
+        picture("tutorial-again")
     }
 
     @Test

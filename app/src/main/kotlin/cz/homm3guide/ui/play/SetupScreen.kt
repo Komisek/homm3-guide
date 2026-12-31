@@ -96,7 +96,8 @@ fun SetupScreen() {
     fun nextOpen() = plan.steps.firstOrNull { !isClosed(it) }?.id
     var open by rememberSaveable { mutableStateOf(nextOpen()) }
     var asking by rememberSaveable { mutableStateOf(false) }
-    val state = rememberLazyListState()
+    // Whoever comes back finds the open step, with the last finished one above it.
+    val state = rememberLazyListState(initialFirstVisibleItemIndex = (plan.steps.indexOfFirst { it.id == open } - 1).coerceAtLeast(0))
     // A finished step makes room for the next one, which should then be in view.
     var goTo by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(goTo) {

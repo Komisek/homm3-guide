@@ -184,10 +184,7 @@ private fun UserDataPart() {
             title = stringResource(R.string.data_import_ask),
             text = stringResource(R.string.data_import_text),
             confirm = stringResource(R.string.data_import_confirm),
-            onConfirm = {
-                app.launch { this.backup.restore(backup) }
-                scope.launch { snackbar.tell(done) }
-            },
+            onConfirm = { scope.launch { if (app.succeeds { this.backup.restore(backup) }) snackbar.tell(done) } },
             onClose = { loaded = null },
         )
     }
@@ -197,10 +194,7 @@ private fun UserDataPart() {
             title = stringResource(R.string.reset_ask),
             text = stringResource(R.string.reset_text),
             confirm = stringResource(R.string.delete),
-            onConfirm = {
-                app.launch { backup.reset() }
-                scope.launch { snackbar.tell(deleted) }
-            },
+            onConfirm = { scope.launch { if (app.succeeds { backup.reset() }) snackbar.tell(deleted) } },
             onClose = { deleting = false },
         )
     }

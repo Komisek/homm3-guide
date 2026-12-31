@@ -3,7 +3,8 @@
 
 package cz.homm3guide
 
-import androidx.room.RoomDatabase
+import android.database.sqlite.SQLiteDatabase
+import android.database.sqlite.SQLiteException
 import androidx.test.core.app.ApplicationProvider
 import cz.homm3guide.content.DocType
 import cz.homm3guide.content.Lang
@@ -17,6 +18,7 @@ import cz.homm3guide.data.SearchResult
 import cz.homm3guide.data.Settings
 import cz.homm3guide.data.TextSize
 import cz.homm3guide.data.ThemeMode
+import cz.homm3guide.data.UserDatabase
 import cz.homm3guide.engine.CampaignEntry
 import cz.homm3guide.engine.CardValues
 import cz.homm3guide.engine.Difficulty
@@ -36,6 +38,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -176,6 +179,20 @@ class DataTest {
     }
 
     @Test
+    fun `the backup of the device finds everything in one file`() {
+        run { guide.sessions.load() }
+        guide.sessions.start(game("Friday"))
+        settle { run { guide.user.session.first() } != null }
+        // The rules in res/xml name only this file.
+        val file = ApplicationProvider.getApplicationContext<GuideApplication>().getDatabasePath(UserDatabase.FILE)
+        val copy = file.copyTo(file.resolveSibling("restored.db"), overwrite = true)
+        val titles = SQLiteDatabase.openDatabase(copy.path, null, SQLiteDatabase.OPEN_READONLY).use { database ->
+            database.rawQuery("SELECT json FROM session", null).use { if (it.moveToFirst()) it.getString(0) else "" }
+        }
+        assertTrue(titles, titles.contains("Friday"))
+    }
+
+    @Test
     fun `other files are not taken for a backup or a profile`() {
         for (text in listOf("", "hello", "{}", "[]", """{"format":"something else","version":1}""", """{"format":"homm3-guide-backup","version":99}""")) {
             assertNull(text, Backup.parse(text))
@@ -230,24 +247,12 @@ class DataTest {
         assertTrue(search("kostky").hits.any { it.type == DocType.STORAGE })
     }
 
-    /** Lets a database grow no more, as on a device whose storage is full. */
-    private fun fillUp(name: String) {
-        val database = Guide::class.java.getDeclaredField(name).apply { isAccessible = true }.get(guide) as RoomDatabase
-        with(database.openHelper.writableDatabase) {
-            // The limit counts for one connection. A transaction holds the one that writes.
-            beginTransaction()
-            query("PRAGMA max_page_count = 1").use { it.moveToFirst() }
-            setTransactionSuccessful()
-            endTransaction()
-        }
-    }
-
     @Test
     fun `a full storage is told, and the game goes on`() {
         run { guide.sessions.load() }
         var told = 0
         guide.scope.launch { guide.notSaved.collect { told++ } }
-        fillUp("userDatabase")
+        guide.fillUp("userDatabase")
         guide.sessions.start(game("A long evening ".repeat(500)))
         settle { told == 1 }
         guide.sessions.change { it.copy(round = 2) }
@@ -256,8 +261,25 @@ class DataTest {
     }
 
     @Test
+    fun `a backup that does not fit leaves the old data alone`() {
+        run {
+            guide.sessions.load()
+            guide.user.save("R-03", RulingChoice(option = "faq-literal"))
+        }
+        guide.sessions.start(game("Friday"))
+        settle { run { guide.user.session.first() } != null }
+        guide.fillUp("userDatabase")
+        val large = Backup(session = game("A long evening ".repeat(500)), settings = Settings(owned = setOf("core")))
+        assertThrows(SQLiteException::class.java) { run { guide.backup.restore(large) } }
+        assertEquals("Friday", run { guide.user.session.first() }?.title)
+        assertEquals("Friday", guide.sessions.session.value?.title)
+        assertEquals("faq-literal", run { guide.user.rulings.first() }.getValue("R-03").option)
+        assertEquals(emptySet<String>(), run { guide.settings.settings.first() }.owned)
+    }
+
+    @Test
     fun `a full storage stops the search, but not the app`() {
-        fillUp("searchDatabase")
+        guide.fillUp("searchDatabase")
         assertTrue(search("morálka").failed)
     }
 
